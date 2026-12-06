@@ -1,0 +1,31 @@
+MUSICABBONA — GESTORE AUTOMATICO SPOTIFY -> YOUTUBE
+
+COSA FA
+1. Avvia AVVIA_PLAYLIST_SPOTIFY_YOUTUBE.bat.
+2. Scrivi il nome ESATTO della playlist Spotify.
+3. Il programma legge lo snapshot locale creato dal comando CONTROLLA_PLAYLIST.bat.
+4. Cerca i video YouTube e seleziona automaticamente solo le corrispondenze ad alta confidenza.
+5. Ti chiede un intervento solo per i brani senza una corrispondenza sufficientemente sicura (inclusi i casi ambigui).
+6. Finita la selezione, crea la playlist pubblica oppure aggiorna quella gia collegata, mantenendo ordine e descrizione Spotify.
+
+IMPORTANTE
+- Prima di usare una playlist nuova o modificata su Spotify, esegui CONTROLLA_PLAYLIST.bat per aggiornare i dati locali.
+- Il file .bat va estratto direttamente nella cartella Musicabbona_Playlist_Bot, non in una sottocartella.
+- Questo pacchetto aggiunge un nuovo script e un nuovo .bat; non sovrascrive i file esistenti.
+- Usa i moduli e le autorizzazioni gia presenti: youtube_musicabbona.py e youtube_crea_test.py devono restare nella cartella.
+- Il canale di scrittura viene verificato prima delle modifiche. Le playlist vengono create pubbliche; il programma non cambia Spotify.
+- Se esiste gia una playlist pubblica sul canale Musicabbona con lo stesso titolo esatto, la riutilizza invece di crearne un doppione. Se trova piu playlist con quel titolo, si ferma per sicurezza.
+- Se un inserimento YouTube si interrompe, lo stato viene salvato e il tentativo successivo prova a completare la playlist esistente.
+- Le corrispondenze automatiche non sono infallibili: i casi incerti vengono richiesti a te invece di scegliere alla cieca.
+- Il processo usa le quote API di Spotify/YouTube gia configurate.
+
+PRIMA DI AVVIARE
+Verifica che la cartella dati\playlist contenga la playlist desiderata. Se non c'e, avvia CONTROLLA_PLAYLIST.bat.
+
+
+GESTIONE QUOTA YOUTUBE (VERSIONE CON RIPRESA)
+- Il programma salva l'anteprima dopo ogni brano elaborato.
+- Se YouTube esaurisce la quota giornaliera, non cancellare i file in dati.
+- Attendi il reset della quota e riavvia AVVIA_PLAYLIST_SPOTIFY_YOUTUBE.bat con lo stesso nome di playlist.
+- I risultati gia salvati vengono riutilizzati; le ricerche ripartono dal primo brano non completato.
+- La quota di ricerca YouTube e distinta dalle altre chiamate API e si resetta alla mezzanotte del fuso orario del Pacifico.

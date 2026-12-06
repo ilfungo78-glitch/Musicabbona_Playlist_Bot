@@ -1,0 +1,31 @@
+MUSICABBONA YOUTUBE BOT 0.4 — SINCRONIZZAZIONE DELLA SOLA PLAYLIST TEST
+
+Questo e un modulo aggiuntivo. Non sostituire i file esistenti e non cancellare dati o token.
+Copia i tre file di questo ZIP nella cartella del bot che contiene:
+- musicabbona_bot.py
+- youtube_musicabbona.py
+- youtube_crea_test.py
+- google_oauth_client.json
+
+PRIMA PROVA: RIORDINAMENTO
+1. In Spotify apri la playlist privata “Musicabbona test”.
+2. Per provare il riordino, sposta “The Cossacks” prima di “Cheap and Cheerful”.
+   Non aggiungere ancora altri brani e non modificare le altre playlist.
+3. Esegui CONTROLLA_PLAYLIST.bat e attendi che termini.
+4. Esegui SINCRONIZZA_TEST_YOUTUBE.bat.
+5. Il programma mostra il piano di modifiche. Controlla che agisca soltanto sulla playlist privata di test.
+6. Se il piano e corretto, scrivi esattamente SINCRONIZZA PRIVATA. Se qualcosa non ti convince, premi Invio senza scrivere la frase.
+7. Apri la playlist privata YouTube e verifica l’ordine.
+
+COME SI COMPORTA
+- Sincronizza esclusivamente la playlist Spotify chiamata “Musicabbona test” e la playlist YouTube privata creata dal bot.
+- Aggiunge i video selezionati che mancano, rimuove gli elementi non piu previsti e riordina i video.
+- Se un nuovo brano Spotify non ha una selezione video, si ferma senza modificare YouTube. In quel caso esegui ANTEPRIMA_YOUTUBE_TEST.bat, poi SELEZIONA_VIDEO_YOUTUBE_TEST.bat e ripeti la sincronizzazione.
+- Una traccia marcata “saltata” resta esclusa da YouTube.
+- Prima di scrivere, verifica canale Musicabbona, identita della playlist e stato privato; richiede sempre una conferma digitata.
+- Non modifica Spotify, non tocca altre playlist YouTube e non rende pubblica la playlist.
+
+IMPORTANTE
+- Questo e ancora un test limitato a una sola playlist e massimo 7 brani; NON e ancora l’automazione di tutte le 234 playlist.
+- Esegui la sincronizzazione solo dopo aver controllato il piano mostrato.
+- Non condividere google_oauth_client.json, youtube_token_scrittura.json, youtube_token.json o spotify_token.json.
