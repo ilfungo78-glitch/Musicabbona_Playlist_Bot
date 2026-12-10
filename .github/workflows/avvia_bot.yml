@@ -32,11 +32,13 @@ jobs:
       - name: Ricrea file di configurazione e token dai Secrets
         env:
           CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
+          SPOTIFY_TOKEN_JSON: ${{ secrets.SPOTIFY_TOKEN_JSON }}
           TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
         run: |
-          echo "$CONFIG_JSON" > config.json
+          printf '%s' "$CONFIG_JSON" > config.json
+          printf '%s' "$SPOTIFY_TOKEN_JSON" > spotify_token.json
           mkdir -p Moduli/Tidal/Dati
-          echo "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
+          printf '%s' "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
 
       - name: Esegui script scelto
         run: python ${{ github.event.inputs.modalita }}
