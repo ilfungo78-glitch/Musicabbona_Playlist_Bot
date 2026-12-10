@@ -1,0 +1,42 @@
+name: Avvia Musicabbona Playlist Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      modalita:
+        description: "Quale script avviare"
+        required: true
+        default: "orchestratore_sync.py"
+        type: choice
+        options:
+          - orchestratore_sync.py
+          - musicabbona_bot.py
+          - aggiorna_archivio_web.py
+
+jobs:
+  esegui-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica codice del bot
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze
+        run: |
+          pip install requests spotipy google-api-python-client google-auth-oauthlib tidalapi playwright
+
+      - name: Ricrea file di configurazione e token dai Secrets
+        env:
+          CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
+          TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
+        run: |
+          echo "$CONFIG_JSON" > config.json
+          mkdir -p Moduli/Tidal/Dati
+          echo "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
+
+      - name: Esegui script scelto
+        run: python ${{ github.event.inputs.modalita }}
