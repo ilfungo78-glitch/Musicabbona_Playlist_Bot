@@ -80,7 +80,7 @@ def run_spotify_check():
     print("CONTROLLO SPOTIFY IN CORSO...")
     print("=" * 70)
     res = subprocess.run(
-        [sys.executable, str(SPOTIFY_WATCHER), "controlla"],
+        [sys.executable, "-u", str(SPOTIFY_WATCHER), "controlla"],
         cwd=str(ROOT),
     )
     if res.returncode != 0:
