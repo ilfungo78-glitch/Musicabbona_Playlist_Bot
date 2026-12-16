@@ -36,9 +36,11 @@ jobs:
           TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_TOKEN_SCRITTURA_JSON: ${{ secrets.YOUTUBE_TOKEN_SCRITTURA_JSON }}
+          MUSICABBONA_DATA_DIR: dati
         run: |
           printf '%s' "$CONFIG_JSON" > config.json
-          printf '%s' "$SPOTIFY_TOKEN_JSON" > spotify_token.json
+          mkdir -p dati
+          printf '%s' "$SPOTIFY_TOKEN_JSON" > dati/spotify_token.json
           printf '%s' "$YOUTUBE_TOKEN_JSON" > youtube_token.json
           printf '%s' "$YOUTUBE_TOKEN_SCRITTURA_JSON" > youtube_token_scrittura.json
           mkdir -p Moduli/Tidal/Dati
