@@ -28,8 +28,7 @@ REDIRECT = 'http://127.0.0.1:8766/callback'
 API = 'https://api.spotify.com/v1'
 AUTH = 'https://accounts.spotify.com/authorize'
 TOKEN = 'https://accounts.spotify.com/api/token'
-SCOPES = 'playlist-read-collaborative'
-
+SCOPES = 'playlist-read-private playlist-read-collaborative'
 
 def now():
     return datetime.now(timezone.utc).isoformat(timespec='seconds')
