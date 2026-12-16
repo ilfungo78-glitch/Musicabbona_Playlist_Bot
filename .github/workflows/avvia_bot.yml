@@ -25,6 +25,19 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Ripristina cache dati e MusicBrainz
+        id: cache-dati
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            dati/artisti_cache.json
+            dati/playlist_bot.sqlite3
+            dati/stato_orchestratore.json
+            dati/playlist
+          key: musicabbona-dati-${{ github.run_id }}
+          restore-keys: |
+            musicabbona-dati-
+
       - name: Installa dipendenze
         run: |
           pip install requests spotipy google-api-python-client google-auth-oauthlib tidalapi playwright
@@ -49,4 +62,18 @@ jobs:
           ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
 
       - name: Esegui script scelto
+        timeout-minutes: 45
+        env:
+          PYTHONUNBUFFERED: "1"
         run: python -u ${{ github.event.inputs.modalita }}
+
+      - name: Salva cache dati e MusicBrainz
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            dati/artisti_cache.json
+            dati/playlist_bot.sqlite3
+            dati/stato_orchestratore.json
+            dati/playlist
+          key: musicabbona-dati-${{ github.run_id }}
