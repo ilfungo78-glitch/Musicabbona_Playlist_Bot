@@ -49,4 +49,4 @@ jobs:
           ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
 
       - name: Esegui script scelto
-        run: python ${{ github.event.inputs.modalita }}
+        run: python -u ${{ github.event.inputs.modalita }}
