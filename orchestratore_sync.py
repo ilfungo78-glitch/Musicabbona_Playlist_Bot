@@ -6,6 +6,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -122,11 +123,24 @@ def bootstrap_if_needed(playlists):
     print("    quelle che verranno modificate su Spotify da questo momento in poi.")
     print("2 - Sincronizza SUBITO tutte le playlist sopra.")
 
-    while True:
-        choice = input("\nScelta (1/2): ").strip()
-        if choice in ("1", "2"):
-            break
-        print("Scelta non valida. Digita 1 oppure 2.")
+    env_choice = os.getenv("MUSICABBONA_BOOTSTRAP_CHOICE", "").strip()
+    if env_choice in ("1", "2"):
+        choice = env_choice
+        print(f"\nScelta automatica da ambiente (1/2): {choice}")
+    elif os.getenv("GITHUB_ACTIONS") == "true":
+        choice = "1"
+        print("\nAmbiente GitHub Actions rilevato: scelta automatica = 1 (segna esistenti come allineate).")
+    else:
+        while True:
+            try:
+                choice = input("\nScelta (1/2): ").strip()
+            except EOFError:
+                choice = "1"
+                print("\nInput non disponibile (EOF): scelta automatica = 1.")
+                break
+            if choice in ("1", "2"):
+                break
+            print("Scelta non valida. Digita 1 oppure 2.")
 
     state = {"version": 1, "playlists": {}}
     if choice == "1":

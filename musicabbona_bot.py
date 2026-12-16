@@ -30,6 +30,7 @@ AUTH = 'https://accounts.spotify.com/authorize'
 TOKEN = 'https://accounts.spotify.com/api/token'
 SCOPES = 'playlist-read-private playlist-read-collaborative'
 
+
 def now():
     return datetime.now(timezone.utc).isoformat(timespec='seconds')
 
@@ -345,7 +346,7 @@ def simplify_track(entry, order):
         'artists': [a.get('name', '') for a in arts],
         'artist_ids': [a.get('id', '') for a in arts if a.get('id')],
         'album': album.get('name'),
-	'album_id': album.get('id'),
+        'album_id': album.get('id'),
         'album_release_date': album.get('release_date'),
         'duration_ms': item.get('duration_ms'),
         'isrc': (item.get('external_ids') or {}).get('isrc'),
@@ -435,6 +436,7 @@ def scan():
         pid = p.get('id')
         if not pid:
             continue
+        token = access_token()
         old = con.execute('SELECT name,snapshot_id FROM playlists WHERE spotify_id=?', (pid,)).fetchone()
         if old and old[1] == p.get('snapshot_id') and old[0] == p.get('name'):
             snapshot_path = dbdir / 'playlist' / (pid + '.json')
