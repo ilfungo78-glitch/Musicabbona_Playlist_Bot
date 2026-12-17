@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -15,7 +16,19 @@ import unicodedata
 from urllib.parse import parse_qs, urlparse
 
 BOT_ROOT = Path(__file__).resolve().parent
-DATA_DIR = BOT_ROOT / "dati"
+
+
+def _resolve_data_dir() -> Path:
+    env_dir = (os.environ.get("MUSICABBONA_DATA_DIR") or "").strip()
+    if not env_dir:
+        return BOT_ROOT / "dati"
+    p = Path(env_dir).expanduser()
+    if not p.is_absolute():
+        p = BOT_ROOT / p
+    return p.resolve()
+
+
+DATA_DIR = _resolve_data_dir()
 SPOTIFY_DIR = DATA_DIR / "playlist"
 MANUAL_LINKS_FILE = DATA_DIR / "link_manuali.json"
 MANUAL_TAGS_FILE = DATA_DIR / "tag_manuali.json"
@@ -65,12 +78,23 @@ def find_archivio_path(cli_path: str | None = None) -> Path:
         if p.is_file():
             return p
         raise RuntimeError(f"File archivio.json non trovato al percorso: {p}")
+
+    env_archivio = (os.environ.get("ARCHIVIO_JSON_PATH") or "").strip()
+    if env_archivio:
+        p = Path(env_archivio).expanduser()
+        if not p.is_absolute():
+            p = BOT_ROOT / p
+        p = p.resolve()
+        if p.is_file():
+            return p
+        raise RuntimeError(f"File archivio.json non trovato da ARCHIVIO_JSON_PATH: {p}")
+
     for candidate in CANDIDATE_WEB_PATHS:
         if candidate.is_file():
             return candidate
     raise RuntimeError(
         "Impossibile trovare src/data/archivio.json. "
-        "Passa il percorso con --archivio \"C:\\percorso\\archivio.json\""
+        "Passa il percorso con --archivio \"C:\\percorso\\archivio.json\" o imposta ARCHIVIO_JSON_PATH"
     )
 
 
@@ -212,6 +236,7 @@ def infer_category_and_member(title: str, description: str) -> tuple[str, bool, 
         return "7x7", False, ["7x7"]
     return "musicabbona", False, ["musicabbona"]
 
+
 def infer_date_and_year(title: str, tracks: list[dict], existing_item: dict | None = None) -> tuple[str, int | None]:
     if existing_item and existing_item.get("date") and existing_item.get("year"):
         return str(existing_item["date"]), int(existing_item["year"])
@@ -321,7 +346,7 @@ def format_tracks_for_archivio(spotify_tracks: list[dict]) -> list[dict]:
             "artists": tr.get("artists") or [],
             "artist_ids": tr.get("artist_ids") or [],
             "album": tr.get("album"),
-	    "album_id": tr.get("album_id"),
+            "album_id": tr.get("album_id"),
             "album_release_date": tr.get("album_release_date"),
             "duration_ms": tr.get("duration_ms"),
             "isrc": tr.get("isrc"),
