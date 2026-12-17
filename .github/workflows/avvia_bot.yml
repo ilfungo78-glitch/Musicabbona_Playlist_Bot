@@ -10,9 +10,15 @@ on:
         type: choice
         options:
           - orchestratore_sync.py
+          - "orchestratore_sync.py --solo tidal"
+          - "orchestratore_sync.py --solo qobuz"
+          - musicabbona_playlist_youtube.py
           - "musicabbona_bot.py controlla"
           - "musicabbona_bot.py arricchisci"
           - aggiorna_archivio_web.py
+          - Moduli/Tidal/tidal_transfer_spotify.py
+          - Moduli/Qobuz/qobuz_transfer_spotify.py
+          - Moduli/Amazon/amazon_transfer_spotify_aggiornato.py
 
 jobs:
   esegui-bot:
@@ -33,7 +39,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Ripristina cache dati e MusicBrainz
+      - name: Ripristina cache dati, MusicBrainz e registri piattaforme
         id: cache-dati
         uses: actions/cache/restore@v4
         with:
@@ -42,6 +48,14 @@ jobs:
             dati/playlist_bot.sqlite3
             dati/stato_orchestratore.json
             dati/playlist
+            dati/youtube_playlist_*.json
+            Moduli/Tidal/Dati/playlist_trasferimenti.json
+            Moduli/Tidal/Dati/tidal_playlist_*.json
+            Moduli/Qobuz/Dati/qobuz_playlist_*.json
+            Moduli/YouTube/youtube_playlist_*.json
+            Moduli/YouTube/dati/youtube_playlist_*.json
+            Moduli/YouTube/Dati/youtube_playlist_*.json
+            Moduli/Amazon/amazon_checkpoint.json
           key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             musicabbona-dati-
@@ -92,7 +106,7 @@ jobs:
             git push
           fi
 
-      - name: Salva cache dati e MusicBrainz
+      - name: Salva cache dati, MusicBrainz e registri piattaforme
         if: always()
         uses: actions/cache/save@v4
         with:
@@ -101,4 +115,12 @@ jobs:
             dati/playlist_bot.sqlite3
             dati/stato_orchestratore.json
             dati/playlist
+            dati/youtube_playlist_*.json
+            Moduli/Tidal/Dati/playlist_trasferimenti.json
+            Moduli/Tidal/Dati/tidal_playlist_*.json
+            Moduli/Qobuz/Dati/qobuz_playlist_*.json
+            Moduli/YouTube/youtube_playlist_*.json
+            Moduli/YouTube/dati/youtube_playlist_*.json
+            Moduli/YouTube/Dati/youtube_playlist_*.json
+            Moduli/Amazon/amazon_checkpoint.json
           key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
