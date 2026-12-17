@@ -21,6 +21,13 @@ jobs:
       - name: Scarica codice del bot
         uses: actions/checkout@v4
 
+      - name: Scarica repository del sito web
+        uses: actions/checkout@v4
+        with:
+          repository: ilfungo78-glitch/MusicabbonaWeb
+          token: ${{ secrets.WEB_REPO_TOKEN }}
+          path: sito-web
+
       - name: Configura Python
         uses: actions/setup-python@v5
         with:
@@ -66,7 +73,24 @@ jobs:
         timeout-minutes: 60
         env:
           PYTHONUNBUFFERED: "1"
+          MUSICABBONA_DATA_DIR: dati
+          ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
         run: python -u ${{ github.event.inputs.modalita }}
+
+      - name: Pubblica archivio.json aggiornato sul repo web
+        if: success() && github.event.inputs.modalita == 'aggiorna_archivio_web.py'
+        run: |
+          rm -f sito-web/src/data/archivio.json.bak
+          cd sito-web
+          if git diff --quiet -- src/data/archivio.json; then
+            echo "Nessuna modifica in src/data/archivio.json, nessun commit necessario."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/archivio.json
+            git commit -m "Aggiorna archivio.json da Musicabbona Playlist Bot"
+            git push
+          fi
 
       - name: Salva cache dati e MusicBrainz
         if: always()
