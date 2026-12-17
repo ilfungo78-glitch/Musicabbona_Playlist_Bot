@@ -89,6 +89,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
           MUSICABBONA_DATA_DIR: dati
           ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
+          PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
         run: python -u ${{ github.event.inputs.modalita }}
 
       - name: Pubblica archivio.json aggiornato sul repo web
