@@ -34,7 +34,7 @@ jobs:
             dati/playlist_bot.sqlite3
             dati/stato_orchestratore.json
             dati/playlist
-          key: musicabbona-dati-${{ github.run_id }}
+          key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             musicabbona-dati-
 
@@ -62,7 +62,7 @@ jobs:
           ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
 
       - name: Esegui script scelto
-        timeout-minutes: 45
+        timeout-minutes: 60
         env:
           PYTHONUNBUFFERED: "1"
         run: python -u ${{ github.event.inputs.modalita }}
@@ -76,4 +76,4 @@ jobs:
             dati/playlist_bot.sqlite3
             dati/stato_orchestratore.json
             dati/playlist
-          key: musicabbona-dati-${{ github.run_id }}
+          key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
