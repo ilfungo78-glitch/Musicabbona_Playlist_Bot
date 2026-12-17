@@ -10,7 +10,8 @@ on:
         type: choice
         options:
           - orchestratore_sync.py
-          - musicabbona_bot.py
+          - "musicabbona_bot.py controlla"
+          - "musicabbona_bot.py arricchisci"
           - aggiorna_archivio_web.py
 
 jobs:
