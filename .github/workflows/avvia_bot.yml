@@ -19,6 +19,11 @@ on:
           - Moduli/Tidal/tidal_transfer_spotify.py
           - Moduli/Qobuz/qobuz_transfer_spotify.py
           - Moduli/Amazon/amazon_transfer_spotify_aggiornato.py
+      nome_playlist:
+        description: "Nome esatto playlist Spotify (solo per musicabbona_playlist_youtube.py)"
+        required: false
+        default: ""
+        type: string
 
 jobs:
   esegui-bot:
