@@ -84,6 +84,8 @@ jobs:
           printf '%s' "$SPOTIFY_TOKEN_JSON" > dati/spotify_token.json
           printf '%s' "$YOUTUBE_TOKEN_JSON" > youtube_token.json
           printf '%s' "$YOUTUBE_TOKEN_SCRITTURA_JSON" > youtube_token_scrittura.json
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > dati/youtube_token.json
+          printf '%s' "$YOUTUBE_TOKEN_SCRITTURA_JSON" > dati/youtube_token_scrittura.json
           printf '%s' "$GOOGLE_OAUTH_CLIENT_JSON" > google_oauth_client.json
           mkdir -p Moduli/Tidal/Dati
           printf '%s' "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
