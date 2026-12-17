@@ -25,12 +25,17 @@ on:
         default: ""
         type: string
 
+permissions:
+  contents: write
+
 jobs:
   esegui-bot:
     runs-on: ubuntu-latest
     steps:
       - name: Scarica codice del bot
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Scarica repository del sito web
         uses: actions/checkout@v4
@@ -44,28 +49,19 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Ripristina cache dati, MusicBrainz e registri piattaforme
-        id: cache-dati
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            dati/artisti_cache.json
-            dati/playlist_bot.sqlite3
-            dati/stato_orchestratore.json
-            dati/playlist
-            dati/youtube_playlist_*.json
-            dati/youtube_canale.json
-            dati/youtube_canale_scrittura.json
-            Moduli/Tidal/Dati/playlist_trasferimenti.json
-            Moduli/Tidal/Dati/tidal_playlist_*.json
-            Moduli/Qobuz/Dati/qobuz_playlist_*.json
-            Moduli/YouTube/youtube_playlist_*.json
-            Moduli/YouTube/dati/youtube_playlist_*.json
-            Moduli/YouTube/Dati/youtube_playlist_*.json
-            Moduli/Amazon/amazon_checkpoint.json
-          key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: |
-            musicabbona-dati-
+      - name: Ripristina cache dati dal branch cache-dati
+        run: |
+          if git ls-remote --exit-code --heads origin cache-dati >/dev/null 2>&1; then
+            echo "Branch cache-dati trovato: ripristino i file..."
+            git fetch origin cache-dati
+            mkdir -p /tmp/cache-dati
+            git --work-tree=/tmp/cache-dati checkout origin/cache-dati -- . 2>/dev/null || true
+            cp -rn /tmp/cache-dati/* . 2>/dev/null || true
+            rm -rf /tmp/cache-dati
+            echo "Ripristino completato."
+          else
+            echo "Branch cache-dati non ancora esistente: partenza pulita (verrà creato a fine run)."
+          fi
 
       - name: Installa dipendenze
         run: |
@@ -97,9 +93,9 @@ jobs:
           printf '%s' "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
           mkdir -p Moduli/Tidal/.venv/Scripts
           ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
-          
+
       - name: Esegui script scelto
-        timeout-minutes: 60
+        timeout-minutes: 240
         env:
           PYTHONUNBUFFERED: "1"
           MUSICABBONA_DATA_DIR: dati
@@ -108,11 +104,11 @@ jobs:
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
         run: |
           if [ "${{ github.event.inputs.modalita }}" = "musicabbona_playlist_youtube.py" ]; then
-            { printf '%s\n' "$NOME_PLAYLIST"; yes "0" | head -n 100; } | python -u musicabbona_playlist_youtube.py
+            { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; } | python -u musicabbona_playlist_youtube.py
           else
             python -u ${{ github.event.inputs.modalita }}
           fi
-        
+
       - name: Pubblica archivio.json aggiornato sul repo web
         if: success() && github.event.inputs.modalita == 'aggiorna_archivio_web.py'
         run: |
@@ -128,23 +124,45 @@ jobs:
             git push
           fi
 
-      - name: Salva cache dati, MusicBrainz e registri piattaforme
+      - name: Salva cache dati sul branch cache-dati
         if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            dati/artisti_cache.json
-            dati/playlist_bot.sqlite3
-            dati/stato_orchestratore.json
-            dati/playlist
-            dati/youtube_playlist_*.json
-            dati/youtube_canale.json
-            dati/youtube_canale_scrittura.json
-            Moduli/Tidal/Dati/playlist_trasferimenti.json
-            Moduli/Tidal/Dati/tidal_playlist_*.json
-            Moduli/Qobuz/Dati/qobuz_playlist_*.json
-            Moduli/YouTube/youtube_playlist_*.json
-            Moduli/YouTube/dati/youtube_playlist_*.json
-            Moduli/YouTube/Dati/youtube_playlist_*.json
-            Moduli/Amazon/amazon_checkpoint.json
-          key: musicabbona-dati-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf /tmp/save-cache
+          mkdir -p /tmp/save-cache
+
+          for path in \
+            dati/artisti_cache.json \
+            dati/playlist_bot.sqlite3 \
+            dati/stato_orchestratore.json \
+            dati/playlist \
+            dati/youtube_playlist_*.json \
+            dati/youtube_canale.json \
+            dati/youtube_canale_scrittura.json \
+            Moduli/Tidal/Dati/playlist_trasferimenti.json \
+            Moduli/Tidal/Dati/tidal_playlist_*.json \
+            Moduli/Qobuz/Dati/qobuz_playlist_*.json \
+            Moduli/YouTube/youtube_playlist_*.json \
+            Moduli/YouTube/dati/youtube_playlist_*.json \
+            Moduli/YouTube/Dati/youtube_playlist_*.json \
+            Moduli/Amazon/amazon_checkpoint.json; do
+            if [ -e "$path" ]; then
+              mkdir -p "/tmp/save-cache/$(dirname "$path")"
+              cp -r "$path" "/tmp/save-cache/$path"
+            fi
+          done
+
+          if [ -n "$(find /tmp/save-cache -type f 2>/dev/null)" ]; then
+            git checkout --orphan cache-dati-tmp
+            git rm -rf . >/dev/null 2>&1 || true
+            cp -r /tmp/save-cache/* .
+            rm -rf /tmp/save-cache
+            git add -A
+            git commit -m "Aggiorna cache dati ($(date -u '+%Y-%m-%d %H:%M UTC'))" || true
+            git push --force origin HEAD:cache-dati
+            echo "Cache salvata in modo permanente sul branch cache-dati!"
+          else
+            echo "Nessun file di cache da salvare in questo run."
+          fi
