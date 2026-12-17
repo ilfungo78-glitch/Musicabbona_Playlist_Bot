@@ -54,6 +54,8 @@ jobs:
             dati/stato_orchestratore.json
             dati/playlist
             dati/youtube_playlist_*.json
+            dati/youtube_canale.json
+            dati/youtube_canale_scrittura.json
             Moduli/Tidal/Dati/playlist_trasferimenti.json
             Moduli/Tidal/Dati/tidal_playlist_*.json
             Moduli/Qobuz/Dati/qobuz_playlist_*.json
@@ -136,6 +138,8 @@ jobs:
             dati/stato_orchestratore.json
             dati/playlist
             dati/youtube_playlist_*.json
+            dati/youtube_canale.json
+            dati/youtube_canale_scrittura.json
             Moduli/Tidal/Dati/playlist_trasferimenti.json
             Moduli/Tidal/Dati/tidal_playlist_*.json
             Moduli/Qobuz/Dati/qobuz_playlist_*.json
