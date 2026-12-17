@@ -24,7 +24,7 @@ jobs:
       - name: Scarica repository del sito web
         uses: actions/checkout@v4
         with:
-          repository: ilfungo78-glitch/MusicabbonaWeb
+          repository: ilfungo78-glitch/Musicabbona_Web
           token: ${{ secrets.WEB_REPO_TOKEN }}
           path: sito-web
 
