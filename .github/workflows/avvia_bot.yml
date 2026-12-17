@@ -102,7 +102,7 @@ jobs:
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
         run: |
           if [ "${{ github.event.inputs.modalita }}" = "musicabbona_playlist_youtube.py" ]; then
-            printf '%s\n' "$NOME_PLAYLIST" | python -u musicabbona_playlist_youtube.py
+            { printf '%s\n' "$NOME_PLAYLIST"; yes "0" | head -n 100; } | python -u musicabbona_playlist_youtube.py
           else
             python -u ${{ github.event.inputs.modalita }}
           fi
