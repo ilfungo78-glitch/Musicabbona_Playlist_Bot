@@ -78,6 +78,7 @@ jobs:
           YOUTUBE_CANALE_JSON: ${{ secrets.YOUTUBE_CANALE_JSON }}
           YOUTUBE_CANALE_SCRITTURA_JSON: ${{ secrets.YOUTUBE_CANALE_SCRITTURA_JSON }}
           MUSICABBONA_DATA_DIR: dati
+          echo "Byte scritti in tokens.json: $(wc -c < Moduli/Tidal/Dati/tokens.json)"
         run: |
           printf '%s' "$CONFIG_JSON" > config.json
           mkdir -p dati
