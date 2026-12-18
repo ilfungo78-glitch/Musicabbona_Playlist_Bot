@@ -1,0 +1,187 @@
+{
+  "spotify_id": "7je0SF3x7FtFE5pqsu6868",
+  "name": "Musicabbona - 7 x 7 - 2026 - 22*",
+  "description": "A cura di Fabrizio Scibilia ",
+  "spotify_url": "https://open.spotify.com/playlist/7je0SF3x7FtFE5pqsu6868",
+  "snapshot_id": "AAAACw6QzfLii+W+Me2uyIFt8HqP7Bu3",
+  "detected_at": "2026-12-18T00:19:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-punk",
+    "indie rock",
+    "dark wave",
+    "new wave",
+    "punk",
+    "alternative"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "55ksg4rqx8qZqyRFX6D8kl",
+      "type": "track",
+      "title": "I Am The Fear",
+      "artists": [
+        "IST IST"
+      ],
+      "artist_ids": [
+        "5YiRgqaj5yVjVtUp4G6iUq"
+      ],
+      "album": "DAGGER",
+      "album_id": "55HepBmKiLSq2A7ThJddW8",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 168734,
+      "isrc": "FRX762574575",
+      "spotify_url": "https://open.spotify.com/track/55ksg4rqx8qZqyRFX6D8kl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cda3cb04b231d1c2ab4a426c",
+        "https://i.scdn.co/image/ab67616d00001e02cda3cb04b231d1c2ab4a426c",
+        "https://i.scdn.co/image/ab67616d00004851cda3cb04b231d1c2ab4a426c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4C6EPbxGiGSX95nJY3z9ZG",
+      "type": "track",
+      "title": "I Got Heaven",
+      "artists": [
+        "Mannequin Pussy"
+      ],
+      "artist_ids": [
+        "33yje3hgpNfdXpqdJQcrt9"
+      ],
+      "album": "I Got Heaven",
+      "album_id": "5ROzqM7rbMYoKbQIw4i7fp",
+      "album_release_date": "2024-03-01",
+      "duration_ms": 178933,
+      "isrc": "USEP42344001",
+      "spotify_url": "https://open.spotify.com/track/4C6EPbxGiGSX95nJY3z9ZG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738cfc7993e8b2e72b53ac34e2",
+        "https://i.scdn.co/image/ab67616d00001e028cfc7993e8b2e72b53ac34e2",
+        "https://i.scdn.co/image/ab67616d000048518cfc7993e8b2e72b53ac34e2"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "14HIRkuAh2KMsLTuEb1qUi",
+      "type": "track",
+      "title": "Katarsis",
+      "artists": [
+        "She Past Away"
+      ],
+      "artist_ids": [
+        "6paE8ghTau4qwwNzVRSgjR"
+      ],
+      "album": "Narin Yalnızlık",
+      "album_id": "2tuiAgjwrn1rKciu8dqNmB",
+      "album_release_date": "2015-05-06",
+      "duration_ms": 193468,
+      "isrc": "ATR981156633",
+      "spotify_url": "https://open.spotify.com/track/14HIRkuAh2KMsLTuEb1qUi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273187b654f744c1e5395048e69",
+        "https://i.scdn.co/image/ab67616d00001e02187b654f744c1e5395048e69",
+        "https://i.scdn.co/image/ab67616d00004851187b654f744c1e5395048e69"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7xxeSJJ25Gu6dRBv8v7tKK",
+      "type": "track",
+      "title": "Anti-glory",
+      "artists": [
+        "Horsegirl"
+      ],
+      "artist_ids": [
+        "2FDvUb4YgyUPpmnm1ILPra"
+      ],
+      "album": "Versions of Modern Performance",
+      "album_id": "435br4I9UOHTrQI5qbxVbI",
+      "album_release_date": "2022-06-03",
+      "duration_ms": 210640,
+      "isrc": "USMTD2100667",
+      "spotify_url": "https://open.spotify.com/track/7xxeSJJ25Gu6dRBv8v7tKK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733bca47fed6c6d230fd8a2e55",
+        "https://i.scdn.co/image/ab67616d00001e023bca47fed6c6d230fd8a2e55",
+        "https://i.scdn.co/image/ab67616d000048513bca47fed6c6d230fd8a2e55"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3pK4yaCyG4HbRmdx61JRqL",
+      "type": "track",
+      "title": "Kalt",
+      "artists": [
+        "Kælan Mikla"
+      ],
+      "artist_ids": [
+        "28meEMqGpDrolyQ9OVoDAH"
+      ],
+      "album": "Kælan Mikla",
+      "album_id": "70ZmO9j3dgCcTCGwW530vP",
+      "album_release_date": "2016-06-30",
+      "duration_ms": 231850,
+      "isrc": "TCACQ1680469",
+      "spotify_url": "https://open.spotify.com/track/3pK4yaCyG4HbRmdx61JRqL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27373f68b69fab8bddc47b9d1ff",
+        "https://i.scdn.co/image/ab67616d00001e0273f68b69fab8bddc47b9d1ff",
+        "https://i.scdn.co/image/ab67616d0000485173f68b69fab8bddc47b9d1ff"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0nys6GusuHnjSYLW0PYYb7",
+      "type": "track",
+      "title": "Chaise Longue",
+      "artists": [
+        "Wet Leg"
+      ],
+      "artist_ids": [
+        "2TwOrUcYnAlIiKmVQkkoSZ"
+      ],
+      "album": "Wet Leg",
+      "album_id": "0r9awI5WRCZpwk0aVQ4bKO",
+      "album_release_date": "2022-04-08",
+      "duration_ms": 196905,
+      "isrc": "GBCEL2100271",
+      "spotify_url": "https://open.spotify.com/track/0nys6GusuHnjSYLW0PYYb7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731ce49e09e09c4f4f54533a1e",
+        "https://i.scdn.co/image/ab67616d00001e021ce49e09e09c4f4f54533a1e",
+        "https://i.scdn.co/image/ab67616d000048511ce49e09e09c4f4f54533a1e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3iY8QI12kti4hVZYMZvsbd",
+      "type": "track",
+      "title": "Unsmart Lady",
+      "artists": [
+        "Dry Cleaning"
+      ],
+      "artist_ids": [
+        "7DlD7rLG9MKuvXtTeACzkO"
+      ],
+      "album": "New Long Leg",
+      "album_id": "4oNy189uvEgnJKNLsWx9Zz",
+      "album_release_date": "2021-04-02",
+      "duration_ms": 182413,
+      "isrc": "GBAFL2000410",
+      "spotify_url": "https://open.spotify.com/track/3iY8QI12kti4hVZYMZvsbd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f206f7d3727972b3b7268faa",
+        "https://i.scdn.co/image/ab67616d00001e02f206f7d3727972b3b7268faa",
+        "https://i.scdn.co/image/ab67616d00004851f206f7d3727972b3b7268faa"
+      ],
+      "local": false
+    }
+  ]
+}

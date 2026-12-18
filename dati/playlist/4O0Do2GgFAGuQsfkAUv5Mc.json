@@ -1,0 +1,475 @@
+{
+  "spotify_id": "4O0Do2GgFAGuQsfkAUv5Mc",
+  "name": "Deriva Extra 05 - Thomas Haake",
+  "description": "Per la Deriva Extra 05 ci affidiamo a Thomas Haake (Meshuggah) e alla sua selezione di &quot;pezzi e batteristi fantastici&quot; ",
+  "spotify_url": "https://open.spotify.com/playlist/4O0Do2GgFAGuQsfkAUv5Mc",
+  "snapshot_id": "AAAAA8Ima6RfeV7gC5A116bb/daw26nX",
+  "detected_at": "2026-12-17T23:43:34+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hard rock",
+    "heavy metal",
+    "metal",
+    "rock",
+    "classic rock",
+    "death metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1olypkMDGwqueeQnf8lhkD",
+      "type": "track",
+      "title": "Born in Dissonance",
+      "artists": [
+        "Meshuggah"
+      ],
+      "artist_ids": [
+        "3ggwAqZD3lyT2sbovlmfQY"
+      ],
+      "album": "Born in Dissonance",
+      "album_id": "6gITsFGcvW4YWdN36uD7in",
+      "album_release_date": "2016-08-26",
+      "duration_ms": 274586,
+      "isrc": "DED831600531",
+      "spotify_url": "https://open.spotify.com/track/1olypkMDGwqueeQnf8lhkD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732343efbcf017873c03dad6a9",
+        "https://i.scdn.co/image/ab67616d00001e022343efbcf017873c03dad6a9",
+        "https://i.scdn.co/image/ab67616d000048512343efbcf017873c03dad6a9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5XENx3OeWE1bwVnkw3KuE8",
+      "type": "track",
+      "title": "Veil of Maya",
+      "artists": [
+        "Cynic"
+      ],
+      "artist_ids": [
+        "5nXldeedEas60jZnMi40p4"
+      ],
+      "album": "Focus [Expanded Edition]",
+      "album_id": "0WOKaY80Kbyo3NWGjz5zZm",
+      "album_release_date": "1993",
+      "duration_ms": 320560,
+      "isrc": "NLA329300800",
+      "spotify_url": "https://open.spotify.com/track/5XENx3OeWE1bwVnkw3KuE8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739de943047ebf6f00280699c4",
+        "https://i.scdn.co/image/ab67616d00001e029de943047ebf6f00280699c4",
+        "https://i.scdn.co/image/ab67616d000048519de943047ebf6f00280699c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6y20BV5L33R8YXM0YuI38N",
+      "type": "track",
+      "title": "No One Knows",
+      "artists": [
+        "Queens of the Stone Age"
+      ],
+      "artist_ids": [
+        "4pejUc4iciQfgdX6OKulQn"
+      ],
+      "album": "Songs For The Deaf",
+      "album_id": "4w3NeXtywU398NYW4903rY",
+      "album_release_date": "2002-01-01",
+      "duration_ms": 278746,
+      "isrc": "USIR10211291",
+      "spotify_url": "https://open.spotify.com/track/6y20BV5L33R8YXM0YuI38N",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739eec33b045d88f87b9b06e67",
+        "https://i.scdn.co/image/ab67616d00001e029eec33b045d88f87b9b06e67",
+        "https://i.scdn.co/image/ab67616d000048519eec33b045d88f87b9b06e67"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "16VmHob3qAuER46XT8bvI4",
+      "type": "track",
+      "title": "YYZ",
+      "artists": [
+        "Rush"
+      ],
+      "artist_ids": [
+        "2Hkut4rAAyrQxRdof7FVJq"
+      ],
+      "album": "Moving Pictures (2011 Remaster)",
+      "album_id": "55YlfsaFPB5HTlhxY114CI",
+      "album_release_date": "1981-02-12",
+      "duration_ms": 265840,
+      "isrc": "USMR18180105",
+      "spotify_url": "https://open.spotify.com/track/16VmHob3qAuER46XT8bvI4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f232e97687307a795152dbe",
+        "https://i.scdn.co/image/ab67616d00001e023f232e97687307a795152dbe",
+        "https://i.scdn.co/image/ab67616d000048513f232e97687307a795152dbe"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0s5f03YVle4VzdcdfYbOwe",
+      "type": "track",
+      "title": "Irradiant",
+      "artists": [
+        "Scarve"
+      ],
+      "artist_ids": [
+        "5uhHZJPR0zOEURCKOzNIde"
+      ],
+      "album": "Irradiant",
+      "album_id": "6jInN2WqVSlHsVy8AyM3j2",
+      "album_release_date": "2004",
+      "duration_ms": 245053,
+      "isrc": "FR6V80412493",
+      "spotify_url": "https://open.spotify.com/track/0s5f03YVle4VzdcdfYbOwe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c58c28787d4e7740677f4c0",
+        "https://i.scdn.co/image/ab67616d00001e024c58c28787d4e7740677f4c0",
+        "https://i.scdn.co/image/ab67616d000048514c58c28787d4e7740677f4c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6eksnQsyuCDmSEd9LyXLgA",
+      "type": "track",
+      "title": "Jerry Was A Race Car Driver",
+      "artists": [
+        "Primus"
+      ],
+      "artist_ids": [
+        "64mPnRMMeudAet0E62ypkx"
+      ],
+      "album": "Sailing The Seas Of Cheese",
+      "album_id": "0kOQO9vavKO2O6iUOusbMM",
+      "album_release_date": "1991-01-01",
+      "duration_ms": 190840,
+      "isrc": "USIR19100597",
+      "spotify_url": "https://open.spotify.com/track/6eksnQsyuCDmSEd9LyXLgA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e101a53cec9d9767236f1b77",
+        "https://i.scdn.co/image/ab67616d00001e02e101a53cec9d9767236f1b77",
+        "https://i.scdn.co/image/ab67616d00004851e101a53cec9d9767236f1b77"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3jagGO7eHHuaD53ibehkux",
+      "type": "track",
+      "title": "Blood and Thunder",
+      "artists": [
+        "Mastodon"
+      ],
+      "artist_ids": [
+        "1Dvfqq39HxvCJ3GvfeIFuT"
+      ],
+      "album": "Leviathan",
+      "album_id": "6khFoLWnJZDQvZ7Pijym3b",
+      "album_release_date": "2004-08-31",
+      "duration_ms": 228586,
+      "isrc": "US2640462201",
+      "spotify_url": "https://open.spotify.com/track/3jagGO7eHHuaD53ibehkux",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300388d66c87c2c0033849bfd",
+        "https://i.scdn.co/image/ab67616d00001e0200388d66c87c2c0033849bfd",
+        "https://i.scdn.co/image/ab67616d0000485100388d66c87c2c0033849bfd"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "6tbuUrCq7MbvqQwanroAXd",
+      "type": "track",
+      "title": "Drunkship Of Lanterns",
+      "artists": [
+        "The Mars Volta"
+      ],
+      "artist_ids": [
+        "75U40yZLLPglFgXbDVnmVs"
+      ],
+      "album": "Deloused in the Comatorium",
+      "album_id": "4DohPAg657rUPoYuLQu218",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 425960,
+      "isrc": "USUR10300458",
+      "spotify_url": "https://open.spotify.com/track/6tbuUrCq7MbvqQwanroAXd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e931600c60e60d50489437e",
+        "https://i.scdn.co/image/ab67616d00001e028e931600c60e60d50489437e",
+        "https://i.scdn.co/image/ab67616d000048518e931600c60e60d50489437e"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0L7zm6afBEtrNKo6C6Gj08",
+      "type": "track",
+      "title": "Painkiller",
+      "artists": [
+        "Judas Priest"
+      ],
+      "artist_ids": [
+        "2tRsMl4eGxwoNabM08Dm4I"
+      ],
+      "album": "Painkiller",
+      "album_id": "7LgrhuKnAXpNEv8qzcVd2t",
+      "album_release_date": "1990-09-26",
+      "duration_ms": 365826,
+      "isrc": "GBBBN0102557",
+      "spotify_url": "https://open.spotify.com/track/0L7zm6afBEtrNKo6C6Gj08",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360db4ca924d17bc6754e89aa",
+        "https://i.scdn.co/image/ab67616d00001e0260db4ca924d17bc6754e89aa",
+        "https://i.scdn.co/image/ab67616d0000485160db4ca924d17bc6754e89aa"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0pRBe5fl0ZuoWhdEcAIbXS",
+      "type": "track",
+      "title": "Sabbath Bloody Sabbath",
+      "artists": [
+        "Black Sabbath"
+      ],
+      "artist_ids": [
+        "5M52tdBnJaKSvOpJGz8mfZ"
+      ],
+      "album": "Sabbath Bloody Sabbath (Remastered)",
+      "album_id": "2V4nKubiT62Q2FypLyzXoy",
+      "album_release_date": "1973-12-01",
+      "duration_ms": 346637,
+      "isrc": "GBAJE7300022",
+      "spotify_url": "https://open.spotify.com/track/0pRBe5fl0ZuoWhdEcAIbXS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f1e82bba0f66715057048559",
+        "https://i.scdn.co/image/ab67616d00001e02f1e82bba0f66715057048559",
+        "https://i.scdn.co/image/ab67616d00004851f1e82bba0f66715057048559"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "1rbWklbXlVEDjCL5uuWuVg",
+      "type": "track",
+      "title": "You Fool No One - Remastered 2004",
+      "artists": [
+        "Deep Purple"
+      ],
+      "artist_ids": [
+        "568ZhdwyaiCyOGJRtNYhWf"
+      ],
+      "album": "Burn (30th Anniversary Edition)",
+      "album_id": "3wR7UC2ij2dx0TbtiMP4J9",
+      "album_release_date": "1974-02-15",
+      "duration_ms": 287906,
+      "isrc": "GBDXG0400005",
+      "spotify_url": "https://open.spotify.com/track/1rbWklbXlVEDjCL5uuWuVg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273189077bdd7db03dfa349afee",
+        "https://i.scdn.co/image/ab67616d00001e02189077bdd7db03dfa349afee",
+        "https://i.scdn.co/image/ab67616d00004851189077bdd7db03dfa349afee"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5fIZDuxfuM4tANRHZ8Btju",
+      "type": "track",
+      "title": "The Last In Line",
+      "artists": [
+        "Dio"
+      ],
+      "artist_ids": [
+        "4CYeVo5iZbtYGBN4Isc3n6"
+      ],
+      "album": "The Last In Line (Deluxe Edition)",
+      "album_id": "0FBCDPcLk2iVKttn1uqHQW",
+      "album_release_date": "1984",
+      "duration_ms": 343173,
+      "isrc": "GBF080400101",
+      "spotify_url": "https://open.spotify.com/track/5fIZDuxfuM4tANRHZ8Btju",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320656ec399a0b212afc31d30",
+        "https://i.scdn.co/image/ab67616d00001e0220656ec399a0b212afc31d30",
+        "https://i.scdn.co/image/ab67616d0000485120656ec399a0b212afc31d30"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "3taRYEGhF1g5QNI8ww7ArV",
+      "type": "track",
+      "title": "Wrong Side",
+      "artists": [
+        "Strapping Young Lad"
+      ],
+      "artist_ids": [
+        "457qPvtiBTIl6LR4dZiKZy"
+      ],
+      "album": "1994 - 2006 Chaos Years (Best Of)",
+      "album_id": "3x3gawfTA4WA2XtHJKktsM",
+      "album_release_date": "2008-03-28",
+      "duration_ms": 214626,
+      "isrc": "US4E40642705",
+      "spotify_url": "https://open.spotify.com/track/3taRYEGhF1g5QNI8ww7ArV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b8ec3c56fa99e29794a190d5",
+        "https://i.scdn.co/image/ab67616d00001e02b8ec3c56fa99e29794a190d5",
+        "https://i.scdn.co/image/ab67616d00004851b8ec3c56fa99e29794a190d5"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "6I2LwlFFH2FmrOjpI1zTB4",
+      "type": "track",
+      "title": "Everything Is Going to Be Ok",
+      "artists": [
+        "C.B Murdoc"
+      ],
+      "artist_ids": [
+        "7yyWQQEscxhSOUnLL0CC0U"
+      ],
+      "album": "Here Be Dragons",
+      "album_id": "0gG00CFkjJvUgsn90nFhcT",
+      "album_release_date": "2016-06-24",
+      "duration_ms": 371314,
+      "isrc": "SEYIJ1600108",
+      "spotify_url": "https://open.spotify.com/track/6I2LwlFFH2FmrOjpI1zTB4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cac475c35fdeb709f63dd86b",
+        "https://i.scdn.co/image/ab67616d00001e02cac475c35fdeb709f63dd86b",
+        "https://i.scdn.co/image/ab67616d00004851cac475c35fdeb709f63dd86b"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "211rE4xk9erKenrzKF5Csi",
+      "type": "track",
+      "title": "Megastorm",
+      "artists": [
+        "Trans Am"
+      ],
+      "artist_ids": [
+        "1YFIyRFTa7povIpq08DcCA"
+      ],
+      "album": "Volume X",
+      "album_id": "16vT55vA4PRPnGqIyocINm",
+      "album_release_date": "2014-05-20",
+      "duration_ms": 261906,
+      "isrc": "USTJ21436609",
+      "spotify_url": "https://open.spotify.com/track/211rE4xk9erKenrzKF5Csi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300e615465b0c65e263bb9b0a",
+        "https://i.scdn.co/image/ab67616d00001e0200e615465b0c65e263bb9b0a",
+        "https://i.scdn.co/image/ab67616d0000485100e615465b0c65e263bb9b0a"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "4Yx9Tw9dTgQ8eGCq3PRDyn",
+      "type": "track",
+      "title": "Raining Blood",
+      "artists": [
+        "Slayer"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk"
+      ],
+      "album": "Reign In Blood (Expanded)",
+      "album_id": "4EKODboelaOmS0gt7hbTHN",
+      "album_release_date": "1986-01-01",
+      "duration_ms": 255186,
+      "isrc": "USSM18600241",
+      "spotify_url": "https://open.spotify.com/track/4Yx9Tw9dTgQ8eGCq3PRDyn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732482a9bb1717fa223be8083f",
+        "https://i.scdn.co/image/ab67616d00001e022482a9bb1717fa223be8083f",
+        "https://i.scdn.co/image/ab67616d000048512482a9bb1717fa223be8083f"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6QDbGdbJ57Mtkflsg42WV5",
+      "type": "track",
+      "title": "Hot for Teacher - 2015 Remaster",
+      "artists": [
+        "Van Halen"
+      ],
+      "artist_ids": [
+        "2cnMpRsOVqtPMfq7YiFE6K"
+      ],
+      "album": "1984 (Remastered)",
+      "album_id": "3REUXdj5OPKhuDTrTtCBU0",
+      "album_release_date": "1984-01-04",
+      "duration_ms": 282746,
+      "isrc": "USWB11403684",
+      "spotify_url": "https://open.spotify.com/track/6QDbGdbJ57Mtkflsg42WV5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+        "https://i.scdn.co/image/ab67616d00001e02b414c63fb435b622238c15ed",
+        "https://i.scdn.co/image/ab67616d00004851b414c63fb435b622238c15ed"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "0QwZfbw26QeUoIy82Z2jYp",
+      "type": "track",
+      "title": "Good Times Bad Times - 1993 Remaster",
+      "artists": [
+        "Led Zeppelin"
+      ],
+      "artist_ids": [
+        "36QJpDe2go2KgaRleHCDTp"
+      ],
+      "album": "Led Zeppelin",
+      "album_id": "3ycjBixZf7S3WpC5WZhhUK",
+      "album_release_date": "1969-01-12",
+      "duration_ms": 166266,
+      "isrc": "USAT29900534",
+      "spotify_url": "https://open.spotify.com/track/0QwZfbw26QeUoIy82Z2jYp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+        "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+        "https://i.scdn.co/image/ab67616d000048516f2f499c1df1f210c9b34b32"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3uZB7HJaJwIrgttJVfxghT",
+      "type": "track",
+      "title": "A Poem About an Old Prison Man",
+      "artists": [
+        "Decapitated"
+      ],
+      "artist_ids": [
+        "17MbhJOaaPHuWnRaWU9xkc"
+      ],
+      "album": "Organic Hallucinosis",
+      "album_id": "4758rpEUqj1HPywy4JLIYm",
+      "album_release_date": "2006",
+      "duration_ms": 279973,
+      "isrc": "GBBPB0500396",
+      "spotify_url": "https://open.spotify.com/track/3uZB7HJaJwIrgttJVfxghT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c0de6d48c2151bed21aeff6",
+        "https://i.scdn.co/image/ab67616d00001e029c0de6d48c2151bed21aeff6",
+        "https://i.scdn.co/image/ab67616d000048519c0de6d48c2151bed21aeff6"
+      ],
+      "local": false
+    }
+  ]
+}

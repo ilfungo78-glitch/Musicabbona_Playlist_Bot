@@ -1,0 +1,137 @@
+{
+  "spotify_id": "6SOiMpGOKqypthXTJZD2tK",
+  "name": "Deriva 035",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/6SOiMpGOKqypthXTJZD2tK",
+  "snapshot_id": "AAAAB0vyNV8b+XZ6BztQ0B3JhsW4GgWl",
+  "detected_at": "2026-12-18T01:42:55+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "screamo",
+    "emo",
+    "american",
+    "post-hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4ZhhTWXNiXQgmmpa5ordfc",
+      "type": "track",
+      "title": "Nel migliore dei mondi possibili",
+      "artists": [
+        "Øjne"
+      ],
+      "artist_ids": [
+        "0zZRbZrBprUwWRKnbaIEXq"
+      ],
+      "album": "Prima Che Tutto Bruci",
+      "album_id": "2jCqdYr2Y9cWjFzH9xWnde",
+      "album_release_date": "2017-12-12",
+      "duration_ms": 193240,
+      "isrc": "DEE021701210",
+      "spotify_url": "https://open.spotify.com/track/4ZhhTWXNiXQgmmpa5ordfc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f27459a7e3e7475b50590e17",
+        "https://i.scdn.co/image/ab67616d00001e02f27459a7e3e7475b50590e17",
+        "https://i.scdn.co/image/ab67616d00004851f27459a7e3e7475b50590e17"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2bZvghGMXS0oHj3tEDoi05",
+      "type": "track",
+      "title": "Blood Moon",
+      "artists": [
+        "State Faults"
+      ],
+      "artist_ids": [
+        "6D3k7skHIg72j2v9J4zT9b"
+      ],
+      "album": "Children Of The Moon",
+      "album_id": "14VOtmcR31aIEwFYJIjZ57",
+      "album_release_date": "2024-07-26",
+      "duration_ms": 148352,
+      "isrc": "QZZKH2400002",
+      "spotify_url": "https://open.spotify.com/track/2bZvghGMXS0oHj3tEDoi05",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ddd3dba5e42b46ed548247f",
+        "https://i.scdn.co/image/ab67616d00001e028ddd3dba5e42b46ed548247f",
+        "https://i.scdn.co/image/ab67616d000048518ddd3dba5e42b46ed548247f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "62kU6CHTXEWf6cNYb6bD1L",
+      "type": "track",
+      "title": "Resume, That Still Sounds Weird to Me",
+      "artists": [
+        "Army Of Ponch"
+      ],
+      "artist_ids": [
+        "2nyHqK7Y7qnjKlenjsNAw3"
+      ],
+      "album": "...so Many You Could Never Win",
+      "album_id": "2OMjVENL9TmonZ8h7WVb9w",
+      "album_release_date": "2002",
+      "duration_ms": 109920,
+      "isrc": "US4KC0511810",
+      "spotify_url": "https://open.spotify.com/track/62kU6CHTXEWf6cNYb6bD1L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273372a6cc23da0f030d7fa7fd8",
+        "https://i.scdn.co/image/ab67616d00001e02372a6cc23da0f030d7fa7fd8",
+        "https://i.scdn.co/image/ab67616d00004851372a6cc23da0f030d7fa7fd8"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4pJX0dbV12CU9oWWFIzK2R",
+      "type": "track",
+      "title": "Casa",
+      "artists": [
+        "Camelia"
+      ],
+      "artist_ids": [
+        "0wCWVtk1FwSOsSxuouW9KQ"
+      ],
+      "album": "insieme.",
+      "album_id": "0U05dsBKSx3TvzsK9ew9ae",
+      "album_release_date": "2025-01-01",
+      "duration_ms": 257769,
+      "isrc": "QZZ7T2424749",
+      "spotify_url": "https://open.spotify.com/track/4pJX0dbV12CU9oWWFIzK2R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273da25844156c01f4e58282a82",
+        "https://i.scdn.co/image/ab67616d00001e02da25844156c01f4e58282a82",
+        "https://i.scdn.co/image/ab67616d00004851da25844156c01f4e58282a82"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5Gt5IIFZGTFAfc8C4rHLZH",
+      "type": "track",
+      "title": "Columbine",
+      "artists": [
+        "Noverte"
+      ],
+      "artist_ids": [
+        "3dF6GB27ak4klpdCEHlUro"
+      ],
+      "album": "Con uno sguardo solo",
+      "album_id": "1z8qX6mJ6GHrAYmJvP0RZN",
+      "album_release_date": "2023-09-21",
+      "duration_ms": 246165,
+      "isrc": "QZNWR2393605",
+      "spotify_url": "https://open.spotify.com/track/5Gt5IIFZGTFAfc8C4rHLZH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27350403d421549045fb906b4ab",
+        "https://i.scdn.co/image/ab67616d00001e0250403d421549045fb906b4ab",
+        "https://i.scdn.co/image/ab67616d0000485150403d421549045fb906b4ab"
+      ],
+      "local": false
+    }
+  ]
+}

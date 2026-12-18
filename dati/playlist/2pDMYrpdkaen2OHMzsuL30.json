@@ -1,0 +1,139 @@
+{
+  "spotify_id": "2pDMYrpdkaen2OHMzsuL30",
+  "name": "Deriva 049",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/2pDMYrpdkaen2OHMzsuL30",
+  "snapshot_id": "AAAABzuN78/+cZWMwg2qQxDwWZB6Ou0I",
+  "detected_at": "2026-12-18T01:39:28+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "emo",
+    "screamo",
+    "experimental",
+    "hardcore punk",
+    "post-hardcore",
+    "post-rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "529QEJxocODaQww9YeyimG",
+      "type": "track",
+      "title": "With Wings Of Feathers & Glue",
+      "artists": [
+        "Suis La Lune"
+      ],
+      "artist_ids": [
+        "47mxBSV8e4ssFImQjxzePn"
+      ],
+      "album": "Heir",
+      "album_id": "2iG2ZQHeJeNtnSUjeU5RvY",
+      "album_release_date": "2012-01-01",
+      "duration_ms": 306160,
+      "isrc": "SEYOK1428774",
+      "spotify_url": "https://open.spotify.com/track/529QEJxocODaQww9YeyimG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732ee36026379a7a89d93451bc",
+        "https://i.scdn.co/image/ab67616d00001e022ee36026379a7a89d93451bc",
+        "https://i.scdn.co/image/ab67616d000048512ee36026379a7a89d93451bc"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "16jCuNhplgCUo1Sc1abgyR",
+      "type": "track",
+      "title": "Transmit Failure - 2026 Remaster",
+      "artists": [
+        "Four Hundred Years"
+      ],
+      "artist_ids": [
+        "0bzI5AxtoJ4Rqam7Aio7hQ"
+      ],
+      "album": "Transmit Failure (2026 Remaster)",
+      "album_id": "6JNU4NSNGNeopfs0qEZkH4",
+      "album_release_date": "2026-10-14",
+      "duration_ms": 163907,
+      "isrc": "NLRD52659522",
+      "spotify_url": "https://open.spotify.com/track/16jCuNhplgCUo1Sc1abgyR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732e63e91e3a802637fd395792",
+        "https://i.scdn.co/image/ab67616d00001e022e63e91e3a802637fd395792",
+        "https://i.scdn.co/image/ab67616d000048512e63e91e3a802637fd395792"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3RaMl4w7E2GvdSVsFPJuJ5",
+      "type": "track",
+      "title": "Same Shade as Concrete",
+      "artists": [
+        "Circle Takes the Square"
+      ],
+      "artist_ids": [
+        "6MOCYNujfbML9cEXkktr4F"
+      ],
+      "album": "As the Roots Undo",
+      "album_id": "7i6B1bXIoBbout36c1KU8i",
+      "album_release_date": "2004-01-06",
+      "duration_ms": 268453,
+      "isrc": "USBE71910002",
+      "spotify_url": "https://open.spotify.com/track/3RaMl4w7E2GvdSVsFPJuJ5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e5600455ea22b8973e1d10ac",
+        "https://i.scdn.co/image/ab67616d00001e02e5600455ea22b8973e1d10ac",
+        "https://i.scdn.co/image/ab67616d00004851e5600455ea22b8973e1d10ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5N29xmvrCvz8lZMIFLb4q3",
+      "type": "track",
+      "title": "Anticipo",
+      "artists": [
+        "Camelia"
+      ],
+      "artist_ids": [
+        "0wCWVtk1FwSOsSxuouW9KQ"
+      ],
+      "album": "Camelia / Letterbombs Split",
+      "album_id": "2UoJEjEaFGYypoihRjqrIJ",
+      "album_release_date": "2026-09-17",
+      "duration_ms": 155306,
+      "isrc": "QT6J32655004",
+      "spotify_url": "https://open.spotify.com/track/5N29xmvrCvz8lZMIFLb4q3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273632747af63c365ce80ecdc40",
+        "https://i.scdn.co/image/ab67616d00001e02632747af63c365ce80ecdc40",
+        "https://i.scdn.co/image/ab67616d00004851632747af63c365ce80ecdc40"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3pUtFAwOD1GqdzCi9zK7NM",
+      "type": "track",
+      "title": "Humyn Capital",
+      "artists": [
+        "The Assistant"
+      ],
+      "artist_ids": [
+        "2SYjhSXNuKPzkICey2i0ke"
+      ],
+      "album": "The Assistant",
+      "album_id": "36B4bTbq3rJQ5LbpTw1K3Z",
+      "album_release_date": "2000-06-01",
+      "duration_ms": 157880,
+      "isrc": "QMFMG1514881",
+      "spotify_url": "https://open.spotify.com/track/3pUtFAwOD1GqdzCi9zK7NM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd0ca0461b4ae20de485fa13",
+        "https://i.scdn.co/image/ab67616d00001e02dd0ca0461b4ae20de485fa13",
+        "https://i.scdn.co/image/ab67616d00004851dd0ca0461b4ae20de485fa13"
+      ],
+      "local": false
+    }
+  ]
+}

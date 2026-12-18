@@ -1,0 +1,139 @@
+{
+  "spotify_id": "72wHjwNA9QOkNApalP5i60",
+  "name": "Deriva 050",
+  "description": "Playlist dedicata all&#x27;atmospheric black metal, a cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/72wHjwNA9QOkNApalP5i60",
+  "snapshot_id": "AAAAAi8KqatFsV4S5Mq160hEdJNS3HqN",
+  "detected_at": "2026-12-18T01:39:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "black metal",
+    "atmospheric black metal",
+    "folk metal",
+    "metal",
+    "ambient",
+    "art rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "07posZWWzpIyvsOedIwBkt",
+      "type": "track",
+      "title": "Soelen Gaaer Bag Aase Need",
+      "artists": [
+        "Ulver"
+      ],
+      "artist_ids": [
+        "6bYFkBNvayh3nGqxcPp7Sv"
+      ],
+      "album": "Bergtatt",
+      "album_id": "5OEz7YwAQyYvaSl1pmkPCI",
+      "album_release_date": "1994",
+      "duration_ms": 394586,
+      "isrc": "NOFVH9505020",
+      "spotify_url": "https://open.spotify.com/track/07posZWWzpIyvsOedIwBkt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e0844f49c6e3befd9b1d4ce4",
+        "https://i.scdn.co/image/ab67616d00001e02e0844f49c6e3befd9b1d4ce4",
+        "https://i.scdn.co/image/ab67616d00004851e0844f49c6e3befd9b1d4ce4"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0LMesIXj8jwbBe4typeUk9",
+      "type": "track",
+      "title": "I Am The Wooden Doors - 2016 - Remaster",
+      "artists": [
+        "Agalloch"
+      ],
+      "artist_ids": [
+        "3Meu28o8P5z9Zjm6NTGihT"
+      ],
+      "album": "The Mantle (2016 Remaster)",
+      "album_id": "0bhc2vyixLmIPfBj4raglZ",
+      "album_release_date": "2002-08-13",
+      "duration_ms": 371200,
+      "isrc": "US2421651904",
+      "spotify_url": "https://open.spotify.com/track/0LMesIXj8jwbBe4typeUk9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738643b1779936c3dc7de03c65",
+        "https://i.scdn.co/image/ab67616d00001e028643b1779936c3dc7de03c65",
+        "https://i.scdn.co/image/ab67616d000048518643b1779936c3dc7de03c65"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5AvnS4qNJ1mVVkjRYOS25b",
+      "type": "track",
+      "title": "Printemps émeraude",
+      "artists": [
+        "Alcest"
+      ],
+      "artist_ids": [
+        "0d5ZwMtCer8dQdOPAgWhe7"
+      ],
+      "album": "Souvenirs d'un autre monde",
+      "album_id": "1zQQoViMwTIXwmidyqTXdF",
+      "album_release_date": "2007-08-03",
+      "duration_ms": 439720,
+      "isrc": "DES560709001",
+      "spotify_url": "https://open.spotify.com/track/5AvnS4qNJ1mVVkjRYOS25b",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27351a9eaff2b77dd2e05c46dbf",
+        "https://i.scdn.co/image/ab67616d00001e0251a9eaff2b77dd2e05c46dbf",
+        "https://i.scdn.co/image/ab67616d0000485151a9eaff2b77dd2e05c46dbf"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0yY0Gba40gNEBFCWWMZGZo",
+      "type": "track",
+      "title": "Summoning the Rain - Закликаючи Дощ",
+      "artists": [
+        "Drudkh"
+      ],
+      "artist_ids": [
+        "4q5mj9YpaYesKvHzN8XYve"
+      ],
+      "album": "Autumn Aurora",
+      "album_id": "5CXrZiNSw4wQaJsmitefNn",
+      "album_release_date": "2009-11-16",
+      "duration_ms": 342760,
+      "isrc": "FR33T0981102",
+      "spotify_url": "https://open.spotify.com/track/0yY0Gba40gNEBFCWWMZGZo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319c9fbcf08174a64a759bb26",
+        "https://i.scdn.co/image/ab67616d00001e0219c9fbcf08174a64a759bb26",
+        "https://i.scdn.co/image/ab67616d0000485119c9fbcf08174a64a759bb26"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5v3TSHYm8BzbON2u6QBEG7",
+      "type": "track",
+      "title": "Dunkelheit",
+      "artists": [
+        "Burzum"
+      ],
+      "artist_ids": [
+        "7L6u6TyhjuwubrcojPeNgf"
+      ],
+      "album": "Filosofem",
+      "album_id": "2XQwZUu0MM9ECgwHbcc8qR",
+      "album_release_date": "1996",
+      "duration_ms": 425066,
+      "isrc": "GBXGC0809001",
+      "spotify_url": "https://open.spotify.com/track/5v3TSHYm8BzbON2u6QBEG7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273946cb01ce19e132b950409e3",
+        "https://i.scdn.co/image/ab67616d00001e02946cb01ce19e132b950409e3",
+        "https://i.scdn.co/image/ab67616d00004851946cb01ce19e132b950409e3"
+      ],
+      "local": false
+    }
+  ]
+}

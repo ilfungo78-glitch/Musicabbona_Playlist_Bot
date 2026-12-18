@@ -1,0 +1,651 @@
+{
+  "spotify_id": "5WmRFjsyli4tXyKI8OtwVt",
+  "name": "Musicabbona 15 - 2021 /1",
+  "description": "E&#x27; il 2021 e siamo già alla quindicesima playlist!",
+  "spotify_url": "https://open.spotify.com/playlist/5WmRFjsyli4tXyKI8OtwVt",
+  "snapshot_id": "AAAAIuwtD/R74KDGKHWoyr0rawOOnE4V",
+  "detected_at": "2026-12-18T02:00:11+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "jazz",
+    "conscious hip hop",
+    "electronic",
+    "pop",
+    "alternative hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0IBj4Od37j5wCkeejQs82B",
+      "type": "track",
+      "title": "Fast Learner",
+      "artists": [
+        "Shabazz Palaces",
+        "Purple Tape Nate"
+      ],
+      "artist_ids": [
+        "6C403AR4y6PjN0xNNGh42m",
+        "060S181M6Zxvsv9nE5f9Nl"
+      ],
+      "album": "The Don Of Diamond Dreams",
+      "album_id": "7H1PXSqS0JCv5jQnBde3UY",
+      "album_release_date": "2020-04-17",
+      "duration_ms": 336399,
+      "isrc": "USSUB1933503",
+      "spotify_url": "https://open.spotify.com/track/0IBj4Od37j5wCkeejQs82B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd4ac753d4e0321ea613649e",
+        "https://i.scdn.co/image/ab67616d00001e02bd4ac753d4e0321ea613649e",
+        "https://i.scdn.co/image/ab67616d00004851bd4ac753d4e0321ea613649e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5hnOzmFuGltDDAm008jFDh",
+      "type": "track",
+      "title": "Relay",
+      "artists": [
+        "Fiona Apple"
+      ],
+      "artist_ids": [
+        "3g2kUQ6tHLLbmkV7T4GPtL"
+      ],
+      "album": "Fetch The Bolt Cutters",
+      "album_id": "0fO1KemWL2uCCQmM22iKlj",
+      "album_release_date": "2020-04-17",
+      "duration_ms": 289229,
+      "isrc": "USSM12001953",
+      "spotify_url": "https://open.spotify.com/track/5hnOzmFuGltDDAm008jFDh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358e51e35730fcfd6e4aeef51",
+        "https://i.scdn.co/image/ab67616d00001e0258e51e35730fcfd6e4aeef51",
+        "https://i.scdn.co/image/ab67616d0000485158e51e35730fcfd6e4aeef51"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0U0igeqZ1FUYP5dLGiZUZ6",
+      "type": "track",
+      "title": "Tomita",
+      "artists": [
+        "Jaga Jazzist"
+      ],
+      "artist_ids": [
+        "68HFSFMCZzyRjkkm9bv5Vt"
+      ],
+      "album": "Pyramid",
+      "album_id": "73o0SxXoACo7B8Ygivru9B",
+      "album_release_date": "2020-08-07",
+      "duration_ms": 826724,
+      "isrc": "GBCFB2000001",
+      "spotify_url": "https://open.spotify.com/track/0U0igeqZ1FUYP5dLGiZUZ6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e37e46296a4fdd205faa10e6",
+        "https://i.scdn.co/image/ab67616d00001e02e37e46296a4fdd205faa10e6",
+        "https://i.scdn.co/image/ab67616d00004851e37e46296a4fdd205faa10e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2AX2PI2XMmD6TlvhJRS4rm",
+      "type": "track",
+      "title": "They Who Must Die",
+      "artists": [
+        "Shabaka and the Ancestors"
+      ],
+      "artist_ids": [
+        "5RSOkfm0B0WR4IBbVUtYXk"
+      ],
+      "album": "We Are Sent Here By History",
+      "album_id": "4S5MLu2PKU7uElm2V3JphK",
+      "album_release_date": "2020-03-13",
+      "duration_ms": 608973,
+      "isrc": "USUM71924904",
+      "spotify_url": "https://open.spotify.com/track/2AX2PI2XMmD6TlvhJRS4rm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e6e7280773bc24e9078feea6",
+        "https://i.scdn.co/image/ab67616d00001e02e6e7280773bc24e9078feea6",
+        "https://i.scdn.co/image/ab67616d00004851e6e7280773bc24e9078feea6"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3LeQucAJqJuqeX5C54798F",
+      "type": "track",
+      "title": "QADIR - BADBADNOTGOOD Remix",
+      "artists": [
+        "Nick Hakim",
+        "BADBADNOTGOOD"
+      ],
+      "artist_ids": [
+        "1Goe2NezNnym45kco2xTk6",
+        "65dGLGjkw3UbddUg2GKQoZ"
+      ],
+      "album": "QADIR (BADBADNOTGOOD Remix)",
+      "album_id": "3cdFZzQf5vFJe8wUHoQuAl",
+      "album_release_date": "2021-02-16",
+      "duration_ms": 261644,
+      "isrc": "USATO2000554",
+      "spotify_url": "https://open.spotify.com/track/3LeQucAJqJuqeX5C54798F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d391192d6efe5213c778766",
+        "https://i.scdn.co/image/ab67616d00001e027d391192d6efe5213c778766",
+        "https://i.scdn.co/image/ab67616d000048517d391192d6efe5213c778766"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6iPEiWr7OSz8qyu9wJPOtX",
+      "type": "track",
+      "title": "Lavender",
+      "artists": [
+        "BADBADNOTGOOD",
+        "KAYTRANADA"
+      ],
+      "artist_ids": [
+        "65dGLGjkw3UbddUg2GKQoZ",
+        "6qgnBH6iDM91ipVXv28OMu"
+      ],
+      "album": "IV",
+      "album_id": "6R7CVG0kOF7h0NLg10ezpZ",
+      "album_release_date": "2016-07-08",
+      "duration_ms": 200438,
+      "isrc": "USD8D1634005",
+      "spotify_url": "https://open.spotify.com/track/6iPEiWr7OSz8qyu9wJPOtX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6c8d14a6c5306b1cc3c3ba9",
+        "https://i.scdn.co/image/ab67616d00001e02f6c8d14a6c5306b1cc3c3ba9",
+        "https://i.scdn.co/image/ab67616d00004851f6c8d14a6c5306b1cc3c3ba9"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5O23Pjz4KB9fGWgQLdeTto",
+      "type": "track",
+      "title": "Notti Eluse Attese Deluse - Instrumental",
+      "artists": [
+        "Paolo Fresu Quintet"
+      ],
+      "artist_ids": [
+        "3PM3wuzLhF22bfcFg1DWfd"
+      ],
+      "album": "Night On The City",
+      "album_id": "3j7OnLQzdEZEfBcLjSMvYD",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 289400,
+      "isrc": "FRZ029580010",
+      "spotify_url": "https://open.spotify.com/track/5O23Pjz4KB9fGWgQLdeTto",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273876a3babeaf1e1d6e58ea065",
+        "https://i.scdn.co/image/ab67616d00001e02876a3babeaf1e1d6e58ea065",
+        "https://i.scdn.co/image/ab67616d00004851876a3babeaf1e1d6e58ea065"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "0Pe5ci8oLOiNWNkjux3fV3",
+      "type": "track",
+      "title": "Coming up Easy",
+      "artists": [
+        "Paolo Nutini"
+      ],
+      "artist_ids": [
+        "7x5rK9BClDQ8wmCkYAGsQp"
+      ],
+      "album": "Sunny Side Up",
+      "album_id": "6phMKMOoIv4CLmOH5m7Lj3",
+      "album_release_date": "2009-05-29",
+      "duration_ms": 258519,
+      "isrc": "GBAHS0900106",
+      "spotify_url": "https://open.spotify.com/track/0Pe5ci8oLOiNWNkjux3fV3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f95446c5dd8806464b836e6",
+        "https://i.scdn.co/image/ab67616d00001e026f95446c5dd8806464b836e6",
+        "https://i.scdn.co/image/ab67616d000048516f95446c5dd8806464b836e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "09iKa0HwhCFzF8wybZX0Ct",
+      "type": "track",
+      "title": "Worth Gold",
+      "artists": [
+        "Apollo Brown",
+        "Che Noir"
+      ],
+      "artist_ids": [
+        "151BUVKmiB9rHDjIkgbeVE",
+        "6fXIxRAaELsPMPhSkuV54J"
+      ],
+      "album": "As God Intended",
+      "album_id": "7jws8jyywKHkSGtRKIyfCB",
+      "album_release_date": "2020-07-10",
+      "duration_ms": 204744,
+      "isrc": "QM6MZ2095136",
+      "spotify_url": "https://open.spotify.com/track/09iKa0HwhCFzF8wybZX0Ct",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273512ee4409f9aa8f0c2c5219d",
+        "https://i.scdn.co/image/ab67616d00001e02512ee4409f9aa8f0c2c5219d",
+        "https://i.scdn.co/image/ab67616d00004851512ee4409f9aa8f0c2c5219d"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1qkPQxOTLFmx3bwUOV8Kzw",
+      "type": "track",
+      "title": "BUFFALO (feat. Shane Powers)",
+      "artists": [
+        "Tyler, The Creator",
+        "Shane Powers"
+      ],
+      "artist_ids": [
+        "4V8LLVI7PbaPR0K2TGSxFF",
+        "6nmXUacZtfhZEgnV8n4jCU"
+      ],
+      "album": "Cherry Bomb",
+      "album_id": "621OhgnZJ7Pz8iUazct1In",
+      "album_release_date": "2015-04-13",
+      "duration_ms": 159964,
+      "isrc": "USQX91500704",
+      "spotify_url": "https://open.spotify.com/track/1qkPQxOTLFmx3bwUOV8Kzw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4bf0d3d9e0224a30ca5f665",
+        "https://i.scdn.co/image/ab67616d00001e02e4bf0d3d9e0224a30ca5f665",
+        "https://i.scdn.co/image/ab67616d00004851e4bf0d3d9e0224a30ca5f665"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3c1kFkJLEXDkAEmtAYkcqj",
+      "type": "track",
+      "title": "Freedom Groove",
+      "artists": [
+        "Keleketla!",
+        "Coldcut",
+        "The Watts Prophets",
+        "Tony Allen",
+        "Nono Nkoane",
+        "Tamar Osborn",
+        "Antibalas"
+      ],
+      "artist_ids": [
+        "7jIuM7cuEe0bBfoNhISVXU",
+        "5wnhqlZzXIq8aO9awQO2ND",
+        "1k7SsnkSNTg8TrtLTduUvw",
+        "6JpZEemWmunccsrHXFUOgi",
+        "6U6mRi1Ggv5x8ZMMVkpyUm",
+        "6HdadX6rv2g0EWghE5KkPj",
+        "2KGF6IKZfVGCKfyqcNVGfh"
+      ],
+      "album": "Keleketla!",
+      "album_id": "0sqETr5mwDf494FaWzjnGD",
+      "album_release_date": "2020-07-03",
+      "duration_ms": 428386,
+      "isrc": "GBCFB2000142",
+      "spotify_url": "https://open.spotify.com/track/3c1kFkJLEXDkAEmtAYkcqj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c76412f82ca47a7c442d0be",
+        "https://i.scdn.co/image/ab67616d00001e029c76412f82ca47a7c442d0be",
+        "https://i.scdn.co/image/ab67616d000048519c76412f82ca47a7c442d0be"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "27SjutLnh1PXRYDjmSDs78",
+      "type": "track",
+      "title": "No Save Point - From \"Cyberpunk 2077\"",
+      "artists": [
+        "Run The Jewels",
+        "El-P",
+        "Killer Mike"
+      ],
+      "artist_ids": [
+        "4RnBFZRiMLRyZy0AzzTg2C",
+        "57UnSUpae3SbRekxNa5Kgl",
+        "2N4EYkIlG1kv25g6Wv8LGI"
+      ],
+      "album": "No Save Point (From \"Cyberpunk 2077\")",
+      "album_id": "0AeuKmOe7czsrYwwovI3qu",
+      "album_release_date": "2020-11-12",
+      "duration_ms": 195240,
+      "isrc": "QMRSZ2002602",
+      "spotify_url": "https://open.spotify.com/track/27SjutLnh1PXRYDjmSDs78",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4ab473f56ab06b0a11e2281",
+        "https://i.scdn.co/image/ab67616d00001e02a4ab473f56ab06b0a11e2281",
+        "https://i.scdn.co/image/ab67616d00004851a4ab473f56ab06b0a11e2281"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "2SVIkGkmY9ZPZFniCwa7ar",
+      "type": "track",
+      "title": "you should call mum",
+      "artists": [
+        "Little Simz"
+      ],
+      "artist_ids": [
+        "6eXZu6O7nAUA5z6vLV8NKI"
+      ],
+      "album": "Drop 6",
+      "album_id": "6QrGmXbUtjyekuW83gXBBb",
+      "album_release_date": "2020-05-06",
+      "duration_ms": 135322,
+      "isrc": "GBKPL2000240",
+      "spotify_url": "https://open.spotify.com/track/2SVIkGkmY9ZPZFniCwa7ar",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0bb66e4667e13d4fdc739d6",
+        "https://i.scdn.co/image/ab67616d00001e02d0bb66e4667e13d4fdc739d6",
+        "https://i.scdn.co/image/ab67616d00004851d0bb66e4667e13d4fdc739d6"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4yRPziuhybqMHuhCpJfOSY",
+      "type": "track",
+      "title": "Nuvole",
+      "artists": [
+        "Frankie hi-nrg mc"
+      ],
+      "artist_ids": [
+        "15tvxTXbemwnKQq1aRoPpI"
+      ],
+      "album": "Nuvole",
+      "album_id": "2gNnGtEgJvPSulctj6zCZF",
+      "album_release_date": "2020-11-20",
+      "duration_ms": 188190,
+      "isrc": "ITV132000001",
+      "spotify_url": "https://open.spotify.com/track/4yRPziuhybqMHuhCpJfOSY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27384e92391e9fac8e08fd56675",
+        "https://i.scdn.co/image/ab67616d00001e0284e92391e9fac8e08fd56675",
+        "https://i.scdn.co/image/ab67616d0000485184e92391e9fac8e08fd56675"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3hjOQumsn51XRec1MIm684",
+      "type": "track",
+      "title": "L'erba voglio non esiste",
+      "artists": [
+        "L'Avvocato dei Santi"
+      ],
+      "artist_ids": [
+        "2N4LQJBEQl7zZs57ms14Kf"
+      ],
+      "album": "L'erba voglio non esiste",
+      "album_id": "4kOTYUNVoiZ8fyho7E2Qb4",
+      "album_release_date": "2019-05-21",
+      "duration_ms": 238008,
+      "isrc": "ushm21906922",
+      "spotify_url": "https://open.spotify.com/track/3hjOQumsn51XRec1MIm684",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733025c48f38401d8918254635",
+        "https://i.scdn.co/image/ab67616d00001e023025c48f38401d8918254635",
+        "https://i.scdn.co/image/ab67616d000048513025c48f38401d8918254635"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6YeImX4MIHmfHW6NTOqdhu",
+      "type": "track",
+      "title": "Vedrai, vedrai",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "Novembre / Vedrai, vedrai",
+      "album_id": "1aTUdBQZdIWK0sN5FxCXxl",
+      "album_release_date": "2020-11-18",
+      "duration_ms": 293349,
+      "isrc": "ITM382000074",
+      "spotify_url": "https://open.spotify.com/track/6YeImX4MIHmfHW6NTOqdhu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3a6ae2f604bfa30c4b81d8c",
+        "https://i.scdn.co/image/ab67616d00001e02c3a6ae2f604bfa30c4b81d8c",
+        "https://i.scdn.co/image/ab67616d00004851c3a6ae2f604bfa30c4b81d8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "0B3MgUdvQ7FfuPFDhlqofb",
+      "type": "track",
+      "title": "Calcutta",
+      "artists": [
+        "Pino Marino"
+      ],
+      "artist_ids": [
+        "0YwiZBcv1m8o8lcE85k4Yz"
+      ],
+      "album": "Tilt",
+      "album_id": "00OBa86egOedp3pptdDUng",
+      "album_release_date": "2020-11-11",
+      "duration_ms": 227600,
+      "isrc": "ITIQW2000245",
+      "spotify_url": "https://open.spotify.com/track/0B3MgUdvQ7FfuPFDhlqofb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736359513915565fb81eb327f4",
+        "https://i.scdn.co/image/ab67616d00001e026359513915565fb81eb327f4",
+        "https://i.scdn.co/image/ab67616d000048516359513915565fb81eb327f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3NUEscjfLxLXCuPX0iD5ND",
+      "type": "track",
+      "title": "Nella giungla",
+      "artists": [
+        "Marco Parente"
+      ],
+      "artist_ids": [
+        "7tcWHwjVl5HoFYX5Ylk2zr"
+      ],
+      "album": "Life",
+      "album_id": "6F3lAXabUsDikdE7uDiHiM",
+      "album_release_date": "2020-09-23",
+      "duration_ms": 180053,
+      "isrc": "ITH502011011",
+      "spotify_url": "https://open.spotify.com/track/3NUEscjfLxLXCuPX0iD5ND",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b76a9d4ade0a01f3119c4d7",
+        "https://i.scdn.co/image/ab67616d00001e023b76a9d4ade0a01f3119c4d7",
+        "https://i.scdn.co/image/ab67616d000048513b76a9d4ade0a01f3119c4d7"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "2PmuwTMuftWUP2KLxpMNMZ",
+      "type": "track",
+      "title": "Persone di vetro",
+      "artists": [
+        "Post Nebbia"
+      ],
+      "artist_ids": [
+        "0BdiTIT0f1quCjphcLrwKZ"
+      ],
+      "album": "Canale Paesaggi",
+      "album_id": "1YidudHJbI4mtVVLlhnNAv",
+      "album_release_date": "2020-10-23",
+      "duration_ms": 252428,
+      "isrc": "ITYBK1900028",
+      "spotify_url": "https://open.spotify.com/track/2PmuwTMuftWUP2KLxpMNMZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27346b1a62030662c168b46d6fc",
+        "https://i.scdn.co/image/ab67616d00001e0246b1a62030662c168b46d6fc",
+        "https://i.scdn.co/image/ab67616d0000485146b1a62030662c168b46d6fc"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "07WkrucMJck48uoczfuMaL",
+      "type": "track",
+      "title": "Make Me An Offer I Cannot Refuse",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "artist_ids": [
+        "4MXUO7sVCaFgFjoTI5ox5c"
+      ],
+      "album": "The Ascension",
+      "album_id": "1tYHjJ50WowcNvDTLdf6Wo",
+      "album_release_date": "2020-09-25",
+      "duration_ms": 318932,
+      "isrc": "US64G2015001",
+      "spotify_url": "https://open.spotify.com/track/07WkrucMJck48uoczfuMaL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273952ec8dea0826c2be14ca0ac",
+        "https://i.scdn.co/image/ab67616d00001e02952ec8dea0826c2be14ca0ac",
+        "https://i.scdn.co/image/ab67616d00004851952ec8dea0826c2be14ca0ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2lMQxrVndOS9GCTw3CwvCx",
+      "type": "track",
+      "title": "DENEB",
+      "artists": [
+        "Shin-Ski"
+      ],
+      "artist_ids": [
+        "6Ei1ABb1YNXZviQKBE7RI7"
+      ],
+      "album": "PLANETARIUM",
+      "album_id": "2pAOlHEeCwNHQqEA5VFfRp",
+      "album_release_date": "2009-05-13",
+      "duration_ms": 213320,
+      "isrc": "JPS800950092",
+      "spotify_url": "https://open.spotify.com/track/2lMQxrVndOS9GCTw3CwvCx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e37eeeda6ff756cb18fd863e",
+        "https://i.scdn.co/image/ab67616d00001e02e37eeeda6ff756cb18fd863e",
+        "https://i.scdn.co/image/ab67616d00004851e37eeeda6ff756cb18fd863e"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "5CMjjywI0eZMixPeqNd75R",
+      "type": "track",
+      "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
+      "artists": [
+        "Daft Punk",
+        "Pharrell Williams"
+      ],
+      "artist_ids": [
+        "4tZwfgrHOc3mvqYlEYSvVi",
+        "2RdwBSPQiwcmiDo9kixcl8"
+      ],
+      "album": "Random Access Memories",
+      "album_id": "4m2880jivSbbyEGAKfITCa",
+      "album_release_date": "2013-05-20",
+      "duration_ms": 353893,
+      "isrc": "USQX91300106",
+      "spotify_url": "https://open.spotify.com/track/5CMjjywI0eZMixPeqNd75R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739b9b36b0e22870b9f542d937",
+        "https://i.scdn.co/image/ab67616d00001e029b9b36b0e22870b9f542d937",
+        "https://i.scdn.co/image/ab67616d000048519b9b36b0e22870b9f542d937"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "29rrJBtcsOk3IjLfe5YUHI",
+      "type": "track",
+      "title": "Brown Paper Bag",
+      "artists": [
+        "Roni Size",
+        "Reprazent"
+      ],
+      "artist_ids": [
+        "5UjqeSp9dX6Nrge7WdDukr",
+        "17Ytfl1DntgvVdragJEqx8"
+      ],
+      "album": "New Forms",
+      "album_id": "2wa0kOg4mJ94Iw17Gcv4IL",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 542933,
+      "isrc": "GBF089700307",
+      "spotify_url": "https://open.spotify.com/track/29rrJBtcsOk3IjLfe5YUHI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a2cbb6cfe876eb08b4e91ba",
+        "https://i.scdn.co/image/ab67616d00001e024a2cbb6cfe876eb08b4e91ba",
+        "https://i.scdn.co/image/ab67616d000048514a2cbb6cfe876eb08b4e91ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "7GwfYq04b7XQLtwbDLRJEL",
+      "type": "track",
+      "title": "Seesayer",
+      "artists": [
+        "Two Fingers",
+        "Amon Tobin"
+      ],
+      "artist_ids": [
+        "2AminfyJLRagEeHO6H6bCS",
+        "3mvkWMe6swnknwscwvGCHO"
+      ],
+      "album": "Seesayer",
+      "album_id": "1tLvuiINgH6bSIpBZObNkk",
+      "album_release_date": "2021-03-05",
+      "duration_ms": 207626,
+      "isrc": "US25X2100387",
+      "spotify_url": "https://open.spotify.com/track/7GwfYq04b7XQLtwbDLRJEL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739da691705066523c736a7468",
+        "https://i.scdn.co/image/ab67616d00001e029da691705066523c736a7468",
+        "https://i.scdn.co/image/ab67616d000048519da691705066523c736a7468"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "0boS4e6uXwp3zAvz1mLxZS",
+      "type": "track",
+      "title": "Run Boy Run",
+      "artists": [
+        "Woodkid"
+      ],
+      "artist_ids": [
+        "44TGR1CzjKBxSHsSEy7bi9"
+      ],
+      "album": "The Golden Age",
+      "album_id": "7oRzNo0PkoRJlvI9Eocyf2",
+      "album_release_date": "2013-01-01",
+      "duration_ms": 213266,
+      "isrc": "FR4DI1200110",
+      "spotify_url": "https://open.spotify.com/track/0boS4e6uXwp3zAvz1mLxZS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273216fa486e2c3e899cacfe6bf",
+        "https://i.scdn.co/image/ab67616d00001e02216fa486e2c3e899cacfe6bf",
+        "https://i.scdn.co/image/ab67616d00004851216fa486e2c3e899cacfe6bf"
+      ],
+      "local": false
+    }
+  ]
+}

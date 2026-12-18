@@ -1,0 +1,187 @@
+{
+  "spotify_id": "59fjAa8e71TIt1yOlhSvoY",
+  "name": "Musicabbona - 7 x 7 - 2025/11/21",
+  "description": "&quot;Ispirazio&quot; a cura di Marco Isgrò",
+  "spotify_url": "https://open.spotify.com/playlist/59fjAa8e71TIt1yOlhSvoY",
+  "snapshot_id": "AAAACtQqMm1o/9xQpGlc5bInrThKlBEz",
+  "detected_at": "2026-12-18T01:23:11+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "experimental",
+    "indie pop",
+    "singer-songwriter",
+    "british",
+    "british folk rock",
+    "cantautorato"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "431rBvWvbV2UaHzOBNZr5K",
+      "type": "track",
+      "title": "Quando",
+      "artists": [
+        "Andrea Laszlo De Simone"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh"
+      ],
+      "album": "Una lunghissima ombra",
+      "album_id": "53VuM2XxkSpzalMQqmM7Jb",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 477493,
+      "isrc": "IT3GN2500089",
+      "spotify_url": "https://open.spotify.com/track/431rBvWvbV2UaHzOBNZr5K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27333a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d00001e0233a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d0000485133a391d19dae66d5f308e59b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1mM2u5TRMdUKsIfZKEI6yJ",
+      "type": "track",
+      "title": "Last Flowers",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist_ids": [
+        "4Z8W4fKeB5YxbusRsdQVPb"
+      ],
+      "album": "In Rainbows (Disk 2)",
+      "album_id": "6zTAW5oRuOmxJuUHhcQope",
+      "album_release_date": "2007",
+      "duration_ms": 266478,
+      "isrc": "GBSTK0700015",
+      "spotify_url": "https://open.spotify.com/track/1mM2u5TRMdUKsIfZKEI6yJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734b88d5c1b3358cca2c94ec0b",
+        "https://i.scdn.co/image/ab67616d00001e024b88d5c1b3358cca2c94ec0b",
+        "https://i.scdn.co/image/ab67616d000048514b88d5c1b3358cca2c94ec0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1xxKHsbfPc2xzGLpEXpt55",
+      "type": "track",
+      "title": "20201203",
+      "artists": [
+        "Mac DeMarco"
+      ],
+      "artist_ids": [
+        "3Sz7ZnJQBIHsXLUSo0OQtM"
+      ],
+      "album": "One Wayne G",
+      "album_id": "70hX7IYqmUGV97OXs2v848",
+      "album_release_date": "2023-04-21",
+      "duration_ms": 258522,
+      "isrc": "QZG4T2200132",
+      "spotify_url": "https://open.spotify.com/track/1xxKHsbfPc2xzGLpEXpt55",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27340461e96808378ae2787a7e4",
+        "https://i.scdn.co/image/ab67616d00001e0240461e96808378ae2787a7e4",
+        "https://i.scdn.co/image/ab67616d0000485140461e96808378ae2787a7e4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4Zh4VFeB0BKiMcJcdCaLlN",
+      "type": "track",
+      "title": "Inflation",
+      "artists": [
+        "The Whitest Boy Alive"
+      ],
+      "artist_ids": [
+        "1qcU8NabUQ5efQf8UGW6CV"
+      ],
+      "album": "Dreams",
+      "album_id": "54TLwX6En84FpoU2MYrl0m",
+      "album_release_date": "2006",
+      "duration_ms": 229520,
+      "isrc": "FR6V80623717",
+      "spotify_url": "https://open.spotify.com/track/4Zh4VFeB0BKiMcJcdCaLlN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4d362bfaef191f854113c9f",
+        "https://i.scdn.co/image/ab67616d00001e02e4d362bfaef191f854113c9f",
+        "https://i.scdn.co/image/ab67616d00004851e4d362bfaef191f854113c9f"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5ir0VEsMI7cLhN6SEiaKol",
+      "type": "track",
+      "title": "Road",
+      "artists": [
+        "Nick Drake"
+      ],
+      "artist_ids": [
+        "5c3GLXai8YOMid29ZEuR9y"
+      ],
+      "album": "Pink Moon",
+      "album_id": "5mwOo1zikswhmfHvtqVSXg",
+      "album_release_date": "1972-02-25",
+      "duration_ms": 119450,
+      "isrc": "GBAAN7200034",
+      "spotify_url": "https://open.spotify.com/track/5ir0VEsMI7cLhN6SEiaKol",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e369195caf5d169bf5e9eafc",
+        "https://i.scdn.co/image/ab67616d00001e02e369195caf5d169bf5e9eafc",
+        "https://i.scdn.co/image/ab67616d00004851e369195caf5d169bf5e9eafc"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3OzJjZkpl6RtCUiZcxpy0o",
+      "type": "track",
+      "title": "Sul Serio",
+      "artists": [
+        "Marco Castello"
+      ],
+      "artist_ids": [
+        "0ErDKYNv448COBCNdnqYIm"
+      ],
+      "album": "Pezzi Della Sera",
+      "album_id": "4zRAT9VgY87szB4Gufc2t9",
+      "album_release_date": "2023-11-17",
+      "duration_ms": 256946,
+      "isrc": "ITWN82300005",
+      "spotify_url": "https://open.spotify.com/track/3OzJjZkpl6RtCUiZcxpy0o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d73c937ff2fe56a12359493",
+        "https://i.scdn.co/image/ab67616d00001e023d73c937ff2fe56a12359493",
+        "https://i.scdn.co/image/ab67616d000048513d73c937ff2fe56a12359493"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1xEzF35lwCRRFEXWG08j8x",
+      "type": "track",
+      "title": "Inspiration",
+      "artists": [
+        "Gipsy Kings"
+      ],
+      "artist_ids": [
+        "3jc496ljiyrS3ECrD7QiqL"
+      ],
+      "album": "Gipsy Kings",
+      "album_id": "43uh4QoHA259dOUkXte7dl",
+      "album_release_date": "1987-08-24",
+      "duration_ms": 220960,
+      "isrc": "GBARL0700402",
+      "spotify_url": "https://open.spotify.com/track/1xEzF35lwCRRFEXWG08j8x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e7cb1429534f0d21133b714",
+        "https://i.scdn.co/image/ab67616d00001e026e7cb1429534f0d21133b714",
+        "https://i.scdn.co/image/ab67616d000048516e7cb1429534f0d21133b714"
+      ],
+      "local": false
+    }
+  ]
+}

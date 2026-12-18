@@ -1,0 +1,269 @@
+{
+  "spotify_id": "36aep4llhflz7iaE5EPW69",
+  "name": "Deriva 047 - Rap metal pt. 1",
+  "description": "L&#x27;incontro tra il rap e il metal. Dopo un primo incontro nel 1986 di chitarre rock e rap per Walk This Way di Aerosmith e Run DMC, è con gli anni &#x27;90 che I generi si fondono. Dall&#x27;esperimento Anthrax - Public Enemy al crossover dal successo planetario dei Rage Against The Machine. ",
+  "spotify_url": "https://open.spotify.com/playlist/36aep4llhflz7iaE5EPW69",
+  "snapshot_id": "AAAADy10F3J6E0zItcxmnuj/rYOCNvRS",
+  "detected_at": "2026-12-18T01:40:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative metal",
+    "hip hop",
+    "hardcore hip hop",
+    "rap metal",
+    "alternative rock",
+    "funk metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1p50Ir1Hm6Sa1urjaLGi7L",
+      "type": "track",
+      "title": "Bring The Noise",
+      "artists": [
+        "Anthrax",
+        "Public Enemy"
+      ],
+      "artist_ids": [
+        "3JysSUOyfVs1UQ0UaESheP",
+        "6Mo9PoU6svvhgEum7wh2Nd"
+      ],
+      "album": "Attack Of The Killer B's",
+      "album_id": "6Ic0P6UAAHeyAsnvri4qXS",
+      "album_release_date": "1991-01-01",
+      "duration_ms": 211786,
+      "isrc": "USIR29100046",
+      "spotify_url": "https://open.spotify.com/track/1p50Ir1Hm6Sa1urjaLGi7L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba9ef4eca97b597b7fb5df5d",
+        "https://i.scdn.co/image/ab67616d00001e02ba9ef4eca97b597b7fb5df5d",
+        "https://i.scdn.co/image/ab67616d00004851ba9ef4eca97b597b7fb5df5d"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2pgYlzjkKrGH7McMiwWpEL",
+      "type": "track",
+      "title": "Body Count",
+      "artists": [
+        "Body Count"
+      ],
+      "artist_ids": [
+        "5KCph1z3jaSwhtwPzoYp6i"
+      ],
+      "album": "Body Count",
+      "album_id": "2J5Lf1s0Q42e31xjSwVd8J",
+      "album_release_date": "1992-03-10",
+      "duration_ms": 317866,
+      "isrc": "USWB10102381",
+      "spotify_url": "https://open.spotify.com/track/2pgYlzjkKrGH7McMiwWpEL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f1483a1e7961f3ad472a099a",
+        "https://i.scdn.co/image/ab67616d00001e02f1483a1e7961f3ad472a099a",
+        "https://i.scdn.co/image/ab67616d00004851f1483a1e7961f3ad472a099a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6ZU9RJIZ0fNaFuQM57bDIA",
+      "type": "track",
+      "title": "Bombtrack",
+      "artists": [
+        "Rage Against The Machine"
+      ],
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "album": "Rage Against The Machine",
+      "album_id": "4LaRYkT4oy47wEuQgkLBul",
+      "album_release_date": "1992-11-03",
+      "duration_ms": 244076,
+      "isrc": "USSM19200660",
+      "spotify_url": "https://open.spotify.com/track/6ZU9RJIZ0fNaFuQM57bDIA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ee4644e12bef70636167c6bd",
+        "https://i.scdn.co/image/ab67616d00001e02ee4644e12bef70636167c6bd",
+        "https://i.scdn.co/image/ab67616d00004851ee4644e12bef70636167c6bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4RLIujooyQaBKKLXPB5LnQ",
+      "type": "track",
+      "title": "Just Another Victim",
+      "artists": [
+        "Helmet",
+        "House Of Pain"
+      ],
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0",
+        "0AuW7OCyKfFrsMbtHrYgIV"
+      ],
+      "album": "Unsung: The Best Of Helmet 1991-1997",
+      "album_id": "4bIeWZAXDv7oiFftbioHIO",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 262160,
+      "isrc": "USIR10312354",
+      "spotify_url": "https://open.spotify.com/track/4RLIujooyQaBKKLXPB5LnQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3b7a924ac617276f3201839",
+        "https://i.scdn.co/image/ab67616d00001e02c3b7a924ac617276f3201839",
+        "https://i.scdn.co/image/ab67616d00004851c3b7a924ac617276f3201839"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4SD1dYQDQkXQ0EByuJBpns",
+      "type": "track",
+      "title": "Me, Myself & My Microphone",
+      "artists": [
+        "Living Colour",
+        "Run–D.M.C."
+      ],
+      "artist_ids": [
+        "6Uhp7WA6sjm5ZL6Xz561de",
+        "3CQIn7N5CuRDP8wEI7FiDA"
+      ],
+      "album": "Judgment Night",
+      "album_id": "1qwrbuNLtDcuj2myhuESlh",
+      "album_release_date": "1993-06-07",
+      "duration_ms": 187560,
+      "isrc": "USLIC0601967",
+      "spotify_url": "https://open.spotify.com/track/4SD1dYQDQkXQ0EByuJBpns",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732adb9dec717ac6f5e2cf09ac",
+        "https://i.scdn.co/image/ab67616d00001e022adb9dec717ac6f5e2cf09ac",
+        "https://i.scdn.co/image/ab67616d000048512adb9dec717ac6f5e2cf09ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2KPJ3PhknZqTWBI8KOjacF",
+      "type": "track",
+      "title": "Disorder",
+      "artists": [
+        "Slayer",
+        "ICE-T"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk",
+        "0eGh2jSWPBX5GuqIHoZJZG"
+      ],
+      "album": "Soundtrack To The Apocalypse (Deluxe Version)",
+      "album_id": "3bAUIbCkEHuOTyTTxlDg3J",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 296600,
+      "isrc": "USDJ20301115",
+      "spotify_url": "https://open.spotify.com/track/2KPJ3PhknZqTWBI8KOjacF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4ae40d3932e5f484b099be8",
+        "https://i.scdn.co/image/ab67616d00001e02a4ae40d3932e5f484b099be8",
+        "https://i.scdn.co/image/ab67616d00004851a4ae40d3932e5f484b099be8"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3bh8g9QiLUEM9jg37Lr2JQ",
+      "type": "track",
+      "title": "Another Body Murdered",
+      "artists": [
+        "Faith No More",
+        "Boo-Yaa T.R.I.B.E."
+      ],
+      "artist_ids": [
+        "6GbCJZrI318Ybm8mY36Of5",
+        "7rcalnUNzqAa9DxU3O4oOD"
+      ],
+      "album": "Judgment Night",
+      "album_id": "1qwrbuNLtDcuj2myhuESlh",
+      "album_release_date": "1993-06-07",
+      "duration_ms": 261840,
+      "isrc": "USLIC0601969",
+      "spotify_url": "https://open.spotify.com/track/3bh8g9QiLUEM9jg37Lr2JQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732adb9dec717ac6f5e2cf09ac",
+        "https://i.scdn.co/image/ab67616d00001e022adb9dec717ac6f5e2cf09ac",
+        "https://i.scdn.co/image/ab67616d000048512adb9dec717ac6f5e2cf09ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "7uFM6DGyHexK1xFLXWmlS9",
+      "type": "track",
+      "title": "The Truth",
+      "artists": [
+        "Clawfinger"
+      ],
+      "artist_ids": [
+        "1xE3snzm12GBK259IqEFlY"
+      ],
+      "album": "Deaf Dumb Blind",
+      "album_id": "4jX8MTTsSVDVuuUgFMdW3n",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 252666,
+      "isrc": "SELBD9303010",
+      "spotify_url": "https://open.spotify.com/track/7uFM6DGyHexK1xFLXWmlS9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273102c1974ec4add4a1ca869fb",
+        "https://i.scdn.co/image/ab67616d00001e02102c1974ec4add4a1ca869fb",
+        "https://i.scdn.co/image/ab67616d00004851102c1974ec4add4a1ca869fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3Biz0iz1YTAyDXed2hrgm1",
+      "type": "track",
+      "title": "Anger",
+      "artists": [
+        "Downset"
+      ],
+      "artist_ids": [
+        "6SBgDfIRb6IE9TrA6w8Zg6"
+      ],
+      "album": "Downset",
+      "album_id": "6QPhwljO8jvbR9zuL5Vm2E",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 253426,
+      "isrc": "USPR39401402",
+      "spotify_url": "https://open.spotify.com/track/3Biz0iz1YTAyDXed2hrgm1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e9683fe66e2c2ce3124b25f",
+        "https://i.scdn.co/image/ab67616d00001e021e9683fe66e2c2ce3124b25f",
+        "https://i.scdn.co/image/ab67616d000048511e9683fe66e2c2ce3124b25f"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6JA0MXHzaaJBG1eIbWAW3d",
+      "type": "track",
+      "title": "Age of Panic",
+      "artists": [
+        "Senser"
+      ],
+      "artist_ids": [
+        "2x3n60ukOull9yln5m080E"
+      ],
+      "album": "Senser Stacked up XX",
+      "album_id": "303SfM4fCrqwqnsSCQG8bV",
+      "album_release_date": "2014-11-17",
+      "duration_ms": 248960,
+      "isrc": "GBKZT1410014",
+      "spotify_url": "https://open.spotify.com/track/6JA0MXHzaaJBG1eIbWAW3d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f3266d2557957dc12c906cc",
+        "https://i.scdn.co/image/ab67616d00001e026f3266d2557957dc12c906cc",
+        "https://i.scdn.co/image/ab67616d000048516f3266d2557957dc12c906cc"
+      ],
+      "local": false
+    }
+  ]
+}

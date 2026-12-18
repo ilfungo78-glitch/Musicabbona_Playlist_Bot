@@ -1,0 +1,195 @@
+{
+  "spotify_id": "3X387mpulNzXjXiBPVmjxy",
+  "name": "Musicabbona - 7 x 7 - 2025/06/27",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/3X387mpulNzXjXiBPVmjxy",
+  "snapshot_id": "AAAACXDgRxTFkQcHAFDeeZ2UPkXGef+f",
+  "detected_at": "2026-12-18T01:30:04+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "indie pop",
+    "pop",
+    "rock",
+    "art rock",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1XkkYWC4CpHZmjpcRolLKw",
+      "type": "track",
+      "title": "The Sham! The Sham! The Sham!",
+      "artists": [
+        "PROJECTOR"
+      ],
+      "artist_ids": [
+        "25loVbwSp0xXNu4Ds1lTa9"
+      ],
+      "album": "The Sham! The Sham! The Sham!",
+      "album_id": "2fE2cFgRPMGObeddrglvLv",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 131677,
+      "isrc": "QM4TX2551814",
+      "spotify_url": "https://open.spotify.com/track/1XkkYWC4CpHZmjpcRolLKw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27366d896d318b76de3a2abf8d4",
+        "https://i.scdn.co/image/ab67616d00001e0266d896d318b76de3a2abf8d4",
+        "https://i.scdn.co/image/ab67616d0000485166d896d318b76de3a2abf8d4"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6fmKtPbdVZUhumnzjQVdrx",
+      "type": "track",
+      "title": "Berlin Berlin Berlin",
+      "artists": [
+        "Faber"
+      ],
+      "artist_ids": [
+        "0k70gnDBLPirCltbTzoxuM"
+      ],
+      "album": "7'' Bootleg Serie no.01",
+      "album_id": "0sAyDpIWBgrVW680lcnwO3",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 132244,
+      "isrc": "DEUM72502837",
+      "spotify_url": "https://open.spotify.com/track/6fmKtPbdVZUhumnzjQVdrx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a05397176a7c6ab67a6543e0",
+        "https://i.scdn.co/image/ab67616d00001e02a05397176a7c6ab67a6543e0",
+        "https://i.scdn.co/image/ab67616d00004851a05397176a7c6ab67a6543e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "29gYlp6J0JdpainJfejuge",
+      "type": "track",
+      "title": "Trance State",
+      "artists": [
+        "Suede"
+      ],
+      "artist_ids": [
+        "6PHIK3kjWggLtVygsOtpqS"
+      ],
+      "album": "Trance State",
+      "album_id": "6jA72KxmV3zGZ54umCGzc6",
+      "album_release_date": "2025-06-11",
+      "duration_ms": 263016,
+      "isrc": "GB5KW2500755",
+      "spotify_url": "https://open.spotify.com/track/29gYlp6J0JdpainJfejuge",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a55bfffbd03c57835c5fd230",
+        "https://i.scdn.co/image/ab67616d00001e02a55bfffbd03c57835c5fd230",
+        "https://i.scdn.co/image/ab67616d00004851a55bfffbd03c57835c5fd230"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0j6L0rXKIqQxAvtWSQmB71",
+      "type": "track",
+      "title": "Wildfire",
+      "artists": [
+        "MSPAINT"
+      ],
+      "artist_ids": [
+        "5sn6aQFrJvjsSIuaomA4to"
+      ],
+      "album": "No Separation",
+      "album_id": "1bxADsq4baZEQsBKZpBXeL",
+      "album_release_date": "2025-05-23",
+      "duration_ms": 177428,
+      "isrc": "QZRP42566605",
+      "spotify_url": "https://open.spotify.com/track/0j6L0rXKIqQxAvtWSQmB71",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f7b2e7e3ef03872ac2e63079",
+        "https://i.scdn.co/image/ab67616d00001e02f7b2e7e3ef03872ac2e63079",
+        "https://i.scdn.co/image/ab67616d00004851f7b2e7e3ef03872ac2e63079"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1M5WInf2LuwXXKU2U8Oa5u",
+      "type": "track",
+      "title": "Fuego",
+      "artists": [
+        "Mima",
+        "Villano Antillano"
+      ],
+      "artist_ids": [
+        "2LdXSnBos8LTWMKoHF0oAw",
+        "1pi7nGhOM7PTHR5YEgXVGq"
+      ],
+      "album": "Fuego",
+      "album_id": "0osuEwyAv9oMzYBRz1Q08o",
+      "album_release_date": "2025-06-09",
+      "duration_ms": 214970,
+      "isrc": "TCAJT2536540",
+      "spotify_url": "https://open.spotify.com/track/1M5WInf2LuwXXKU2U8Oa5u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730392241ac2829720e07797f0",
+        "https://i.scdn.co/image/ab67616d00001e020392241ac2829720e07797f0",
+        "https://i.scdn.co/image/ab67616d000048510392241ac2829720e07797f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6DD5LQHa82aepiqNDm3eyv",
+      "type": "track",
+      "title": "Bufera (feat. Franco126)",
+      "artists": [
+        "Neffa",
+        "Franco126"
+      ],
+      "artist_ids": [
+        "54dqxLAclwu0QSaTwCyCaF",
+        "2KkO9uXHF9BVNJASjLekAc"
+      ],
+      "album": "Canerandagio - Parte 1",
+      "album_id": "6KJJfteoBkSM7g9OUZMUDc",
+      "album_release_date": "2025-04-18",
+      "duration_ms": 150000,
+      "isrc": "ITB002500237",
+      "spotify_url": "https://open.spotify.com/track/6DD5LQHa82aepiqNDm3eyv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dfee73b1b200f378719cf635",
+        "https://i.scdn.co/image/ab67616d00001e02dfee73b1b200f378719cf635",
+        "https://i.scdn.co/image/ab67616d00004851dfee73b1b200f378719cf635"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7KTHtsyMnziH1sWSBiKDXu",
+      "type": "track",
+      "title": "Scrolls",
+      "artists": [
+        "Illuminati Congo",
+        "RZA",
+        "DJ Drez"
+      ],
+      "artist_ids": [
+        "1lmNbeKCDXV9C86TwWmbdu",
+        "4iCwCMnqsNZ6atvRiADgtn",
+        "5j3iObqG7iT7utWpTTmC7F"
+      ],
+      "album": "I See Scrolls Around Me",
+      "album_id": "1z5uI37YigZ484oX9mXS8o",
+      "album_release_date": "2024-10-10",
+      "duration_ms": 224975,
+      "isrc": "QZWFN2452522",
+      "spotify_url": "https://open.spotify.com/track/7KTHtsyMnziH1sWSBiKDXu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732053af1b88756bd3ae01ac4d",
+        "https://i.scdn.co/image/ab67616d00001e022053af1b88756bd3ae01ac4d",
+        "https://i.scdn.co/image/ab67616d000048512053af1b88756bd3ae01ac4d"
+      ],
+      "local": false
+    }
+  ]
+}

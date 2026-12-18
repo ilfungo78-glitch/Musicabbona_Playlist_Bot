@@ -1,0 +1,515 @@
+{
+  "spotify_id": "5GJUMwBSqApTRsO2SE3kyp",
+  "name": "Musicabbona 46 - il meglio di luglio e agosto",
+  "description": "Le nostre scelte dalle uscite di luglio e agosto.",
+  "spotify_url": "https://open.spotify.com/playlist/5GJUMwBSqApTRsO2SE3kyp",
+  "snapshot_id": "AAAAFyV983S5NAIuiZsetmuBp7XZIj1n",
+  "detected_at": "2026-12-17T23:32:47+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "electronic",
+    "hip hop",
+    "indie rock",
+    "alternative rock",
+    "alternative metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1pYekWfm0HVPnYLEIxeChT",
+      "type": "track",
+      "title": "Around Tha Bend",
+      "artists": [
+        "Nia Archives"
+      ],
+      "artist_ids": [
+        "7BMR0fwtEvzGtK4rNGdoiQ"
+      ],
+      "album": "Emotional Junglist",
+      "album_id": "513jv6L44NNDZQGSaPNg7S",
+      "album_release_date": "2026-07-17",
+      "duration_ms": 164024,
+      "isrc": "GBUM72602217",
+      "spotify_url": "https://open.spotify.com/track/1pYekWfm0HVPnYLEIxeChT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be16f05a26cf84e60f433e7e",
+        "https://i.scdn.co/image/ab67616d00001e02be16f05a26cf84e60f433e7e",
+        "https://i.scdn.co/image/ab67616d00004851be16f05a26cf84e60f433e7e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0BzLHygwUR2e09CmRBBHkh",
+      "type": "track",
+      "title": "OUT OF SYNC!",
+      "artists": [
+        "DOMi & JD BECK"
+      ],
+      "artist_ids": [
+        "4UpA1KitN1RgIZVyWDbZ0U"
+      ],
+      "album": "YOU ASKED!",
+      "album_id": "2Tys36lucl2idxb6DIwaZy",
+      "album_release_date": "2026-08-14",
+      "duration_ms": 230771,
+      "isrc": "USUM72607259",
+      "spotify_url": "https://open.spotify.com/track/0BzLHygwUR2e09CmRBBHkh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273897a29734241e0da6081aa8d",
+        "https://i.scdn.co/image/ab67616d00001e02897a29734241e0da6081aa8d",
+        "https://i.scdn.co/image/ab67616d00004851897a29734241e0da6081aa8d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3F4tQuCtvV7x5cfiNjRulz",
+      "type": "track",
+      "title": "Kosmisch Super Market",
+      "artists": [
+        "Clark"
+      ],
+      "artist_ids": [
+        "6kic5bCjlohhDn9KzXbOta"
+      ],
+      "album": "Steep Stims II",
+      "album_id": "067da27Ybeqaw6BlLcHwJv",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 236062,
+      "isrc": "UKQ7N2600018",
+      "spotify_url": "https://open.spotify.com/track/3F4tQuCtvV7x5cfiNjRulz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739ea993e7b567cfb582c9d1cd",
+        "https://i.scdn.co/image/ab67616d00001e029ea993e7b567cfb582c9d1cd",
+        "https://i.scdn.co/image/ab67616d000048519ea993e7b567cfb582c9d1cd"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5I5AQbDhIYwpMUKfQiYwHl",
+      "type": "track",
+      "title": "Caldera",
+      "artists": [
+        "Nathan Fake"
+      ],
+      "artist_ids": [
+        "5rZVjGkZZI4TnpMHQwrxfG"
+      ],
+      "album": "Caldera",
+      "album_id": "1MHpsdlaePnFjuzueSeU1i",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 450909,
+      "isrc": "FRT092600062",
+      "spotify_url": "https://open.spotify.com/track/5I5AQbDhIYwpMUKfQiYwHl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273424153a391677e1f8620315c",
+        "https://i.scdn.co/image/ab67616d00001e02424153a391677e1f8620315c",
+        "https://i.scdn.co/image/ab67616d00004851424153a391677e1f8620315c"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6Is5B68FgkaP62PrmOVnrb",
+      "type": "track",
+      "title": "Hoy Por Tí",
+      "artists": [
+        "Lido Pimienta",
+        "Nelly Furtado"
+      ],
+      "artist_ids": [
+        "1IdkKQ9CM1i0wygfxYV4Z3",
+        "2jw70GZXlAI8QzWeY2bgRc"
+      ],
+      "album": "Caribenya",
+      "album_id": "18zt6aSGqSAMfJTQuJL3Sl",
+      "album_release_date": "2026-07-17",
+      "duration_ms": 219473,
+      "isrc": "USEP42511015",
+      "spotify_url": "https://open.spotify.com/track/6Is5B68FgkaP62PrmOVnrb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e41d589b756dc4f82bfd4fa3",
+        "https://i.scdn.co/image/ab67616d00001e02e41d589b756dc4f82bfd4fa3",
+        "https://i.scdn.co/image/ab67616d00004851e41d589b756dc4f82bfd4fa3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1JnY7KGXg32YebN0fyLJPD",
+      "type": "track",
+      "title": "Next 2 U",
+      "artists": [
+        "Erykah Badu",
+        "The Alchemist"
+      ],
+      "artist_ids": [
+        "7IfculRW2WXyzNQ8djX8WX",
+        "0eVyjRhzZKke2KFYTcDkeu"
+      ],
+      "album": "Before The World Blows",
+      "album_id": "6eKe5wqXAHA1LLnIwGuaSI",
+      "album_release_date": "2026-08-28",
+      "duration_ms": 178636,
+      "isrc": "UK7MC2600161",
+      "spotify_url": "https://open.spotify.com/track/1JnY7KGXg32YebN0fyLJPD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27309f94e5a4dce3beb3c27c4f1",
+        "https://i.scdn.co/image/ab67616d00001e0209f94e5a4dce3beb3c27c4f1",
+        "https://i.scdn.co/image/ab67616d0000485109f94e5a4dce3beb3c27c4f1"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1L1XE5QTEkqj3kwE68v3s8",
+      "type": "track",
+      "title": "No Way (feat. KARABO YA MORENA)",
+      "artists": [
+        "Rapsody",
+        "Denaun",
+        "KARABO YA MORENA"
+      ],
+      "artist_ids": [
+        "6NL31G53xThQXkFs7lDpL5",
+        "4NhyK1Uoo8ScQOSl8x0jqI",
+        "27tTpZuZ6SMPTYgB0JKvYx"
+      ],
+      "album": "God Gotta Afro & Gold Hoops",
+      "album_id": "73NbJlEaRBWILRfCocwVL4",
+      "album_release_date": "2026-08-21",
+      "duration_ms": 193586,
+      "isrc": "QMJMT2606062",
+      "spotify_url": "https://open.spotify.com/track/1L1XE5QTEkqj3kwE68v3s8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a14e643189ec72ad53632618",
+        "https://i.scdn.co/image/ab67616d00001e02a14e643189ec72ad53632618",
+        "https://i.scdn.co/image/ab67616d00004851a14e643189ec72ad53632618"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "2Wt1gECVAcYvaYLXvUFLvH",
+      "type": "track",
+      "title": "Unfinished Concrete Initials (feat. Hemlock Ernst)",
+      "artists": [
+        "Open Mike Eagle",
+        "Kenny Segal",
+        "Hemlock Ernst"
+      ],
+      "artist_ids": [
+        "5CuU6SRJjbbZL926nSGGxX",
+        "13vr2QqzoWOWDyaAZDuEGO",
+        "0nvvXVx3p5N71liittVwGa"
+      ],
+      "album": "DOOMED!",
+      "album_id": "68u9jhydxogDOTQ9EBzzWI",
+      "album_release_date": "2026-08-14",
+      "duration_ms": 174890,
+      "isrc": "QT8KN2600004",
+      "spotify_url": "https://open.spotify.com/track/2Wt1gECVAcYvaYLXvUFLvH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ecd7e8489a4a549caa0e2be0",
+        "https://i.scdn.co/image/ab67616d00001e02ecd7e8489a4a549caa0e2be0",
+        "https://i.scdn.co/image/ab67616d00004851ecd7e8489a4a549caa0e2be0"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4VbPr5OluMUdJzh8DWlbI1",
+      "type": "track",
+      "title": "Amen",
+      "artists": [
+        "Ibukun Sunday"
+      ],
+      "artist_ids": [
+        "1XhXRpXu0NntjkqENGveoI"
+      ],
+      "album": "Olùsìn [Worshippers]",
+      "album_id": "7rkIgl7Kr5yC1hnacUlKP4",
+      "album_release_date": "2026-08-28",
+      "duration_ms": 151624,
+      "isrc": "UK9AV2600504",
+      "spotify_url": "https://open.spotify.com/track/4VbPr5OluMUdJzh8DWlbI1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d6422028c216ab9c1e21634",
+        "https://i.scdn.co/image/ab67616d00001e021d6422028c216ab9c1e21634",
+        "https://i.scdn.co/image/ab67616d000048511d6422028c216ab9c1e21634"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "7ew5XYl9hDZdZ4prgi7gLh",
+      "type": "track",
+      "title": "Be free now",
+      "artists": [
+        "Yuppie Flu"
+      ],
+      "artist_ids": [
+        "1qTOyH1u1IfmKKx8LzF8KW"
+      ],
+      "album": "Kings Without a Crown",
+      "album_id": "64V5SJRei1ljbVCh6AKlul",
+      "album_release_date": "2026-09-17",
+      "duration_ms": 185750,
+      "isrc": "IT3GN2600077",
+      "spotify_url": "https://open.spotify.com/track/7ew5XYl9hDZdZ4prgi7gLh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342b6933dc35cbd3e78ae2c35",
+        "https://i.scdn.co/image/ab67616d00001e0242b6933dc35cbd3e78ae2c35",
+        "https://i.scdn.co/image/ab67616d0000485142b6933dc35cbd3e78ae2c35"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3p5yMd9jJrXIWQ0WbmKVyY",
+      "type": "track",
+      "title": "Love Bombs",
+      "artists": [
+        "Bloc Party"
+      ],
+      "artist_ids": [
+        "3MM8mtgFzaEJsqbjZBSsHJ"
+      ],
+      "album": "Anatomy Of A Brief Romance",
+      "album_id": "2ioMSFKX2C9GslsXAabMgP",
+      "album_release_date": "2026-09-11",
+      "duration_ms": 206013,
+      "isrc": "USA2P2622794",
+      "spotify_url": "https://open.spotify.com/track/3p5yMd9jJrXIWQ0WbmKVyY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d6df38c17fbc1adad4e9eb1c",
+        "https://i.scdn.co/image/ab67616d00001e02d6df38c17fbc1adad4e9eb1c",
+        "https://i.scdn.co/image/ab67616d00004851d6df38c17fbc1adad4e9eb1c"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "22a006OJm48zH87SkPpSVx",
+      "type": "track",
+      "title": "Dine N'Dash",
+      "artists": [
+        "The Strokes"
+      ],
+      "artist_ids": [
+        "0epOFNiUfyON9EYx7Tpr6V"
+      ],
+      "album": "Reality Awaits",
+      "album_id": "6x0nmCMjHeuN3rYBmI5Bor",
+      "album_release_date": "2026-07-24",
+      "duration_ms": 303053,
+      "isrc": "USRC12600728",
+      "spotify_url": "https://open.spotify.com/track/22a006OJm48zH87SkPpSVx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b458d1409d938dad4e3ba2c",
+        "https://i.scdn.co/image/ab67616d00001e026b458d1409d938dad4e3ba2c",
+        "https://i.scdn.co/image/ab67616d000048516b458d1409d938dad4e3ba2c"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "4ddVwBW6gtQ8Hk1jrK4skS",
+      "type": "track",
+      "title": "Seek And Destroy",
+      "artists": [
+        "mary in the junkyard"
+      ],
+      "artist_ids": [
+        "48Kc3HRodbvm5ropMf9B6M"
+      ],
+      "album": "Role Model Hermit",
+      "album_id": "0r5nmjIvD8FmcgWsILF1Eh",
+      "album_release_date": "2026-07-03",
+      "duration_ms": 276905,
+      "isrc": "GX7TZ2600003",
+      "spotify_url": "https://open.spotify.com/track/4ddVwBW6gtQ8Hk1jrK4skS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737642addd573054269cb9a577",
+        "https://i.scdn.co/image/ab67616d00001e027642addd573054269cb9a577",
+        "https://i.scdn.co/image/ab67616d000048517642addd573054269cb9a577"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "3aBsoZ0kfRrWJ7fhJs8mLO",
+      "type": "track",
+      "title": "Regenerate",
+      "artists": [
+        "Quicksand"
+      ],
+      "artist_ids": [
+        "1GDjwZ2zwNZizuNJPmH3mE"
+      ],
+      "album": "Bring On The Psychics",
+      "album_id": "16bKldUOAJ6ChuDeW4c4wG",
+      "album_release_date": "2026-07-17",
+      "duration_ms": 175800,
+      "isrc": "US3X52652702",
+      "spotify_url": "https://open.spotify.com/track/3aBsoZ0kfRrWJ7fhJs8mLO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732772db17761e3f7e663fb752",
+        "https://i.scdn.co/image/ab67616d00001e022772db17761e3f7e663fb752",
+        "https://i.scdn.co/image/ab67616d000048512772db17761e3f7e663fb752"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3kLOmLCER6xmhPBnqqPOoV",
+      "type": "track",
+      "title": "Moth and Bone",
+      "artists": [
+        "Mastodon"
+      ],
+      "artist_ids": [
+        "1Dvfqq39HxvCJ3GvfeIFuT"
+      ],
+      "album": "Marrow Deep",
+      "album_id": "0vg1J7pmgC1X7ZeGllEQGz",
+      "album_release_date": "2026-08-28",
+      "duration_ms": 286460,
+      "isrc": "USC4R2666721",
+      "spotify_url": "https://open.spotify.com/track/3kLOmLCER6xmhPBnqqPOoV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a90be43a44bddd383672b345",
+        "https://i.scdn.co/image/ab67616d00001e02a90be43a44bddd383672b345",
+        "https://i.scdn.co/image/ab67616d00004851a90be43a44bddd383672b345"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "2WU8SZDNivaj43lDPZqPFX",
+      "type": "track",
+      "title": "Sounds We Cannot Hear",
+      "artists": [
+        "Protomartyr"
+      ],
+      "artist_ids": [
+        "2YFBqMMiIIL4XyiEwqySUQ"
+      ],
+      "album": "Hotel Usona",
+      "album_id": "1VFSC60Y9e1DxIvSvZdane",
+      "album_release_date": "2026-09-25",
+      "duration_ms": 326093,
+      "isrc": "GBCEL2600039",
+      "spotify_url": "https://open.spotify.com/track/2WU8SZDNivaj43lDPZqPFX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea6e230375039568a2c13000",
+        "https://i.scdn.co/image/ab67616d00001e02ea6e230375039568a2c13000",
+        "https://i.scdn.co/image/ab67616d00004851ea6e230375039568a2c13000"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "69rHKcrQpYGfToPThOV1UB",
+      "type": "track",
+      "title": "Marianne",
+      "artists": [
+        "Fontaines D.C."
+      ],
+      "artist_ids": [
+        "3SXwqSqAoBz9WCI9PDQzY6"
+      ],
+      "album": "Marianne",
+      "album_id": "3DWP3j1ZNxx2UsFGBsGFp9",
+      "album_release_date": "2026-08-18",
+      "duration_ms": 225645,
+      "isrc": "GBBKS2600144",
+      "spotify_url": "https://open.spotify.com/track/69rHKcrQpYGfToPThOV1UB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b19866ab237c96a1e87a8b5",
+        "https://i.scdn.co/image/ab67616d00001e026b19866ab237c96a1e87a8b5",
+        "https://i.scdn.co/image/ab67616d000048516b19866ab237c96a1e87a8b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2D05bJLYSM31DZDDLqEJkN",
+      "type": "track",
+      "title": "Be Still In The Pain",
+      "artists": [
+        "Tricky",
+        "Mitch Sanders",
+        "Run Red Rambo"
+      ],
+      "artist_ids": [
+        "6hhA8TKRNryM8FNzqCqdDO",
+        "7HedZ72Eue9RBASoQXqQWf",
+        "68y0z8Bf8LcJyvootjUxJ5"
+      ],
+      "album": "Different When It's Silent",
+      "album_id": "39TwXOWMIvjv4kzErdhoOj",
+      "album_release_date": "2026-07-17",
+      "duration_ms": 201976,
+      "isrc": "DEG932601778",
+      "spotify_url": "https://open.spotify.com/track/2D05bJLYSM31DZDDLqEJkN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd0c0f2e47fbd2d369bff442",
+        "https://i.scdn.co/image/ab67616d00001e02fd0c0f2e47fbd2d369bff442",
+        "https://i.scdn.co/image/ab67616d00004851fd0c0f2e47fbd2d369bff442"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "51pk7uzkADT5NUlc3d9jw9",
+      "type": "track",
+      "title": "Fantasy",
+      "artists": [
+        "Julia Holter"
+      ],
+      "artist_ids": [
+        "0bsV0sUjnCuCTYOnNHQl3E"
+      ],
+      "album": "Materia",
+      "album_id": "4N18onGeiRu5uj3H7bSOl3",
+      "album_release_date": "2026-08-21",
+      "duration_ms": 234786,
+      "isrc": "GBCEL2400806",
+      "spotify_url": "https://open.spotify.com/track/51pk7uzkADT5NUlc3d9jw9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27392ecc684b66e024ce255d58c",
+        "https://i.scdn.co/image/ab67616d00001e0292ecc684b66e024ce255d58c",
+        "https://i.scdn.co/image/ab67616d0000485192ecc684b66e024ce255d58c"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "31GAlUeCLW7X2wabzWaCYM",
+      "type": "track",
+      "title": "Tea Time",
+      "artists": [
+        "Alabama Shakes"
+      ],
+      "artist_ids": [
+        "16GcWuvvybAoaHr0NqT8Eh"
+      ],
+      "album": "I Must Be Dreaming",
+      "album_id": "6MfWLI8m8eBjaOMyN1rwkA",
+      "album_release_date": "2026-08-28",
+      "duration_ms": 226915,
+      "isrc": "USUG12605283",
+      "spotify_url": "https://open.spotify.com/track/31GAlUeCLW7X2wabzWaCYM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735bc2a3d104d2c2cdc67fb92e",
+        "https://i.scdn.co/image/ab67616d00001e025bc2a3d104d2c2cdc67fb92e",
+        "https://i.scdn.co/image/ab67616d000048515bc2a3d104d2c2cdc67fb92e"
+      ],
+      "local": false
+    }
+  ]
+}

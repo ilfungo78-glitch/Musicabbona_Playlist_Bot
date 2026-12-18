@@ -1,0 +1,141 @@
+{
+  "spotify_id": "5n4bldiKgFCPnaI3FoNpLy",
+  "name": "Deriva 022",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/5n4bldiKgFCPnaI3FoNpLy",
+  "snapshot_id": "AAAAB20EpohREP7YdwoZGxXLiuoI8sq8",
+  "detected_at": "2026-12-18T01:47:43+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "alternative hip hop",
+    "alternative metal",
+    "alternative rock",
+    "dance",
+    "hypnotic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0FGmiYt607UXBrInNFXtpU",
+      "type": "track",
+      "title": "PRETEA",
+      "artists": [
+        "Rico Nasty"
+      ],
+      "artist_ids": [
+        "2OaHYHb2XcFPvqL3VsyPzU"
+      ],
+      "album": "LETHAL-ER",
+      "album_id": "72kZaYF0tE4PBhlbfv6kIq",
+      "album_release_date": "2025-12-12",
+      "duration_ms": 157466,
+      "isrc": "USAT22509508",
+      "spotify_url": "https://open.spotify.com/track/0FGmiYt607UXBrInNFXtpU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a12a6e24be8334ef976b7180",
+        "https://i.scdn.co/image/ab67616d00001e02a12a6e24be8334ef976b7180",
+        "https://i.scdn.co/image/ab67616d00004851a12a6e24be8334ef976b7180"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2vVxucKsEM4Bgx2nXqX0es",
+      "type": "track",
+      "title": "Todo Se Acaba",
+      "artists": [
+        "Sunset Images"
+      ],
+      "artist_ids": [
+        "0TPwoFzJMmxHeKblGQKG0s"
+      ],
+      "album": "Oscilador",
+      "album_id": "5L5CPzr7cjd7LVJzRUfjKS",
+      "album_release_date": "2026-01-23",
+      "duration_ms": 332384,
+      "isrc": "USA2B2515400",
+      "spotify_url": "https://open.spotify.com/track/2vVxucKsEM4Bgx2nXqX0es",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273572f9ec9ff1c054827c0eb59",
+        "https://i.scdn.co/image/ab67616d00001e02572f9ec9ff1c054827c0eb59",
+        "https://i.scdn.co/image/ab67616d00004851572f9ec9ff1c054827c0eb59"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7LSLU8EMcJHOvEJ2M1HKyW",
+      "type": "track",
+      "title": "Erase",
+      "artists": [
+        "ABADIR",
+        "Sara Persico"
+      ],
+      "artist_ids": [
+        "5x4riXfgUdVCXbrOIFxn51",
+        "0BB17JOiBV7DsRjjopZjlE"
+      ],
+      "album": "Pornographic-Time, Vol. IIl: The Horizonless Interface",
+      "album_id": "0FJWnBrIOWkCrtMQYPWTt8",
+      "album_release_date": "2026-01-30",
+      "duration_ms": 292944,
+      "isrc": "NL3U12600011",
+      "spotify_url": "https://open.spotify.com/track/7LSLU8EMcJHOvEJ2M1HKyW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c2132a74ac4be33b50008969",
+        "https://i.scdn.co/image/ab67616d00001e02c2132a74ac4be33b50008969",
+        "https://i.scdn.co/image/ab67616d00004851c2132a74ac4be33b50008969"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "16qaohJZE4mS3i9gxFerk0",
+      "type": "track",
+      "title": "Lo Que Vale",
+      "artists": [
+        "Calva Louise"
+      ],
+      "artist_ids": [
+        "02nZLQtQ4vL5iHyp6atBrh"
+      ],
+      "album": "Edge of the Abyss",
+      "album_id": "721FHMhryOj2trRzrV4twJ",
+      "album_release_date": "2025-07-11",
+      "duration_ms": 203392,
+      "isrc": "NLB932406006",
+      "spotify_url": "https://open.spotify.com/track/16qaohJZE4mS3i9gxFerk0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27332159b53602ca88458485091",
+        "https://i.scdn.co/image/ab67616d00001e0232159b53602ca88458485091",
+        "https://i.scdn.co/image/ab67616d0000485132159b53602ca88458485091"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2LbjbaHAgreavt4FJjYWww",
+      "type": "track",
+      "title": "orb.weaver",
+      "artists": [
+        "Grim Salvo"
+      ],
+      "artist_ids": [
+        "5UogEGDRYo5Q9bRIMRjuEC"
+      ],
+      "album": "orb.weaver",
+      "album_id": "7ksPxrBTs9H35LoGia5zq3",
+      "album_release_date": "2025-10-02",
+      "duration_ms": 315528,
+      "isrc": "UKZGC2508356",
+      "spotify_url": "https://open.spotify.com/track/2LbjbaHAgreavt4FJjYWww",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738b15d85e11d27c06e2b43378",
+        "https://i.scdn.co/image/ab67616d00001e028b15d85e11d27c06e2b43378",
+        "https://i.scdn.co/image/ab67616d000048518b15d85e11d27c06e2b43378"
+      ],
+      "local": false
+    }
+  ]
+}

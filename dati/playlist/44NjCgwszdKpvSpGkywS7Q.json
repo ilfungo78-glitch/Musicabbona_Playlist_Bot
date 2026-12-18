@@ -1,0 +1,141 @@
+{
+  "spotify_id": "44NjCgwszdKpvSpGkywS7Q",
+  "name": "Deriva 016",
+  "description": "A cura di Mario Palladino ",
+  "spotify_url": "https://open.spotify.com/playlist/44NjCgwszdKpvSpGkywS7Q",
+  "snapshot_id": "AAAAClbq/cvgupjF+gc8t3FiXyvk9W8F",
+  "detected_at": "2026-12-18T01:49:34+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-rock",
+    "math rock",
+    "_private tag 1",
+    "classical",
+    "composer",
+    "german composer"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2bAsW3ElSqMVmmilHwSuRy",
+      "type": "track",
+      "title": "sea dragon (feat. Mario Camarena)",
+      "artists": [
+        "Covet",
+        "Mario Camarena"
+      ],
+      "artist_ids": [
+        "46iJ1VD4HKFnqjISGqlZkV",
+        "1C5b4zPDtIjrhOVVvBBtCZ"
+      ],
+      "album": "effloresce",
+      "album_id": "1vvBlvKIqeQDPJbDkt0Xny",
+      "album_release_date": "2018-07-13",
+      "duration_ms": 333666,
+      "isrc": "US72W1821803",
+      "spotify_url": "https://open.spotify.com/track/2bAsW3ElSqMVmmilHwSuRy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d8db2a2e1fb2474962960d25",
+        "https://i.scdn.co/image/ab67616d00001e02d8db2a2e1fb2474962960d25",
+        "https://i.scdn.co/image/ab67616d00004851d8db2a2e1fb2474962960d25"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1dUbeohTTXQFJ5RoC6xutQ",
+      "type": "track",
+      "title": "Destiny's Chives",
+      "artists": [
+        "Totorro"
+      ],
+      "artist_ids": [
+        "470SGea4tIbGLTpKcYJfLx"
+      ],
+      "album": "Sofa So Good",
+      "album_id": "1f3O1xiCsDhdHQlXnyDl7g",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 326733,
+      "isrc": "FR9W12539191",
+      "spotify_url": "https://open.spotify.com/track/1dUbeohTTXQFJ5RoC6xutQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0993d5ed4e42a5d70e8b27f",
+        "https://i.scdn.co/image/ab67616d00001e02d0993d5ed4e42a5d70e8b27f",
+        "https://i.scdn.co/image/ab67616d00004851d0993d5ed4e42a5d70e8b27f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4Ieq7cQhnpdvxkRIALTT1D",
+      "type": "track",
+      "title": "LONELINESS WILL SHINE",
+      "artists": [
+        "toe"
+      ],
+      "artist_ids": [
+        "0rpKM0MniNkXM1SLSglYUZ"
+      ],
+      "album": "NOW I SEE THE LIGHT",
+      "album_id": "1AgU32hdZ8BOx6cWVB7Ucv",
+      "album_release_date": "2024-07-10",
+      "duration_ms": 356950,
+      "isrc": "JPZ922404536",
+      "spotify_url": "https://open.spotify.com/track/4Ieq7cQhnpdvxkRIALTT1D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c639158b8bcaa1918315463d",
+        "https://i.scdn.co/image/ab67616d00001e02c639158b8bcaa1918315463d",
+        "https://i.scdn.co/image/ab67616d00004851c639158b8bcaa1918315463d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2FaxLyZXiQOHPPjkSfVWbb",
+      "type": "track",
+      "title": "Emergent",
+      "artists": [
+        "Jakob"
+      ],
+      "artist_ids": [
+        "0SBEeMzVANjUpI6gTQdTic"
+      ],
+      "album": "Sines",
+      "album_id": "7Mgkc4ITQRj1yF5nhmvM6v",
+      "album_release_date": "2014-05-10",
+      "duration_ms": 308762,
+      "isrc": "NZSF11400002",
+      "spotify_url": "https://open.spotify.com/track/2FaxLyZXiQOHPPjkSfVWbb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734cd050dc1261d11d15f916ff",
+        "https://i.scdn.co/image/ab67616d00001e024cd050dc1261d11d15f916ff",
+        "https://i.scdn.co/image/ab67616d000048514cd050dc1261d11d15f916ff"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "45SwD2agfyXWlW9qSJDH9t",
+      "type": "track",
+      "title": "Ghost Horses",
+      "artists": [
+        "Tides From Nebula"
+      ],
+      "artist_ids": [
+        "1CzKORB9IN0EjPEyeKBIkf"
+      ],
+      "album": "From Voodoo to Zen",
+      "album_id": "3kxzriTUAvJklocJHG7GH8",
+      "album_release_date": "2019-09-20",
+      "duration_ms": 353000,
+      "isrc": "PLB821900166",
+      "spotify_url": "https://open.spotify.com/track/45SwD2agfyXWlW9qSJDH9t",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e50241e7adfa2bce4b50e7ef",
+        "https://i.scdn.co/image/ab67616d00001e02e50241e7adfa2bce4b50e7ef",
+        "https://i.scdn.co/image/ab67616d00004851e50241e7adfa2bce4b50e7ef"
+      ],
+      "local": false
+    }
+  ]
+}

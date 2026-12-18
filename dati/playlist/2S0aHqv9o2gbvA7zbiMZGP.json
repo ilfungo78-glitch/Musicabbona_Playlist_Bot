@@ -1,0 +1,201 @@
+{
+  "spotify_id": "2S0aHqv9o2gbvA7zbiMZGP",
+  "name": "Musicabbona - 7 x 7 - 2025/12/19",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/2S0aHqv9o2gbvA7zbiMZGP",
+  "snapshot_id": "AAAAF/xjLUAMJ5KOLcYROduIKfwhIM3l",
+  "detected_at": "2026-12-18T01:16:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "soul",
+    "country",
+    "pop",
+    "2010s",
+    "alternative country"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "41qeQaiSa09dPsGzgechek",
+      "type": "track",
+      "title": "Nose On The Grindstone",
+      "artists": [
+        "Tyler Childers"
+      ],
+      "artist_ids": [
+        "13ZEDW6vyBF12HYcZRr4EV"
+      ],
+      "album": "Nose On The Grindstone",
+      "album_id": "01KYIU27i4oQVxpdtG0Yt3",
+      "album_release_date": "2025-06-12",
+      "duration_ms": 175973,
+      "isrc": "USRC12500852",
+      "spotify_url": "https://open.spotify.com/track/41qeQaiSa09dPsGzgechek",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735106d1504e52d30ba2c73155",
+        "https://i.scdn.co/image/ab67616d00001e025106d1504e52d30ba2c73155",
+        "https://i.scdn.co/image/ab67616d000048515106d1504e52d30ba2c73155"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2BvNCZBstdezTnm2yAnkaS",
+      "type": "track",
+      "title": "Stardust In Skins",
+      "artists": [
+        "Emanative",
+        "Sine Wave Sabre"
+      ],
+      "artist_ids": [
+        "5XNaa9EOra6P39TWGbCXuB",
+        "2aAgune5RzIEHEP6qQ22PN"
+      ],
+      "album": "Stardust In Skins",
+      "album_id": "1B5OVUIVbgiTOoBV7HnOxP",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 372194,
+      "isrc": "FRX282533335",
+      "spotify_url": "https://open.spotify.com/track/2BvNCZBstdezTnm2yAnkaS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27391d223c85faaadbc36842cce",
+        "https://i.scdn.co/image/ab67616d00001e0291d223c85faaadbc36842cce",
+        "https://i.scdn.co/image/ab67616d0000485191d223c85faaadbc36842cce"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "01Pi20TGPGr2wGPAvXq0UH",
+      "type": "track",
+      "title": "My Heart Will Not Forget You",
+      "artists": [
+        "Women In Jazz",
+        "Yazz Ahmed"
+      ],
+      "artist_ids": [
+        "4gnERVMow3Hd7meSbQ9joi",
+        "1srvW9AP2k4GLhS3hlC3IN"
+      ],
+      "album": "My Heart Will Not Forget You",
+      "album_id": "13KnjGfJkT4Xin6FXV1iFu",
+      "album_release_date": "2025-09-18",
+      "duration_ms": 293414,
+      "isrc": "GBX722400641",
+      "spotify_url": "https://open.spotify.com/track/01Pi20TGPGr2wGPAvXq0UH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273762bfdf36881e3dcf78e617e",
+        "https://i.scdn.co/image/ab67616d00001e02762bfdf36881e3dcf78e617e",
+        "https://i.scdn.co/image/ab67616d00004851762bfdf36881e3dcf78e617e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4gVsKMMK0f8dweHL7Vm9HC",
+      "type": "track",
+      "title": "Mind Loaded (feat. Caroline Polachek, Lorde & Mustafa)",
+      "artists": [
+        "Blood Orange",
+        "Caroline Polachek",
+        "Lorde",
+        "Mustafa"
+      ],
+      "artist_ids": [
+        "6LEeAFiJF8OuPx747e1wxR",
+        "4Ge8xMJNwt6EEXOzVXju9a",
+        "163tK9Wjr9P9DmM0AVK7lm",
+        "1zkKkDDra0jlsiJYz57P3P"
+      ],
+      "album": "Mind Loaded (feat. Caroline Polachek, Lorde & Mustafa)",
+      "album_id": "7eD4M0bxUGIFRCi0wWhkbt",
+      "album_release_date": "2025-07-17",
+      "duration_ms": 217901,
+      "isrc": "USRC12500745",
+      "spotify_url": "https://open.spotify.com/track/4gVsKMMK0f8dweHL7Vm9HC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27311f23fe3cda20c995b8e2f84",
+        "https://i.scdn.co/image/ab67616d00001e0211f23fe3cda20c995b8e2f84",
+        "https://i.scdn.co/image/ab67616d0000485111f23fe3cda20c995b8e2f84"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2mOFLkWgJNkvaRivCVno8a",
+      "type": "track",
+      "title": "Evoke",
+      "artists": [
+        "TWO LANES"
+      ],
+      "artist_ids": [
+        "7mnuMLgvXdCWzyB4sQCG7k"
+      ],
+      "album": "No Feeling Is Final",
+      "album_id": "16I0nXsZVLPXRKFWo2jUMd",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 210246,
+      "isrc": "NLRD52426133",
+      "spotify_url": "https://open.spotify.com/track/2mOFLkWgJNkvaRivCVno8a",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734dbacc8b03e7aa139312e37a",
+        "https://i.scdn.co/image/ab67616d00001e024dbacc8b03e7aa139312e37a",
+        "https://i.scdn.co/image/ab67616d000048514dbacc8b03e7aa139312e37a"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4ueESuuUHUln8C8Y8h7zdP",
+      "type": "track",
+      "title": "UP",
+      "artists": [
+        "Danger Mouse",
+        "Black Thought",
+        "Rag'n'Bone Man"
+      ],
+      "artist_ids": [
+        "2dBj3prW7gP9bCCOIQeDUf",
+        "6DJEUXZm0e2rAohdoZ5Voo",
+        "4f9iBmdUOhQWeP7dcAn1pf"
+      ],
+      "album": "UP",
+      "album_id": "6CdOPEtpdAoCkUykHTkzCP",
+      "album_release_date": "2025-10-08",
+      "duration_ms": 212933,
+      "isrc": "GB5KW2501642",
+      "spotify_url": "https://open.spotify.com/track/4ueESuuUHUln8C8Y8h7zdP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed0de0162296f8c23dda184b",
+        "https://i.scdn.co/image/ab67616d00001e02ed0de0162296f8c23dda184b",
+        "https://i.scdn.co/image/ab67616d00004851ed0de0162296f8c23dda184b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3BpmezdTQq6L0pBpt3pq8c",
+      "type": "track",
+      "title": "Another Life",
+      "artists": [
+        "Alabama Shakes"
+      ],
+      "artist_ids": [
+        "16GcWuvvybAoaHr0NqT8Eh"
+      ],
+      "album": "Another Life",
+      "album_id": "3jUvrYB4Bh3Hw9liq8dbCi",
+      "album_release_date": "2025-08-29",
+      "duration_ms": 277580,
+      "isrc": "USUG12507505",
+      "spotify_url": "https://open.spotify.com/track/3BpmezdTQq6L0pBpt3pq8c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273431a456557624fd3f1b3ae5c",
+        "https://i.scdn.co/image/ab67616d00001e02431a456557624fd3f1b3ae5c",
+        "https://i.scdn.co/image/ab67616d00004851431a456557624fd3f1b3ae5c"
+      ],
+      "local": false
+    }
+  ]
+}

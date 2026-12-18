@@ -1,0 +1,189 @@
+{
+  "spotify_id": "28Z5XzYW86iGezO4DFGJFM",
+  "name": "Musicabbona - 7 x 7 - 2025/08/22",
+  "description": "&quot;La Felicità&quot; a cura di Tonino Mancuso aka Nessun Confine",
+  "spotify_url": "https://open.spotify.com/playlist/28Z5XzYW86iGezO4DFGJFM",
+  "snapshot_id": "AAAACymo29zo4iUmvgWqOjELWmJqNwID",
+  "detected_at": "2026-12-18T01:28:03+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "americana",
+    "alternative country",
+    "alternative rock",
+    "art rock",
+    "classic pop and rock",
+    "folk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5A91h0dMSQjp7noJBxZ6lS",
+      "type": "track",
+      "title": "People",
+      "artists": [
+        "Micah P. Hinson"
+      ],
+      "artist_ids": [
+        "6M5FR3JkFFVDkgwtO6Vtz6"
+      ],
+      "album": "I Lie to You",
+      "album_id": "06RPPkSVWpY3n66N97WDI4",
+      "album_release_date": "2022-12-02",
+      "duration_ms": 221400,
+      "isrc": "ITC492200010",
+      "spotify_url": "https://open.spotify.com/track/5A91h0dMSQjp7noJBxZ6lS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3fce1051f8260750da4fd0c",
+        "https://i.scdn.co/image/ab67616d00001e02d3fce1051f8260750da4fd0c",
+        "https://i.scdn.co/image/ab67616d00004851d3fce1051f8260750da4fd0c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "17bI3Jomc5ZWJozJgYyV0I",
+      "type": "track",
+      "title": "Naked Souls",
+      "artists": [
+        "Bill Callahan"
+      ],
+      "artist_ids": [
+        "7gqsi6aBSkRMJoL9psKqMr"
+      ],
+      "album": "YTI⅃AƎЯ",
+      "album_id": "3bclTvGr69frcDsVw2VJVO",
+      "album_release_date": "2022-10-14",
+      "duration_ms": 386533,
+      "isrc": "US58L2285906",
+      "spotify_url": "https://open.spotify.com/track/17bI3Jomc5ZWJozJgYyV0I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273443bf8afcfa7d251653037e1",
+        "https://i.scdn.co/image/ab67616d00001e02443bf8afcfa7d251653037e1",
+        "https://i.scdn.co/image/ab67616d00004851443bf8afcfa7d251653037e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7G74qnjkRCwD7O8mmPdKT6",
+      "type": "track",
+      "title": "Gentle Spirit",
+      "artists": [
+        "Jonathan Wilson"
+      ],
+      "artist_ids": [
+        "6KJIIOCWsWtNc7ICINtPEw"
+      ],
+      "album": "Gentle Spirit",
+      "album_id": "2mT3Q0vH9JX6qPzzNHq0Hm",
+      "album_release_date": "2011-08-15",
+      "duration_ms": 387520,
+      "isrc": "GBBRP1129401",
+      "spotify_url": "https://open.spotify.com/track/7G74qnjkRCwD7O8mmPdKT6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273119e4da071f2323f671378b2",
+        "https://i.scdn.co/image/ab67616d00001e02119e4da071f2323f671378b2",
+        "https://i.scdn.co/image/ab67616d00004851119e4da071f2323f671378b2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2nUY3QfTSvFxuUvgOTCfFc",
+      "type": "track",
+      "title": "Hallelujah - 2011 Remaster",
+      "artists": [
+        "Nick Cave & The Bad Seeds"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q"
+      ],
+      "album": "No More Shall We Part (2011 Remaster)",
+      "album_id": "57ZkU5jaOgg4vtP1xH9R0A",
+      "album_release_date": "2001-04-02",
+      "duration_ms": 468040,
+      "isrc": "GBAJH1000685",
+      "spotify_url": "https://open.spotify.com/track/2nUY3QfTSvFxuUvgOTCfFc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730cc3dad7eae74833502ee457",
+        "https://i.scdn.co/image/ab67616d00001e020cc3dad7eae74833502ee457",
+        "https://i.scdn.co/image/ab67616d000048510cc3dad7eae74833502ee457"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3KvUZN9f0kd46XUW8y46Yx",
+      "type": "track",
+      "title": "Broken World",
+      "artists": [
+        "The Black Heart Procession"
+      ],
+      "artist_ids": [
+        "2lnVaJjmDvrFi3Pyf1sGxI"
+      ],
+      "album": "Amore del Tropico",
+      "album_id": "24mcBzKK2cdkTcNwm789A6",
+      "album_release_date": "2002-10-08",
+      "duration_ms": 273360,
+      "isrc": "USTG30223203",
+      "spotify_url": "https://open.spotify.com/track/3KvUZN9f0kd46XUW8y46Yx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a329050d0bb4913bf22ed5b",
+        "https://i.scdn.co/image/ab67616d00001e028a329050d0bb4913bf22ed5b",
+        "https://i.scdn.co/image/ab67616d000048518a329050d0bb4913bf22ed5b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2Z1XVOhauAJTbgxHDwGKOP",
+      "type": "track",
+      "title": "Da Piccolissimi Pezzi",
+      "artists": [
+        "NUMERO 6",
+        "Bonnie Prince Billy"
+      ],
+      "artist_ids": [
+        "1npFn511wLN9NZvVt9cUQ8",
+        "2zAvisjImPICTNsRgagqlV"
+      ],
+      "album": "Quando arriva la gente si sente meglio EP",
+      "album_id": "42oqWL6yF2DHpieijN98gK",
+      "album_release_date": "2008-06-15",
+      "duration_ms": 262593,
+      "isrc": "QMDA71327865",
+      "spotify_url": "https://open.spotify.com/track/2Z1XVOhauAJTbgxHDwGKOP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ff88020d65535fa0c323b41",
+        "https://i.scdn.co/image/ab67616d00001e024ff88020d65535fa0c323b41",
+        "https://i.scdn.co/image/ab67616d000048514ff88020d65535fa0c323b41"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1RWN7ZOb9pZANG2MJkr0TB",
+      "type": "track",
+      "title": "The Hottest Autumn Ever",
+      "artists": [
+        "Bob Corn"
+      ],
+      "artist_ids": [
+        "1597XvNqNvO8AGens4zYY1"
+      ],
+      "album": "We Don't Need The Outside",
+      "album_id": "0LvVwalI6FaIg1ZWxhNXSF",
+      "album_release_date": "2009-03-17",
+      "duration_ms": 289040,
+      "isrc": "uscgj0907276",
+      "spotify_url": "https://open.spotify.com/track/1RWN7ZOb9pZANG2MJkr0TB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9d2b9e12ed94a0d67f3a8ad",
+        "https://i.scdn.co/image/ab67616d00001e02f9d2b9e12ed94a0d67f3a8ad",
+        "https://i.scdn.co/image/ab67616d00004851f9d2b9e12ed94a0d67f3a8ad"
+      ],
+      "local": false
+    }
+  ]
+}

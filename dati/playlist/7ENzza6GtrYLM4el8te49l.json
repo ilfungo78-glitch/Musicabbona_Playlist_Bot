@@ -1,0 +1,637 @@
+{
+  "spotify_id": "7ENzza6GtrYLM4el8te49l",
+  "name": "Musicabbona 24 - Blackened",
+  "description": "Tanta bella musica nera",
+  "spotify_url": "https://open.spotify.com/playlist/7ENzza6GtrYLM4el8te49l",
+  "snapshot_id": "AAAAG7v1a+cFE2bvY6LdBJzsq+aejLGv",
+  "detected_at": "2026-12-18T01:10:40+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "soul",
+    "jazz",
+    "pop",
+    "neo soul",
+    "r&b"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "65GbQI9VDTs7vo6MJL2iJA",
+      "type": "track",
+      "title": "Coming Home",
+      "artists": [
+        "Leon Bridges"
+      ],
+      "artist_ids": [
+        "3qnGvpP8Yth1AqSBMqON5x"
+      ],
+      "album": "Coming Home (Deluxe)",
+      "album_id": "21KIagsx1ZvYcv0sVkEAWv",
+      "album_release_date": "2015-06-23",
+      "duration_ms": 206386,
+      "isrc": "USQX91500057",
+      "spotify_url": "https://open.spotify.com/track/65GbQI9VDTs7vo6MJL2iJA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733921e3e980d81e65f259cc78",
+        "https://i.scdn.co/image/ab67616d00001e023921e3e980d81e65f259cc78",
+        "https://i.scdn.co/image/ab67616d000048513921e3e980d81e65f259cc78"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2gP19KH3V5JlR5MycAIL3R",
+      "type": "track",
+      "title": "Bussdown",
+      "artists": [
+        "Jorja Smith",
+        "Shaybo"
+      ],
+      "artist_ids": [
+        "1CoZyIx7UvdxT5c8UkMzHd",
+        "5QdfW7A9eh0XjCyg9XAZpy"
+      ],
+      "album": "Be Right Back",
+      "album_id": "7MbcxleVqx5qeZgXdw5FAi",
+      "album_release_date": "2021-05-14",
+      "duration_ms": 201942,
+      "isrc": "QM6MZ2119962",
+      "spotify_url": "https://open.spotify.com/track/2gP19KH3V5JlR5MycAIL3R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27384f66c648bf674b1cf2adbfa",
+        "https://i.scdn.co/image/ab67616d00001e0284f66c648bf674b1cf2adbfa",
+        "https://i.scdn.co/image/ab67616d0000485184f66c648bf674b1cf2adbfa"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4pryE6cN2gFL1FVF5fYINl",
+      "type": "track",
+      "title": "Leave The Door Open",
+      "artists": [
+        "Bruno Mars",
+        "Anderson .Paak",
+        "Silk Sonic"
+      ],
+      "artist_ids": [
+        "0du5cEVh5yTK9QJze8zA0C",
+        "3jK9MiCrA42lLAdMGUZpwa",
+        "6PvvGcCY2XtUcSRld1Wilr"
+      ],
+      "album": "An Evening With Silk Sonic",
+      "album_id": "4VZ7jhV0wHpoNPCB7Vmiml",
+      "album_release_date": "2021-11-12",
+      "duration_ms": 242096,
+      "isrc": "USAT22100906",
+      "spotify_url": "https://open.spotify.com/track/4pryE6cN2gFL1FVF5fYINl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735f19f50677f8ded7021b8229",
+        "https://i.scdn.co/image/ab67616d00001e025f19f50677f8ded7021b8229",
+        "https://i.scdn.co/image/ab67616d000048515f19f50677f8ded7021b8229"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "08sZd0BwpsrrOGSXivo2G0",
+      "type": "track",
+      "title": "Beware",
+      "artists": [
+        "Ann Peebles"
+      ],
+      "artist_ids": [
+        "5dM7jA0PXh0Ozz8LT2YOCB"
+      ],
+      "album": "The Essential Ann Peebles",
+      "album_id": "6DqQl1YBmmRqjhoCxgwHk9",
+      "album_release_date": "2015-03-09",
+      "duration_ms": 189906,
+      "isrc": "USFP71550427",
+      "spotify_url": "https://open.spotify.com/track/08sZd0BwpsrrOGSXivo2G0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732f3fd108cfe3d632fa7e3361",
+        "https://i.scdn.co/image/ab67616d00001e022f3fd108cfe3d632fa7e3361",
+        "https://i.scdn.co/image/ab67616d000048512f3fd108cfe3d632fa7e3361"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0QWDfiuaV7W20y86RGtREF",
+      "type": "track",
+      "title": "Dead Body",
+      "artists": [
+        "Little Simz"
+      ],
+      "artist_ids": [
+        "6eXZu6O7nAUA5z6vLV8NKI"
+      ],
+      "album": "A Curious Tale of Trials + Persons",
+      "album_id": "4hXcI8zGSBClqEs72f0GGR",
+      "album_release_date": "2015-09-18",
+      "duration_ms": 232138,
+      "isrc": "ATRG71517007",
+      "spotify_url": "https://open.spotify.com/track/0QWDfiuaV7W20y86RGtREF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273462a22e8cbc7730d87022207",
+        "https://i.scdn.co/image/ab67616d00001e02462a22e8cbc7730d87022207",
+        "https://i.scdn.co/image/ab67616d00004851462a22e8cbc7730d87022207"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2g8HN35AnVGIk7B8yMucww",
+      "type": "track",
+      "title": "Big Poppa - 2005 Remaster",
+      "artists": [
+        "The Notorious B.I.G."
+      ],
+      "artist_ids": [
+        "5me0Irg2ANcsgc93uaYrpb"
+      ],
+      "album": "Ready to Die (The Remaster)",
+      "album_id": "2HTbQ0RHwukKVXAlTmCZP2",
+      "album_release_date": "1994-09-13",
+      "duration_ms": 252746,
+      "isrc": "USBB40580817",
+      "spotify_url": "https://open.spotify.com/track/2g8HN35AnVGIk7B8yMucww",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f51e29700232d57fe8a0830",
+        "https://i.scdn.co/image/ab67616d00001e020f51e29700232d57fe8a0830",
+        "https://i.scdn.co/image/ab67616d000048510f51e29700232d57fe8a0830"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2xq3JEJQXIazh0Q9AWVXQz",
+      "type": "track",
+      "title": "Cool Down",
+      "artists": [
+        "Bernard \"Pretty\" Purdie"
+      ],
+      "artist_ids": [
+        "0v0wFiHWFaKEEAwlDtDiRT"
+      ],
+      "album": "Bernard Purdie & Friends Present: Cool Down",
+      "album_id": "5wnzQtw29G2kA98bBiiZZc",
+      "album_release_date": "2018-05-18",
+      "duration_ms": 240440,
+      "isrc": "QZ6JP1700012",
+      "spotify_url": "https://open.spotify.com/track/2xq3JEJQXIazh0Q9AWVXQz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b0b997984ec19fc562766edf",
+        "https://i.scdn.co/image/ab67616d00001e02b0b997984ec19fc562766edf",
+        "https://i.scdn.co/image/ab67616d00004851b0b997984ec19fc562766edf"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "0e3JeTAg6R4C659PjpMDCR",
+      "type": "track",
+      "title": "Glad to Be Unhappy",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "artist_ids": [
+        "1YzCsTRb22dQkh9lghPIrp"
+      ],
+      "album": "Lady In Satin",
+      "album_id": "4LrLP7DM1KBj8r2Sc098JA",
+      "album_release_date": "1958-06",
+      "duration_ms": 248463,
+      "isrc": "USSM15800236",
+      "spotify_url": "https://open.spotify.com/track/0e3JeTAg6R4C659PjpMDCR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b917d120363bb90f578cf02",
+        "https://i.scdn.co/image/ab67616d00001e026b917d120363bb90f578cf02",
+        "https://i.scdn.co/image/ab67616d000048516b917d120363bb90f578cf02"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0dPrF5uEHk2hqbBxaMOxsP",
+      "type": "track",
+      "title": "To Never Forget The Source",
+      "artists": [
+        "Sons Of Kemet"
+      ],
+      "artist_ids": [
+        "3pvRbmrqOyFxB2Eext4Dki"
+      ],
+      "album": "Black To The Future",
+      "album_id": "6AfA0FZhzRTpjDDYHkCd5B",
+      "album_release_date": "2021-05-14",
+      "duration_ms": 175440,
+      "isrc": "USUM72023596",
+      "spotify_url": "https://open.spotify.com/track/0dPrF5uEHk2hqbBxaMOxsP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aef4108f0ee27c403c278970",
+        "https://i.scdn.co/image/ab67616d00001e02aef4108f0ee27c403c278970",
+        "https://i.scdn.co/image/ab67616d00004851aef4108f0ee27c403c278970"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "3cZXeQ6GhAUznQ0oBSEbBg",
+      "type": "track",
+      "title": "Immigrant Sons (Pesos & Gas)",
+      "artists": [
+        "GAIKA"
+      ],
+      "artist_ids": [
+        "543QE1sqcqcNAL8JSK4Jzd"
+      ],
+      "album": "Immigrant Sons (Pesos & Gas)",
+      "album_id": "7F4BnrxIDMh1ZQB95h4HyT",
+      "album_release_date": "2018-07-11",
+      "duration_ms": 260222,
+      "isrc": "GBBPW1800092",
+      "spotify_url": "https://open.spotify.com/track/3cZXeQ6GhAUznQ0oBSEbBg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738cc5ffae1a07e7c1f0ee6f79",
+        "https://i.scdn.co/image/ab67616d00001e028cc5ffae1a07e7c1f0ee6f79",
+        "https://i.scdn.co/image/ab67616d000048518cc5ffae1a07e7c1f0ee6f79"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0vE1V3Y53gWBRlyfVqlN7e",
+      "type": "track",
+      "title": "A Bale Ndikuwuzeni",
+      "artists": [
+        "Gasper Nali"
+      ],
+      "artist_ids": [
+        "1iv2bmWnUifiDuSrZq8FeC"
+      ],
+      "album": "A Bale Ndikuwuzeni",
+      "album_id": "139z73DOenx2BI9lSFcPGC",
+      "album_release_date": "2015-07-13",
+      "duration_ms": 272740,
+      "isrc": "TCACH1500684",
+      "spotify_url": "https://open.spotify.com/track/0vE1V3Y53gWBRlyfVqlN7e",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273101c31ffd863841cb35a4ae1",
+        "https://i.scdn.co/image/ab67616d00001e02101c31ffd863841cb35a4ae1",
+        "https://i.scdn.co/image/ab67616d00004851101c31ffd863841cb35a4ae1"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "70kdJnm1X6eEM8DbWa8Mnc",
+      "type": "track",
+      "title": "YOU'RE THE ONE",
+      "artists": [
+        "KAYTRANADA",
+        "Syd"
+      ],
+      "artist_ids": [
+        "6qgnBH6iDM91ipVXv28OMu",
+        "3jk39CGeaaSO3FPKNx1RUx"
+      ],
+      "album": "99.9%",
+      "album_id": "6JD4Qerb8IcaAzFgpFw0sa",
+      "album_release_date": "2016-05-06",
+      "duration_ms": 227706,
+      "isrc": "GBBKS1600023",
+      "spotify_url": "https://open.spotify.com/track/70kdJnm1X6eEM8DbWa8Mnc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b2f893f4215f2930e7320355",
+        "https://i.scdn.co/image/ab67616d00001e02b2f893f4215f2930e7320355",
+        "https://i.scdn.co/image/ab67616d00004851b2f893f4215f2930e7320355"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "5U3i59kbTLrxo46TU1FRnF",
+      "type": "track",
+      "title": "People Get Up And Drive Your Funky Soul - Remix",
+      "artists": [
+        "James Brown",
+        "Fred Wesley",
+        "The J.B.'s"
+      ],
+      "artist_ids": [
+        "7GaxyUddsPok8BuhxN6OUW",
+        "2uE66NiUti6Wpz90SD4eam",
+        "4lJHGi5dlJmWwFH0JKF6di"
+      ],
+      "album": "Motherlode",
+      "album_id": "3PMLP2hPq76MY9XKAgUC8f",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 544640,
+      "isrc": "USUR10300488",
+      "spotify_url": "https://open.spotify.com/track/5U3i59kbTLrxo46TU1FRnF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730d4a451b9320ab4543339425",
+        "https://i.scdn.co/image/ab67616d00001e020d4a451b9320ab4543339425",
+        "https://i.scdn.co/image/ab67616d000048510d4a451b9320ab4543339425"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "7DfFc7a6Rwfi3YQMRbDMau",
+      "type": "track",
+      "title": "Thinkin Bout You",
+      "artists": [
+        "Frank Ocean"
+      ],
+      "artist_ids": [
+        "2h93pZq0e7k5yf4dywlkpM"
+      ],
+      "album": "channel ORANGE",
+      "album_id": "392p3shh2jkxUxY2VHvlH8",
+      "album_release_date": "2012-07-10",
+      "duration_ms": 200746,
+      "isrc": "USUM71202995",
+      "spotify_url": "https://open.spotify.com/track/7DfFc7a6Rwfi3YQMRbDMau",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737aede4855f6d0d738012e2e5",
+        "https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5",
+        "https://i.scdn.co/image/ab67616d000048517aede4855f6d0d738012e2e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "05Sasb9Ob3Ejc8fLy9KS2m",
+      "type": "track",
+      "title": "Nodding Off",
+      "artists": [
+        "Apollo Brown",
+        "Skyzoo"
+      ],
+      "artist_ids": [
+        "151BUVKmiB9rHDjIkgbeVE",
+        "0qHfqHyHZnxvv1lfkJraQc"
+      ],
+      "album": "The Easy Truth",
+      "album_id": "6DdjqZPAwnMJ7Mt1CcEvcJ",
+      "album_release_date": "2016-09-30",
+      "duration_ms": 241042,
+      "isrc": "QMFMG1500300",
+      "spotify_url": "https://open.spotify.com/track/05Sasb9Ob3Ejc8fLy9KS2m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae0b519c3166f133bf52ca8a",
+        "https://i.scdn.co/image/ab67616d00001e02ae0b519c3166f133bf52ca8a",
+        "https://i.scdn.co/image/ab67616d00004851ae0b519c3166f133bf52ca8a"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "722tgOgdIbNe3BEyLnejw4",
+      "type": "track",
+      "title": "Black Skinhead",
+      "artists": [
+        "Kanye West"
+      ],
+      "artist_ids": [
+        "5K4W6rqBFWDnAN6FQUkS6x"
+      ],
+      "album": "Yeezus",
+      "album_id": "7D2NdGvBHIavgLhmcwhluK",
+      "album_release_date": "2013-06-18",
+      "duration_ms": 188013,
+      "isrc": "USUM71307719",
+      "spotify_url": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+        "https://i.scdn.co/image/ab67616d00001e021dacfbc31cc873d132958af9",
+        "https://i.scdn.co/image/ab67616d000048511dacfbc31cc873d132958af9"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "44CR2crfoCUqAflkrY0w3L",
+      "type": "track",
+      "title": "Be Right Back, Moving House",
+      "artists": [
+        "Ghostpoet",
+        "Paul Smith"
+      ],
+      "artist_ids": [
+        "69lEbRQRe29JdyLrewNAvD",
+        "0rFyB0ROKKI4dirFUZNXNz"
+      ],
+      "album": "Shedding Skin",
+      "album_id": "1Z25ZLzDEMlPc0m6eXz0Lr",
+      "album_release_date": "2015-03-02",
+      "duration_ms": 366373,
+      "isrc": "GBENL1401222",
+      "spotify_url": "https://open.spotify.com/track/44CR2crfoCUqAflkrY0w3L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27380101a67ec83c72dc579ce99",
+        "https://i.scdn.co/image/ab67616d00001e0280101a67ec83c72dc579ce99",
+        "https://i.scdn.co/image/ab67616d0000485180101a67ec83c72dc579ce99"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2am4mMmrFR9dPbmofFT0w0",
+      "type": "track",
+      "title": "Gimme All Your Love",
+      "artists": [
+        "Alabama Shakes"
+      ],
+      "artist_ids": [
+        "16GcWuvvybAoaHr0NqT8Eh"
+      ],
+      "album": "Sound & Color (Deluxe Edition)",
+      "album_id": "3q6QbjJGKQpDXT6XDZij6Y",
+      "album_release_date": "2015",
+      "duration_ms": 243466,
+      "isrc": "USATO1400854",
+      "spotify_url": "https://open.spotify.com/track/2am4mMmrFR9dPbmofFT0w0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d5abe87cecc0f78512973a57",
+        "https://i.scdn.co/image/ab67616d00001e02d5abe87cecc0f78512973a57",
+        "https://i.scdn.co/image/ab67616d00004851d5abe87cecc0f78512973a57"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6IAgarq2wDeYzpsY2Kx0Hw",
+      "type": "track",
+      "title": "Almeda",
+      "artists": [
+        "Solange"
+      ],
+      "artist_ids": [
+        "2auiVi8sUZo17dLy1HwrTU"
+      ],
+      "album": "When I Get Home",
+      "album_id": "4WF4HvVT7VjGnVjxjoCR6w",
+      "album_release_date": "2019-03-01",
+      "duration_ms": 236120,
+      "isrc": "USSM11901227",
+      "spotify_url": "https://open.spotify.com/track/6IAgarq2wDeYzpsY2Kx0Hw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b0b38318e394f5fb856dc12",
+        "https://i.scdn.co/image/ab67616d00001e021b0b38318e394f5fb856dc12",
+        "https://i.scdn.co/image/ab67616d000048511b0b38318e394f5fb856dc12"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "42HCaQAAihJZBY12wIZvyR",
+      "type": "track",
+      "title": "Street Fighter Mas",
+      "artists": [
+        "Kamasi Washington"
+      ],
+      "artist_ids": [
+        "6HQYnRM4OzToCYPpVBInuU"
+      ],
+      "album": "Heaven and Earth",
+      "album_id": "4gqOopeAEc1uZ392BBAWEd",
+      "album_release_date": "2018-06-22",
+      "duration_ms": 358151,
+      "isrc": "UK7MC1800011",
+      "spotify_url": "https://open.spotify.com/track/42HCaQAAihJZBY12wIZvyR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a64eb0418b1392feeaa85da",
+        "https://i.scdn.co/image/ab67616d00001e024a64eb0418b1392feeaa85da",
+        "https://i.scdn.co/image/ab67616d000048514a64eb0418b1392feeaa85da"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "0VKopSoepK4OUyVHUuFwD9",
+      "type": "track",
+      "title": "Mindworker",
+      "artists": [
+        "Lee \"Scratch\" Perry",
+        "Gaudi"
+      ],
+      "artist_ids": [
+        "1TsG4AumsMt1Tcq2nHpov9",
+        "4VPauFDuyMnoakRnCPmcgP"
+      ],
+      "album": "Heavy Rain",
+      "album_id": "4tPbmGwyEFBlmh8aUPWmiq",
+      "album_release_date": "2019-12-06",
+      "duration_ms": 238666,
+      "isrc": "GB5P51900324",
+      "spotify_url": "https://open.spotify.com/track/0VKopSoepK4OUyVHUuFwD9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27305082e876845e75ea9a2b2fe",
+        "https://i.scdn.co/image/ab67616d00001e0205082e876845e75ea9a2b2fe",
+        "https://i.scdn.co/image/ab67616d0000485105082e876845e75ea9a2b2fe"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "1RhL5PGWaiYXwVmqOpj0Nm",
+      "type": "track",
+      "title": "Afrique Victime",
+      "artists": [
+        "Mdou Moctar"
+      ],
+      "artist_ids": [
+        "48dgx7iGqLQ3E5KO3pzd94"
+      ],
+      "album": "Afrique Victime",
+      "album_id": "3ZZMK1Hd8E9Uzj1Tycdlf2",
+      "album_release_date": "2021-05-21",
+      "duration_ms": 445816,
+      "isrc": "USMTD2000459",
+      "spotify_url": "https://open.spotify.com/track/1RhL5PGWaiYXwVmqOpj0Nm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be9b4f78bd9ab6737c75c2a8",
+        "https://i.scdn.co/image/ab67616d00001e02be9b4f78bd9ab6737c75c2a8",
+        "https://i.scdn.co/image/ab67616d00004851be9b4f78bd9ab6737c75c2a8"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "6h0R4IvNJwmmdPlBI5Y5p3",
+      "type": "track",
+      "title": "Lekki Aiah Freeway",
+      "artists": [
+        "Emeka Ogboh"
+      ],
+      "artist_ids": [
+        "3wogpkBUlSTZrtz3fq4qG7"
+      ],
+      "album": "Beyond The Yellow Haze",
+      "album_id": "4EjBca2aqF7mMRkDkXSrNN",
+      "album_release_date": "2021-01-15",
+      "duration_ms": 467911,
+      "isrc": "DELG71401146",
+      "spotify_url": "https://open.spotify.com/track/6h0R4IvNJwmmdPlBI5Y5p3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d473c1322483acd872ecaeb4",
+        "https://i.scdn.co/image/ab67616d00001e02d473c1322483acd872ecaeb4",
+        "https://i.scdn.co/image/ab67616d00004851d473c1322483acd872ecaeb4"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "6AS9fqmJHJinba1tremx4a",
+      "type": "track",
+      "title": "When Your Lover Has Gone",
+      "artists": [
+        "Makaya McCraven"
+      ],
+      "artist_ids": [
+        "5FnpXrrMdJVZCK54oHWqUa"
+      ],
+      "album": "Deciphering The Message",
+      "album_id": "3yrDdyKK5WdYFAHUNmradZ",
+      "album_release_date": "2021-11-19",
+      "duration_ms": 131160,
+      "isrc": "USUM72113042",
+      "spotify_url": "https://open.spotify.com/track/6AS9fqmJHJinba1tremx4a",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731c2b7e9f458f29228e36f6b0",
+        "https://i.scdn.co/image/ab67616d00001e021c2b7e9f458f29228e36f6b0",
+        "https://i.scdn.co/image/ab67616d000048511c2b7e9f458f29228e36f6b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "0BiK5BbYNFLb88CCOxBFJe",
+      "type": "track",
+      "title": "LUMBERJACK",
+      "artists": [
+        "Tyler, The Creator"
+      ],
+      "artist_ids": [
+        "4V8LLVI7PbaPR0K2TGSxFF"
+      ],
+      "album": "CALL ME IF YOU GET LOST",
+      "album_id": "45ba6QAtNrdv6Ke4MFOKk9",
+      "album_release_date": "2021-06-25",
+      "duration_ms": 138312,
+      "isrc": "USQX92102133",
+      "spotify_url": "https://open.spotify.com/track/0BiK5BbYNFLb88CCOxBFJe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273940aa635eea98719f6ca4ad9",
+        "https://i.scdn.co/image/ab67616d00001e02940aa635eea98719f6ca4ad9",
+        "https://i.scdn.co/image/ab67616d00004851940aa635eea98719f6ca4ad9"
+      ],
+      "local": false
+    }
+  ]
+}

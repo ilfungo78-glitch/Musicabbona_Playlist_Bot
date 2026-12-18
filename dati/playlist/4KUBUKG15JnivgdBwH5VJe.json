@@ -1,0 +1,187 @@
+{
+  "spotify_id": "4KUBUKG15JnivgdBwH5VJe",
+  "name": "Musicabbona - 7 x 7 - 2026 - 62",
+  "description": "A cura di Antonio Carcione",
+  "spotify_url": "https://open.spotify.com/playlist/4KUBUKG15JnivgdBwH5VJe",
+  "snapshot_id": "AAAABAHhkwY9a442pkzXLHCAi5jxxoyg",
+  "detected_at": "2026-12-17T23:41:04+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "indie rock",
+    "alternative rock",
+    "art rock",
+    "art punk",
+    "post-punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0jA4qnx4GujROtuyI5It8y",
+      "type": "track",
+      "title": "Nanzen Kills a Cat",
+      "artists": [
+        "The Van Pelt"
+      ],
+      "artist_ids": [
+        "3EhFI2URDazN3fp9PqHLrt"
+      ],
+      "album": "Sultans of Sentiment",
+      "album_id": "7og6dNIL6RG3WagvSRAEvr",
+      "album_release_date": "1997",
+      "duration_ms": 255014,
+      "isrc": "ES71C1705001",
+      "spotify_url": "https://open.spotify.com/track/0jA4qnx4GujROtuyI5It8y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312dd0b475acfa56a4c779eed",
+        "https://i.scdn.co/image/ab67616d00001e0212dd0b475acfa56a4c779eed",
+        "https://i.scdn.co/image/ab67616d0000485112dd0b475acfa56a4c779eed"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6hVVhORwKxGgJ9PC2jaA2R",
+      "type": "track",
+      "title": "Processed By The Boys",
+      "artists": [
+        "Protomartyr"
+      ],
+      "artist_ids": [
+        "2YFBqMMiIIL4XyiEwqySUQ"
+      ],
+      "album": "Ultimate Success Today",
+      "album_id": "1prgWeOu8QaOZnMeUeTdhN",
+      "album_release_date": "2020-07-17",
+      "duration_ms": 305899,
+      "isrc": "GBCEL1900706",
+      "spotify_url": "https://open.spotify.com/track/6hVVhORwKxGgJ9PC2jaA2R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731333dfff87c27daa0c7bea24",
+        "https://i.scdn.co/image/ab67616d00001e021333dfff87c27daa0c7bea24",
+        "https://i.scdn.co/image/ab67616d000048511333dfff87c27daa0c7bea24"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3Xn4y52KilsDrtvO8rh8IX",
+      "type": "track",
+      "title": "Choo Choo",
+      "artists": [
+        "Friko"
+      ],
+      "artist_ids": [
+        "5HViQsHNdOovxKa420CPGR"
+      ],
+      "album": "Something Worth Waiting For",
+      "album_id": "4myypnSDFC6PrjZRDYcBaC",
+      "album_release_date": "2026-04-24",
+      "duration_ms": 200768,
+      "isrc": "USATO2500441",
+      "spotify_url": "https://open.spotify.com/track/3Xn4y52KilsDrtvO8rh8IX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739171a712617b6f16dd897746",
+        "https://i.scdn.co/image/ab67616d00001e029171a712617b6f16dd897746",
+        "https://i.scdn.co/image/ab67616d000048519171a712617b6f16dd897746"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5jR6zOQf3HtU2mifXWg6hE",
+      "type": "track",
+      "title": "Bow Down",
+      "artists": [
+        "Geese"
+      ],
+      "artist_ids": [
+        "0WCo84qtCKfbyIf1lqQWB4"
+      ],
+      "album": "Getting Killed",
+      "album_id": "0eeXb23yMW6EaIgm63xxPC",
+      "album_release_date": "2025-09-26",
+      "duration_ms": 208287,
+      "isrc": "USBQU2500084",
+      "spotify_url": "https://open.spotify.com/track/5jR6zOQf3HtU2mifXWg6hE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27345e82ae0372a50834825c018",
+        "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "https://i.scdn.co/image/ab67616d0000485145e82ae0372a50834825c018"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2BVddHix8bqnsF0Knun2ia",
+      "type": "track",
+      "title": "Mantis",
+      "artists": [
+        "Courtney Barnett"
+      ],
+      "artist_ids": [
+        "4OOlG5eBXSkSAAEeKjJb5Y"
+      ],
+      "album": "Creature of Habit",
+      "album_id": "2fmY3KwKCrlwhmlb308sI2",
+      "album_release_date": "2026-03-27",
+      "duration_ms": 280547,
+      "isrc": "USQE92500132",
+      "spotify_url": "https://open.spotify.com/track/2BVddHix8bqnsF0Knun2ia",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27397f5c55e414c80933cf4594c",
+        "https://i.scdn.co/image/ab67616d00001e0297f5c55e414c80933cf4594c",
+        "https://i.scdn.co/image/ab67616d0000485197f5c55e414c80933cf4594c"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "562yKTMPiyCsZrzjXzUzSF",
+      "type": "track",
+      "title": "Chance to Bleed",
+      "artists": [
+        "Kurt Vile"
+      ],
+      "artist_ids": [
+        "5gspAQIAH8nJUrMYgXjCJ2"
+      ],
+      "album": "Philadelphia's been good to me",
+      "album_id": "5AfELtBFbN1hM75hgqc7FI",
+      "album_release_date": "2026-05-29",
+      "duration_ms": 296496,
+      "isrc": "USUG12601215",
+      "spotify_url": "https://open.spotify.com/track/562yKTMPiyCsZrzjXzUzSF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736fc26b002a2cf7d25f90cd72",
+        "https://i.scdn.co/image/ab67616d00001e026fc26b002a2cf7d25f90cd72",
+        "https://i.scdn.co/image/ab67616d000048516fc26b002a2cf7d25f90cd72"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4gRu5jP3PmI50PppfUN50R",
+      "type": "track",
+      "title": "Betsy On The Roof",
+      "artists": [
+        "Julia Holter"
+      ],
+      "artist_ids": [
+        "0bsV0sUjnCuCTYOnNHQl3E"
+      ],
+      "album": "Have You In My Wilderness",
+      "album_id": "0EiGGBzF9wzJn2X8F0Yvjh",
+      "album_release_date": "2015-09-25",
+      "duration_ms": 375960,
+      "isrc": "GBCEL1500213",
+      "spotify_url": "https://open.spotify.com/track/4gRu5jP3PmI50PppfUN50R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d629c80dbb7955ddb151a93c",
+        "https://i.scdn.co/image/ab67616d00001e02d629c80dbb7955ddb151a93c",
+        "https://i.scdn.co/image/ab67616d00004851d629c80dbb7955ddb151a93c"
+      ],
+      "local": false
+    }
+  ]
+}

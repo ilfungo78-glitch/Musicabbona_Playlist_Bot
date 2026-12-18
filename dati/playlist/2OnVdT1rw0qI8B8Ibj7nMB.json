@@ -1,0 +1,139 @@
+{
+  "spotify_id": "2OnVdT1rw0qI8B8Ibj7nMB",
+  "name": "Deriva 040 - Derapiva",
+  "description": "A cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/2OnVdT1rw0qI8B8Ibj7nMB",
+  "snapshot_id": "AAAACmYxpZnxYXeeSH2aLUGX6pq7IBU8",
+  "detected_at": "2026-12-18T01:40:27+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "alternative pop",
+    "pop",
+    "pop rap",
+    "rap",
+    "rapcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3EtyEzMpfKSaoVhPunvbRV",
+      "type": "track",
+      "title": "Leave Me Alone",
+      "artists": [
+        "NF"
+      ],
+      "artist_ids": [
+        "6fOMl44jA4Sp5b9PpYCkzz"
+      ],
+      "album": "The Search",
+      "album_id": "46xdC4Qcvscfs3Ai2RIHcv",
+      "album_release_date": "2019-07-26",
+      "duration_ms": 308651,
+      "isrc": "USUM71910916",
+      "spotify_url": "https://open.spotify.com/track/3EtyEzMpfKSaoVhPunvbRV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273942a0c9ac8f1def7c8805044",
+        "https://i.scdn.co/image/ab67616d00001e02942a0c9ac8f1def7c8805044",
+        "https://i.scdn.co/image/ab67616d00004851942a0c9ac8f1def7c8805044"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0G1Mkk8xbgtBwXwVkTfTzS",
+      "type": "track",
+      "title": "Sick Boi",
+      "artists": [
+        "Ren"
+      ],
+      "artist_ids": [
+        "0Repe2EiNjaFAFIukrroUM"
+      ],
+      "album": "Sick Boi",
+      "album_id": "0lldWAcuS8LXxoXJuU4Yca",
+      "album_release_date": "2023-10-13",
+      "duration_ms": 193500,
+      "isrc": "UKLQ62300001",
+      "spotify_url": "https://open.spotify.com/track/0G1Mkk8xbgtBwXwVkTfTzS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c57dbf922a7598c875eec4ae",
+        "https://i.scdn.co/image/ab67616d00001e02c57dbf922a7598c875eec4ae",
+        "https://i.scdn.co/image/ab67616d00004851c57dbf922a7598c875eec4ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "66Td3oHuKlT8IwsxZr8qUC",
+      "type": "track",
+      "title": "I Am The Problem",
+      "artists": [
+        "Sophie Hunter"
+      ],
+      "artist_ids": [
+        "3L2gl8O5cKVCbAnSWUFZxf"
+      ],
+      "album": "WAIL!",
+      "album_id": "4imrznJ1EMJS1v3dUkYW6Y",
+      "album_release_date": "2024-10-09",
+      "duration_ms": 255503,
+      "isrc": "QT2VB2437040",
+      "spotify_url": "https://open.spotify.com/track/66Td3oHuKlT8IwsxZr8qUC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a7119d2c541a9c0311bc7d60",
+        "https://i.scdn.co/image/ab67616d00001e02a7119d2c541a9c0311bc7d60",
+        "https://i.scdn.co/image/ab67616d00004851a7119d2c541a9c0311bc7d60"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4gH08RGoPLyimAN0ruHP5G",
+      "type": "track",
+      "title": "Rex - Brutus II",
+      "artists": [
+        "The Buttress"
+      ],
+      "artist_ids": [
+        "61pcWUzNqpHNWc21SuHP1J"
+      ],
+      "album": "Rex - Brutus II",
+      "album_id": "4qHz5zdTpOyMqZicz9KFXY",
+      "album_release_date": "2023-06-23",
+      "duration_ms": 324590,
+      "isrc": "TCAHE2336704",
+      "spotify_url": "https://open.spotify.com/track/4gH08RGoPLyimAN0ruHP5G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732045833b1c59303ee2e9cbc5",
+        "https://i.scdn.co/image/ab67616d00001e022045833b1c59303ee2e9cbc5",
+        "https://i.scdn.co/image/ab67616d000048512045833b1c59303ee2e9cbc5"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7hUt1HjWi4yX3LNwIJARD7",
+      "type": "track",
+      "title": "NOTTURNO in Do minore, No.1",
+      "artists": [
+        "Ozone Dehumanizer"
+      ],
+      "artist_ids": [
+        "2T7ZaWYc2rjC2q3egoJmh0"
+      ],
+      "album": "DARKER MEDIEVAL TIMES",
+      "album_id": "5Xco5eN1TVKDaNiC5UO0de",
+      "album_release_date": "2026-04-10",
+      "duration_ms": 192690,
+      "isrc": "QZZ7K2585844",
+      "spotify_url": "https://open.spotify.com/track/7hUt1HjWi4yX3LNwIJARD7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324f8bb34afa3ba62e64ed499",
+        "https://i.scdn.co/image/ab67616d00001e0224f8bb34afa3ba62e64ed499",
+        "https://i.scdn.co/image/ab67616d0000485124f8bb34afa3ba62e64ed499"
+      ],
+      "local": false
+    }
+  ]
+}

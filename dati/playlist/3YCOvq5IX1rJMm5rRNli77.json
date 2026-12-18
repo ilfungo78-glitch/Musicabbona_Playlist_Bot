@@ -1,0 +1,139 @@
+{
+  "spotify_id": "3YCOvq5IX1rJMm5rRNli77",
+  "name": "Deriva 025",
+  "description": "A cura de Il Rimanente ",
+  "spotify_url": "https://open.spotify.com/playlist/3YCOvq5IX1rJMm5rRNli77",
+  "snapshot_id": "AAAAB7KXQDqZrORixPV3yoiQV9dKV3N0",
+  "detected_at": "2026-12-18T01:46:41+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "math rock",
+    "avant-garde",
+    "avant-garde jazz",
+    "breakcore",
+    "brutal prog",
+    "doom metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2QZi2lSH3LYoECTyRSVhIg",
+      "type": "track",
+      "title": "A Great Man",
+      "artists": [
+        "Dan Meyer"
+      ],
+      "artist_ids": [
+        "2nxjS2MrHiuYralfLWOsCF"
+      ],
+      "album": "Kneeling",
+      "album_id": "6CVuii8HHQdAwuVYjuUIoa",
+      "album_release_date": "2025-03-28",
+      "duration_ms": 272936,
+      "isrc": "USA2Z2500283",
+      "spotify_url": "https://open.spotify.com/track/2QZi2lSH3LYoECTyRSVhIg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3508d2082b99dfb1acb1e9e",
+        "https://i.scdn.co/image/ab67616d00001e02d3508d2082b99dfb1acb1e9e",
+        "https://i.scdn.co/image/ab67616d00004851d3508d2082b99dfb1acb1e9e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6ArNZ8mY2T33rElKX1IKvL",
+      "type": "track",
+      "title": "Destination: Nowhere!",
+      "artists": [
+        "geronimostilton"
+      ],
+      "artist_ids": [
+        "77V97WBv7sAiO9dXmXnfxs"
+      ],
+      "album": "Impending Ghosts",
+      "album_id": "0bN64h0vNHvyK81hOXEZ8G",
+      "album_release_date": "2021-12-17",
+      "duration_ms": 84713,
+      "isrc": "QZNWZ2195901",
+      "spotify_url": "https://open.spotify.com/track/6ArNZ8mY2T33rElKX1IKvL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730936dc5a2af95c711f466c96",
+        "https://i.scdn.co/image/ab67616d00001e020936dc5a2af95c711f466c96",
+        "https://i.scdn.co/image/ab67616d000048510936dc5a2af95c711f466c96"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7BbINXgfdduX4Kmtn9U5sU",
+      "type": "track",
+      "title": "One",
+      "artists": [
+        "Clown Core"
+      ],
+      "artist_ids": [
+        "6mtABo05yeYtPftYEVfGoV"
+      ],
+      "album": "1234",
+      "album_id": "755eSsuAVASN3rAouQzBfj",
+      "album_release_date": "2021-04-16",
+      "duration_ms": 65853,
+      "isrc": "QZK6Q2127334",
+      "spotify_url": "https://open.spotify.com/track/7BbINXgfdduX4Kmtn9U5sU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a3503203ff39a64af5a312a6",
+        "https://i.scdn.co/image/ab67616d00001e02a3503203ff39a64af5a312a6",
+        "https://i.scdn.co/image/ab67616d00004851a3503203ff39a64af5a312a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2UbT6QPdU3hms4GbNIQvUf",
+      "type": "track",
+      "title": "Zorgongollac",
+      "artists": [
+        "Morkobot"
+      ],
+      "artist_ids": [
+        "2gyjGWWqtxfcXKQq74hV8T"
+      ],
+      "album": "Mostro (Standard Edition)",
+      "album_id": "3yBvrU2bPG6cDsGjMuRnAP",
+      "album_release_date": "2006-10-01",
+      "duration_ms": 183760,
+      "isrc": "ITCL40600202",
+      "spotify_url": "https://open.spotify.com/track/2UbT6QPdU3hms4GbNIQvUf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730101edbef496f1f05d27389d",
+        "https://i.scdn.co/image/ab67616d00001e020101edbef496f1f05d27389d",
+        "https://i.scdn.co/image/ab67616d000048510101edbef496f1f05d27389d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "68loTsCo9mbfXuz9iMJK5D",
+      "type": "track",
+      "title": "2 Towers",
+      "artists": [
+        "Lightning Bolt"
+      ],
+      "artist_ids": [
+        "2og3FOCLYXT9H7IYE6QPUq"
+      ],
+      "album": "Wonderful Rainbow",
+      "album_id": "4DsHBZ9Cw8D5cE2gmjoaXu",
+      "album_release_date": "2003-03-04",
+      "duration_ms": 428773,
+      "isrc": "USTJ21950104",
+      "spotify_url": "https://open.spotify.com/track/68loTsCo9mbfXuz9iMJK5D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cef728a3e76a7b390e1e37b8",
+        "https://i.scdn.co/image/ab67616d00001e02cef728a3e76a7b390e1e37b8",
+        "https://i.scdn.co/image/ab67616d00004851cef728a3e76a7b390e1e37b8"
+      ],
+      "local": false
+    }
+  ]
+}

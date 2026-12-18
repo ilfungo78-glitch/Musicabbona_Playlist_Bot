@@ -1,0 +1,203 @@
+{
+  "spotify_id": "0OYlfhhipO3DfbNL17uXlv",
+  "name": "Musicabbona - 7 x 7 - 2025/05/02",
+  "description": "A cura di Tonino Mancuso aka Nessun Confine",
+  "spotify_url": "https://open.spotify.com/playlist/0OYlfhhipO3DfbNL17uXlv",
+  "snapshot_id": "AAAAFj1zMHOKeClvLXrjhovWP/4cFvwm",
+  "detected_at": "2026-12-18T01:36:28+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "electronica",
+    "house",
+    "arabic",
+    "bass",
+    "club"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1EvDFeSHVlIkGSMjfI87jj",
+      "type": "track",
+      "title": "Losing You",
+      "artists": [
+        "Everything Is Recorded",
+        "Sampha",
+        "Laura Groves",
+        "Jah Wobble",
+        "Yazz Ahmed"
+      ],
+      "artist_ids": [
+        "0JYlkNmu76Wu1DgvWNWq7X",
+        "2WoVwexZuODvclzULjPQtm",
+        "680a4iDO5tGb0Mb3IIcrVz",
+        "5jhqwsWfRaETrWPWI0Rc7u",
+        "1srvW9AP2k4GLhS3hlC3IN"
+      ],
+      "album": "Richard Russell Is Temporary",
+      "album_id": "3y3KthMNEjQHXmArvK7dyV",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 191942,
+      "isrc": "GBBKS2400382",
+      "spotify_url": "https://open.spotify.com/track/1EvDFeSHVlIkGSMjfI87jj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b3aabed352a74f0ac0efa5a",
+        "https://i.scdn.co/image/ab67616d00001e026b3aabed352a74f0ac0efa5a",
+        "https://i.scdn.co/image/ab67616d000048516b3aabed352a74f0ac0efa5a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "54jjAl4E4W4hn7KxDTOZcM",
+      "type": "track",
+      "title": "Suoni quello che ci metti",
+      "artists": [
+        "DJ Gruff",
+        "Surre",
+        "DJ Fakser"
+      ],
+      "artist_ids": [
+        "6CaMYv7NbgNHh8npP6rzdi",
+        "3oG5A5jNXkOKnHHpWBhZeX",
+        "29u4CQ0RtyAnZazdwesNha"
+      ],
+      "album": "Cinematographicuts",
+      "album_id": "5pDfwJ6adTWAdzpjyZc99D",
+      "album_release_date": "2024-12-20",
+      "duration_ms": 196624,
+      "isrc": "ITQRX2400003",
+      "spotify_url": "https://open.spotify.com/track/54jjAl4E4W4hn7KxDTOZcM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d363f9591740e759653dd31d",
+        "https://i.scdn.co/image/ab67616d00001e02d363f9591740e759653dd31d",
+        "https://i.scdn.co/image/ab67616d00004851d363f9591740e759653dd31d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7wV0nev7OZDdKOXwMtNrzR",
+      "type": "track",
+      "title": "Corvo",
+      "artists": [
+        "Alfio Antico",
+        "Go Dugong"
+      ],
+      "artist_ids": [
+        "6hhvaRCYHX2EkRSRImkSY6",
+        "5JPe09JXKnZxN6oLYJMaKh"
+      ],
+      "album": "La Macchia",
+      "album_id": "4640sDDLcbcMfN6pacsRuY",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 261000,
+      "isrc": "FR96X2545400",
+      "spotify_url": "https://open.spotify.com/track/7wV0nev7OZDdKOXwMtNrzR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27310ff9b9f033c9dc383106813",
+        "https://i.scdn.co/image/ab67616d00001e0210ff9b9f033c9dc383106813",
+        "https://i.scdn.co/image/ab67616d0000485110ff9b9f033c9dc383106813"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5P5qbnKKR4wHhbnWncXsTt",
+      "type": "track",
+      "title": "S.N.C",
+      "artists": [
+        "DARKSIDE"
+      ],
+      "artist_ids": [
+        "2933wDUojoQmvqSdTAE5NB"
+      ],
+      "album": "Nothing",
+      "album_id": "3wKQNK7DBQI23DLLEr0XSe",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 355145,
+      "isrc": "USMTD2400499",
+      "spotify_url": "https://open.spotify.com/track/5P5qbnKKR4wHhbnWncXsTt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b546c8eff87a7ab6f5e4a8a",
+        "https://i.scdn.co/image/ab67616d00001e026b546c8eff87a7ab6f5e4a8a",
+        "https://i.scdn.co/image/ab67616d000048516b546c8eff87a7ab6f5e4a8a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6JjaXKj06YZiWMrjdTmIgo",
+      "type": "track",
+      "title": "La notte",
+      "artists": [
+        "Tamburi Neri"
+      ],
+      "artist_ids": [
+        "591yXOd0fGyaGPvtYgeb3z"
+      ],
+      "album": "La Notte",
+      "album_id": "3thUKXJzALnoevaanDJS5v",
+      "album_release_date": "2024-04-19",
+      "duration_ms": 272764,
+      "isrc": "IT3GN2400006",
+      "spotify_url": "https://open.spotify.com/track/6JjaXKj06YZiWMrjdTmIgo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273927bb2a54b6bb4b6b1c1ad0e",
+        "https://i.scdn.co/image/ab67616d00001e02927bb2a54b6bb4b6b1c1ad0e",
+        "https://i.scdn.co/image/ab67616d00004851927bb2a54b6bb4b6b1c1ad0e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1sqrX3qtbt1E5xRLofCPYL",
+      "type": "track",
+      "title": "La Stessa Cosa Insieme (feat. Nice Elevator)",
+      "artists": [
+        "Delicatoni",
+        "Nice Elevator"
+      ],
+      "artist_ids": [
+        "1OEKoqhN34tIGOjgCdp2gq",
+        "0XP2mps55dXhjBeIlQpXu3"
+      ],
+      "album": "Delicatronic",
+      "album_id": "0y0WuBWXMPAFcdfl3ohav7",
+      "album_release_date": "2024-12-20",
+      "duration_ms": 242807,
+      "isrc": "ITAWA2400015",
+      "spotify_url": "https://open.spotify.com/track/1sqrX3qtbt1E5xRLofCPYL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27373ab080004facc0b34cfe451",
+        "https://i.scdn.co/image/ab67616d00001e0273ab080004facc0b34cfe451",
+        "https://i.scdn.co/image/ab67616d0000485173ab080004facc0b34cfe451"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7g9EyMqfcTwmZLSzAXFXzT",
+      "type": "track",
+      "title": "Muro di casse",
+      "artists": [
+        "Fucksia"
+      ],
+      "artist_ids": [
+        "78zGiRnNQVpLCK3Fz29J0P"
+      ],
+      "album": "Muro di casse",
+      "album_id": "2fUSKBisEfuE3WMg0lwJxO",
+      "album_release_date": "2024-10-04",
+      "duration_ms": 175170,
+      "isrc": "ITMFL2400008",
+      "spotify_url": "https://open.spotify.com/track/7g9EyMqfcTwmZLSzAXFXzT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738f755d990f9df6a5c474f6ff",
+        "https://i.scdn.co/image/ab67616d00001e028f755d990f9df6a5c474f6ff",
+        "https://i.scdn.co/image/ab67616d000048518f755d990f9df6a5c474f6ff"
+      ],
+      "local": false
+    }
+  ]
+}

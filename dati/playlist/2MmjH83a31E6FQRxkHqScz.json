@@ -1,0 +1,265 @@
+{
+  "spotify_id": "2MmjH83a31E6FQRxkHqScz",
+  "name": "Musicabbona 36 - speciale  2025",
+  "description": "Una playlist creata collettivamente in cui abbiamo messo alcune delle canzoni che più ci sono piaciute nel 2025.  Un modo per ricordare musicalmente l&#x27;anno che è andato, senza pretese di completezza.",
+  "spotify_url": "https://open.spotify.com/playlist/2MmjH83a31E6FQRxkHqScz",
+  "snapshot_id": "AAAAHE8V6Pz2VJn+9k2RKCK2e+bvzYFe",
+  "detected_at": "2026-12-18T00:46:29+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie pop",
+    "art pop",
+    "electronic",
+    "hardcore",
+    "hardcore punk",
+    "post-hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5SGdcaDIj4uwzfLaIIxANV",
+      "type": "track",
+      "title": "Achilles",
+      "artists": [
+        "The Divine Comedy"
+      ],
+      "artist_ids": [
+        "7EV6jW6dotBdvsHj6xPixi"
+      ],
+      "album": "Rainy Sunday Afternoon",
+      "album_id": "2znLYGp5J9ypqyYxj1Pwn4",
+      "album_release_date": "2025-09-19",
+      "duration_ms": 250346,
+      "isrc": "GBNFD2500001",
+      "spotify_url": "https://open.spotify.com/track/5SGdcaDIj4uwzfLaIIxANV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27316e946c295dc6bb9d34dd16e",
+        "https://i.scdn.co/image/ab67616d00001e0216e946c295dc6bb9d34dd16e",
+        "https://i.scdn.co/image/ab67616d0000485116e946c295dc6bb9d34dd16e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2CEaPReeggu78lbD1tmg96",
+      "type": "track",
+      "title": "Mona",
+      "artists": [
+        "Trinix",
+        "Bonga"
+      ],
+      "artist_ids": [
+        "3HqP3nd8WI0VfHRhApPlan",
+        "0I6bdBR4Q7uoc3HI1OgI8C"
+      ],
+      "album": "Origin",
+      "album_id": "3sztHsTPnuisVTLqAQPs1h",
+      "album_release_date": "2025-08-29",
+      "duration_ms": 187000,
+      "isrc": "FR9W12532698",
+      "spotify_url": "https://open.spotify.com/track/2CEaPReeggu78lbD1tmg96",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731193e0a860616a3260169c94",
+        "https://i.scdn.co/image/ab67616d00001e021193e0a860616a3260169c94",
+        "https://i.scdn.co/image/ab67616d000048511193e0a860616a3260169c94"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1QVTfGcqSvkNvs170HDzFX",
+      "type": "track",
+      "title": "Electrified Teenybop!",
+      "artists": [
+        "Stereolab"
+      ],
+      "artist_ids": [
+        "3Rj0tDHoX7C5NFq5DKIpHt"
+      ],
+      "album": "Instant Holograms On Metal Film",
+      "album_id": "5nS7jRCPubnZF0OsXEM0D7",
+      "album_release_date": "2025-05-23",
+      "duration_ms": 256594,
+      "isrc": "GBBPW2401403",
+      "spotify_url": "https://open.spotify.com/track/1QVTfGcqSvkNvs170HDzFX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27390a8571786d2c2be4262503c",
+        "https://i.scdn.co/image/ab67616d00001e0290a8571786d2c2be4262503c",
+        "https://i.scdn.co/image/ab67616d0000485190a8571786d2c2be4262503c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5PSiID6AtUuUhV1seTjOJA",
+      "type": "track",
+      "title": "nella parte del mondo in cui sono nato",
+      "artists": [
+        "i cani"
+      ],
+      "artist_ids": [
+        "1WQY0Xovzegy0pJiOuuyRP"
+      ],
+      "album": "post mortem",
+      "album_id": "0l8cw32SMyAlYyCheOoL9p",
+      "album_release_date": "2025-04-10",
+      "duration_ms": 233593,
+      "isrc": "IT3GN2500050",
+      "spotify_url": "https://open.spotify.com/track/5PSiID6AtUuUhV1seTjOJA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c62eb992dfd6281c61d73bb8",
+        "https://i.scdn.co/image/ab67616d00001e02c62eb992dfd6281c61d73bb8",
+        "https://i.scdn.co/image/ab67616d00004851c62eb992dfd6281c61d73bb8"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5voazWuGyU38QjjpP3Wixi",
+      "type": "track",
+      "title": "Amor fati",
+      "artists": [
+        "Honningbarna"
+      ],
+      "artist_ids": [
+        "6G5StsdpEhbhdrmJG0WMMx"
+      ],
+      "album": "Soft Spot",
+      "album_id": "5kAZDRUWcOKCp948RaF9nO",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 202080,
+      "isrc": "NO8I92502030",
+      "spotify_url": "https://open.spotify.com/track/5voazWuGyU38QjjpP3Wixi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c869ee39447e201693129a43",
+        "https://i.scdn.co/image/ab67616d00001e02c869ee39447e201693129a43",
+        "https://i.scdn.co/image/ab67616d00004851c869ee39447e201693129a43"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1zoXDi9AY4TF5JoUuCCTL6",
+      "type": "track",
+      "title": "NEVER ENOUGH",
+      "artists": [
+        "Turnstile"
+      ],
+      "artist_ids": [
+        "2qnpHrOzdmOo1S4ox3j17x"
+      ],
+      "album": "NEVER ENOUGH",
+      "album_id": "52yD51X7yDinwlg6tbCtpP",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 287159,
+      "isrc": "NLA322500053",
+      "spotify_url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e6b88d3e4886ae3a17621c53",
+        "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "https://i.scdn.co/image/ab67616d00004851e6b88d3e4886ae3a17621c53"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3vuqZI49ke1PTlVx6YYqRg",
+      "type": "track",
+      "title": "Luminous Giants (feat. Rakhi Singh & Manchester Collective)",
+      "artists": [
+        "GoGo Penguin",
+        "Rakhi Singh",
+        "Manchester Collective"
+      ],
+      "artist_ids": [
+        "19f2JXwlRU26376TCKmp6L",
+        "5TcPHQwyKdZ8fmnlglGKcP",
+        "3lKEPxsPZ93hB82heiqzvQ"
+      ],
+      "album": "Necessary Fictions",
+      "album_id": "5m268XSW8woGIbzi3bPpok",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 308510,
+      "isrc": "USQX92500392",
+      "spotify_url": "https://open.spotify.com/track/3vuqZI49ke1PTlVx6YYqRg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b914583dfe7dc2d1b93d8da7",
+        "https://i.scdn.co/image/ab67616d00001e02b914583dfe7dc2d1b93d8da7",
+        "https://i.scdn.co/image/ab67616d00004851b914583dfe7dc2d1b93d8da7"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "7CRiclkzpprFei2hnUagca",
+      "type": "track",
+      "title": "verticale",
+      "artists": [
+        "faccianuvola"
+      ],
+      "artist_ids": [
+        "5KVUHVqS6B5MZKXf5PXDg1"
+      ],
+      "album": "il dolce ricordo della nostra disperata gioventù",
+      "album_id": "1nUcm1FiMWkZ2u2xT3FvoD",
+      "album_release_date": "2025-05-23",
+      "duration_ms": 268133,
+      "isrc": "ITM382500087",
+      "spotify_url": "https://open.spotify.com/track/7CRiclkzpprFei2hnUagca",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739ffaee98c4eaf0f3838ad887",
+        "https://i.scdn.co/image/ab67616d00001e029ffaee98c4eaf0f3838ad887",
+        "https://i.scdn.co/image/ab67616d000048519ffaee98c4eaf0f3838ad887"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4AbCK7vXLmM4tJTgVXYEA2",
+      "type": "track",
+      "title": "Non è reale",
+      "artists": [
+        "Andrea Laszlo De Simone"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh"
+      ],
+      "album": "Una lunghissima ombra",
+      "album_id": "53VuM2XxkSpzalMQqmM7Jb",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 205973,
+      "isrc": "IT3GN2500098",
+      "spotify_url": "https://open.spotify.com/track/4AbCK7vXLmM4tJTgVXYEA2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27333a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d00001e0233a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d0000485133a391d19dae66d5f308e59b"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6hyN3m93JaNQRv3WedIvi1",
+      "type": "track",
+      "title": "NEVA",
+      "artists": [
+        "Amon Tobin"
+      ],
+      "artist_ids": [
+        "3mvkWMe6swnknwscwvGCHO"
+      ],
+      "album": "Nomark Selects, Vol. 2",
+      "album_id": "44cEQoSbwfsAhYzuTm8hOK",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 307200,
+      "isrc": "QZRP52581684",
+      "spotify_url": "https://open.spotify.com/track/6hyN3m93JaNQRv3WedIvi1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273473a827bfdbffb9fa12cf5d0",
+        "https://i.scdn.co/image/ab67616d00001e02473a827bfdbffb9fa12cf5d0",
+        "https://i.scdn.co/image/ab67616d00004851473a827bfdbffb9fa12cf5d0"
+      ],
+      "local": false
+    }
+  ]
+}

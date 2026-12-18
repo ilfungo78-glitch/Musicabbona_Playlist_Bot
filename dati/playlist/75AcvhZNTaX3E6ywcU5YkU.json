@@ -1,0 +1,383 @@
+{
+  "spotify_id": "75AcvhZNTaX3E6ywcU5YkU",
+  "name": "Musicabbona 45 - il meglio di giugno",
+  "description": "La nostra selezione dagli album usciti a giugno",
+  "spotify_url": "https://open.spotify.com/playlist/75AcvhZNTaX3E6ywcU5YkU",
+  "snapshot_id": "AAAAK7Xpm/FlxRG+ZJfHJlsCKRPp3llW",
+  "detected_at": "2026-12-17T23:51:59+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "electronic",
+    "alternative rock",
+    "american",
+    "experimental",
+    "experimental hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3ZWep5jrLCcKzKO0eqeuRU",
+      "type": "track",
+      "title": "Dust in the Wind",
+      "artists": [
+        "Chanel Beads"
+      ],
+      "artist_ids": [
+        "3x11XrMEnyP18hv73pmKRL"
+      ],
+      "album": "Your Day Will Come",
+      "album_id": "2e1eja8MYlw9fn7v48ZFlU",
+      "album_release_date": "2026-06-26",
+      "duration_ms": 170213,
+      "isrc": "US38Y2648708",
+      "spotify_url": "https://open.spotify.com/track/3ZWep5jrLCcKzKO0eqeuRU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736692913a50453073957e1bfa",
+        "https://i.scdn.co/image/ab67616d00001e026692913a50453073957e1bfa",
+        "https://i.scdn.co/image/ab67616d000048516692913a50453073957e1bfa"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5J1urfVniTBLYi8NuoTJE0",
+      "type": "track",
+      "title": "Cigarette Curls",
+      "artists": [
+        "Beth Orton"
+      ],
+      "artist_ids": [
+        "6cLEWhEKQl6nAvgr60M7zC"
+      ],
+      "album": "The Ground Above",
+      "album_id": "2xsnBz8QqjNPUDVFp0PKZS",
+      "album_release_date": "2026-06-26",
+      "duration_ms": 401920,
+      "isrc": "USBQU2500274",
+      "spotify_url": "https://open.spotify.com/track/5J1urfVniTBLYi8NuoTJE0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737b3c19207864e04f65e16741",
+        "https://i.scdn.co/image/ab67616d00001e027b3c19207864e04f65e16741",
+        "https://i.scdn.co/image/ab67616d000048517b3c19207864e04f65e16741"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "30znne9q7WpYq4APM1uOez",
+      "type": "track",
+      "title": "Residuum",
+      "artists": [
+        "Navy Blue",
+        "Armand Hammer"
+      ],
+      "artist_ids": [
+        "5qRbfEf4Ooo19aRXKQzvUV",
+        "3SCI7sXHUZIeDKMWC5NT9C"
+      ],
+      "album": "Sir Render",
+      "album_id": "49q1HNNngQn7A798rHU8rp",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 182484,
+      "isrc": "GBBPW2602630",
+      "spotify_url": "https://open.spotify.com/track/30znne9q7WpYq4APM1uOez",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738eb803b474f2c5deb928ab00",
+        "https://i.scdn.co/image/ab67616d00001e028eb803b474f2c5deb928ab00",
+        "https://i.scdn.co/image/ab67616d000048518eb803b474f2c5deb928ab00"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2TC9zw9TD0xzXuocU84mF5",
+      "type": "track",
+      "title": "Where We Come From",
+      "artists": [
+        "DJ Shocca",
+        "Alborosie",
+        "SKT",
+        "Tormento"
+      ],
+      "artist_ids": [
+        "10qaAJjsY1PMDwPnNwHKMz",
+        "78u1jLVBjPSXQVmHBV43yG",
+        "6WRnYIPYh4mJIj6qHRmoZr",
+        "2av4MrhPDUQLG3py1i0h7L"
+      ],
+      "album": "60 Hz II - Legacy",
+      "album_id": "4XFYcrzf3FHbK2C8WbJ1vm",
+      "album_release_date": "2026-06-26",
+      "duration_ms": 197500,
+      "isrc": "ITB002600442",
+      "spotify_url": "https://open.spotify.com/track/2TC9zw9TD0xzXuocU84mF5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3803bd7c5db85609ae451b7",
+        "https://i.scdn.co/image/ab67616d00001e02c3803bd7c5db85609ae451b7",
+        "https://i.scdn.co/image/ab67616d00004851c3803bd7c5db85609ae451b7"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4cTa95SFuF6V7WTUc0DVG8",
+      "type": "track",
+      "title": "OLTREMARE (Late Night Version)",
+      "artists": [
+        "Danno",
+        "Dj Craim",
+        "STABBER"
+      ],
+      "artist_ids": [
+        "1p3PtfvP25EJoUawmfPvUQ",
+        "0ermTOwdFG35lQiVjsWNEZ",
+        "1eKwVaINKkLrCkOQFRVM6g"
+      ],
+      "album": "AKA DANNO (DELUXE)",
+      "album_id": "1aMvYmRYDNaM4Wg3T7ks35",
+      "album_release_date": "2026-06-19",
+      "duration_ms": 165589,
+      "isrc": "QT8JC2661533",
+      "spotify_url": "https://open.spotify.com/track/4cTa95SFuF6V7WTUc0DVG8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bbab077b3364bf24013ae766",
+        "https://i.scdn.co/image/ab67616d00001e02bbab077b3364bf24013ae766",
+        "https://i.scdn.co/image/ab67616d00004851bbab077b3364bf24013ae766"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0p868C4XDFeDBKW0fuaYi4",
+      "type": "track",
+      "title": "Resolution Each and Every",
+      "artists": [
+        "Alexander Hawkins",
+        "Rhodri Davies",
+        "Hamid Drake",
+        "Nicole Mitchell",
+        "Matthew Wright"
+      ],
+      "artist_ids": [
+        "5odU2GyEFgXZzhs1nfdu7r",
+        "6YtEdgdQFWVevikGJUbQIR",
+        "3UJfOrT4kZIoRtRfaCQgFp",
+        "214wxAhYOw7OoHQbOt6kGS",
+        "5uDFAy3WR7eBljW9cCAZ2x"
+      ],
+      "album": "No Nation but Imagination",
+      "album_id": "0msJdefhFz3ORsPqFB3fmD",
+      "album_release_date": "2026-05-22",
+      "duration_ms": 303628,
+      "isrc": "CH2702605907",
+      "spotify_url": "https://open.spotify.com/track/0p868C4XDFeDBKW0fuaYi4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389597ea32896a2ceb7f2067c",
+        "https://i.scdn.co/image/ab67616d00001e0289597ea32896a2ceb7f2067c",
+        "https://i.scdn.co/image/ab67616d0000485189597ea32896a2ceb7f2067c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2rBesRD5DkpI0dyjmXV7lf",
+      "type": "track",
+      "title": "Cotton",
+      "artists": [
+        "Vince Staples"
+      ],
+      "artist_ids": [
+        "68kEuyFKyqrdQQLLsmiatm"
+      ],
+      "album": "Cry Baby",
+      "album_id": "5Asm8hPfn7pAlxpoir4ljs",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 223800,
+      "isrc": "USC4R2665600",
+      "spotify_url": "https://open.spotify.com/track/2rBesRD5DkpI0dyjmXV7lf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737f0258c0a34f6a5b6c4d992c",
+        "https://i.scdn.co/image/ab67616d00001e027f0258c0a34f6a5b6c4d992c",
+        "https://i.scdn.co/image/ab67616d000048517f0258c0a34f6a5b6c4d992c"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "0v1fSjFGyeSWamTEnh6LwM",
+      "type": "track",
+      "title": "Look At Us",
+      "artists": [
+        "Golden Years"
+      ],
+      "artist_ids": [
+        "4x13f8mnFaaoUdFd5PPSgH"
+      ],
+      "album": "FRUTTA E VERDURA",
+      "album_id": "5mFRUaJWf1hoUldMXHOLEa",
+      "album_release_date": "2026-06-12",
+      "duration_ms": 135057,
+      "isrc": "ITM382600173",
+      "spotify_url": "https://open.spotify.com/track/0v1fSjFGyeSWamTEnh6LwM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ad8dfb76006eff1c572acd0e",
+        "https://i.scdn.co/image/ab67616d00001e02ad8dfb76006eff1c572acd0e",
+        "https://i.scdn.co/image/ab67616d00004851ad8dfb76006eff1c572acd0e"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "1yZA5pYK0Xhykh0wwjj8hq",
+      "type": "track",
+      "title": "Pra todas",
+      "artists": [
+        "Trinix",
+        "Mariana Nolasco"
+      ],
+      "artist_ids": [
+        "3HqP3nd8WI0VfHRhApPlan",
+        "2DMXwm5MCyjDIQ7W3Zh7EH"
+      ],
+      "album": "Pra todas",
+      "album_id": "2v5FoJV0cCNCaAA2fHqKb0",
+      "album_release_date": "2026-06-19",
+      "duration_ms": 198260,
+      "isrc": "FXQ892600585",
+      "spotify_url": "https://open.spotify.com/track/1yZA5pYK0Xhykh0wwjj8hq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2b6f28af54fbd65a290d326",
+        "https://i.scdn.co/image/ab67616d00001e02e2b6f28af54fbd65a290d326",
+        "https://i.scdn.co/image/ab67616d00004851e2b6f28af54fbd65a290d326"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0FQQUjruJcsslyfDL7w6ee",
+      "type": "track",
+      "title": "La tendresse d'un mot",
+      "artists": [
+        "Ibeyi",
+        "Sofiane Pamart"
+      ],
+      "artist_ids": [
+        "5Q8NEHGX70m1kkojbtm8wa",
+        "4RB2EEsmLhQTOSVQQpDzNg"
+      ],
+      "album": "Offering",
+      "album_id": "2KrpEIIVUU7AMtTsCOzkAj",
+      "album_release_date": "2026-06-26",
+      "duration_ms": 180971,
+      "isrc": "QM6P42659156",
+      "spotify_url": "https://open.spotify.com/track/0FQQUjruJcsslyfDL7w6ee",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732789507c4178e0022a5811ee",
+        "https://i.scdn.co/image/ab67616d00001e022789507c4178e0022a5811ee",
+        "https://i.scdn.co/image/ab67616d000048512789507c4178e0022a5811ee"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2CrCSUqCi4m4iDexkklvmN",
+      "type": "track",
+      "title": "Punching the Flowers",
+      "artists": [
+        "Death Cab for Cutie"
+      ],
+      "artist_ids": [
+        "0YrtvWJMgSdVrk3SfNjTbx"
+      ],
+      "album": "I Built You A Tower",
+      "album_id": "4D1zUsXw30DbfOqY1gVsfT",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 191568,
+      "isrc": "USEP42604002",
+      "spotify_url": "https://open.spotify.com/track/2CrCSUqCi4m4iDexkklvmN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731356b24d48cbabc44384e753",
+        "https://i.scdn.co/image/ab67616d00001e021356b24d48cbabc44384e753",
+        "https://i.scdn.co/image/ab67616d000048511356b24d48cbabc44384e753"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1YXKjPhAwpyUFYuOXAawBp",
+      "type": "track",
+      "title": "Hum of Hurt",
+      "artists": [
+        "Converge"
+      ],
+      "artist_ids": [
+        "7kHzfxMLtVHHb523s43rY1"
+      ],
+      "album": "Hum of Hurt",
+      "album_id": "26mI8fRaaNWASMbfS98L43",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 215277,
+      "isrc": "USEP42542019",
+      "spotify_url": "https://open.spotify.com/track/1YXKjPhAwpyUFYuOXAawBp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734996580bad8a0f3b77c2da9e",
+        "https://i.scdn.co/image/ab67616d00001e024996580bad8a0f3b77c2da9e",
+        "https://i.scdn.co/image/ab67616d000048514996580bad8a0f3b77c2da9e"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1IPKBi9WSrTtUxycUPqFDl",
+      "type": "track",
+      "title": "1991 - Devil's A Lie (feat. PRICE & Kayla GC)",
+      "artists": [
+        "Wyclef Jean",
+        "PRICE",
+        "Kayla GC"
+      ],
+      "artist_ids": [
+        "7aBzpmFXB4WWpPl2F7RjBe",
+        "27CNmUe34ahHuxvayd8Jse",
+        "58E9csCLAfoUHEx8JlV75o"
+      ],
+      "album": "Clef Notes - Quantum Leap, Vol. 1",
+      "album_id": "2PuBAwmqiBfvnfWtqIiqGN",
+      "album_release_date": "2026-06-26",
+      "duration_ms": 329082,
+      "isrc": "QM2592600020",
+      "spotify_url": "https://open.spotify.com/track/1IPKBi9WSrTtUxycUPqFDl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b746e990def4624d3dd83fea",
+        "https://i.scdn.co/image/ab67616d00001e02b746e990def4624d3dd83fea",
+        "https://i.scdn.co/image/ab67616d00004851b746e990def4624d3dd83fea"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5piZxrb8wpeYFr9gVcwfZl",
+      "type": "track",
+      "title": "Picking Dragons’ Pockets",
+      "artists": [
+        "Modest Mouse"
+      ],
+      "artist_ids": [
+        "1yAwtBaoHLEDWAnWR87hBT"
+      ],
+      "album": "An Eraser And A Maze",
+      "album_id": "0lJPeenR7JbVGYIj1g4d3g",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 276095,
+      "isrc": "USA2P2609800",
+      "spotify_url": "https://open.spotify.com/track/5piZxrb8wpeYFr9gVcwfZl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f59e70cb733ff40c9a4e638",
+        "https://i.scdn.co/image/ab67616d00001e020f59e70cb733ff40c9a4e638",
+        "https://i.scdn.co/image/ab67616d000048510f59e70cb733ff40c9a4e638"
+      ],
+      "local": false
+    }
+  ]
+}

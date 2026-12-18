@@ -1,0 +1,201 @@
+{
+  "spotify_id": "7j8rcpyetfuwlUULivsFPH",
+  "name": "Musicabbona - 7 x 7 - 2025/07/11",
+  "description": "A cura di Tonino Mancuso aka Nessun Confine",
+  "spotify_url": "https://open.spotify.com/playlist/7j8rcpyetfuwlUULivsFPH",
+  "snapshot_id": "AAAACWtrq9rQlG1Fss+O8Jj+aRJDUUhs",
+  "detected_at": "2026-12-18T01:33:20+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "british",
+    "cinematic classical",
+    "downtempo",
+    "drum and bass",
+    "electronic",
+    "electronica"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5wBTXKibz3xQageY29uw74",
+      "type": "track",
+      "title": "Buianotte",
+      "artists": [
+        "Thruppi",
+        "Giovanni Truppi",
+        "specchiopaura"
+      ],
+      "artist_ids": [
+        "3DJ294D2VS2W1sEwtBzbjS",
+        "6qSYb2AiQlXlAoa50vLx5m",
+        "15OZuHjUnj9YAmwn5EXzrM"
+      ],
+      "album": "Thruppi",
+      "album_id": "2IBBaHarj5oCI05K30hhEn",
+      "album_release_date": "2025-06-13",
+      "duration_ms": 228885,
+      "isrc": "ITUM72500326",
+      "spotify_url": "https://open.spotify.com/track/5wBTXKibz3xQageY29uw74",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342e24632bce5b2c3baa5e930",
+        "https://i.scdn.co/image/ab67616d00001e0242e24632bce5b2c3baa5e930",
+        "https://i.scdn.co/image/ab67616d0000485142e24632bce5b2c3baa5e930"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4uq5ieQ6OloogLvK9sKbay",
+      "type": "track",
+      "title": "Jazz Carnival",
+      "artists": [
+        "Calibro 35"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi"
+      ],
+      "album": "Exploration",
+      "album_id": "7B11zfl5c80xbidfBgoPfK",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 226693,
+      "isrc": "ITG582500013",
+      "spotify_url": "https://open.spotify.com/track/4uq5ieQ6OloogLvK9sKbay",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389eef8e362019d597a95c719",
+        "https://i.scdn.co/image/ab67616d00001e0289eef8e362019d597a95c719",
+        "https://i.scdn.co/image/ab67616d0000485189eef8e362019d597a95c719"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6nY6rEcmJhbJAxkV3gCoX8",
+      "type": "track",
+      "title": "Nostra Signora delle Lacrime",
+      "artists": [
+        "Kento"
+      ],
+      "artist_ids": [
+        "3syqfb0GkvvMTS5sq0ugMd"
+      ],
+      "album": "Nostra Signora delle Lacrime",
+      "album_id": "6Q4NWz9AbD2c9gUZcLxxyv",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 229588,
+      "isrc": "ITY862500167",
+      "spotify_url": "https://open.spotify.com/track/6nY6rEcmJhbJAxkV3gCoX8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27365b7a3e9c91f273b29d857ac",
+        "https://i.scdn.co/image/ab67616d00001e0265b7a3e9c91f273b29d857ac",
+        "https://i.scdn.co/image/ab67616d0000485165b7a3e9c91f273b29d857ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6THY9q2ozYQ5lcCJeA0Wsb",
+      "type": "track",
+      "title": "Giorni Di Piombo",
+      "artists": [
+        "DJ Shocca",
+        "Inoki",
+        "Danno"
+      ],
+      "artist_ids": [
+        "10qaAJjsY1PMDwPnNwHKMz",
+        "0nKxW51VOD6px2uMM4ehfF",
+        "1p3PtfvP25EJoUawmfPvUQ"
+      ],
+      "album": "60 Hz II",
+      "album_id": "5dizu3zJPc4fhPMjarEhIM",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 214493,
+      "isrc": "ITB002500465",
+      "spotify_url": "https://open.spotify.com/track/6THY9q2ozYQ5lcCJeA0Wsb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e68a64ccc38b642dcb0753b",
+        "https://i.scdn.co/image/ab67616d00001e025e68a64ccc38b642dcb0753b",
+        "https://i.scdn.co/image/ab67616d000048515e68a64ccc38b642dcb0753b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2Tcg8BuDhMlME3XhPrSShW",
+      "type": "track",
+      "title": "Lorenzo in Sicilia",
+      "artists": [
+        "Banda Ionica"
+      ],
+      "artist_ids": [
+        "6eCtaocYOtjHwg3olwRtmV"
+      ],
+      "album": "Matri mia",
+      "album_id": "08QGbymg6JhNrDgDQOTiq6",
+      "album_release_date": "2002",
+      "duration_ms": 234173,
+      "isrc": "ITI400800363",
+      "spotify_url": "https://open.spotify.com/track/2Tcg8BuDhMlME3XhPrSShW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cd399a1f6c4b5a62446f430e",
+        "https://i.scdn.co/image/ab67616d00001e02cd399a1f6c4b5a62446f430e",
+        "https://i.scdn.co/image/ab67616d00004851cd399a1f6c4b5a62446f430e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6Erlu0YACpvMYJZWqKpz2U",
+      "type": "track",
+      "title": "Gigi",
+      "artists": [
+        "Tare"
+      ],
+      "artist_ids": [
+        "4pY5WUGXSfiCUMFnb15oEB"
+      ],
+      "album": "GAS",
+      "album_id": "6rwcQuRxj4cFanYc9WvyfF",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 183125,
+      "isrc": "ITNFX2500012",
+      "spotify_url": "https://open.spotify.com/track/6Erlu0YACpvMYJZWqKpz2U",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273441b322c3b563b2c3763edbb",
+        "https://i.scdn.co/image/ab67616d00001e02441b322c3b563b2c3763edbb",
+        "https://i.scdn.co/image/ab67616d00004851441b322c3b563b2c3763edbb"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0c8Sk1QLC0lEo9SCBoiN5g",
+      "type": "track",
+      "title": "Still The Same (feat. CASISDEAD)",
+      "artists": [
+        "Goldie",
+        "Rufige Kru",
+        "Submotive",
+        "CASISDEAD"
+      ],
+      "artist_ids": [
+        "2SYqJ3uDLLXZNyZdLKBy4M",
+        "0MgahdBy1vfsp1loFoGIAm",
+        "18IDmJ9TpGsEp3mQqixaUE",
+        "0n7CYdHaJm01NFXRhwbbKs"
+      ],
+      "album": "Alpha Omega",
+      "album_id": "4RqkoyzwiQiTiemmchAR96",
+      "album_release_date": "2025-05-16",
+      "duration_ms": 297982,
+      "isrc": "GBAAP2500060",
+      "spotify_url": "https://open.spotify.com/track/0c8Sk1QLC0lEo9SCBoiN5g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273df4b10760a46180da0e92123",
+        "https://i.scdn.co/image/ab67616d00001e02df4b10760a46180da0e92123",
+        "https://i.scdn.co/image/ab67616d00004851df4b10760a46180da0e92123"
+      ],
+      "local": false
+    }
+  ]
+}

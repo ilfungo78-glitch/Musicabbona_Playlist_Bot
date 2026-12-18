@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3VxFgyoqP8KXYhq2LdWbo8",
+  "name": "Musicabbona - 7 x 7 - 2026 - 69 ",
+  "description": "Dalla fabbrica alle piazze, dal Cile agli Stati Uniti, dalla coscienza di classe alla lotta contro il razzismo. Da che parte stai? Perché la neutralità, davanti all&#x27;ingiustizia, non è sempre innocenza. A cura di Fanino Grasso",
+  "spotify_url": "https://open.spotify.com/playlist/3VxFgyoqP8KXYhq2LdWbo8",
+  "snapshot_id": "AAAACmo5TbtgqoVPI2MI+rmWqUskIkz2",
+  "detected_at": "2026-12-17T23:30:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "folk",
+    "singer-songwriter",
+    "contemporary folk",
+    "cantautore",
+    "conscious hip hop",
+    "east coast hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5vWRdNYlnukLT4GkWFpLEC",
+      "type": "track",
+      "title": "Canzone del maggio - Liberamente tratta da un canto del maggio francese 1968",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Storia Di Un Impiegato",
+      "album_id": "1qQKNB73e9J0j5ZJhY8xzA",
+      "album_release_date": "1973-11-25",
+      "duration_ms": 144693,
+      "isrc": "ITB007370502",
+      "spotify_url": "https://open.spotify.com/track/5vWRdNYlnukLT4GkWFpLEC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731503d23da65136af7de53505",
+        "https://i.scdn.co/image/ab67616d00001e021503d23da65136af7de53505",
+        "https://i.scdn.co/image/ab67616d000048511503d23da65136af7de53505"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3JvrelQ6lXF8Z3GnMRSiQF",
+      "type": "track",
+      "title": "Contessa",
+      "artists": [
+        "Paolo Pietrangeli"
+      ],
+      "artist_ids": [
+        "4Mihw1DVcA3X1Wdgn37Fv7"
+      ],
+      "album": "Mio Caro Padrone / Contessa",
+      "album_id": "4akLamRSqfRJp2edRwre8p",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 198840,
+      "isrc": "IT00J0700125",
+      "spotify_url": "https://open.spotify.com/track/3JvrelQ6lXF8Z3GnMRSiQF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735fd8402fded2e987d2c133ac",
+        "https://i.scdn.co/image/ab67616d00001e025fd8402fded2e987d2c133ac",
+        "https://i.scdn.co/image/ab67616d000048515fd8402fded2e987d2c133ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4MHagfgT9fEieRIshuqsSE",
+      "type": "track",
+      "title": "La Locomotiva - Remastered 2007",
+      "artists": [
+        "Francesco Guccini"
+      ],
+      "artist_ids": [
+        "5Pa0BjjSDSiWuak0O1PbHL"
+      ],
+      "album": "Se Io Avessi Previsto Tutto Questo... La Strada, Gli Amici, Le Canzoni",
+      "album_id": "387DnBchXzlytsdm5TqKk0",
+      "album_release_date": "2015-11-27",
+      "duration_ms": 490946,
+      "isrc": "ITD000700043",
+      "spotify_url": "https://open.spotify.com/track/4MHagfgT9fEieRIshuqsSE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273504246e476ef941c6406b51f",
+        "https://i.scdn.co/image/ab67616d00001e02504246e476ef941c6406b51f",
+        "https://i.scdn.co/image/ab67616d00004851504246e476ef941c6406b51f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "33nztJSpoZityjQp6rMT22",
+      "type": "track",
+      "title": "El Derecho de Vivir en Paz",
+      "artists": [
+        "Victor Jara"
+      ],
+      "artist_ids": [
+        "440MEFxEmF9othCXbz3Y6a"
+      ],
+      "album": "El Derecho de Vivir en Paz",
+      "album_id": "4VYfBI0sR7XFV3ej6dQJbV",
+      "album_release_date": "1971",
+      "duration_ms": 277093,
+      "isrc": "FR10S1486158",
+      "spotify_url": "https://open.spotify.com/track/33nztJSpoZityjQp6rMT22",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed30ea3ea725626a55d19b1a",
+        "https://i.scdn.co/image/ab67616d00001e02ed30ea3ea725626a55d19b1a",
+        "https://i.scdn.co/image/ab67616d00004851ed30ea3ea725626a55d19b1a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5lP1NWwgjfEQvIlr2PkfKn",
+      "type": "track",
+      "title": "El Pueblo Unido jamás será Vencido",
+      "artists": [
+        "Inti-Illimani"
+      ],
+      "artist_ids": [
+        "4cCVNFShP38zaKGuo8QSMN"
+      ],
+      "album": "Viva Italia",
+      "album_id": "06TtHEltUZAZfxBzqOS6eg",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 292040,
+      "isrc": "ITD740303614",
+      "spotify_url": "https://open.spotify.com/track/5lP1NWwgjfEQvIlr2PkfKn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4c5935933e9f0a515f2a4ab",
+        "https://i.scdn.co/image/ab67616d00001e02a4c5935933e9f0a515f2a4ab",
+        "https://i.scdn.co/image/ab67616d00004851a4c5935933e9f0a515f2a4ab"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0TZsy6XheL9cSxuX7yYqCO",
+      "type": "track",
+      "title": "Which Side are You On?",
+      "artists": [
+        "Pete Seeger"
+      ],
+      "artist_ids": [
+        "1P9syEkl41IFowWIJN7ZBY"
+      ],
+      "album": "If I Had a Hammer: Songs of Hope and Struggle",
+      "album_id": "21k0wecYa9yprQ937HR62H",
+      "album_release_date": "1998-05-19",
+      "duration_ms": 129800,
+      "isrc": "USSF19809603",
+      "spotify_url": "https://open.spotify.com/track/0TZsy6XheL9cSxuX7yYqCO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736528dcc259ef64aea8630ae3",
+        "https://i.scdn.co/image/ab67616d00001e026528dcc259ef64aea8630ae3",
+        "https://i.scdn.co/image/ab67616d000048516528dcc259ef64aea8630ae3"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1yo16b3u0lptm6Cs7lx4AD",
+      "type": "track",
+      "title": "Fight The Power",
+      "artists": [
+        "Public Enemy"
+      ],
+      "artist_ids": [
+        "6Mo9PoU6svvhgEum7wh2Nd"
+      ],
+      "album": "Fear Of A Black Planet",
+      "album_id": "0aFNb4RDk2hmKKLa0bzXNz",
+      "album_release_date": "1990-04-10",
+      "duration_ms": 282640,
+      "isrc": "USDJ29000034",
+      "spotify_url": "https://open.spotify.com/track/1yo16b3u0lptm6Cs7lx4AD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732e3d1de8b2f61a477ae1ed6c",
+        "https://i.scdn.co/image/ab67616d00001e022e3d1de8b2f61a477ae1ed6c",
+        "https://i.scdn.co/image/ab67616d000048512e3d1de8b2f61a477ae1ed6c"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "09niIyuDOlGUjwGuS53f1f",
+  "name": "Musicabbona - 7 x 7 - 2025/12/26",
+  "description": "Playlist &quot;natalizia&quot; collettiva a cura di Musicabbona",
+  "spotify_url": "https://open.spotify.com/playlist/09niIyuDOlGUjwGuS53f1f",
+  "snapshot_id": "AAAAClXw7eC1Pi8zzFiZwPzkNtQNOSdp",
+  "detected_at": "2026-12-18T01:15:34+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "electronic",
+    "grime",
+    "neo-psychedelia",
+    "rock",
+    "alternative rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "23g1Nd3sUicSMbstRMYW51",
+      "type": "track",
+      "title": "Bad Santa",
+      "artists": [
+        "Sleaford Mods"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh"
+      ],
+      "album": "No Touch",
+      "album_id": "6EPtpzDYvy4H6r779yxR3L",
+      "album_release_date": "2025-12-16",
+      "duration_ms": 203910,
+      "isrc": "GBCVZ2500199",
+      "spotify_url": "https://open.spotify.com/track/23g1Nd3sUicSMbstRMYW51",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27349b314d1060bb7e33abe6ef3",
+        "https://i.scdn.co/image/ab67616d00001e0249b314d1060bb7e33abe6ef3",
+        "https://i.scdn.co/image/ab67616d0000485149b314d1060bb7e33abe6ef3"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3mSt0LrAuuh3fSYo4YwpTS",
+      "type": "track",
+      "title": "Army of Ancients",
+      "artists": [
+        "Dr. Dog"
+      ],
+      "artist_ids": [
+        "4mLJ3XfOM5FPjSAWdQ2Jk7"
+      ],
+      "album": "Fate",
+      "album_id": "1DW0xzBKWQZnXv4Ypt25LZ",
+      "album_release_date": "2008-05-02",
+      "duration_ms": 245266,
+      "isrc": "TCAFW2146762",
+      "spotify_url": "https://open.spotify.com/track/3mSt0LrAuuh3fSYo4YwpTS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa36b27417bf2ac15142afa9",
+        "https://i.scdn.co/image/ab67616d00001e02fa36b27417bf2ac15142afa9",
+        "https://i.scdn.co/image/ab67616d00004851fa36b27417bf2ac15142afa9"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1l6DwEqHMqov5CyNkwPlqe",
+      "type": "track",
+      "title": "One Trip One Noise - Treponem Pal Mix",
+      "artists": [
+        "Noir Désir"
+      ],
+      "artist_ids": [
+        "4ksCwAPgMi8rkQwwR3nMos"
+      ],
+      "album": "En Route Pour La Joie",
+      "album_id": "4rYxpEie4VcAISIxXHNU0p",
+      "album_release_date": "2001",
+      "duration_ms": 325480,
+      "isrc": "FRZ019801830",
+      "spotify_url": "https://open.spotify.com/track/1l6DwEqHMqov5CyNkwPlqe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737a51fa271f80c8ccf6406c2b",
+        "https://i.scdn.co/image/ab67616d00001e027a51fa271f80c8ccf6406c2b",
+        "https://i.scdn.co/image/ab67616d000048517a51fa271f80c8ccf6406c2b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2JH26hQtnqWUNnQET8o2N1",
+      "type": "track",
+      "title": "Divinize",
+      "artists": [
+        "ROSALÍA"
+      ],
+      "artist_ids": [
+        "7ltDVBr6mKbRvohxheJ9h1"
+      ],
+      "album": "LUX",
+      "album_id": "3SUEJULSGgBDG1j4GQhfYY",
+      "album_release_date": "2025-11-07",
+      "duration_ms": 243240,
+      "isrc": "USSM12504031",
+      "spotify_url": "https://open.spotify.com/track/2JH26hQtnqWUNnQET8o2N1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+        "https://i.scdn.co/image/ab67616d00001e0293ee2e2f2dfb7de9befcc164",
+        "https://i.scdn.co/image/ab67616d0000485193ee2e2f2dfb7de9befcc164"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "596pY5JqwSgSqM8cA4A0rg",
+      "type": "track",
+      "title": "God Is a Circle",
+      "artists": [
+        "Yves Tumor"
+      ],
+      "artist_ids": [
+        "0qu422H5MOoQxGjd4IzHbS"
+      ],
+      "album": "Praise A Lord Who Chews But Which Does Not Consume; (Or Simply, Hot Between Worlds)",
+      "album_id": "5LIlFbWpjACyQFNW0nYvUC",
+      "album_release_date": "2023-03-17",
+      "duration_ms": 212706,
+      "isrc": "GBBPW2200140",
+      "spotify_url": "https://open.spotify.com/track/596pY5JqwSgSqM8cA4A0rg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eab75988d94b573becaaab12",
+        "https://i.scdn.co/image/ab67616d00001e02eab75988d94b573becaaab12",
+        "https://i.scdn.co/image/ab67616d00004851eab75988d94b573becaaab12"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6wHg3vB9n2BjcEhIRwBu8n",
+      "type": "track",
+      "title": "No Resolve",
+      "artists": [
+        "PENGSHUi"
+      ],
+      "artist_ids": [
+        "7F8CwvvwIi7GJvZ7qD2ybR"
+      ],
+      "album": "GUTS",
+      "album_id": "3F5Oy8DHLFQxqnfvwkOnS7",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 210381,
+      "isrc": "GBKQU2566840",
+      "spotify_url": "https://open.spotify.com/track/6wHg3vB9n2BjcEhIRwBu8n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739ae3abb316e56bb032ced645",
+        "https://i.scdn.co/image/ab67616d00001e029ae3abb316e56bb032ced645",
+        "https://i.scdn.co/image/ab67616d000048519ae3abb316e56bb032ced645"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4Ubv9BlSMFSiAPXJXmJq2q",
+      "type": "track",
+      "title": "BITTERSWEET",
+      "artists": [
+        "Ivy Sole"
+      ],
+      "artist_ids": [
+        "4NcMrSi3B8eUVy6e1Ni3wu"
+      ],
+      "album": "BITTERSWEET",
+      "album_id": "1wGij2IZicUlcaKR2EhcAB",
+      "album_release_date": "2020-07-10",
+      "duration_ms": 204866,
+      "isrc": "QZHN92032009",
+      "spotify_url": "https://open.spotify.com/track/4Ubv9BlSMFSiAPXJXmJq2q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6d6576a8cac8828a9141ae5",
+        "https://i.scdn.co/image/ab67616d00001e02f6d6576a8cac8828a9141ae5",
+        "https://i.scdn.co/image/ab67616d00004851f6d6576a8cac8828a9141ae5"
+      ],
+      "local": false
+    }
+  ]
+}

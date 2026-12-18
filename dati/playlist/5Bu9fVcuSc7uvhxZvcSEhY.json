@@ -1,0 +1,187 @@
+{
+  "spotify_id": "5Bu9fVcuSc7uvhxZvcSEhY",
+  "name": "Musicabbona - 7 x 7 - 2026 - 50",
+  "description": "A cura di asdirrup⛤rsi",
+  "spotify_url": "https://open.spotify.com/playlist/5Bu9fVcuSc7uvhxZvcSEhY",
+  "snapshot_id": "AAAABqyPP1kQClF1FkpnC4aDKNAvPeOh",
+  "detected_at": "2026-12-17T23:59:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "lo-fi",
+    "alternative",
+    "alternative rock",
+    "folk rock",
+    "furry"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "48WuGsko0WxKO9KUqZlqys",
+      "type": "track",
+      "title": "Holland, 1945",
+      "artists": [
+        "Neutral Milk Hotel"
+      ],
+      "artist_ids": [
+        "2ooIqOf4X2uz4mMptXCtie"
+      ],
+      "album": "In the Aeroplane Over the Sea",
+      "album_id": "17q5eeNk3HAjX1gzQnkTX7",
+      "album_release_date": "1998-02-20",
+      "duration_ms": 192533,
+      "isrc": "USMRG0316020",
+      "spotify_url": "https://open.spotify.com/track/48WuGsko0WxKO9KUqZlqys",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc1e41eed3ddbdfff6f2d74b",
+        "https://i.scdn.co/image/ab67616d00001e02bc1e41eed3ddbdfff6f2d74b",
+        "https://i.scdn.co/image/ab67616d00004851bc1e41eed3ddbdfff6f2d74b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5aab7e4WFIXBuwOxdMbSuV",
+      "type": "track",
+      "title": "End Of December",
+      "artists": [
+        "Burial Etiquette"
+      ],
+      "artist_ids": [
+        "4fSVQmDwflpzhHjrSs0qlp"
+      ],
+      "album": "End Of December",
+      "album_id": "2kXkGV5YLKRX0txwCL22yl",
+      "album_release_date": "2025-03-24",
+      "duration_ms": 181941,
+      "isrc": "QZK6N2591605",
+      "spotify_url": "https://open.spotify.com/track/5aab7e4WFIXBuwOxdMbSuV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273904467b0b450664b939d1f9c",
+        "https://i.scdn.co/image/ab67616d00001e02904467b0b450664b939d1f9c",
+        "https://i.scdn.co/image/ab67616d00004851904467b0b450664b939d1f9c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7rTBS5E2dQ3pDxkqQpJTIW",
+      "type": "track",
+      "title": "Mourning Star",
+      "artists": [
+        "Rehash"
+      ],
+      "artist_ids": [
+        "10WfoBIKKTSqCvkeG1XW9T"
+      ],
+      "album": "Mourning Star",
+      "album_id": "1QIlufr5tZZVvVViXOedlg",
+      "album_release_date": "2024-07-05",
+      "duration_ms": 234498,
+      "isrc": "USLD91760454",
+      "spotify_url": "https://open.spotify.com/track/7rTBS5E2dQ3pDxkqQpJTIW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a9ac020c767f08ea7490fa21",
+        "https://i.scdn.co/image/ab67616d00001e02a9ac020c767f08ea7490fa21",
+        "https://i.scdn.co/image/ab67616d00004851a9ac020c767f08ea7490fa21"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6UwtXxDK05ZMUPbNLjs8cT",
+      "type": "track",
+      "title": "In nome di Dio",
+      "artists": [
+        "Massimo Volume"
+      ],
+      "artist_ids": [
+        "24GE8PrrmxG6XocV1UQPmP"
+      ],
+      "album": "Stanze (Remastered)",
+      "album_id": "6PWSBYTG0ROi1e4D5DsBCj",
+      "album_release_date": "1993",
+      "duration_ms": 196690,
+      "isrc": "IT3GN1900085",
+      "spotify_url": "https://open.spotify.com/track/6UwtXxDK05ZMUPbNLjs8cT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731faf8246ba8491dc2a7f9af3",
+        "https://i.scdn.co/image/ab67616d00001e021faf8246ba8491dc2a7f9af3",
+        "https://i.scdn.co/image/ab67616d000048511faf8246ba8491dc2a7f9af3"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1aL2GqI5XDkOQ3qRtuXR0p",
+      "type": "track",
+      "title": "Heavy Stones (Heavier Stones)",
+      "artists": [
+        "Of That Nature"
+      ],
+      "artist_ids": [
+        "2TDUMZCsx0OB73WmiIrK5q"
+      ],
+      "album": "Of That Nature",
+      "album_id": "4zdjI7myN1OpwYWtLaR4zb",
+      "album_release_date": "2026-05-30",
+      "duration_ms": 287395,
+      "isrc": "USHM82654105",
+      "spotify_url": "https://open.spotify.com/track/1aL2GqI5XDkOQ3qRtuXR0p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27317eff088c62de86b464212e8",
+        "https://i.scdn.co/image/ab67616d00001e0217eff088c62de86b464212e8",
+        "https://i.scdn.co/image/ab67616d0000485117eff088c62de86b464212e8"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "40U4vOjigHhYWs8uh2r2hH",
+      "type": "track",
+      "title": "Whiskey Tango Foxtrot? Lima Oscar Lima!",
+      "artists": [
+        "pennines"
+      ],
+      "artist_ids": [
+        "2ngVUQofGnl0VfpvM0uE0y"
+      ],
+      "album": "First CD",
+      "album_id": "1PMqOoj1Z3A4F6bOvHU20L",
+      "album_release_date": "2024-10-28",
+      "duration_ms": 320182,
+      "isrc": "QZWFK2438700",
+      "spotify_url": "https://open.spotify.com/track/40U4vOjigHhYWs8uh2r2hH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735689fec2b6249e2217f712eb",
+        "https://i.scdn.co/image/ab67616d00001e025689fec2b6249e2217f712eb",
+        "https://i.scdn.co/image/ab67616d000048515689fec2b6249e2217f712eb"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6kOHjAOLz9IvUiRGf72Kec",
+      "type": "track",
+      "title": "Sober to Death",
+      "artists": [
+        "Car Seat Headrest"
+      ],
+      "artist_ids": [
+        "5PbpKlxQE0Ktl5lcNABoFf"
+      ],
+      "album": "Twin Fantasy",
+      "album_id": "6gDtROOIYa6OQxwhDNkDRM",
+      "album_release_date": "2018-02-16",
+      "duration_ms": 304427,
+      "isrc": "USMTD1710362",
+      "spotify_url": "https://open.spotify.com/track/6kOHjAOLz9IvUiRGf72Kec",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e56a2355e849c1cb25e4e76",
+        "https://i.scdn.co/image/ab67616d00001e026e56a2355e849c1cb25e4e76",
+        "https://i.scdn.co/image/ab67616d000048516e56a2355e849c1cb25e4e76"
+      ],
+      "local": false
+    }
+  ]
+}

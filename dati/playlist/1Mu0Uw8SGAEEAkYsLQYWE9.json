@@ -1,0 +1,189 @@
+{
+  "spotify_id": "1Mu0Uw8SGAEEAkYsLQYWE9",
+  "name": "Musicabbona - 7 x 7 - 2025/04/11",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/1Mu0Uw8SGAEEAkYsLQYWE9",
+  "snapshot_id": "AAAACb3IpcjklA4B/HZrMyzWyFRW9kkb",
+  "detected_at": "2026-12-18T01:34:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative pop",
+    "indie pop",
+    "indietronica",
+    "italian"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3DHO4pR1hsqSdrgQGDcdRX",
+      "type": "track",
+      "title": "Seia",
+      "artists": [
+        "Gaia Banfi"
+      ],
+      "artist_ids": [
+        "60hS0Wt0Px2B3rr9Zzur8E"
+      ],
+      "album": "La Maccaia",
+      "album_id": "4atG7yAO3KzgNissARQQM4",
+      "album_release_date": "2025-04-04",
+      "duration_ms": 292001,
+      "isrc": "ITFBO2500503",
+      "spotify_url": "https://open.spotify.com/track/3DHO4pR1hsqSdrgQGDcdRX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735597301b0ef19bac93bdc197",
+        "https://i.scdn.co/image/ab67616d00001e025597301b0ef19bac93bdc197",
+        "https://i.scdn.co/image/ab67616d000048515597301b0ef19bac93bdc197"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0LF4v1xpGuXhO2dCd98D4B",
+      "type": "track",
+      "title": "Cio Cio San",
+      "artists": [
+        "PIOVE.",
+        "Clap! Clap!"
+      ],
+      "artist_ids": [
+        "2lEDOYvkfzfdfSXeYZKwhi",
+        "4o6gglPeg2GgT0FYDtzFeF"
+      ],
+      "album": "Miracolo RMX",
+      "album_id": "5QEObWwfUZksbLZXqZsNGA",
+      "album_release_date": "2025-03-28",
+      "duration_ms": 209448,
+      "isrc": "ITCV32513001",
+      "spotify_url": "https://open.spotify.com/track/0LF4v1xpGuXhO2dCd98D4B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5a60c07e941048b603602af",
+        "https://i.scdn.co/image/ab67616d00001e02c5a60c07e941048b603602af",
+        "https://i.scdn.co/image/ab67616d00004851c5a60c07e941048b603602af"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5pgfl9lWt6ZNXFy5jCOqQ2",
+      "type": "track",
+      "title": "Controtempo (feat. Venerus)",
+      "artists": [
+        "Il Mago Del Gelato",
+        "Venerus"
+      ],
+      "artist_ids": [
+        "1HVA7XWQZ5OZgJLhSaTDXA",
+        "49faW2w8eguUIAG5c85KcD"
+      ],
+      "album": "Chi È Nicola Felpieri?",
+      "album_id": "6MyXSqkTazI56OSkxJNR4X",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 168386,
+      "isrc": "ITB002500054",
+      "spotify_url": "https://open.spotify.com/track/5pgfl9lWt6ZNXFy5jCOqQ2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f722b081baf9193d56155b0",
+        "https://i.scdn.co/image/ab67616d00001e020f722b081baf9193d56155b0",
+        "https://i.scdn.co/image/ab67616d000048510f722b081baf9193d56155b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4PylYBWQ5yF5JVV2kSNSnn",
+      "type": "track",
+      "title": "Fare niente",
+      "artists": [
+        "LATLETA"
+      ],
+      "artist_ids": [
+        "2dupSU3huHKivDrB6cDYW9"
+      ],
+      "album": "Fare niente",
+      "album_id": "0QfDkSXX4jAYMz54b31zcV",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 231125,
+      "isrc": "CH6542514511",
+      "spotify_url": "https://open.spotify.com/track/4PylYBWQ5yF5JVV2kSNSnn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27332bc78d512d4957cfa5cf911",
+        "https://i.scdn.co/image/ab67616d00001e0232bc78d512d4957cfa5cf911",
+        "https://i.scdn.co/image/ab67616d0000485132bc78d512d4957cfa5cf911"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4Gv2FiUV82wCnIjLrxCkES",
+      "type": "track",
+      "title": "felice",
+      "artists": [
+        "i cani"
+      ],
+      "artist_ids": [
+        "1WQY0Xovzegy0pJiOuuyRP"
+      ],
+      "album": "post mortem",
+      "album_id": "0l8cw32SMyAlYyCheOoL9p",
+      "album_release_date": "2025-04-10",
+      "duration_ms": 270143,
+      "isrc": "IT3GN2500049",
+      "spotify_url": "https://open.spotify.com/track/4Gv2FiUV82wCnIjLrxCkES",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c62eb992dfd6281c61d73bb8",
+        "https://i.scdn.co/image/ab67616d00001e02c62eb992dfd6281c61d73bb8",
+        "https://i.scdn.co/image/ab67616d00004851c62eb992dfd6281c61d73bb8"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0ciYOoSWTODMsulOt72kQ4",
+      "type": "track",
+      "title": "Miracolo",
+      "artists": [
+        "Angelo Sicurella"
+      ],
+      "artist_ids": [
+        "4XzWm8JvD5zjPTEBgaaQmD"
+      ],
+      "album": "Miracolo",
+      "album_id": "3y7fACTd0Gdp9TwYOZUugS",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 194826,
+      "isrc": "TCAJJ2558609",
+      "spotify_url": "https://open.spotify.com/track/0ciYOoSWTODMsulOt72kQ4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27340e225732564709711fad8a0",
+        "https://i.scdn.co/image/ab67616d00001e0240e225732564709711fad8a0",
+        "https://i.scdn.co/image/ab67616d0000485140e225732564709711fad8a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6bAepvAnAfSZBv3x26LDp1",
+      "type": "track",
+      "title": "Le ore (della settimana)",
+      "artists": [
+        "Non voglio che Clara"
+      ],
+      "artist_ids": [
+        "4jDt43nqRwLtTC3JATSf31"
+      ],
+      "album": "Le ore (della settimana)",
+      "album_id": "3xGkGCVWG680O6DVUcwIZR",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 259530,
+      "isrc": "ITYBK2500086",
+      "spotify_url": "https://open.spotify.com/track/6bAepvAnAfSZBv3x26LDp1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273afb1f0f583d0b54d260246eb",
+        "https://i.scdn.co/image/ab67616d00001e02afb1f0f583d0b54d260246eb",
+        "https://i.scdn.co/image/ab67616d00004851afb1f0f583d0b54d260246eb"
+      ],
+      "local": false
+    }
+  ]
+}

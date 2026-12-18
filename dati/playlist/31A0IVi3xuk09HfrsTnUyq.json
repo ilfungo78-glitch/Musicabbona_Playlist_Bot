@@ -1,0 +1,753 @@
+{
+  "spotify_id": "31A0IVi3xuk09HfrsTnUyq",
+  "name": "Musicabbona 12 - electronica anni 90",
+  "description": "La musica elettronica degli anni &#x27;90",
+  "spotify_url": "https://open.spotify.com/playlist/31A0IVi3xuk09HfrsTnUyq",
+  "snapshot_id": "AAAAMk/iLtbb+Kmvj3CB8ISPWOtejnl8",
+  "detected_at": "2026-12-18T02:07:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "british",
+    "ambient",
+    "downtempo",
+    "idm",
+    "uk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2mVKgtDpXmtrx2mBePRwLc",
+      "type": "track",
+      "title": "Kompod",
+      "artists": [
+        "Mouse On Mars"
+      ],
+      "artist_ids": [
+        "4ZgIWfyg9BkcqnJJ2xVR3f"
+      ],
+      "album": "Iaora Tahiti",
+      "album_id": "1SyTP3tlVWLNc7FPUaEQii",
+      "album_release_date": "1995-08-07",
+      "duration_ms": 250400,
+      "isrc": "GBBNZ9500030",
+      "spotify_url": "https://open.spotify.com/track/2mVKgtDpXmtrx2mBePRwLc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273526ee4d30f2b85f21733a400",
+        "https://i.scdn.co/image/ab67616d00001e02526ee4d30f2b85f21733a400",
+        "https://i.scdn.co/image/ab67616d00004851526ee4d30f2b85f21733a400"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3Ty7OTBNSigGEpeW2PqcsC",
+      "type": "track",
+      "title": "Glory Box",
+      "artists": [
+        "Portishead"
+      ],
+      "artist_ids": [
+        "6liAMWkVf5LH7YR9yfFy1Y"
+      ],
+      "album": "Dummy",
+      "album_id": "3539EbNgIdEDGBKkUf4wno",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 308626,
+      "isrc": "GBAQT9400066",
+      "spotify_url": "https://open.spotify.com/track/3Ty7OTBNSigGEpeW2PqcsC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+        "https://i.scdn.co/image/ab67616d00001e02dc20397b139223620af148f6",
+        "https://i.scdn.co/image/ab67616d00004851dc20397b139223620af148f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0j5FJJOmmnXPd0XajFWkMF",
+      "type": "track",
+      "title": "Unfinished Sympathy - 2012 Mix/Master",
+      "artists": [
+        "Massive Attack",
+        "Shara Nelson"
+      ],
+      "artist_ids": [
+        "6FXMGgJwohJLUSr5nVlf9X",
+        "54bhVqHnHD8wDPBvk2Danm"
+      ],
+      "album": "Blue Lines (2012 Mix/Master)",
+      "album_id": "5mAPk4qeNqVLtNydaWbWlf",
+      "album_release_date": "1991-06-10",
+      "duration_ms": 308426,
+      "isrc": "GBAAA1200649",
+      "spotify_url": "https://open.spotify.com/track/0j5FJJOmmnXPd0XajFWkMF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af5beb00d940f5ede452d6b5",
+        "https://i.scdn.co/image/ab67616d00001e02af5beb00d940f5ede452d6b5",
+        "https://i.scdn.co/image/ab67616d00004851af5beb00d940f5ede452d6b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0SiXUBgqtFRk8rGKd0z3LH",
+      "type": "track",
+      "title": "Little Fluffy Clouds - 7\" Edit",
+      "artists": [
+        "The Orb"
+      ],
+      "artist_ids": [
+        "5HAtRoEPUvGSA7ziTGB1cF"
+      ],
+      "album": "The Orb - History Of The Future (Deluxe Edition)",
+      "album_id": "7cUZK5ii1GJqR4rYoVflfi",
+      "album_release_date": "2013-01-01",
+      "duration_ms": 249311,
+      "isrc": "GBUM71305268",
+      "spotify_url": "https://open.spotify.com/track/0SiXUBgqtFRk8rGKd0z3LH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737178d15d7fdb4306168eb5be",
+        "https://i.scdn.co/image/ab67616d00001e027178d15d7fdb4306168eb5be",
+        "https://i.scdn.co/image/ab67616d000048517178d15d7fdb4306168eb5be"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1xZWd0EYAK16JpRdguF4Nr",
+      "type": "track",
+      "title": "Nightlife",
+      "artists": [
+        "Amon Tobin"
+      ],
+      "artist_ids": [
+        "3mvkWMe6swnknwscwvGCHO"
+      ],
+      "album": "Permutation",
+      "album_id": "7jxs0XY2yJS36PZCjUv4Hp",
+      "album_release_date": "1998-06-01",
+      "duration_ms": 389613,
+      "isrc": "GBCFB9807037",
+      "spotify_url": "https://open.spotify.com/track/1xZWd0EYAK16JpRdguF4Nr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4b7f65c78aa3618241c55db",
+        "https://i.scdn.co/image/ab67616d00001e02f4b7f65c78aa3618241c55db",
+        "https://i.scdn.co/image/ab67616d00004851f4b7f65c78aa3618241c55db"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "06qGr4vb1DVURGi9EUnrJR",
+      "type": "track",
+      "title": "Mr Paris's Monsters",
+      "artists": [
+        "Two Lone Swordsmen"
+      ],
+      "artist_ids": [
+        "33Ztukerf3He8FeKk5acn8"
+      ],
+      "album": "Stay Down",
+      "album_id": "6UUJq06fTAr9H7xLiE1VFS",
+      "album_release_date": "1998-10-19",
+      "duration_ms": 227773,
+      "isrc": "GBBPW9800098",
+      "spotify_url": "https://open.spotify.com/track/06qGr4vb1DVURGi9EUnrJR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27392f9a000a881a5496fa62b6d",
+        "https://i.scdn.co/image/ab67616d00001e0292f9a000a881a5496fa62b6d",
+        "https://i.scdn.co/image/ab67616d0000485192f9a000a881a5496fa62b6d"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0RpxicVhsAmUPeb0QYS6xC",
+      "type": "track",
+      "title": "Second Aethyr",
+      "artists": [
+        "Tarwater"
+      ],
+      "artist_ids": [
+        "3TjDnMzp8ezc6SgJ7DS9AZ"
+      ],
+      "album": "Rabbit Moon Revisited",
+      "album_id": "2I5IRHka5vOyVwQ3w79BeO",
+      "album_release_date": "1998-06-03",
+      "duration_ms": 295053,
+      "isrc": "DEX260990104",
+      "spotify_url": "https://open.spotify.com/track/0RpxicVhsAmUPeb0QYS6xC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273da49bf1d06835a002b17a5c1",
+        "https://i.scdn.co/image/ab67616d00001e02da49bf1d06835a002b17a5c1",
+        "https://i.scdn.co/image/ab67616d00004851da49bf1d06835a002b17a5c1"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "6XgEzDVC6bJvFywgPJiuKv",
+      "type": "track",
+      "title": "Sidonie",
+      "artists": [
+        "B. Fleischmann"
+      ],
+      "artist_ids": [
+        "2iKhiHxzHrGCmFlTxCPUOl"
+      ],
+      "album": "Sidonie",
+      "album_id": "4cPgwxpN2YIzXeVDcVJ2OK",
+      "album_release_date": "1999-11-01",
+      "duration_ms": 458880,
+      "isrc": "DEX269900601",
+      "spotify_url": "https://open.spotify.com/track/6XgEzDVC6bJvFywgPJiuKv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27367fb545213cc899223db34c0",
+        "https://i.scdn.co/image/ab67616d00001e0267fb545213cc899223db34c0",
+        "https://i.scdn.co/image/ab67616d0000485167fb545213cc899223db34c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3DdYMZGYWELQdOFLyurseP",
+      "type": "track",
+      "title": "Tequila Fish",
+      "artists": [
+        "Squarepusher"
+      ],
+      "artist_ids": [
+        "4mtHSXwIHihO6MWNq5Qoko"
+      ],
+      "album": "Big Loada",
+      "album_id": "0QnctTeHdyQqYptrzGnAmS",
+      "album_release_date": "1997-07-21",
+      "duration_ms": 368933,
+      "isrc": "GBBPW9700066",
+      "spotify_url": "https://open.spotify.com/track/3DdYMZGYWELQdOFLyurseP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27365589464f6c6621b90634547",
+        "https://i.scdn.co/image/ab67616d00001e0265589464f6c6621b90634547",
+        "https://i.scdn.co/image/ab67616d0000485165589464f6c6621b90634547"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2Pjz7YOnoCVN7pb4U9XE0w",
+      "type": "track",
+      "title": "Salamander",
+      "artists": [
+        "Isan"
+      ],
+      "artist_ids": [
+        "7a7MvRxJIoVblndypH8XgC"
+      ],
+      "album": "Salamander",
+      "album_id": "3sRB7I26O1gnlREMVWXqr3",
+      "album_release_date": "1999-11-01",
+      "duration_ms": 214146,
+      "isrc": "DEX269900304",
+      "spotify_url": "https://open.spotify.com/track/2Pjz7YOnoCVN7pb4U9XE0w",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318ba976d82de4277ffdb439b",
+        "https://i.scdn.co/image/ab67616d00001e0218ba976d82de4277ffdb439b",
+        "https://i.scdn.co/image/ab67616d0000485118ba976d82de4277ffdb439b"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "6UiDSIFkHMOhW8QxbccGb9",
+      "type": "track",
+      "title": "Poison",
+      "artists": [
+        "The Prodigy"
+      ],
+      "artist_ids": [
+        "4k1ELeJKT1ISyDv8JivPpB"
+      ],
+      "album": "Music for the Jilted Generation",
+      "album_id": "4qhJwKBr2ksxAUFjfJd3rb",
+      "album_release_date": "1994-04-04",
+      "duration_ms": 402466,
+      "isrc": "GBBKS9400116",
+      "spotify_url": "https://open.spotify.com/track/6UiDSIFkHMOhW8QxbccGb9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273864442f502b4c792917b3ba0",
+        "https://i.scdn.co/image/ab67616d00001e02864442f502b4c792917b3ba0",
+        "https://i.scdn.co/image/ab67616d00004851864442f502b4c792917b3ba0"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "0dq5kEZ4DTRVJgyWHMhtUk",
+      "type": "track",
+      "title": "Jah the Seventh Seal",
+      "artists": [
+        "Goldie",
+        "Dillinja",
+        "Mixed By: Dillinja"
+      ],
+      "artist_ids": [
+        "2SYqJ3uDLLXZNyZdLKBy4M",
+        "5CDTMeaU6dnv24n6e4uAtk",
+        "0bWNU1o7PO1Z5U8XlT1ZqD"
+      ],
+      "album": "Timeless",
+      "album_id": "67HPieOqDZ6G7WOM09Egbk",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 384253,
+      "isrc": "GBANR9500078",
+      "spotify_url": "https://open.spotify.com/track/0dq5kEZ4DTRVJgyWHMhtUk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f01599fdaf6fbc0a3d1e11c",
+        "https://i.scdn.co/image/ab67616d00001e020f01599fdaf6fbc0a3d1e11c",
+        "https://i.scdn.co/image/ab67616d000048510f01599fdaf6fbc0a3d1e11c"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0HSb1M8JyOxD8OiGriSzWL",
+      "type": "track",
+      "title": "The Private Psychedelic Reel",
+      "artists": [
+        "The Chemical Brothers"
+      ],
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "album": "Dig Your Own Hole",
+      "album_id": "0FjHy5dCyVROqDUl6f2VTK",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 561733,
+      "isrc": "GBAAA9700200",
+      "spotify_url": "https://open.spotify.com/track/0HSb1M8JyOxD8OiGriSzWL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273df9f87a1ff07a1bb500ad75f",
+        "https://i.scdn.co/image/ab67616d00001e02df9f87a1ff07a1bb500ad75f",
+        "https://i.scdn.co/image/ab67616d00004851df9f87a1ff07a1bb500ad75f"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1XjnISVEwdEuQuUyXMyGu3",
+      "type": "track",
+      "title": "Formula",
+      "artists": [
+        "Aphex Twin"
+      ],
+      "artist_ids": [
+        "6kBDZFXuLrZgHnvmPu9NsG"
+      ],
+      "album": "Windowlicker",
+      "album_id": "59wyQv8zUfLulyPYefI8vh",
+      "album_release_date": "1999-03-22",
+      "duration_ms": 347080,
+      "isrc": "GBBPW9900039",
+      "spotify_url": "https://open.spotify.com/track/1XjnISVEwdEuQuUyXMyGu3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273478bfd5562acad46103b858a",
+        "https://i.scdn.co/image/ab67616d00001e02478bfd5562acad46103b858a",
+        "https://i.scdn.co/image/ab67616d00004851478bfd5562acad46103b858a"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "0rCUsawuMHGo8FW65MTgsp",
+      "type": "track",
+      "title": "Autriche",
+      "artists": [
+        "Autechre"
+      ],
+      "artist_ids": [
+        "6WH1V41LwGDGmlPUhSZLHO"
+      ],
+      "album": "Incunabula",
+      "album_id": "3uQcFgoUvMlfYKy7GUPRXf",
+      "album_release_date": "1993-11-29",
+      "duration_ms": 415693,
+      "isrc": "GBBPW9300127",
+      "spotify_url": "https://open.spotify.com/track/0rCUsawuMHGo8FW65MTgsp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d95d559fcdb208dc8f2eeba6",
+        "https://i.scdn.co/image/ab67616d00001e02d95d559fcdb208dc8f2eeba6",
+        "https://i.scdn.co/image/ab67616d00004851d95d559fcdb208dc8f2eeba6"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "67Hna13dNDkZvBpTXRIaOJ",
+      "type": "track",
+      "title": "Teardrop",
+      "artists": [
+        "Massive Attack",
+        "Elizabeth Fraser"
+      ],
+      "artist_ids": [
+        "6FXMGgJwohJLUSr5nVlf9X",
+        "791Z3924aa619hZ3xsOJEx"
+      ],
+      "album": "Mezzanine",
+      "album_id": "49MNmJhZQewjt06rpwp6QR",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 330773,
+      "isrc": "GBAAA9800322",
+      "spotify_url": "https://open.spotify.com/track/67Hna13dNDkZvBpTXRIaOJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+        "https://i.scdn.co/image/ab67616d00001e022fcb0a3c7a66e516b11cd26e",
+        "https://i.scdn.co/image/ab67616d000048512fcb0a3c7a66e516b11cd26e"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "7AfbtT8GN1iv3Crb11NaVI",
+      "type": "track",
+      "title": "Telephasic Workshop",
+      "artists": [
+        "Boards of Canada"
+      ],
+      "artist_ids": [
+        "2VAvhf61GgLYmC6C8anyX1"
+      ],
+      "album": "Music Has The Right To Children",
+      "album_id": "6LZiNXaDvhzvnXUubVOmNU",
+      "album_release_date": "1998-04-20",
+      "duration_ms": 395480,
+      "isrc": "GBBPW9800013",
+      "spotify_url": "https://open.spotify.com/track/7AfbtT8GN1iv3Crb11NaVI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739effb26eea559ce6f3fed751",
+        "https://i.scdn.co/image/ab67616d00001e029effb26eea559ce6f3fed751",
+        "https://i.scdn.co/image/ab67616d000048519effb26eea559ce6f3fed751"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "0KrA8Kl3KpZN0Nl7pYT4pa",
+      "type": "track",
+      "title": "Stupid Fambaloo",
+      "artists": [
+        "Matmos"
+      ],
+      "artist_ids": [
+        "0xBkYJzwFzcIYev4fOkvk0"
+      ],
+      "album": "Quasi-Objects",
+      "album_id": "39MSmCRaxMfDd0UK7RL1Db",
+      "album_release_date": "1998-06-16",
+      "duration_ms": 294400,
+      "isrc": "USMTD0038101",
+      "spotify_url": "https://open.spotify.com/track/0KrA8Kl3KpZN0Nl7pYT4pa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dad8a37606756b9956f77fd6",
+        "https://i.scdn.co/image/ab67616d00001e02dad8a37606756b9956f77fd6",
+        "https://i.scdn.co/image/ab67616d00004851dad8a37606756b9956f77fd6"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "0ndG85wnRh0q02oRRM81ZT",
+      "type": "track",
+      "title": "Star Fruits Surf Rider",
+      "artists": [
+        "Cornelius"
+      ],
+      "artist_ids": [
+        "2vJObElaIZWYDLpiXiJMo9"
+      ],
+      "album": "Fantasma (Remastered)",
+      "album_id": "3Wml3n8kxQ1S14zXynLduY",
+      "album_release_date": "1998-03-24",
+      "duration_ms": 347760,
+      "isrc": "JPWPO1071083",
+      "spotify_url": "https://open.spotify.com/track/0ndG85wnRh0q02oRRM81ZT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273869f7cf031b24df4dbb1f778",
+        "https://i.scdn.co/image/ab67616d00001e02869f7cf031b24df4dbb1f778",
+        "https://i.scdn.co/image/ab67616d00004851869f7cf031b24df4dbb1f778"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "1pKYYY0dkg23sQQXi0Q5zN",
+      "type": "track",
+      "title": "Around the World",
+      "artists": [
+        "Daft Punk"
+      ],
+      "artist_ids": [
+        "4tZwfgrHOc3mvqYlEYSvVi"
+      ],
+      "album": "Homework",
+      "album_id": "5uRdvUR7xCnHmUW8n64n9y",
+      "album_release_date": "1997-01-17",
+      "duration_ms": 429533,
+      "isrc": "GBDUW0600009",
+      "spotify_url": "https://open.spotify.com/track/1pKYYY0dkg23sQQXi0Q5zN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ac778cc7d88779f74d33311",
+        "https://i.scdn.co/image/ab67616d00001e028ac778cc7d88779f74d33311",
+        "https://i.scdn.co/image/ab67616d000048518ac778cc7d88779f74d33311"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "1lLacHBitnE9H4bdN3CefH",
+      "type": "track",
+      "title": "Red Alert",
+      "artists": [
+        "Basement Jaxx",
+        "Blu James"
+      ],
+      "artist_ids": [
+        "4YrKBkKSVeqDamzBPWVnSJ",
+        "7al6k3rnK5Nx516gKPl6Gw"
+      ],
+      "album": "Remedy",
+      "album_id": "5l7GOQvdeovtIAFmaHXshb",
+      "album_release_date": "1999-05-10",
+      "duration_ms": 257400,
+      "isrc": "GBBKS9800247",
+      "spotify_url": "https://open.spotify.com/track/1lLacHBitnE9H4bdN3CefH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27301f3ee8546b72949817bd523",
+        "https://i.scdn.co/image/ab67616d00001e0201f3ee8546b72949817bd523",
+        "https://i.scdn.co/image/ab67616d0000485101f3ee8546b72949817bd523"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "1a9maLxqpx3cxjY1lTj62B",
+      "type": "track",
+      "title": "Midnight In A Perfect World",
+      "artists": [
+        "DJ Shadow"
+      ],
+      "artist_ids": [
+        "5CE2IfdYZEQGIDsfiRm8SI"
+      ],
+      "album": "Endtroducing.....",
+      "album_id": "4tUVkNYSFrrEqqrxBQW9PN",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 298373,
+      "isrc": "GBAQH9600061",
+      "spotify_url": "https://open.spotify.com/track/1a9maLxqpx3cxjY1lTj62B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+        "https://i.scdn.co/image/ab67616d00001e02c02294cf9b5ec88cd939a8a6",
+        "https://i.scdn.co/image/ab67616d00004851c02294cf9b5ec88cd939a8a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "1sSi3EsExV4daOBJlHtLDC",
+      "type": "track",
+      "title": "Timber - Original Version",
+      "artists": [
+        "Coldcut",
+        "Hexstatic"
+      ],
+      "artist_ids": [
+        "5wnhqlZzXIq8aO9awQO2ND",
+        "3H24Sx4OTtMrkpQlcpGLtu"
+      ],
+      "album": "Timber",
+      "album_id": "0VoA9j1gNznYv9YsmhDcxs",
+      "album_release_date": "1998-01-22",
+      "duration_ms": 270733,
+      "isrc": "GBCFB9801010",
+      "spotify_url": "https://open.spotify.com/track/1sSi3EsExV4daOBJlHtLDC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a74668f196924f5e4ed084c",
+        "https://i.scdn.co/image/ab67616d00001e029a74668f196924f5e4ed084c",
+        "https://i.scdn.co/image/ab67616d000048519a74668f196924f5e4ed084c"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "1VyDL5vHFwuCRop2a0ijCv",
+      "type": "track",
+      "title": "Breather",
+      "artists": [
+        "Laika"
+      ],
+      "artist_ids": [
+        "1ktqCH9OrzelCu4cpUT1oR"
+      ],
+      "album": "Sounds of the Satellites",
+      "album_id": "51FoRkdxXCk77EDTSnA57Y",
+      "album_release_date": "1997-02-24",
+      "duration_ms": 436280,
+      "isrc": "GBBNZ9700002",
+      "spotify_url": "https://open.spotify.com/track/1VyDL5vHFwuCRop2a0ijCv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d750392fe8e4f84f1fb0c99",
+        "https://i.scdn.co/image/ab67616d00001e025d750392fe8e4f84f1fb0c99",
+        "https://i.scdn.co/image/ab67616d000048515d750392fe8e4f84f1fb0c99"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "1QeY84X5hszpYCEHFKejQC",
+      "type": "track",
+      "title": "We Who Are Not As Others - Edited",
+      "artists": [
+        "4hero"
+      ],
+      "artist_ids": [
+        "1BlBZ9jQGOjmj6Zykgg43L"
+      ],
+      "album": "Two Pages",
+      "album_id": "5k4w88bM5Ldvwhu9zDcKhM",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 476733,
+      "isrc": "GBF089800672",
+      "spotify_url": "https://open.spotify.com/track/1QeY84X5hszpYCEHFKejQC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396c05bb21deb89979f9acebb",
+        "https://i.scdn.co/image/ab67616d00001e0296c05bb21deb89979f9acebb",
+        "https://i.scdn.co/image/ab67616d0000485196c05bb21deb89979f9acebb"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "4Z8jptUDjJDuxBf0pSOvSi",
+      "type": "track",
+      "title": "Brace Yourself Jason",
+      "artists": [
+        "µ-Ziq"
+      ],
+      "artist_ids": [
+        "7AiamoV760pPGGM5PbOC6X"
+      ],
+      "album": "Lunatic Harness",
+      "album_id": "5Rc5G86a4zX96HlyHYeGsX",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 382373,
+      "isrc": "GBAAA9710846",
+      "spotify_url": "https://open.spotify.com/track/4Z8jptUDjJDuxBf0pSOvSi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27351820f26a694955ef4425db8",
+        "https://i.scdn.co/image/ab67616d00001e0251820f26a694955ef4425db8",
+        "https://i.scdn.co/image/ab67616d0000485151820f26a694955ef4425db8"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "5Sh9v7RwibuV34tdjscwx5",
+      "type": "track",
+      "title": "Right Here, Right Now",
+      "artists": [
+        "Fatboy Slim"
+      ],
+      "artist_ids": [
+        "4Y7tXHSEejGu1vQ9bwDdXW"
+      ],
+      "album": "You've Come a Long Way Baby",
+      "album_id": "0J43YxxLFPZxIrCd12LRuN",
+      "album_release_date": "1998-10-19",
+      "duration_ms": 387706,
+      "isrc": "GBBMQ9900047",
+      "spotify_url": "https://open.spotify.com/track/5Sh9v7RwibuV34tdjscwx5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a67f5b073aa23dd4155b556b",
+        "https://i.scdn.co/image/ab67616d00001e02a67f5b073aa23dd4155b556b",
+        "https://i.scdn.co/image/ab67616d00004851a67f5b073aa23dd4155b556b"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "4iBgmqQ0cPGyRPGMyySiaB",
+      "type": "track",
+      "title": "March Of The Pigs",
+      "artists": [
+        "Nine Inch Nails"
+      ],
+      "artist_ids": [
+        "0X380XXQSNBYuleKzav5UO"
+      ],
+      "album": "The Downward Spiral (Deluxe Edition)",
+      "album_id": "5I7lLu8xXJfGRdFUqHaLQU",
+      "album_release_date": "1994-03-08",
+      "duration_ms": 178426,
+      "isrc": "USIR19400528",
+      "spotify_url": "https://open.spotify.com/track/4iBgmqQ0cPGyRPGMyySiaB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734078c255069c0e7a2553fa4a",
+        "https://i.scdn.co/image/ab67616d00001e024078c255069c0e7a2553fa4a",
+        "https://i.scdn.co/image/ab67616d000048514078c255069c0e7a2553fa4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "1JfrKj59dl3rrpzShRf9If",
+      "type": "track",
+      "title": "Children - Dream Version",
+      "artists": [
+        "Robert Miles"
+      ],
+      "artist_ids": [
+        "2YVF0Ou5zIc4mpgtLIlGN0"
+      ],
+      "album": "Dreamland",
+      "album_id": "1XL0X5szAJw8vY9GrP2HUC",
+      "album_release_date": "1996-05-21",
+      "duration_ms": 426106,
+      "isrc": "ITA169600001",
+      "spotify_url": "https://open.spotify.com/track/1JfrKj59dl3rrpzShRf9If",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a919df21d8a90b131b432dcf",
+        "https://i.scdn.co/image/ab67616d00001e02a919df21d8a90b131b432dcf",
+        "https://i.scdn.co/image/ab67616d00004851a919df21d8a90b131b432dcf"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "6T10XPeC9X5xEaD6tMcK6M",
+      "type": "track",
+      "title": "All I Need (feat. Beth Hirsch)",
+      "artists": [
+        "Air",
+        "Beth Hirsch"
+      ],
+      "artist_ids": [
+        "1P6U1dCeHxPui5pIrGmndZ",
+        "7a1nGgiWVcRP4PV6xkXQ96"
+      ],
+      "album": "Moon Safari",
+      "album_id": "5dmYtZVJ1bG9RyrZBRrkOA",
+      "album_release_date": "1998-01-16",
+      "duration_ms": 268306,
+      "isrc": "FRS639700570",
+      "spotify_url": "https://open.spotify.com/track/6T10XPeC9X5xEaD6tMcK6M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f175f7e9aa80290164db00a3",
+        "https://i.scdn.co/image/ab67616d00001e02f175f7e9aa80290164db00a3",
+        "https://i.scdn.co/image/ab67616d00004851f175f7e9aa80290164db00a3"
+      ],
+      "local": false
+    }
+  ]
+}

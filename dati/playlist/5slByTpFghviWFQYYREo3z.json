@@ -1,0 +1,186 @@
+{
+  "spotify_id": "5slByTpFghviWFQYYREo3z",
+  "name": "Musicabbona - 7 x 7 - 2026 - 32*",
+  "description": "A cura di Piero Lamancusa",
+  "spotify_url": "https://open.spotify.com/playlist/5slByTpFghviWFQYYREo3z",
+  "snapshot_id": "AAAABlr8sPROTL/82kadkJfo1Pg85DKi",
+  "detected_at": "2026-12-18T00:42:53+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "italian",
+    "noise rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2pnnVAZHbi55XNQqFjJsN6",
+      "type": "track",
+      "title": "Nuccini",
+      "artists": [
+        "Sorge"
+      ],
+      "artist_ids": [
+        "3yxC2L5TpTDaGR8zK9yDSZ"
+      ],
+      "album": "La guerra di domani",
+      "album_id": "0d79Nqcl43oF3I5VhLb1Em",
+      "album_release_date": "2016-02-05",
+      "duration_ms": 231133,
+      "isrc": "ITP841500154",
+      "spotify_url": "https://open.spotify.com/track/2pnnVAZHbi55XNQqFjJsN6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324db484a324f0c471e841d03",
+        "https://i.scdn.co/image/ab67616d00001e0224db484a324f0c471e841d03",
+        "https://i.scdn.co/image/ab67616d0000485124db484a324f0c471e841d03"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "54DvDAAxKd4N2Lf4xZn0lt",
+      "type": "track",
+      "title": "Filemone E Bauci",
+      "artists": [
+        "Amor Fou"
+      ],
+      "artist_ids": [
+        "4HdtZZffUwt0Y6wdeHNJnq"
+      ],
+      "album": "I Moralisti",
+      "album_id": "14uazNZ0U1sLQ4Yq6HMyGk",
+      "album_release_date": "2010-01-01",
+      "duration_ms": 475102,
+      "isrc": "ITD001000042",
+      "spotify_url": "https://open.spotify.com/track/54DvDAAxKd4N2Lf4xZn0lt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a28caa6f5cf7f57b0b96083d",
+        "https://i.scdn.co/image/ab67616d00001e02a28caa6f5cf7f57b0b96083d",
+        "https://i.scdn.co/image/ab67616d00004851a28caa6f5cf7f57b0b96083d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6uFhAUZNkaeXw3PA7qYkCJ",
+      "type": "track",
+      "title": "Suprema",
+      "artists": [
+        "Moltheni"
+      ],
+      "artist_ids": [
+        "0HGWx9YOM3K0EbEZkU7FR1"
+      ],
+      "album": "Ingrediente novus",
+      "album_id": "0EZm67HkBZScCWgwLxz9Kt",
+      "album_release_date": "2009-11-15",
+      "duration_ms": 331400,
+      "isrc": "ITK210900097",
+      "spotify_url": "https://open.spotify.com/track/6uFhAUZNkaeXw3PA7qYkCJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733900d088915785ad7e68605c",
+        "https://i.scdn.co/image/ab67616d00001e023900d088915785ad7e68605c",
+        "https://i.scdn.co/image/ab67616d000048513900d088915785ad7e68605c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0XqPpEyfhArYd4dKufeKVz",
+      "type": "track",
+      "title": "Fuochi II (Occhi lucidi nella notte)",
+      "artists": [
+        "Lalli",
+        "Mario Congiu"
+      ],
+      "artist_ids": [
+        "5N5KOW2suXLGqtG5Wqzaph",
+        "0sjEsxc5ZTTyzZhupZu5LS"
+      ],
+      "album": "Tempo di vento",
+      "album_id": "2WgWu9df1Wu4Cldrj8Ai7W",
+      "album_release_date": "1998-05-15",
+      "duration_ms": 275360,
+      "isrc": "ITI401256104",
+      "spotify_url": "https://open.spotify.com/track/0XqPpEyfhArYd4dKufeKVz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9f4365f35bb5e194588ca4d",
+        "https://i.scdn.co/image/ab67616d00001e02c9f4365f35bb5e194588ca4d",
+        "https://i.scdn.co/image/ab67616d00004851c9f4365f35bb5e194588ca4d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "64qVL4ikDlpqIQVRdVtI2m",
+      "type": "track",
+      "title": "Caminanti",
+      "artists": [
+        "Cesare Basile"
+      ],
+      "artist_ids": [
+        "7xpCcqbco7QJYDnI4qumgr"
+      ],
+      "album": "S/T",
+      "album_id": "1lZ1brQ5UmbuNYkKbzKd8e",
+      "album_release_date": "2012",
+      "duration_ms": 164280,
+      "isrc": "US6R21230320",
+      "spotify_url": "https://open.spotify.com/track/64qVL4ikDlpqIQVRdVtI2m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef93b9beb94dcf26ec740bcb",
+        "https://i.scdn.co/image/ab67616d00001e02ef93b9beb94dcf26ec740bcb",
+        "https://i.scdn.co/image/ab67616d00004851ef93b9beb94dcf26ec740bcb"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5wnPs2Ps125TnaS2B3aHWI",
+      "type": "track",
+      "title": "Bellezza",
+      "artists": [
+        "Marlene Kuntz"
+      ],
+      "artist_ids": [
+        "1koU3PYin1x0g79oU9VB4A"
+      ],
+      "album": "Bianco Sporco",
+      "album_id": "4yxtT8ty6uza36ajc0TlTf",
+      "album_release_date": "2005-01-01",
+      "duration_ms": 245040,
+      "isrc": "ITD000500078",
+      "spotify_url": "https://open.spotify.com/track/5wnPs2Ps125TnaS2B3aHWI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d74eb90db93c982fce7ecf3",
+        "https://i.scdn.co/image/ab67616d00001e023d74eb90db93c982fce7ecf3",
+        "https://i.scdn.co/image/ab67616d000048513d74eb90db93c982fce7ecf3"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0iwiNidxla1P4Rt2DVuUIu",
+      "type": "track",
+      "title": "Cronaca Montana",
+      "artists": [
+        "PGR Per Grazia Ricevuta"
+      ],
+      "artist_ids": [
+        "2Y3CBpoxTeB5zE5qHfZUda"
+      ],
+      "album": "Ultime Notizie Di Cronaca",
+      "album_id": "5ritunEqdUVpNj5HDKi0Bw",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 273960,
+      "isrc": "ITUM70900236",
+      "spotify_url": "https://open.spotify.com/track/0iwiNidxla1P4Rt2DVuUIu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273167c657ca4d9482f2726ba25",
+        "https://i.scdn.co/image/ab67616d00001e02167c657ca4d9482f2726ba25",
+        "https://i.scdn.co/image/ab67616d00004851167c657ca4d9482f2726ba25"
+      ],
+      "local": false
+    }
+  ]
+}

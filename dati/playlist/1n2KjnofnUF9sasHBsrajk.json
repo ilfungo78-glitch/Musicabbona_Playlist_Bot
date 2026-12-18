@@ -1,0 +1,1495 @@
+{
+  "spotify_id": "1n2KjnofnUF9sasHBsrajk",
+  "name": "Musicabbona 13 - San Valentino o di amori e disamori",
+  "description": "Per cuori più o meno romantici",
+  "spotify_url": "https://open.spotify.com/playlist/1n2KjnofnUF9sasHBsrajk",
+  "snapshot_id": "AAAARYVONxI0dsmqRsbBeCIWtkO2d65s",
+  "detected_at": "2026-12-18T02:05:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "pop",
+    "singer-songwriter",
+    "italian",
+    "jazz",
+    "post-punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "537IPiZTZ1GVcohzFHAHf5",
+      "type": "track",
+      "title": "To Bring You My Love",
+      "artists": [
+        "PJ Harvey"
+      ],
+      "artist_ids": [
+        "12VaqyEhgwDRuFfEqbnrpz"
+      ],
+      "album": "To Bring You My Love",
+      "album_id": "2yMg8ronKfVDHngnlLNnl8",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 331600,
+      "isrc": "GBAAN9500033",
+      "spotify_url": "https://open.spotify.com/track/537IPiZTZ1GVcohzFHAHf5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ea4af8437d78b607f30c8f0",
+        "https://i.scdn.co/image/ab67616d00001e026ea4af8437d78b607f30c8f0",
+        "https://i.scdn.co/image/ab67616d000048516ea4af8437d78b607f30c8f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3mxArYKgaBlVVTLYrNnms9",
+      "type": "track",
+      "title": "Going Down/ Love In An Elevator",
+      "artists": [
+        "Aerosmith"
+      ],
+      "artist_ids": [
+        "7Ey4PD4MYsKc5I2dolUwbH"
+      ],
+      "album": "Pump",
+      "album_id": "2WXQrFpRtf1FVSS70D5TVT",
+      "album_release_date": "1989-01-01",
+      "duration_ms": 338866,
+      "isrc": "USGF19925403",
+      "spotify_url": "https://open.spotify.com/track/3mxArYKgaBlVVTLYrNnms9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737286808a6e05a3c35d100db6",
+        "https://i.scdn.co/image/ab67616d00001e027286808a6e05a3c35d100db6",
+        "https://i.scdn.co/image/ab67616d000048517286808a6e05a3c35d100db6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7JvTheiFwSaMFXFEbHnStK",
+      "type": "track",
+      "title": "Crystal",
+      "artists": [
+        "New Order"
+      ],
+      "artist_ids": [
+        "0yNLKJebCb8Aueb54LYya3"
+      ],
+      "album": "Get Ready",
+      "album_id": "4HFohweHxrMPrLjW2wkBdn",
+      "album_release_date": "2001-06-18",
+      "duration_ms": 410026,
+      "isrc": "GBAAP0100417",
+      "spotify_url": "https://open.spotify.com/track/7JvTheiFwSaMFXFEbHnStK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27346e7528882aee1cc33edb3bc",
+        "https://i.scdn.co/image/ab67616d00001e0246e7528882aee1cc33edb3bc",
+        "https://i.scdn.co/image/ab67616d0000485146e7528882aee1cc33edb3bc"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "73AnjgXiu0F4OGY7vpAMZW",
+      "type": "track",
+      "title": "E' Colpa Mia",
+      "artists": [
+        "Il Teatro Degli Orrori"
+      ],
+      "artist_ids": [
+        "0yytxwS39QiLpI9GM7cOuL"
+      ],
+      "album": "A Sangue Freddo",
+      "album_id": "3ekzo20DEpI64mhcf8l8ru",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 328333,
+      "isrc": "ITP840900460",
+      "spotify_url": "https://open.spotify.com/track/73AnjgXiu0F4OGY7vpAMZW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b7bcf2f5f24026eb491eecf2",
+        "https://i.scdn.co/image/ab67616d00001e02b7bcf2f5f24026eb491eecf2",
+        "https://i.scdn.co/image/ab67616d00004851b7bcf2f5f24026eb491eecf2"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6i81qFkru6Kj1IEsB7KNp2",
+      "type": "track",
+      "title": "Just Breathe",
+      "artists": [
+        "Pearl Jam"
+      ],
+      "artist_ids": [
+        "1w5Kfo2jwwIPruYS2UWh56"
+      ],
+      "album": "Backspacer",
+      "album_id": "4DCwNXpnKEBYbls0T4LQzN",
+      "album_release_date": "2009-09-19",
+      "duration_ms": 215853,
+      "isrc": "USA320900005",
+      "spotify_url": "https://open.spotify.com/track/6i81qFkru6Kj1IEsB7KNp2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cd1c5e0054c122d9aa3f829a",
+        "https://i.scdn.co/image/ab67616d00001e02cd1c5e0054c122d9aa3f829a",
+        "https://i.scdn.co/image/ab67616d00004851cd1c5e0054c122d9aa3f829a"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5fdNHVZHbWB1AaXk4RBGVD",
+      "type": "track",
+      "title": "Just the Two of Us",
+      "artists": [
+        "Grover Washington, Jr.",
+        "Bill Withers"
+      ],
+      "artist_ids": [
+        "05YVYeV4HxYp5rrWalvuE1",
+        "1ThoqLcyIYvZn7iWbj8fsj"
+      ],
+      "album": "Winelight",
+      "album_id": "50gtvo0hufJj06ipbOjAiU",
+      "album_release_date": "1980-10-04",
+      "duration_ms": 443773,
+      "isrc": "USEE10900522",
+      "spotify_url": "https://open.spotify.com/track/5fdNHVZHbWB1AaXk4RBGVD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eae133b6919752b949a5da45",
+        "https://i.scdn.co/image/ab67616d00001e02eae133b6919752b949a5da45",
+        "https://i.scdn.co/image/ab67616d00004851eae133b6919752b949a5da45"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0uqoRVmmU2WM9iDgQBf23R",
+      "type": "track",
+      "title": "My Funny Valentine",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "artist_ids": [
+        "5V0MlUE1Bft0mbLlND7FJz"
+      ],
+      "album": "Ella Fitzgerald Sings The Rodgers And Hart Song Book",
+      "album_id": "3DXgUbJhOxidQC3l0tegY9",
+      "album_release_date": "1956-01-01",
+      "duration_ms": 235200,
+      "isrc": "USUM71203594",
+      "spotify_url": "https://open.spotify.com/track/0uqoRVmmU2WM9iDgQBf23R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a54a21b1575c1985f768ab1",
+        "https://i.scdn.co/image/ab67616d00001e029a54a21b1575c1985f768ab1",
+        "https://i.scdn.co/image/ab67616d000048519a54a21b1575c1985f768ab1"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "1nwLRM87xjWVDqFgot2dG3",
+      "type": "track",
+      "title": "Amore che vieni, amore che vai",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Da Genova...",
+      "album_id": "2BdqIOpV0UkCwbJJf8T9FT",
+      "album_release_date": "1999-12-24",
+      "duration_ms": 168173,
+      "isrc": "ITB007070545",
+      "spotify_url": "https://open.spotify.com/track/1nwLRM87xjWVDqFgot2dG3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734080964bf23ad2322e8c9566",
+        "https://i.scdn.co/image/ab67616d00001e024080964bf23ad2322e8c9566",
+        "https://i.scdn.co/image/ab67616d000048514080964bf23ad2322e8c9566"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7o6OZgnzvZu61aJUHUNELT",
+      "type": "track",
+      "title": "Se ti tagliassero a pezzetti",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Fabrizio De André Opere Complete",
+      "album_id": "4O3H3CcqEyK7J5T7rhVf72",
+      "album_release_date": "1999-12-03",
+      "duration_ms": 300053,
+      "isrc": "ITB008170533",
+      "spotify_url": "https://open.spotify.com/track/7o6OZgnzvZu61aJUHUNELT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273788e773b7e1a6fc48f4b6149",
+        "https://i.scdn.co/image/ab67616d00001e02788e773b7e1a6fc48f4b6149",
+        "https://i.scdn.co/image/ab67616d00004851788e773b7e1a6fc48f4b6149"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0Yfpc5zHc9pElVCQ1bPlF4",
+      "type": "track",
+      "title": "This Love",
+      "artists": [
+        "Pantera"
+      ],
+      "artist_ids": [
+        "14pVkFUHDL207LzLHtSA18"
+      ],
+      "album": "Vulgar Display of Power",
+      "album_id": "7kW0cpKgSVsEqcc8xgbSb0",
+      "album_release_date": "1992",
+      "duration_ms": 393706,
+      "isrc": "USEE10170090",
+      "spotify_url": "https://open.spotify.com/track/0Yfpc5zHc9pElVCQ1bPlF4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273347c0a40c1e3f0c890a6d9d6",
+        "https://i.scdn.co/image/ab67616d00001e02347c0a40c1e3f0c890a6d9d6",
+        "https://i.scdn.co/image/ab67616d00004851347c0a40c1e3f0c890a6d9d6"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3uliGwmB52ZA7brgpZMzyH",
+      "type": "track",
+      "title": "Love Is A Losing Game",
+      "artists": [
+        "Amy Winehouse"
+      ],
+      "artist_ids": [
+        "6Q192DXotxtaysaqNPy5yR"
+      ],
+      "album": "Back To Black (Deluxe Edition)",
+      "album_id": "0E4xv5gPjykrwBgBZzI8XG",
+      "album_release_date": "2006",
+      "duration_ms": 155413,
+      "isrc": "GBUM70603489",
+      "spotify_url": "https://open.spotify.com/track/3uliGwmB52ZA7brgpZMzyH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27376ffb5b5ab045d22c81235c1",
+        "https://i.scdn.co/image/ab67616d00001e0276ffb5b5ab045d22c81235c1",
+        "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3OwtuzRo8mc7lgsBau9MWk",
+      "type": "track",
+      "title": "Where the Wild Roses Grow - 2011 - Remaster",
+      "artists": [
+        "Nick Cave & The Bad Seeds",
+        "Kylie Minogue"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q",
+        "4RVnAU35WRWra6OZ3CbbMA"
+      ],
+      "album": "Murder Ballads (2011 Remastered Version)",
+      "album_id": "0SJIg249cRWdGWEcqXsYyW",
+      "album_release_date": "1996",
+      "duration_ms": 237080,
+      "isrc": "GBAJH1000593",
+      "spotify_url": "https://open.spotify.com/track/3OwtuzRo8mc7lgsBau9MWk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6d53991e9eced932ea15ef8",
+        "https://i.scdn.co/image/ab67616d00001e02f6d53991e9eced932ea15ef8",
+        "https://i.scdn.co/image/ab67616d00004851f6d53991e9eced932ea15ef8"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "3kxnqF2qClR89o4gOlda7J",
+      "type": "track",
+      "title": "L'innamorato",
+      "artists": [
+        "Edda"
+      ],
+      "artist_ids": [
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "Semper biot",
+      "album_id": "6jeBorKtUdYt1rAxn2rdwD",
+      "album_release_date": "2009",
+      "duration_ms": 210133,
+      "isrc": "ITR140900304",
+      "spotify_url": "https://open.spotify.com/track/3kxnqF2qClR89o4gOlda7J",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312aa4e0094c2ff14dc837025",
+        "https://i.scdn.co/image/ab67616d00001e0212aa4e0094c2ff14dc837025",
+        "https://i.scdn.co/image/ab67616d0000485112aa4e0094c2ff14dc837025"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "6NCHThVkhTjxHac2LqB4yr",
+      "type": "track",
+      "title": "Un Pensiero D'Amore",
+      "artists": [
+        "Edda"
+      ],
+      "artist_ids": [
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "Graziosa Utopia",
+      "album_id": "09QFuqJl6DxhtU1ryHwJ0y",
+      "album_release_date": "2017-02-24",
+      "duration_ms": 204306,
+      "isrc": "ITR141701506",
+      "spotify_url": "https://open.spotify.com/track/6NCHThVkhTjxHac2LqB4yr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bed0ba9f27f077661665410d",
+        "https://i.scdn.co/image/ab67616d00001e02bed0ba9f27f077661665410d",
+        "https://i.scdn.co/image/ab67616d00004851bed0ba9f27f077661665410d"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "0K5I39R4ehtSCBDLktWyNY",
+      "type": "track",
+      "title": "Kiss With A Fist",
+      "artists": [
+        "Florence + The Machine"
+      ],
+      "artist_ids": [
+        "1moxjboGR7GNWYIMWsRjgG"
+      ],
+      "album": "Lungs (International Version)",
+      "album_id": "3nr57SI49M8brif4qnXgD6",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 124240,
+      "isrc": "GBGEY0800062",
+      "spotify_url": "https://open.spotify.com/track/0K5I39R4ehtSCBDLktWyNY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730adf28d5d4441574162b2772",
+        "https://i.scdn.co/image/ab67616d00001e020adf28d5d4441574162b2772",
+        "https://i.scdn.co/image/ab67616d000048510adf28d5d4441574162b2772"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "39bPdmwFYJjOvDYS8n26Nk",
+      "type": "track",
+      "title": "La Vedova Bianca",
+      "artists": [
+        "Afterhours"
+      ],
+      "artist_ids": [
+        "4LAGemASxODFta2tWSAucy"
+      ],
+      "album": "Ballate Per Piccole Iene",
+      "album_id": "5pzSoKHuQaEYn4k8A04yDJ",
+      "album_release_date": "2005-01-01",
+      "duration_ms": 239266,
+      "isrc": "ITC530500046",
+      "spotify_url": "https://open.spotify.com/track/39bPdmwFYJjOvDYS8n26Nk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736fe46f7212ebbb45657bc785",
+        "https://i.scdn.co/image/ab67616d00001e026fe46f7212ebbb45657bc785",
+        "https://i.scdn.co/image/ab67616d000048516fe46f7212ebbb45657bc785"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "0YUXJhVqWxj2Li90j15cyk",
+      "type": "track",
+      "title": "Wild Love",
+      "artists": [
+        "Smog"
+      ],
+      "artist_ids": [
+        "2ajVJyxI4sHmTMtTA3ENko"
+      ],
+      "album": "Wild Love",
+      "album_id": "14wSHo8TMhRJG6FmkVW86a",
+      "album_release_date": "1995-03-27",
+      "duration_ms": 95333,
+      "isrc": "US58L0506002",
+      "spotify_url": "https://open.spotify.com/track/0YUXJhVqWxj2Li90j15cyk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308ce6cdeba2fb14a598b6163",
+        "https://i.scdn.co/image/ab67616d00001e0208ce6cdeba2fb14a598b6163",
+        "https://i.scdn.co/image/ab67616d0000485108ce6cdeba2fb14a598b6163"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "5dRr6p8HwgWWDB9Sk1Cefp",
+      "type": "track",
+      "title": "Anni di piombo",
+      "artists": [
+        "Virginiana Miller"
+      ],
+      "artist_ids": [
+        "6NGMOEzlFqBGNk3dfsRphx"
+      ],
+      "album": "Venga il regno",
+      "album_id": "2eI5XSGUln1rqkliFIHLpZ",
+      "album_release_date": "2013-09-17",
+      "duration_ms": 241533,
+      "isrc": "ITZI51200015",
+      "spotify_url": "https://open.spotify.com/track/5dRr6p8HwgWWDB9Sk1Cefp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27391b633cffe2a826c645f6c94",
+        "https://i.scdn.co/image/ab67616d00001e0291b633cffe2a826c645f6c94",
+        "https://i.scdn.co/image/ab67616d0000485191b633cffe2a826c645f6c94"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3FoOyde8QMHWotDeZPfOkA",
+      "type": "track",
+      "title": "Il trionfo dei tuoi occhi",
+      "artists": [
+        "Umberto Maria Giardini"
+      ],
+      "artist_ids": [
+        "1jUnq1j9h7jwhefWzS8r95"
+      ],
+      "album": "La dieta dell'imperatrice",
+      "album_id": "3VIPoiC8AX4P35uY8C3KrY",
+      "album_release_date": "2012-10-05",
+      "duration_ms": 228760,
+      "isrc": "ITP841200092",
+      "spotify_url": "https://open.spotify.com/track/3FoOyde8QMHWotDeZPfOkA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273562e8bf92a4502e38a8d9187",
+        "https://i.scdn.co/image/ab67616d00001e02562e8bf92a4502e38a8d9187",
+        "https://i.scdn.co/image/ab67616d00004851562e8bf92a4502e38a8d9187"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "5bnRp3TTKxDfSpQImwiYuI",
+      "type": "track",
+      "title": "Ciao Cuore",
+      "artists": [
+        "Riccardo Sinigallia"
+      ],
+      "artist_ids": [
+        "43wEeBstQu4lBC5V6oRdNG"
+      ],
+      "album": "CIAO CUORE",
+      "album_id": "0dGhy9vjtkcNHKpJCB52SI",
+      "album_release_date": "2018-09-14",
+      "duration_ms": 213559,
+      "isrc": "ITZ041800096",
+      "spotify_url": "https://open.spotify.com/track/5bnRp3TTKxDfSpQImwiYuI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736aface19be6f0977dcdcdde1",
+        "https://i.scdn.co/image/ab67616d00001e026aface19be6f0977dcdcdde1",
+        "https://i.scdn.co/image/ab67616d000048516aface19be6f0977dcdcdde1"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2wVBFocGd9OzFDyBKKfK6n",
+      "type": "track",
+      "title": "Sanacore",
+      "artists": [
+        "Almamegretta"
+      ],
+      "artist_ids": [
+        "7qE9giF76uQ8UcFwlZhiP6"
+      ],
+      "album": "Sanacore 1.9.9.5.",
+      "album_id": "6rynJEkQcyRdOLJcpFmEgR",
+      "album_release_date": "2019-10-11",
+      "duration_ms": 242133,
+      "isrc": "ITB209542304",
+      "spotify_url": "https://open.spotify.com/track/2wVBFocGd9OzFDyBKKfK6n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27335865255643e475dc60f4ee9",
+        "https://i.scdn.co/image/ab67616d00001e0235865255643e475dc60f4ee9",
+        "https://i.scdn.co/image/ab67616d0000485135865255643e475dc60f4ee9"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "4n3g7DKjJLUuinWeh2Rgbe",
+      "type": "track",
+      "title": "Amandoti",
+      "artists": [
+        "CCCP – Fedeli Alla Linea"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0"
+      ],
+      "album": "Epica Etica Etnica Pathos (2008 Remastered Edition)",
+      "album_id": "2fYFH9DiWDiWo63XG6nv9K",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 170626,
+      "isrc": "ITD000700409",
+      "spotify_url": "https://open.spotify.com/track/4n3g7DKjJLUuinWeh2Rgbe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732ee995d6aee8b2442ca4e52b",
+        "https://i.scdn.co/image/ab67616d00001e022ee995d6aee8b2442ca4e52b",
+        "https://i.scdn.co/image/ab67616d000048512ee995d6aee8b2442ca4e52b"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "1APu9lSrXWUarvP61myILk",
+      "type": "track",
+      "title": "Blue Valentines",
+      "artists": [
+        "Tom Waits"
+      ],
+      "artist_ids": [
+        "7x83XhcMbOTl1UdYsPTuZM"
+      ],
+      "album": "Blue Valentine (Remastered)",
+      "album_id": "2fgQN85UzwZMRIBTs06FjX",
+      "album_release_date": "1978-09-05",
+      "duration_ms": 350230,
+      "isrc": "USEP41718498",
+      "spotify_url": "https://open.spotify.com/track/1APu9lSrXWUarvP61myILk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739456e6961c9a705617b709ca",
+        "https://i.scdn.co/image/ab67616d00001e029456e6961c9a705617b709ca",
+        "https://i.scdn.co/image/ab67616d000048519456e6961c9a705617b709ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "0Ha6Oee9KzRwNxAbfznzYJ",
+      "type": "track",
+      "title": "The Passion of Lovers",
+      "artists": [
+        "Bauhaus"
+      ],
+      "artist_ids": [
+        "5N5tQ9Dx1h8Od7aRmGj7Fi"
+      ],
+      "album": "Mask",
+      "album_id": "6Cj5mXjHSi8eJ5jOAI8tsV",
+      "album_release_date": "1981",
+      "duration_ms": 231333,
+      "isrc": "GBAZP8100277",
+      "spotify_url": "https://open.spotify.com/track/0Ha6Oee9KzRwNxAbfznzYJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b61ddb2375b3bcfc8c91c12c",
+        "https://i.scdn.co/image/ab67616d00001e02b61ddb2375b3bcfc8c91c12c",
+        "https://i.scdn.co/image/ab67616d00004851b61ddb2375b3bcfc8c91c12c"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "75i9uW8CtJbQQ8iH3gwa8n",
+      "type": "track",
+      "title": "Malamore",
+      "artists": [
+        "Sikitikis"
+      ],
+      "artist_ids": [
+        "75uEEDAIDPzhDMHBjVUoyZ"
+      ],
+      "album": "Dischi Fuori Moda",
+      "album_id": "16vOtEXLjjfoYe9Bk7pVyJ",
+      "album_release_date": "2010-03-21",
+      "duration_ms": 192426,
+      "isrc": "ITY311000006",
+      "spotify_url": "https://open.spotify.com/track/75i9uW8CtJbQQ8iH3gwa8n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc0cc7ff210f150131272fa6",
+        "https://i.scdn.co/image/ab67616d00001e02dc0cc7ff210f150131272fa6",
+        "https://i.scdn.co/image/ab67616d00004851dc0cc7ff210f150131272fa6"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "0WQiDwKJclirSYG9v5tayI",
+      "type": "track",
+      "title": "There Is a Light That Never Goes Out - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ],
+      "artist_ids": [
+        "3yY2gUcIsjMr8hjo51PoJ8"
+      ],
+      "album": "The Queen Is Dead",
+      "album_id": "5Y0p2XCgRRIjna91aQE8q7",
+      "album_release_date": "1986-06-16",
+      "duration_ms": 244586,
+      "isrc": "GBCRL1100054",
+      "spotify_url": "https://open.spotify.com/track/0WQiDwKJclirSYG9v5tayI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736236778a208a15eb71079601",
+        "https://i.scdn.co/image/ab67616d00001e026236778a208a15eb71079601",
+        "https://i.scdn.co/image/ab67616d000048516236778a208a15eb71079601"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "53dQ3GNtlmmdtgD0Na4dbo",
+      "type": "track",
+      "title": "Che Diritti Ho Su Di Te",
+      "artists": [
+        "Bugo"
+      ],
+      "artist_ids": [
+        "01U4yWwtUKMckbI55OiT7g"
+      ],
+      "album": "Golia & Melchiorre",
+      "album_id": "1HcoltDycCCabTLM0dcw8q",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 193000,
+      "isrc": "ITH000400578",
+      "spotify_url": "https://open.spotify.com/track/53dQ3GNtlmmdtgD0Na4dbo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27356f59f1c1040973cc3162992",
+        "https://i.scdn.co/image/ab67616d00001e0256f59f1c1040973cc3162992",
+        "https://i.scdn.co/image/ab67616d0000485156f59f1c1040973cc3162992"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "0vrlOGhCwK3xqy1xNUQJHj",
+      "type": "track",
+      "title": "Obstacle 1",
+      "artists": [
+        "Interpol"
+      ],
+      "artist_ids": [
+        "3WaJSfKnzc65VDgmj2zU8B"
+      ],
+      "album": "Turn On The Bright Lights",
+      "album_id": "2OhUWm2KJay2YWeItU9YcH",
+      "album_release_date": "2002-08-20",
+      "duration_ms": 251293,
+      "isrc": "USMTD0254502",
+      "spotify_url": "https://open.spotify.com/track/0vrlOGhCwK3xqy1xNUQJHj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27349240ebf0c49e2d758fe6373",
+        "https://i.scdn.co/image/ab67616d00001e0249240ebf0c49e2d758fe6373",
+        "https://i.scdn.co/image/ab67616d0000485149240ebf0c49e2d758fe6373"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "2rn48d6ACa5rpLLnnowNQ0",
+      "type": "track",
+      "title": "Un anno d'amore",
+      "artists": [
+        "Mina"
+      ],
+      "artist_ids": [
+        "3HL1CyOnDLFJo1Rr8YBlKy"
+      ],
+      "album": "Studio Uno",
+      "album_id": "4kOeOxOX8Jr1wCgEQr7M3C",
+      "album_release_date": "2009",
+      "duration_ms": 193440,
+      "isrc": "ITA646500145",
+      "spotify_url": "https://open.spotify.com/track/2rn48d6ACa5rpLLnnowNQ0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738174a1fa676a01a9f2054f07",
+        "https://i.scdn.co/image/ab67616d00001e028174a1fa676a01a9f2054f07",
+        "https://i.scdn.co/image/ab67616d000048518174a1fa676a01a9f2054f07"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "2gmEnlP6D1LhpwwjUhKhxP",
+      "type": "track",
+      "title": "Senza fine",
+      "artists": [
+        "Gino Paoli"
+      ],
+      "artist_ids": [
+        "2taCySpDIEEa2mvo2k7xkH"
+      ],
+      "album": "Gino Paoli",
+      "album_id": "5HHkv12hXILK8G3mrhXmSL",
+      "album_release_date": "2001-01-25",
+      "duration_ms": 167800,
+      "isrc": "ITB006170537",
+      "spotify_url": "https://open.spotify.com/track/2gmEnlP6D1LhpwwjUhKhxP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273732342705698fda3b008afd2",
+        "https://i.scdn.co/image/ab67616d00001e02732342705698fda3b008afd2",
+        "https://i.scdn.co/image/ab67616d00004851732342705698fda3b008afd2"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "1HzsQ0ZQuWL4MPk6fEQzxE",
+      "type": "track",
+      "title": "Senza di te",
+      "artists": [
+        "Gazebo Penguins"
+      ],
+      "artist_ids": [
+        "7w6Xdr6KK4A4g9OySnUOUN"
+      ],
+      "album": "Legna",
+      "album_id": "1rHlMKl9spQ08GQ5kHiGHL",
+      "album_release_date": "2011-05-20",
+      "duration_ms": 143373,
+      "isrc": "USCHR1324575",
+      "spotify_url": "https://open.spotify.com/track/1HzsQ0ZQuWL4MPk6fEQzxE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27353d501ffdee492727f486e30",
+        "https://i.scdn.co/image/ab67616d00001e0253d501ffdee492727f486e30",
+        "https://i.scdn.co/image/ab67616d0000485153d501ffdee492727f486e30"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "3lAun9V0YdTlCSIEXPvfsY",
+      "type": "track",
+      "title": "La Vie en rose",
+      "artists": [
+        "Édith Piaf"
+      ],
+      "artist_ids": [
+        "1WPcVNert9hn7mHsPKDn7j"
+      ],
+      "album": "Edith Piaf - The Best Of",
+      "album_id": "6I2DFKuP1jIsibWllFGY3Q",
+      "album_release_date": "2008-10-13",
+      "duration_ms": 187733,
+      "isrc": "FRZ114700100",
+      "spotify_url": "https://open.spotify.com/track/3lAun9V0YdTlCSIEXPvfsY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738be513cb84934747b7d6abab",
+        "https://i.scdn.co/image/ab67616d00001e028be513cb84934747b7d6abab",
+        "https://i.scdn.co/image/ab67616d000048518be513cb84934747b7d6abab"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "0ZuQqcAPNEYyUxs614BzMr",
+      "type": "track",
+      "title": "Altrove",
+      "artists": [
+        "Morgan"
+      ],
+      "artist_ids": [
+        "6RUY9TXdPIoeOExtd9twr0"
+      ],
+      "album": "Canzoni Dell'Appartamento",
+      "album_id": "4XbtTCgviO0ez2bVeQAOV3",
+      "album_release_date": "2003-05-06",
+      "duration_ms": 343320,
+      "isrc": "ITM000300159",
+      "spotify_url": "https://open.spotify.com/track/0ZuQqcAPNEYyUxs614BzMr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00001e02c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00004851c9f7fc97fc2794c5d15e22a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 34,
+      "spotify_id": "7C6HtMkmjgzTWtAskepXmL",
+      "type": "track",
+      "title": "A Me Ricordi Il Mare (feat. Otto Ohm)",
+      "artists": [
+        "Daniele Silvestri",
+        "Otto Ohm"
+      ],
+      "artist_ids": [
+        "6q8f3fxaWqkXzkbxtKOzYF",
+        "6r8tmbZcGB2aY8ynK0nVWM"
+      ],
+      "album": "Il Latitante",
+      "album_id": "6aUsZJcJCteTsxfl1j48cS",
+      "album_release_date": "2007-03-02",
+      "duration_ms": 308000,
+      "isrc": "ITB000700116",
+      "spotify_url": "https://open.spotify.com/track/7C6HtMkmjgzTWtAskepXmL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f584ee41ca975be8f6a48eb0",
+        "https://i.scdn.co/image/ab67616d00001e02f584ee41ca975be8f6a48eb0",
+        "https://i.scdn.co/image/ab67616d00004851f584ee41ca975be8f6a48eb0"
+      ],
+      "local": false
+    },
+    {
+      "position": 35,
+      "spotify_id": "2hERMN4Fl5CdlEWiWrCLEX",
+      "type": "track",
+      "title": "A Three-Legged Workhorse",
+      "artists": [
+        "This Will Destroy You"
+      ],
+      "artist_ids": [
+        "0MG4LXIw7n4x0wjDc6WYXk"
+      ],
+      "album": "S/T",
+      "album_id": "72vAmnfrNfzORX6gG7p8Jf",
+      "album_release_date": "2007-01-08",
+      "duration_ms": 550653,
+      "isrc": "US76L0710406",
+      "spotify_url": "https://open.spotify.com/track/2hERMN4Fl5CdlEWiWrCLEX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27346db3c1d529e0d7c0f7430ce",
+        "https://i.scdn.co/image/ab67616d00001e0246db3c1d529e0d7c0f7430ce",
+        "https://i.scdn.co/image/ab67616d0000485146db3c1d529e0d7c0f7430ce"
+      ],
+      "local": false
+    },
+    {
+      "position": 36,
+      "spotify_id": "3onYsieuDICdVt5ULZSExF",
+      "type": "track",
+      "title": "Barefoot In The Park (feat. ROSALÍA)",
+      "artists": [
+        "James Blake",
+        "ROSALÍA"
+      ],
+      "artist_ids": [
+        "53KwLdlmrlCelAZMaLVZqU",
+        "7ltDVBr6mKbRvohxheJ9h1"
+      ],
+      "album": "Assume Form",
+      "album_id": "23dKNZpiadggKHrQgHLi3L",
+      "album_release_date": "2019-01-18",
+      "duration_ms": 211200,
+      "isrc": "GBUM71807978",
+      "spotify_url": "https://open.spotify.com/track/3onYsieuDICdVt5ULZSExF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739af56a54edacb6237b49fa2e",
+        "https://i.scdn.co/image/ab67616d00001e029af56a54edacb6237b49fa2e",
+        "https://i.scdn.co/image/ab67616d000048519af56a54edacb6237b49fa2e"
+      ],
+      "local": false
+    },
+    {
+      "position": 37,
+      "spotify_id": "515XcapFOMtOOiGU31UqNp",
+      "type": "track",
+      "title": "Rimmel",
+      "artists": [
+        "Francesco De Gregori"
+      ],
+      "artist_ids": [
+        "16FJYC4FqKhZXiXIzMI4ul"
+      ],
+      "album": "Rimmel",
+      "album_id": "5c1TMPBpOc4qJebACcOm7K",
+      "album_release_date": "1975-11-27",
+      "duration_ms": 220640,
+      "isrc": "ITB007401283",
+      "spotify_url": "https://open.spotify.com/track/515XcapFOMtOOiGU31UqNp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27361f0a08db269d1d99e913a58",
+        "https://i.scdn.co/image/ab67616d00001e0261f0a08db269d1d99e913a58",
+        "https://i.scdn.co/image/ab67616d0000485161f0a08db269d1d99e913a58"
+      ],
+      "local": false
+    },
+    {
+      "position": 38,
+      "spotify_id": "4GpXowC0cHpjoxP5ZYZywn",
+      "type": "track",
+      "title": "Deusa do Amor",
+      "artists": [
+        "Moreno Veloso"
+      ],
+      "artist_ids": [
+        "57IX1XTNL4DPilyY5pQsaK"
+      ],
+      "album": "Moreno Veloso Solo in Tokyo",
+      "album_id": "2Zpva2hppOpDesovKng8kB",
+      "album_release_date": "2011",
+      "duration_ms": 309520,
+      "isrc": "JPB461104205",
+      "spotify_url": "https://open.spotify.com/track/4GpXowC0cHpjoxP5ZYZywn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385006a9e13631871f03021b4",
+        "https://i.scdn.co/image/ab67616d00001e0285006a9e13631871f03021b4",
+        "https://i.scdn.co/image/ab67616d0000485185006a9e13631871f03021b4"
+      ],
+      "local": false
+    },
+    {
+      "position": 39,
+      "spotify_id": "352FuGmGJClPjojSYjNrXG",
+      "type": "track",
+      "title": "Já Sei Namorar - 2004 Digital Remaster",
+      "artists": [
+        "Tribalistas"
+      ],
+      "artist_ids": [
+        "4laQz4PaKeh2Hu6QL6evVD"
+      ],
+      "album": "Tribalistas",
+      "album_id": "1kNwLPweR4ieuoGvbm1kP1",
+      "album_release_date": "2002-01-01",
+      "duration_ms": 196933,
+      "isrc": "BRONE0400012",
+      "spotify_url": "https://open.spotify.com/track/352FuGmGJClPjojSYjNrXG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273663718a3cb1a4dc196aab349",
+        "https://i.scdn.co/image/ab67616d00001e02663718a3cb1a4dc196aab349",
+        "https://i.scdn.co/image/ab67616d00004851663718a3cb1a4dc196aab349"
+      ],
+      "local": false
+    },
+    {
+      "position": 40,
+      "spotify_id": "4bIeo029q0hlNl2d3XJ0iM",
+      "type": "track",
+      "title": "Love Is Here To Stay",
+      "artists": [
+        "Nat King Cole"
+      ],
+      "artist_ids": [
+        "7v4imS0moSyGdXyLgVTIV7"
+      ],
+      "album": "Sings For Two In Love",
+      "album_id": "1evRgENnDDNYH6KPjIFdQi",
+      "album_release_date": "1953-08-01",
+      "duration_ms": 169786,
+      "isrc": "USCA29001090",
+      "spotify_url": "https://open.spotify.com/track/4bIeo029q0hlNl2d3XJ0iM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738db55b7cb540f7ab7c344d1b",
+        "https://i.scdn.co/image/ab67616d00001e028db55b7cb540f7ab7c344d1b",
+        "https://i.scdn.co/image/ab67616d000048518db55b7cb540f7ab7c344d1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 41,
+      "spotify_id": "0RGpG3w2xssoyIOO4DDFE6",
+      "type": "track",
+      "title": "Amore Sociale",
+      "artists": [
+        "Dimartino"
+      ],
+      "artist_ids": [
+        "1k3zqz5SgrYCE0wpcfJX3g"
+      ],
+      "album": "Sarebbe Bello Non Lasciarsi Mai Ma Abbandonarsi Ogni Tanto È Utile",
+      "album_id": "6JKWEh2nqmiBdV0XXKO52S",
+      "album_release_date": "2012-05-21",
+      "duration_ms": 233746,
+      "isrc": "ITY481205004",
+      "spotify_url": "https://open.spotify.com/track/0RGpG3w2xssoyIOO4DDFE6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ffeb7e0a1aa6d1e639005ad",
+        "https://i.scdn.co/image/ab67616d00001e028ffeb7e0a1aa6d1e639005ad",
+        "https://i.scdn.co/image/ab67616d000048518ffeb7e0a1aa6d1e639005ad"
+      ],
+      "local": false
+    },
+    {
+      "position": 42,
+      "spotify_id": "5sQGo3fB2NoFalyy4uZjiu",
+      "type": "track",
+      "title": "Ojalá",
+      "artists": [
+        "Silvio Rodríguez"
+      ],
+      "artist_ids": [
+        "4rUyBlggM5tZUH5QZn9ZuO"
+      ],
+      "album": "Al Final de Este Viaje...",
+      "album_id": "4WEu5ZKJLZ9bOEav4ELwpd",
+      "album_release_date": "1978-01-01",
+      "duration_ms": 212481,
+      "isrc": "ESAAI0205370",
+      "spotify_url": "https://open.spotify.com/track/5sQGo3fB2NoFalyy4uZjiu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273524e56c2cc65b709d457ea7c",
+        "https://i.scdn.co/image/ab67616d00001e02524e56c2cc65b709d457ea7c",
+        "https://i.scdn.co/image/ab67616d00004851524e56c2cc65b709d457ea7c"
+      ],
+      "local": false
+    },
+    {
+      "position": 43,
+      "spotify_id": "6aBUnkXuCEQQHAlTokv9or",
+      "type": "track",
+      "title": "This Must Be the Place (Naive Melody) - 2005 Remaster",
+      "artists": [
+        "Talking Heads"
+      ],
+      "artist_ids": [
+        "2x9SpqnPi8rlE9pjHBwmSC"
+      ],
+      "album": "Speaking in Tongues (Deluxe Version)",
+      "album_id": "4sLCQxMRfn3gAHrBNZtbTH",
+      "album_release_date": "1983-05-31",
+      "duration_ms": 296146,
+      "isrc": "USWB10502911",
+      "spotify_url": "https://open.spotify.com/track/6aBUnkXuCEQQHAlTokv9or",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e35e2e2a4bfa8a30a78fc532",
+        "https://i.scdn.co/image/ab67616d00001e02e35e2e2a4bfa8a30a78fc532",
+        "https://i.scdn.co/image/ab67616d00004851e35e2e2a4bfa8a30a78fc532"
+      ],
+      "local": false
+    },
+    {
+      "position": 44,
+      "spotify_id": "7dLmy2KzDJYGIxfFoJIcMX",
+      "type": "track",
+      "title": "Canzone per te",
+      "artists": [
+        "Sergio Endrigo"
+      ],
+      "artist_ids": [
+        "4ERMFbVCuwsv0eiUrG7LF3"
+      ],
+      "album": "Endrigo (1968)",
+      "album_id": "2HUcliwNVmeS7kS2tpQmF8",
+      "album_release_date": "1968",
+      "duration_ms": 215880,
+      "isrc": "ITD010003182",
+      "spotify_url": "https://open.spotify.com/track/7dLmy2KzDJYGIxfFoJIcMX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735a41e658311fd794bd63e8ce",
+        "https://i.scdn.co/image/ab67616d00001e025a41e658311fd794bd63e8ce",
+        "https://i.scdn.co/image/ab67616d000048515a41e658311fd794bd63e8ce"
+      ],
+      "local": false
+    },
+    {
+      "position": 45,
+      "spotify_id": "3JiiSo4yW8FYVnWNlvzEFO",
+      "type": "track",
+      "title": "Amore Disperato - 2004 Remaster",
+      "artists": [
+        "Nada"
+      ],
+      "artist_ids": [
+        "37x1MqNXlCtuLLYSXYX7jA"
+      ],
+      "album": "Made In Italy",
+      "album_id": "1m3Fzzi7G6BJqHbngzmJYi",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 240760,
+      "isrc": "ITD000400067",
+      "spotify_url": "https://open.spotify.com/track/3JiiSo4yW8FYVnWNlvzEFO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0e6090356c36758425435a1",
+        "https://i.scdn.co/image/ab67616d00001e02d0e6090356c36758425435a1",
+        "https://i.scdn.co/image/ab67616d00004851d0e6090356c36758425435a1"
+      ],
+      "local": false
+    },
+    {
+      "position": 46,
+      "spotify_id": "6JRLFiX9NJSoRRKxowlBYr",
+      "type": "track",
+      "title": "Is This Love",
+      "artists": [
+        "Bob Marley & The Wailers"
+      ],
+      "artist_ids": [
+        "2QsynagSdAqZj3U9HgDzjD"
+      ],
+      "album": "Kaya",
+      "album_id": "13dXX35pYjr8FqRla40K2a",
+      "album_release_date": "1978",
+      "duration_ms": 232200,
+      "isrc": "USIR27800259",
+      "spotify_url": "https://open.spotify.com/track/6JRLFiX9NJSoRRKxowlBYr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273387799441ba867649dfbb702",
+        "https://i.scdn.co/image/ab67616d00001e02387799441ba867649dfbb702",
+        "https://i.scdn.co/image/ab67616d00004851387799441ba867649dfbb702"
+      ],
+      "local": false
+    },
+    {
+      "position": 47,
+      "spotify_id": "1GbyYL0B0Mjn3kSbrEwKKI",
+      "type": "track",
+      "title": "The Power Of Love",
+      "artists": [
+        "Frankie Goes To Hollywood"
+      ],
+      "artist_ids": [
+        "1mZu3rO7qSD09GdDpePHhY"
+      ],
+      "album": "Welcome To The Pleasuredome",
+      "album_id": "0FU4Eo42Oyg1We3eRrOf4m",
+      "album_release_date": "1984-10-20",
+      "duration_ms": 332506,
+      "isrc": "GBAHW9900034",
+      "spotify_url": "https://open.spotify.com/track/1GbyYL0B0Mjn3kSbrEwKKI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273275774501f737e10d92adaca",
+        "https://i.scdn.co/image/ab67616d00001e02275774501f737e10d92adaca",
+        "https://i.scdn.co/image/ab67616d00004851275774501f737e10d92adaca"
+      ],
+      "local": false
+    },
+    {
+      "position": 48,
+      "spotify_id": "2CftANRfd9ZhVsFHVBfVfG",
+      "type": "track",
+      "title": "I Feel Love",
+      "artists": [
+        "Donna Summer"
+      ],
+      "artist_ids": [
+        "2eogQKWWoohI3BSnoG7E2U"
+      ],
+      "album": "Music For Seventies",
+      "album_id": "3L6yuuvIFVNQEOQ0F3rwn8",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 225213,
+      "isrc": "USWWW0125917",
+      "spotify_url": "https://open.spotify.com/track/2CftANRfd9ZhVsFHVBfVfG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bec355c28a61688b0e8b3f01",
+        "https://i.scdn.co/image/ab67616d00001e02bec355c28a61688b0e8b3f01",
+        "https://i.scdn.co/image/ab67616d00004851bec355c28a61688b0e8b3f01"
+      ],
+      "local": false
+    },
+    {
+      "position": 49,
+      "spotify_id": "6OVTR9jqJj6tlJiADrNq0F",
+      "type": "track",
+      "title": "Anna E Marco",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Lucio Dalla",
+      "album_id": "1QV9aAN5P2Tw1ODM9hiC8E",
+      "album_release_date": "1979",
+      "duration_ms": 221093,
+      "isrc": "ITB007800912",
+      "spotify_url": "https://open.spotify.com/track/6OVTR9jqJj6tlJiADrNq0F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273302045c6bec32652f01d1d12",
+        "https://i.scdn.co/image/ab67616d00001e02302045c6bec32652f01d1d12",
+        "https://i.scdn.co/image/ab67616d00004851302045c6bec32652f01d1d12"
+      ],
+      "local": false
+    },
+    {
+      "position": 50,
+      "spotify_id": "4dUb4gEWEwEwXtzdHAadG0",
+      "type": "track",
+      "title": "E sei così bella",
+      "artists": [
+        "Ivan Graziani"
+      ],
+      "artist_ids": [
+        "6UBVuFUOlakH7cwOKHleHJ"
+      ],
+      "album": "Ballata per 4 stagioni",
+      "album_id": "4nFXF8QOseS7yTstJYUtIU",
+      "album_release_date": "1976-07-20",
+      "duration_ms": 247400,
+      "isrc": "ITB007600735",
+      "spotify_url": "https://open.spotify.com/track/4dUb4gEWEwEwXtzdHAadG0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273264d6f3de8ef471f092f0a9b",
+        "https://i.scdn.co/image/ab67616d00001e02264d6f3de8ef471f092f0a9b",
+        "https://i.scdn.co/image/ab67616d00004851264d6f3de8ef471f092f0a9b"
+      ],
+      "local": false
+    },
+    {
+      "position": 51,
+      "spotify_id": "7BlCLOykVzK1b6LEKP1lSB",
+      "type": "track",
+      "title": "Ancora",
+      "artists": [
+        "Eduardo De Crescenzo"
+      ],
+      "artist_ids": [
+        "5YECQ35f0dFPI1OPXCwP8g"
+      ],
+      "album": "Ancora",
+      "album_id": "5EvnrnJf0FlNtSXiwNLOC4",
+      "album_release_date": "1981-08-03",
+      "duration_ms": 203000,
+      "isrc": "ITB008170506",
+      "spotify_url": "https://open.spotify.com/track/7BlCLOykVzK1b6LEKP1lSB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27351d9c7420f5adcbf7e329402",
+        "https://i.scdn.co/image/ab67616d00001e0251d9c7420f5adcbf7e329402",
+        "https://i.scdn.co/image/ab67616d0000485151d9c7420f5adcbf7e329402"
+      ],
+      "local": false
+    },
+    {
+      "position": 52,
+      "spotify_id": "5Xak5fmy089t0FYmh3VJiY",
+      "type": "track",
+      "title": "Black",
+      "artists": [
+        "Pearl Jam"
+      ],
+      "artist_ids": [
+        "1w5Kfo2jwwIPruYS2UWh56"
+      ],
+      "album": "Ten",
+      "album_id": "5B4PYA7wNN4WdEXdIJu58a",
+      "album_release_date": "1991-08-27",
+      "duration_ms": 342653,
+      "isrc": "USSM19100412",
+      "spotify_url": "https://open.spotify.com/track/5Xak5fmy089t0FYmh3VJiY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+        "https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0",
+        "https://i.scdn.co/image/ab67616d000048512d0e5ab5bd2e234fbcffa3e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 53,
+      "spotify_id": "6YeImX4MIHmfHW6NTOqdhu",
+      "type": "track",
+      "title": "Vedrai, vedrai",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "Novembre / Vedrai, vedrai",
+      "album_id": "1aTUdBQZdIWK0sN5FxCXxl",
+      "album_release_date": "2020-11-18",
+      "duration_ms": 293349,
+      "isrc": "ITM382000074",
+      "spotify_url": "https://open.spotify.com/track/6YeImX4MIHmfHW6NTOqdhu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3a6ae2f604bfa30c4b81d8c",
+        "https://i.scdn.co/image/ab67616d00001e02c3a6ae2f604bfa30c4b81d8c",
+        "https://i.scdn.co/image/ab67616d00004851c3a6ae2f604bfa30c4b81d8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 54,
+      "spotify_id": "4MkiExHz6k9e3MykAtYgJ5",
+      "type": "track",
+      "title": "Un'estate fà",
+      "artists": [
+        "Franco Califano"
+      ],
+      "artist_ids": [
+        "1Bkzb6WJ348VTlTrnJuqIz"
+      ],
+      "album": "Tu nell'intimità",
+      "album_id": "4KaOdxp5QTNEyHhcb6fuiz",
+      "album_release_date": "1999",
+      "duration_ms": 230426,
+      "isrc": "ITE019901126",
+      "spotify_url": "https://open.spotify.com/track/4MkiExHz6k9e3MykAtYgJ5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273960f30321f4e34a4b5aa72e1",
+        "https://i.scdn.co/image/ab67616d00001e02960f30321f4e34a4b5aa72e1",
+        "https://i.scdn.co/image/ab67616d00004851960f30321f4e34a4b5aa72e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 55,
+      "spotify_id": "4w2VBkUyBZDPGLWtYvqZxW",
+      "type": "track",
+      "title": "La nevicata del 56 - Original Version",
+      "artists": [
+        "Mia Martini"
+      ],
+      "artist_ids": [
+        "05JkDGFMHqlIz0GPjLh2p3"
+      ],
+      "album": "La mia razza",
+      "album_id": "5CxiXs8prrp51rabLNoddo",
+      "album_release_date": "1990",
+      "duration_ms": 277942,
+      "isrc": "ITB551110761",
+      "spotify_url": "https://open.spotify.com/track/4w2VBkUyBZDPGLWtYvqZxW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732643068d143efe8089d3c953",
+        "https://i.scdn.co/image/ab67616d00001e022643068d143efe8089d3c953",
+        "https://i.scdn.co/image/ab67616d000048512643068d143efe8089d3c953"
+      ],
+      "local": false
+    },
+    {
+      "position": 56,
+      "spotify_id": "7HIyLldNgZ7J02dr5HSiNu",
+      "type": "track",
+      "title": "Minuetto",
+      "artists": [
+        "Franco Califano"
+      ],
+      "artist_ids": [
+        "1Bkzb6WJ348VTlTrnJuqIz"
+      ],
+      "album": "Non mi riconosco in nessuno",
+      "album_id": "6mAdGscD8v8SG0drVhWv65",
+      "album_release_date": "2008-12-05",
+      "duration_ms": 231235,
+      "isrc": "ITE019901123",
+      "spotify_url": "https://open.spotify.com/track/7HIyLldNgZ7J02dr5HSiNu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3d766b31662b707bd8b921b",
+        "https://i.scdn.co/image/ab67616d00001e02b3d766b31662b707bd8b921b",
+        "https://i.scdn.co/image/ab67616d00004851b3d766b31662b707bd8b921b"
+      ],
+      "local": false
+    },
+    {
+      "position": 57,
+      "spotify_id": "241ChyD4B3ZUXnep6fr72B",
+      "type": "track",
+      "title": "In Remembrance of You",
+      "artists": [
+        "Max Richter"
+      ],
+      "artist_ids": [
+        "2VZNmg4vCnew4Pavo8zDdW"
+      ],
+      "album": "My Brilliant Friend (TV Series Soundtrack)",
+      "album_id": "3rrT5uScI3LcI9wH2VDTQg",
+      "album_release_date": "2018-12-07",
+      "duration_ms": 297800,
+      "isrc": "DEN961802350",
+      "spotify_url": "https://open.spotify.com/track/241ChyD4B3ZUXnep6fr72B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27313932c393b4c6fa20196f0fc",
+        "https://i.scdn.co/image/ab67616d00001e0213932c393b4c6fa20196f0fc",
+        "https://i.scdn.co/image/ab67616d0000485113932c393b4c6fa20196f0fc"
+      ],
+      "local": false
+    },
+    {
+      "position": 58,
+      "spotify_id": "42N0DaPZhsFXxZMErfJmOv",
+      "type": "track",
+      "title": "Das Rheingold: Vorspiel",
+      "artists": [
+        "Richard Wagner",
+        "Frankfurter Opern- und Museumsorchester",
+        "Sebastian Weigle"
+      ],
+      "artist_ids": [
+        "1C1x4MVkql8AiABuTw6DgE",
+        "0VWeBCQ1C1tdtGJKNJC1jb",
+        "7wbkQAs2wAwpm3XCq6L6pe"
+      ],
+      "album": "Wagner: Der Ring des Nibelungen, Orchestermusik",
+      "album_id": "3cicjSyjb95Au3OK4SKxmv",
+      "album_release_date": "2013-10-01",
+      "duration_ms": 331786,
+      "isrc": "DEU921394401",
+      "spotify_url": "https://open.spotify.com/track/42N0DaPZhsFXxZMErfJmOv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0a846bd6c51e4cbeab11217",
+        "https://i.scdn.co/image/ab67616d00001e02d0a846bd6c51e4cbeab11217",
+        "https://i.scdn.co/image/ab67616d00004851d0a846bd6c51e4cbeab11217"
+      ],
+      "local": false
+    },
+    {
+      "position": 59,
+      "spotify_id": "6hFVEGMA74FH6eLoUFJJoU",
+      "type": "track",
+      "title": "Ho capito che ti amo",
+      "artists": [
+        "Luigi Tenco"
+      ],
+      "artist_ids": [
+        "4F9VFl80sWpvTfXwLJZbhK"
+      ],
+      "album": "Luigi Tenco",
+      "album_id": "2thCCueWqfZNaLLVNIwvSD",
+      "album_release_date": "1965-01-01",
+      "duration_ms": 141000,
+      "isrc": "ITN731002161",
+      "spotify_url": "https://open.spotify.com/track/6hFVEGMA74FH6eLoUFJJoU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312cfe3c60403c12313fecdac",
+        "https://i.scdn.co/image/ab67616d00001e0212cfe3c60403c12313fecdac",
+        "https://i.scdn.co/image/ab67616d0000485112cfe3c60403c12313fecdac"
+      ],
+      "local": false
+    },
+    {
+      "position": 60,
+      "spotify_id": "0WQiDwKJclirSYG9v5tayI",
+      "type": "track",
+      "title": "There Is a Light That Never Goes Out - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ],
+      "artist_ids": [
+        "3yY2gUcIsjMr8hjo51PoJ8"
+      ],
+      "album": "The Queen Is Dead",
+      "album_id": "5Y0p2XCgRRIjna91aQE8q7",
+      "album_release_date": "1986-06-16",
+      "duration_ms": 244586,
+      "isrc": "GBCRL1100054",
+      "spotify_url": "https://open.spotify.com/track/0WQiDwKJclirSYG9v5tayI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736236778a208a15eb71079601",
+        "https://i.scdn.co/image/ab67616d00001e026236778a208a15eb71079601",
+        "https://i.scdn.co/image/ab67616d000048516236778a208a15eb71079601"
+      ],
+      "local": false
+    },
+    {
+      "position": 61,
+      "spotify_id": "4bIeo029q0hlNl2d3XJ0iM",
+      "type": "track",
+      "title": "Love Is Here To Stay",
+      "artists": [
+        "Nat King Cole"
+      ],
+      "artist_ids": [
+        "7v4imS0moSyGdXyLgVTIV7"
+      ],
+      "album": "Sings For Two In Love",
+      "album_id": "1evRgENnDDNYH6KPjIFdQi",
+      "album_release_date": "1953-08-01",
+      "duration_ms": 169786,
+      "isrc": "USCA29001090",
+      "spotify_url": "https://open.spotify.com/track/4bIeo029q0hlNl2d3XJ0iM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738db55b7cb540f7ab7c344d1b",
+        "https://i.scdn.co/image/ab67616d00001e028db55b7cb540f7ab7c344d1b",
+        "https://i.scdn.co/image/ab67616d000048518db55b7cb540f7ab7c344d1b"
+      ],
+      "local": false
+    }
+  ]
+}

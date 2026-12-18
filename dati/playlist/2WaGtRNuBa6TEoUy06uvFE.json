@@ -1,0 +1,197 @@
+{
+  "spotify_id": "2WaGtRNuBa6TEoUy06uvFE",
+  "name": "Musicabbona - 7 x 7 - 2026 - 09*",
+  "description": "A cura di Salvatore Parrocchiale",
+  "spotify_url": "https://open.spotify.com/playlist/2WaGtRNuBa6TEoUy06uvFE",
+  "snapshot_id": "AAAACqYyTMVvU0uiP6zXhUhdlBzFSdlc",
+  "detected_at": "2026-12-18T00:36:57+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative hip hop",
+    "cool jazz",
+    "east coast hip hop",
+    "el michels affair",
+    "hard bop",
+    "hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "74dUNGy3lVGVsNCcw5LZiC",
+      "type": "track",
+      "title": "Aqui...",
+      "artists": [
+        "Massilia Sound System"
+      ],
+      "artist_ids": [
+        "6OQvEmzlyemB8CjQGgIKqr"
+      ],
+      "album": "Chourmo!",
+      "album_id": "4aRg30dSTWYMN1U5T6AbxA",
+      "album_release_date": "1993",
+      "duration_ms": 90279,
+      "isrc": "GB-SMU-10-71283",
+      "spotify_url": "https://open.spotify.com/track/74dUNGy3lVGVsNCcw5LZiC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27386e3b65ebf470b2636e0835f",
+        "https://i.scdn.co/image/ab67616d00001e0286e3b65ebf470b2636e0835f",
+        "https://i.scdn.co/image/ab67616d0000485186e3b65ebf470b2636e0835f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1FAHFrh5yApXwT66z3JzZy",
+      "type": "track",
+      "title": "Guinnessez",
+      "artists": [
+        "MF DOOM",
+        "Stahhr",
+        "4ize"
+      ],
+      "artist_ids": [
+        "2pAWfrd7WFF3XhVt9GooDL",
+        "6wkhmi47U2W7idLK5sl91l",
+        "5pC0PXNTA50HPO9pwmjOl2"
+      ],
+      "album": "MM..FOOD",
+      "album_id": "1UcS2nqUhxrZjrBZ3tHk2N",
+      "album_release_date": "2004-11-16",
+      "duration_ms": 281720,
+      "isrc": "USBWK0700047",
+      "spotify_url": "https://open.spotify.com/track/1FAHFrh5yApXwT66z3JzZy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27352f194d02c39909d1b284799",
+        "https://i.scdn.co/image/ab67616d00001e0252f194d02c39909d1b284799",
+        "https://i.scdn.co/image/ab67616d0000485152f194d02c39909d1b284799"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5Ss4y8Y74AZi2ta4LGoDHL",
+      "type": "track",
+      "title": "Smoke Signals",
+      "artists": [
+        "Lone"
+      ],
+      "artist_ids": [
+        "5wZOrGWdg4hq7KIRMupJdI"
+      ],
+      "album": "Modeselektion, Vol. 4",
+      "album_id": "009pN0XwUZ3LbLguuLPBBC",
+      "album_release_date": "2018-06-01",
+      "duration_ms": 335433,
+      "isrc": "DEOE81800029",
+      "spotify_url": "https://open.spotify.com/track/5Ss4y8Y74AZi2ta4LGoDHL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ad61d200bca28a25a2ca0d59",
+        "https://i.scdn.co/image/ab67616d00001e02ad61d200bca28a25a2ca0d59",
+        "https://i.scdn.co/image/ab67616d00004851ad61d200bca28a25a2ca0d59"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3rQWK48enFpN2cAWtrU813",
+      "type": "track",
+      "title": "Magnolia Tree",
+      "artists": [
+        "Pale Jay",
+        "Dahi"
+      ],
+      "artist_ids": [
+        "7H3z77VbkJcCcFilmKqKNM",
+        "5BozIJTTNCufaZpjhy2der"
+      ],
+      "album": "Magnolia Tree",
+      "album_id": "0s8skAYOKtD2M7r6X9LptB",
+      "album_release_date": "2025-07-02",
+      "duration_ms": 168837,
+      "isrc": "FRX452507187",
+      "spotify_url": "https://open.spotify.com/track/3rQWK48enFpN2cAWtrU813",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273505de250410a2cf433b1d0e7",
+        "https://i.scdn.co/image/ab67616d00001e02505de250410a2cf433b1d0e7",
+        "https://i.scdn.co/image/ab67616d00004851505de250410a2cf433b1d0e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3ShZN9N4J1Hw5kcqYeYuDN",
+      "type": "track",
+      "title": "In My Head",
+      "artists": [
+        "Made By Pete",
+        "Secret Echoes"
+      ],
+      "artist_ids": [
+        "4yLpA3QZ00hrlmJ0yX0TVa",
+        "5ErEUFju33yL0jk6AdT4j9"
+      ],
+      "album": "In My Head",
+      "album_id": "4Fg54uKcySGdhQzrPJ2kDQ",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 238938,
+      "isrc": "GXGUA2500002",
+      "spotify_url": "https://open.spotify.com/track/3ShZN9N4J1Hw5kcqYeYuDN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b4ed0ac8682f384add89145a",
+        "https://i.scdn.co/image/ab67616d00001e02b4ed0ac8682f384add89145a",
+        "https://i.scdn.co/image/ab67616d00004851b4ed0ac8682f384add89145a"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0iiF9rZ9b7IZcDoLi5bBlA",
+      "type": "track",
+      "title": "Serafino (feat. Edda)",
+      "artists": [
+        "Brucherò nei pascoli",
+        "Edda"
+      ],
+      "artist_ids": [
+        "39tpK31mZUPajAHF86AHsg",
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "UMANA",
+      "album_id": "7gs0vJaGmIA15CKi29J1L3",
+      "album_release_date": "2025-10-24",
+      "duration_ms": 174613,
+      "isrc": "ITCV32513911",
+      "spotify_url": "https://open.spotify.com/track/0iiF9rZ9b7IZcDoLi5bBlA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e21520fe18b2dc3bb170dfa4",
+        "https://i.scdn.co/image/ab67616d00001e02e21520fe18b2dc3bb170dfa4",
+        "https://i.scdn.co/image/ab67616d00004851e21520fe18b2dc3bb170dfa4"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4qs4Z2RNTSZF8wb0hTCsWz",
+      "type": "track",
+      "title": "Solea",
+      "artists": [
+        "Miles Davis"
+      ],
+      "artist_ids": [
+        "0kbYTNQb4Pb1rPbbaF0pT4"
+      ],
+      "album": "Sketches Of Spain 50th Anniversary (Legacy Edition)",
+      "album_id": "4Gg3siRefHW8r2CndJxIiJ",
+      "album_release_date": "1960-07-18",
+      "duration_ms": 735906,
+      "isrc": "USSM16000263",
+      "spotify_url": "https://open.spotify.com/track/4qs4Z2RNTSZF8wb0hTCsWz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27311f03a561e7ff1f4f4f92de8",
+        "https://i.scdn.co/image/ab67616d00001e0211f03a561e7ff1f4f4f92de8",
+        "https://i.scdn.co/image/ab67616d0000485111f03a561e7ff1f4f4f92de8"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "6OgaIwoZLkpe9nuOHuyptO",
+  "name": "Musicabbona - 7 x 7 - 2026 - 60",
+  "description": "A cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/6OgaIwoZLkpe9nuOHuyptO",
+  "snapshot_id": "AAAAChcohCYxP5YPhyQfBSGKYn5fuJKE",
+  "detected_at": "2026-12-18T00:19:45+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie pop",
+    "alternative metal",
+    "indie",
+    "pop",
+    "punk",
+    "punk rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3ux7A5dlzSMm9dIhTuZEqw",
+      "type": "track",
+      "title": "LA PART DES ANGES",
+      "artists": [
+        "RANCŒUR"
+      ],
+      "artist_ids": [
+        "4u07BnxRfNtauU9hGy6Sua"
+      ],
+      "album": "FATALITÉ",
+      "album_id": "61tToYmvao2zXF1ooSTeZA",
+      "album_release_date": "2025-06-02",
+      "duration_ms": 266720,
+      "isrc": "TCAJP2540511",
+      "spotify_url": "https://open.spotify.com/track/3ux7A5dlzSMm9dIhTuZEqw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e5dd5ee8850213d6bd5f9ccf",
+        "https://i.scdn.co/image/ab67616d00001e02e5dd5ee8850213d6bd5f9ccf",
+        "https://i.scdn.co/image/ab67616d00004851e5dd5ee8850213d6bd5f9ccf"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "16Ggpcwd7ZxTveNBNN4GWT",
+      "type": "track",
+      "title": "Burn Your Village",
+      "artists": [
+        "Kiki Rockwell"
+      ],
+      "artist_ids": [
+        "5HuKMWteBRI09tWyKeQE1F"
+      ],
+      "album": "Rituals On The Bank Of A Familiar River",
+      "album_id": "0sxjVtCBiHWdZLWyndytPJ",
+      "album_release_date": "2023-06-08",
+      "duration_ms": 244584,
+      "isrc": "NZRI12301093",
+      "spotify_url": "https://open.spotify.com/track/16Ggpcwd7ZxTveNBNN4GWT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730738737585f79832d923183c",
+        "https://i.scdn.co/image/ab67616d00001e020738737585f79832d923183c",
+        "https://i.scdn.co/image/ab67616d000048510738737585f79832d923183c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0P91QE7VtIm4yI8o0M491S",
+      "type": "track",
+      "title": "Devil",
+      "artists": [
+        "Delilah Bon"
+      ],
+      "artist_ids": [
+        "5JUFYlgwsbqpLcU9TMlsve"
+      ],
+      "album": "Delilah Bon",
+      "album_id": "7mpIWmi2PA7SYJqRmskPjn",
+      "album_release_date": "2021-05-21",
+      "duration_ms": 212199,
+      "isrc": "UKBQ82000001",
+      "spotify_url": "https://open.spotify.com/track/0P91QE7VtIm4yI8o0M491S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a12eedd1fda9d319f6ab4f99",
+        "https://i.scdn.co/image/ab67616d00001e02a12eedd1fda9d319f6ab4f99",
+        "https://i.scdn.co/image/ab67616d00004851a12eedd1fda9d319f6ab4f99"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "32XPs7Frm2dQRI4BraStaX",
+      "type": "track",
+      "title": "Problems",
+      "artists": [
+        "Mother Mother"
+      ],
+      "artist_ids": [
+        "0e86yPdC41PGRkLp2Q1Bph"
+      ],
+      "album": "Eureka",
+      "album_id": "3ZUS8xzEYnqstEf4lHSeVe",
+      "album_release_date": "2011-03-15",
+      "duration_ms": 207533,
+      "isrc": "CAL451028707",
+      "spotify_url": "https://open.spotify.com/track/32XPs7Frm2dQRI4BraStaX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a966e24dd07fcb269976a430",
+        "https://i.scdn.co/image/ab67616d00001e02a966e24dd07fcb269976a430",
+        "https://i.scdn.co/image/ab67616d00004851a966e24dd07fcb269976a430"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2mlGPkAx4kwF8Df0GlScsC",
+      "type": "track",
+      "title": "Buttercup",
+      "artists": [
+        "Jack Stauber"
+      ],
+      "artist_ids": [
+        "1vVHevk2PD45epYnDi9CCc"
+      ],
+      "album": "Pop Food",
+      "album_id": "1RHa1VdX6lsLbeedgsV1cb",
+      "album_release_date": "2017-03-25",
+      "duration_ms": 208026,
+      "isrc": "QMPKX1703669",
+      "spotify_url": "https://open.spotify.com/track/2mlGPkAx4kwF8Df0GlScsC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300272ecbea82517b4aafb12f",
+        "https://i.scdn.co/image/ab67616d00001e0200272ecbea82517b4aafb12f",
+        "https://i.scdn.co/image/ab67616d0000485100272ecbea82517b4aafb12f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "12W1K68KiXLqsxwix0ss16",
+      "type": "track",
+      "title": "Act Violently",
+      "artists": [
+        "SOFT PLAY"
+      ],
+      "artist_ids": [
+        "3xByNj8XW17oW0wsJhgzYL"
+      ],
+      "album": "HEAVY JELLY",
+      "album_id": "2oSZ420w1kkEdXMaDaNEbt",
+      "album_release_date": "2024-07-19",
+      "duration_ms": 171615,
+      "isrc": "GB5KW2400524",
+      "spotify_url": "https://open.spotify.com/track/12W1K68KiXLqsxwix0ss16",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27327ba726c68fe38bab876d5b6",
+        "https://i.scdn.co/image/ab67616d00001e0227ba726c68fe38bab876d5b6",
+        "https://i.scdn.co/image/ab67616d0000485127ba726c68fe38bab876d5b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3SoUu6plZVDMmvqtek7WFT",
+      "type": "track",
+      "title": "Tu veux sortir avec moi?",
+      "artists": [
+        "crème solaire"
+      ],
+      "artist_ids": [
+        "35w6c33iIYsDcjefei9l2R"
+      ],
+      "album": "Bébé?",
+      "album_id": "27X62oU2ik8O9FedDTZb0a",
+      "album_release_date": "2020-06-05",
+      "duration_ms": 175387,
+      "isrc": "CHA012000320",
+      "spotify_url": "https://open.spotify.com/track/3SoUu6plZVDMmvqtek7WFT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27321b2aba8ea42b3bce0eb0717",
+        "https://i.scdn.co/image/ab67616d00001e0221b2aba8ea42b3bce0eb0717",
+        "https://i.scdn.co/image/ab67616d0000485121b2aba8ea42b3bce0eb0717"
+      ],
+      "local": false
+    }
+  ]
+}

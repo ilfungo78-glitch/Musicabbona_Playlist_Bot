@@ -1,0 +1,139 @@
+{
+  "spotify_id": "7pZagUiL2fMSObbJdG2xSD",
+  "name": "Deriva 003",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/7pZagUiL2fMSObbJdG2xSD",
+  "snapshot_id": "AAAADQBLKkLaehkWGv7rNbSLG/9R7ybS",
+  "detected_at": "2026-12-18T01:51:34+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "doom metal",
+    "alternative metal",
+    "death metal",
+    "metal",
+    "progressive metal",
+    "celtic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5UiNEFGJAKgGzs0SsvCuSF",
+      "type": "track",
+      "title": "Thicker Blood",
+      "artists": [
+        "Messa"
+      ],
+      "artist_ids": [
+        "6vFinMN4E9leUfcEyIIO0D"
+      ],
+      "album": "The Spin",
+      "album_id": "0jurOscZOHpLilkFiiGZIX",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 524560,
+      "isrc": "USMBR2516655",
+      "spotify_url": "https://open.spotify.com/track/5UiNEFGJAKgGzs0SsvCuSF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bacc795ceb90a918b372ea8d",
+        "https://i.scdn.co/image/ab67616d00001e02bacc795ceb90a918b372ea8d",
+        "https://i.scdn.co/image/ab67616d00004851bacc795ceb90a918b372ea8d"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3BR7VlTtQ6uZivM2qxdEHF",
+      "type": "track",
+      "title": "Tyrants Serenade",
+      "artists": [
+        "Paradise Lost"
+      ],
+      "artist_ids": [
+        "0gIo6kGl4KsCeIbqtZVHYp"
+      ],
+      "album": "Ascension",
+      "album_id": "7H732EUjLKsi8M8kfdWd57",
+      "album_release_date": "2025-09-19",
+      "duration_ms": 260973,
+      "isrc": "DED832500137",
+      "spotify_url": "https://open.spotify.com/track/3BR7VlTtQ6uZivM2qxdEHF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db562e3556da476f806b133a",
+        "https://i.scdn.co/image/ab67616d00001e02db562e3556da476f806b133a",
+        "https://i.scdn.co/image/ab67616d00004851db562e3556da476f806b133a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6UVuNFwGavrj6AjrOeO1lj",
+      "type": "track",
+      "title": "Crisium Bound",
+      "artists": [
+        "Coroner"
+      ],
+      "artist_ids": [
+        "7lfdXL6PuTM5iWJNvI7PPV"
+      ],
+      "album": "Dissonance Theory",
+      "album_id": "4ZJDnfve8rHn1kH8J2jNpS",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 329600,
+      "isrc": "GBDHC2551404",
+      "spotify_url": "https://open.spotify.com/track/6UVuNFwGavrj6AjrOeO1lj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db90869d5797b6e55cc9ea2e",
+        "https://i.scdn.co/image/ab67616d00001e02db90869d5797b6e55cc9ea2e",
+        "https://i.scdn.co/image/ab67616d00004851db90869d5797b6e55cc9ea2e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5WGvc4odV5NI6xMGsp7sS8",
+      "type": "track",
+      "title": "As Long as the Twilight Stays",
+      "artists": [
+        "In Mourning"
+      ],
+      "artist_ids": [
+        "0gsIXiV7rw5I9wJaxgoOdB"
+      ],
+      "album": "The Immortal",
+      "album_id": "5b33s7hfvIGobl5DdFXR1x",
+      "album_release_date": "2025-08-29",
+      "duration_ms": 436613,
+      "isrc": "SE5S62502504",
+      "spotify_url": "https://open.spotify.com/track/5WGvc4odV5NI6xMGsp7sS8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9feb57107f4fb196935f821",
+        "https://i.scdn.co/image/ab67616d00001e02f9feb57107f4fb196935f821",
+        "https://i.scdn.co/image/ab67616d00004851f9feb57107f4fb196935f821"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2KknwriLntQnzonjPO6quc",
+      "type": "track",
+      "title": "Birna",
+      "artists": [
+        "Wardruna"
+      ],
+      "artist_ids": [
+        "0NJ6wlOAsAJ1PN4VRdTPKA"
+      ],
+      "album": "Birna",
+      "album_id": "5clP0vXvX350quRCTw248H",
+      "album_release_date": "2025-01-24",
+      "duration_ms": 385413,
+      "isrc": "DEE862401649",
+      "spotify_url": "https://open.spotify.com/track/2KknwriLntQnzonjPO6quc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b0007b9ade5571a7f1f0da3a",
+        "https://i.scdn.co/image/ab67616d00001e02b0007b9ade5571a7f1f0da3a",
+        "https://i.scdn.co/image/ab67616d00004851b0007b9ade5571a7f1f0da3a"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "spotify_id": "64FwEzHyCnSTKWATqgVkq5",
+  "name": "Musicabbona 20 - omaggio a Battiato",
+  "description": "Un sentito omaggio a un grande della musica. Ci mancherai ",
+  "spotify_url": "https://open.spotify.com/playlist/64FwEzHyCnSTKWATqgVkq5",
+  "snapshot_id": "AAAAHlky2dl0Lzg/p8iwpXCh0ndppChG",
+  "detected_at": "2026-12-18T01:54:00+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "new wave",
+    "experimental rock",
+    "pop",
+    "progressive rock",
+    "singer-songwriter",
+    "singer/songwriter"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "35ZvYFcinRaIvLCAGpkEDO",
+      "type": "track",
+      "title": "Alexander Platz - Live",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Anthology - Le Nostre Anime",
+      "album_id": "0mq6gm5cbSU2dMNBV06UGB",
+      "album_release_date": "2015-11-13",
+      "duration_ms": 199600,
+      "isrc": "ITUM71501189",
+      "spotify_url": "https://open.spotify.com/track/35ZvYFcinRaIvLCAGpkEDO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cc60f0dd2e124d187dff1be6",
+        "https://i.scdn.co/image/ab67616d00001e02cc60f0dd2e124d187dff1be6",
+        "https://i.scdn.co/image/ab67616d00004851cc60f0dd2e124d187dff1be6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1MSfzutmY6uBu7oBHTv60C",
+      "type": "track",
+      "title": "L'Animale - Remastered",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Mondi Lontanissimi (2008 Remastered Edition)",
+      "album_id": "1Bw3bHsQ9Xwlalhp4NjX1n",
+      "album_release_date": "1985",
+      "duration_ms": 199906,
+      "isrc": "ITD000800135",
+      "spotify_url": "https://open.spotify.com/track/1MSfzutmY6uBu7oBHTv60C",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ffc0e1407e9dd9a938716ee7",
+        "https://i.scdn.co/image/ab67616d00001e02ffc0e1407e9dd9a938716ee7",
+        "https://i.scdn.co/image/ab67616d00004851ffc0e1407e9dd9a938716ee7"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2K2jnseGgmqVjooppzi0v7",
+      "type": "track",
+      "title": "Veni L'Autunnu - 2008 Remaster",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fisiognomica (2008 Remastered Edition)",
+      "album_id": "4sWf0wkRfi49tW4NLxdLj2",
+      "album_release_date": "1988",
+      "duration_ms": 207800,
+      "isrc": "ITD000800138",
+      "spotify_url": "https://open.spotify.com/track/2K2jnseGgmqVjooppzi0v7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b3665e0b6e6b41fa6044c75",
+        "https://i.scdn.co/image/ab67616d00001e025b3665e0b6e6b41fa6044c75",
+        "https://i.scdn.co/image/ab67616d000048515b3665e0b6e6b41fa6044c75"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5OQNSMwq3Bl8D4EdYew0qj",
+      "type": "track",
+      "title": "Summer On A Solitary Beach - Mix 2015",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "La Voce Del Padrone",
+      "album_id": "5LJfFPeNKEVoTYkGtNUvcp",
+      "album_release_date": "1981-09-21",
+      "duration_ms": 294646,
+      "isrc": "ITUM71501135",
+      "spotify_url": "https://open.spotify.com/track/5OQNSMwq3Bl8D4EdYew0qj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736eb302a8e5699610b8b01563",
+        "https://i.scdn.co/image/ab67616d00001e026eb302a8e5699610b8b01563",
+        "https://i.scdn.co/image/ab67616d000048516eb302a8e5699610b8b01563"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7FUASFkGtIrDkOeg644eSc",
+      "type": "track",
+      "title": "Aria di rivoluzione",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Sulle Corde Di Aries",
+      "album_id": "2Xal3AWl42dsYSKC0SsZDE",
+      "album_release_date": "1973-11-23",
+      "duration_ms": 302000,
+      "isrc": "ITB007371133",
+      "spotify_url": "https://open.spotify.com/track/7FUASFkGtIrDkOeg644eSc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308f0c2499a57973c4fefc954",
+        "https://i.scdn.co/image/ab67616d00001e0208f0c2499a57973c4fefc954",
+        "https://i.scdn.co/image/ab67616d0000485108f0c2499a57973c4fefc954"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7JLMLdPKNZm5SnMedAI5sj",
+      "type": "track",
+      "title": "Una cellula",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fetus",
+      "album_id": "3NkMMVf8Q6tsP1aAiHPsxF",
+      "album_release_date": "1972-11-23",
+      "duration_ms": 175000,
+      "isrc": "ITB007271097",
+      "spotify_url": "https://open.spotify.com/track/7JLMLdPKNZm5SnMedAI5sj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fe508fe00fe317ed18230a8d",
+        "https://i.scdn.co/image/ab67616d00001e02fe508fe00fe317ed18230a8d",
+        "https://i.scdn.co/image/ab67616d00004851fe508fe00fe317ed18230a8d"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5xpQEjjDoe7egEqiw807Je",
+      "type": "track",
+      "title": "Prospettiva Nevski",
+      "artists": [
+        "Alice"
+      ],
+      "artist_ids": [
+        "3zNFrznlC0kv866J7Karl3"
+      ],
+      "album": "Gioielli Rubati",
+      "album_id": "4EbqYOpoUVX0tm7J09X1Vq",
+      "album_release_date": "1985-01-01",
+      "duration_ms": 221266,
+      "isrc": "ITD008500003",
+      "spotify_url": "https://open.spotify.com/track/5xpQEjjDoe7egEqiw807Je",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27374ccdadfd7801a4d4b93088b",
+        "https://i.scdn.co/image/ab67616d00001e0274ccdadfd7801a4d4b93088b",
+        "https://i.scdn.co/image/ab67616d0000485174ccdadfd7801a4d4b93088b"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "2TzgcheLIDIkXzCmls3WHS",
+      "type": "track",
+      "title": "Up Patriots To Arms",
+      "artists": [
+        "Subsonica",
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "7DzxfMQ3VNYR5vw2UFjzSK",
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Eden (Deluxe Edition)",
+      "album_id": "7qqmPYkgoVBLwG8LL8VSyE",
+      "album_release_date": "2011-01-01",
+      "duration_ms": 249889,
+      "isrc": "ITD001100389",
+      "spotify_url": "https://open.spotify.com/track/2TzgcheLIDIkXzCmls3WHS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c11e3af0e4ed7b3126af9d1c",
+        "https://i.scdn.co/image/ab67616d00001e02c11e3af0e4ed7b3126af9d1c",
+        "https://i.scdn.co/image/ab67616d00004851c11e3af0e4ed7b3126af9d1c"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "5o6bOREtBamD6MtFOfXm6z",
+      "type": "track",
+      "title": "Magic Shop - 2008 Remaster",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "L'Era Del Cinghiale Bianco (2008 Remastered Edition)",
+      "album_id": "7zDqAzJyPco6YimYnwwYfV",
+      "album_release_date": "1979",
+      "duration_ms": 254586,
+      "isrc": "ITD000800083",
+      "spotify_url": "https://open.spotify.com/track/5o6bOREtBamD6MtFOfXm6z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d00001e021817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d000048511817adc14a9665a7f09e228d"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2DXw0mMw8YbMJ6nglSEub7",
+      "type": "track",
+      "title": "L'Oceano Di Silenzio - 2008 Remaster",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fisiognomica (2008 Remastered Edition)",
+      "album_id": "4sWf0wkRfi49tW4NLxdLj2",
+      "album_release_date": "1988",
+      "duration_ms": 260653,
+      "isrc": "ITD000800143",
+      "spotify_url": "https://open.spotify.com/track/2DXw0mMw8YbMJ6nglSEub7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b3665e0b6e6b41fa6044c75",
+        "https://i.scdn.co/image/ab67616d00001e025b3665e0b6e6b41fa6044c75",
+        "https://i.scdn.co/image/ab67616d000048515b3665e0b6e6b41fa6044c75"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2hiovvocEv2lChpBoNbMvN",
+      "type": "track",
+      "title": "Del Suo Veloce Volo (Frankestein)",
+      "artists": [
+        "Franco Battiato",
+        "Antony"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ",
+        "1NbFkNGF26XOKzNhPxPvA5"
+      ],
+      "album": "Fleurs 2",
+      "album_id": "7fy6r85HUdc5oBfCpzLkdi",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 189666,
+      "isrc": "ITUM70801381",
+      "spotify_url": "https://open.spotify.com/track/2hiovvocEv2lChpBoNbMvN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732455c7bb10cc1f83f07ecdbc",
+        "https://i.scdn.co/image/ab67616d00001e022455c7bb10cc1f83f07ecdbc",
+        "https://i.scdn.co/image/ab67616d000048512455c7bb10cc1f83f07ecdbc"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3QmisUPFkLKYsAfekRjAgN",
+      "type": "track",
+      "title": "E Ti Vengo A Cercare",
+      "artists": [
+        "C.S.I."
+      ],
+      "artist_ids": [
+        "64AqIy8bl79mftwUhh6TOh"
+      ],
+      "album": "Linea Gotica",
+      "album_id": "2b0Vk2WtKMTJ9tDSbbypqR",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 403613,
+      "isrc": "IT7009607950",
+      "spotify_url": "https://open.spotify.com/track/3QmisUPFkLKYsAfekRjAgN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27322e34934711278c57c15a757",
+        "https://i.scdn.co/image/ab67616d00001e0222e34934711278c57c15a757",
+        "https://i.scdn.co/image/ab67616d0000485122e34934711278c57c15a757"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "48UjpoksJOCpZ8V9wtrXl5",
+      "type": "track",
+      "title": "No Time No Space - Remastered",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Mondi Lontanissimi (2008 Remastered Edition)",
+      "album_id": "1Bw3bHsQ9Xwlalhp4NjX1n",
+      "album_release_date": "1985",
+      "duration_ms": 207626,
+      "isrc": "ITD000800129",
+      "spotify_url": "https://open.spotify.com/track/48UjpoksJOCpZ8V9wtrXl5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ffc0e1407e9dd9a938716ee7",
+        "https://i.scdn.co/image/ab67616d00001e02ffc0e1407e9dd9a938716ee7",
+        "https://i.scdn.co/image/ab67616d00004851ffc0e1407e9dd9a938716ee7"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4f42elLjRsGEJoSVSuewtM",
+      "type": "track",
+      "title": "Shock In My Town",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Gommalacca",
+      "album_id": "5mhHyVk0zf9jvqvx9w77c5",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 262493,
+      "isrc": "IT7009813730",
+      "spotify_url": "https://open.spotify.com/track/4f42elLjRsGEJoSVSuewtM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730ecf26d1fd4acb6c448e1245",
+        "https://i.scdn.co/image/ab67616d00001e020ecf26d1fd4acb6c448e1245",
+        "https://i.scdn.co/image/ab67616d000048510ecf26d1fd4acb6c448e1245"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "4yhhqDE2T1XiD2Wp6Sr9Tz",
+      "type": "track",
+      "title": "Il Re Del Mondo - 2008 Remaster",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "L'Era Del Cinghiale Bianco (2008 Remastered Edition)",
+      "album_id": "7zDqAzJyPco6YimYnwwYfV",
+      "album_release_date": "1979",
+      "duration_ms": 337213,
+      "isrc": "ITD000800086",
+      "spotify_url": "https://open.spotify.com/track/4yhhqDE2T1XiD2Wp6Sr9Tz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d00001e021817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d000048511817adc14a9665a7f09e228d"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "5f2yGeQeXPShNt2b4bOSca",
+      "type": "track",
+      "title": "Perduto amore",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fleurs 3",
+      "album_id": "6v1vndOiIQS6MQr6JZZxhD",
+      "album_release_date": "2002-08-30",
+      "duration_ms": 197040,
+      "isrc": "ITM000200226",
+      "spotify_url": "https://open.spotify.com/track/5f2yGeQeXPShNt2b4bOSca",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27391d399da44361266a5702667",
+        "https://i.scdn.co/image/ab67616d00001e0291d399da44361266a5702667",
+        "https://i.scdn.co/image/ab67616d0000485191d399da44361266a5702667"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "1gMW1FvhV5JeugTIxOzrLg",
+      "type": "track",
+      "title": "La porta dello spavento supremo",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Dieci stratagemmi",
+      "album_id": "4uoEyU1kCl7LTOlrHMpQle",
+      "album_release_date": "2004-02-02",
+      "duration_ms": 228133,
+      "isrc": "ITM000400202",
+      "spotify_url": "https://open.spotify.com/track/1gMW1FvhV5JeugTIxOzrLg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00001e02ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00004851ce45c10fd2b4b27fceef0a6f"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2sOZWs4hpmhecMoOUjTU6d",
+      "type": "track",
+      "title": "Come un cammello in una grondaia",
+      "artists": [
+        "Franco Battiato",
+        "Royal Philharmonic Concert Orchestra"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ",
+        "0KF6aZe84u9WE8JaLdvLLY"
+      ],
+      "album": "Torneremo Ancora",
+      "album_id": "5v9MxUngO1GZ5rtxLtWokm",
+      "album_release_date": "2019-10-18",
+      "duration_ms": 206600,
+      "isrc": "ITB001900438",
+      "spotify_url": "https://open.spotify.com/track/2sOZWs4hpmhecMoOUjTU6d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9d0ea5a63d6a1403dd13706",
+        "https://i.scdn.co/image/ab67616d00001e02f9d0ea5a63d6a1403dd13706",
+        "https://i.scdn.co/image/ab67616d00004851f9d0ea5a63d6a1403dd13706"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "4shUXmD0WpBL67EyibM0di",
+      "type": "track",
+      "title": "Le aquile non volano a stormi",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Dieci stratagemmi",
+      "album_id": "4uoEyU1kCl7LTOlrHMpQle",
+      "album_release_date": "2004-02-02",
+      "duration_ms": 206426,
+      "isrc": "ITM000400194",
+      "spotify_url": "https://open.spotify.com/track/4shUXmD0WpBL67EyibM0di",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00001e02ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00004851ce45c10fd2b4b27fceef0a6f"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "3mL7XLPZRKdkB7qvsIoVkj",
+      "type": "track",
+      "title": "Ermeneutica",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Dieci stratagemmi",
+      "album_id": "4uoEyU1kCl7LTOlrHMpQle",
+      "album_release_date": "2004-02-02",
+      "duration_ms": 214080,
+      "isrc": "ITM000400195",
+      "spotify_url": "https://open.spotify.com/track/3mL7XLPZRKdkB7qvsIoVkj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00001e02ce45c10fd2b4b27fceef0a6f",
+        "https://i.scdn.co/image/ab67616d00004851ce45c10fd2b4b27fceef0a6f"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2elt8Fu3swo4cmBHSTQIV7",
+      "type": "track",
+      "title": "Stranizza D'Amuri - 2008 Remaster",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "L'Era Del Cinghiale Bianco (2008 Remastered Edition)",
+      "album_id": "7zDqAzJyPco6YimYnwwYfV",
+      "album_release_date": "1979",
+      "duration_ms": 313306,
+      "isrc": "ITD000800088",
+      "spotify_url": "https://open.spotify.com/track/2elt8Fu3swo4cmBHSTQIV7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d00001e021817adc14a9665a7f09e228d",
+        "https://i.scdn.co/image/ab67616d000048511817adc14a9665a7f09e228d"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "7Dl4jgrH0XAr2Flun0HfnL",
+      "type": "track",
+      "title": "Pollution / Ti sei mai chiesto quale funzione hai?",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Pollution",
+      "album_id": "0TdZDXwryIo6cKd1hNF6HG",
+      "album_release_date": "1972",
+      "duration_ms": 1988999,
+      "isrc": "ITB007371636",
+      "spotify_url": "https://open.spotify.com/track/7Dl4jgrH0XAr2Flun0HfnL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bdf734350c293eca810878ba",
+        "https://i.scdn.co/image/ab67616d00001e02bdf734350c293eca810878ba",
+        "https://i.scdn.co/image/ab67616d00004851bdf734350c293eca810878ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "7ra6SX2J2z9THkWzAOhYKG",
+      "type": "track",
+      "title": "Inneres Auge",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Inneres Auge (Il Tutto E' Più Della Somma Delle Sue Parti)",
+      "album_id": "5M7J7onHGnZ4pL235ByUi4",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 223573,
+      "isrc": "ITUM70900802",
+      "spotify_url": "https://open.spotify.com/track/7ra6SX2J2z9THkWzAOhYKG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae232077efa0804c097017ef",
+        "https://i.scdn.co/image/ab67616d00001e02ae232077efa0804c097017ef",
+        "https://i.scdn.co/image/ab67616d00004851ae232077efa0804c097017ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "3sc9YIcDSPCXsQ0zzX3JLW",
+      "type": "track",
+      "title": "La Cura",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "L'Imboscata",
+      "album_id": "6Ws5YQCEOfwmpTK01EALgv",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 243333,
+      "isrc": "IT7009609320",
+      "spotify_url": "https://open.spotify.com/track/3sc9YIcDSPCXsQ0zzX3JLW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d75b1d231a3f464eaa09071f",
+        "https://i.scdn.co/image/ab67616d00001e02d75b1d231a3f464eaa09071f",
+        "https://i.scdn.co/image/ab67616d00004851d75b1d231a3f464eaa09071f"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "1twTeDbpvru5ptXgFQCYSF",
+      "type": "track",
+      "title": "Era De Maggio",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fleurs",
+      "album_id": "1Kn7Ds2UpJTdpBj7oweUh7",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 206746,
+      "isrc": "IT7009915970",
+      "spotify_url": "https://open.spotify.com/track/1twTeDbpvru5ptXgFQCYSF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27350d73c3af790971dc61ba9aa",
+        "https://i.scdn.co/image/ab67616d00001e0250d73c3af790971dc61ba9aa",
+        "https://i.scdn.co/image/ab67616d0000485150d73c3af790971dc61ba9aa"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "5jdHF2cNZfR0QjkQn7gIvy",
+      "type": "track",
+      "title": "Venezia-Istanbul - Remastered 2008",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Patriots (2008 Remastered Edition)",
+      "album_id": "59eHxfqvwJyXhJGGtORaHv",
+      "album_release_date": "1980",
+      "duration_ms": 276560,
+      "isrc": "ITD000800090",
+      "spotify_url": "https://open.spotify.com/track/5jdHF2cNZfR0QjkQn7gIvy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1e5321a2830ec6db93a26cb",
+        "https://i.scdn.co/image/ab67616d00001e02d1e5321a2830ec6db93a26cb",
+        "https://i.scdn.co/image/ab67616d00004851d1e5321a2830ec6db93a26cb"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "6wQXLLw6MfyDt9QndIlmug",
+      "type": "track",
+      "title": "Pollution / Ti sei mai chiesto quale funzione hai?",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Pollution",
+      "album_id": "3ZMIvjtdKwQ75xll79vWk4",
+      "album_release_date": "1973-01-01",
+      "duration_ms": 743440,
+      "isrc": "ITB007371636",
+      "spotify_url": "https://open.spotify.com/track/6wQXLLw6MfyDt9QndIlmug",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27365ad2036979d31a7e87814fe",
+        "https://i.scdn.co/image/ab67616d00001e0265ad2036979d31a7e87814fe",
+        "https://i.scdn.co/image/ab67616d0000485165ad2036979d31a7e87814fe"
+      ],
+      "local": false
+    }
+  ]
+}

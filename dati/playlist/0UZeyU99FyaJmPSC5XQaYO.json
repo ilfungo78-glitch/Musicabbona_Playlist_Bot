@@ -1,0 +1,187 @@
+{
+  "spotify_id": "0UZeyU99FyaJmPSC5XQaYO",
+  "name": "Musicabbona - 7 x 7 - 2026 - 63 \"Irish bands\" ",
+  "description": "A cura di Oliviero Holly Manzoni",
+  "spotify_url": "https://open.spotify.com/playlist/0UZeyU99FyaJmPSC5XQaYO",
+  "snapshot_id": "AAAABJvu1mB+U3yrf7fbM+i4gs0lQp2H",
+  "detected_at": "2026-12-17T23:40:42+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-punk",
+    "post-punk 2k",
+    "indie rock",
+    "noise",
+    "noise rock",
+    "shoegaze"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4kAnrSFanaSI2zpzRPOy0F",
+      "type": "track",
+      "title": "Top Of The Bill",
+      "artists": [
+        "Gurriers"
+      ],
+      "artist_ids": [
+        "0bPAi2zCrxUrPBREWdetZ5"
+      ],
+      "album": "Come And See",
+      "album_id": "4DHXkFCDz154lGUlAWvLPE",
+      "album_release_date": "2024-09-13",
+      "duration_ms": 233560,
+      "isrc": "GXCT62400006",
+      "spotify_url": "https://open.spotify.com/track/4kAnrSFanaSI2zpzRPOy0F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f2592e0cb937e06cb87aee6b",
+        "https://i.scdn.co/image/ab67616d00001e02f2592e0cb937e06cb87aee6b",
+        "https://i.scdn.co/image/ab67616d00004851f2592e0cb937e06cb87aee6b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5JPikGNqkUngwpppwRfiFd",
+      "type": "track",
+      "title": "Lawman",
+      "artists": [
+        "Gilla Band"
+      ],
+      "artist_ids": [
+        "7IdPmzvB3PugXieZE9vS4S"
+      ],
+      "album": "The Early Years",
+      "album_id": "4IRYUiiqbIRKFgoaT7l0W3",
+      "album_release_date": "2015-03-30",
+      "duration_ms": 373864,
+      "isrc": "IEBOE1300006",
+      "spotify_url": "https://open.spotify.com/track/5JPikGNqkUngwpppwRfiFd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27347e9468afcc36cf2cc6eb9f4",
+        "https://i.scdn.co/image/ab67616d00001e0247e9468afcc36cf2cc6eb9f4",
+        "https://i.scdn.co/image/ab67616d0000485147e9468afcc36cf2cc6eb9f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5hYTN5GH1repxwA730JDk3",
+      "type": "track",
+      "title": "Snow Day",
+      "artists": [
+        "shame"
+      ],
+      "artist_ids": [
+        "4IeWU3NYBI9mISFVhzXG8f"
+      ],
+      "album": "Drunk Tank Pink (Deluxe Edition)",
+      "album_id": "07FItTfHsxADQ4sLDxqgFA",
+      "album_release_date": "2021-11-19",
+      "duration_ms": 322813,
+      "isrc": "USJ5G2120406",
+      "spotify_url": "https://open.spotify.com/track/5hYTN5GH1repxwA730JDk3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736fff868ddf0fe1359674a127",
+        "https://i.scdn.co/image/ab67616d00001e026fff868ddf0fe1359674a127",
+        "https://i.scdn.co/image/ab67616d000048516fff868ddf0fe1359674a127"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1SOJg04yEQDrbUKm5OR3PG",
+      "type": "track",
+      "title": "Sofa Surfing",
+      "artists": [
+        "Enola Gay"
+      ],
+      "artist_ids": [
+        "1CT7BjCVYK5vr9SNr7WlEP"
+      ],
+      "album": "Sofa Surfing",
+      "album_id": "3JwIesnoXomSGtBsVK2Zih",
+      "album_release_date": "2021-05-19",
+      "duration_ms": 196704,
+      "isrc": "QM24S2102647",
+      "spotify_url": "https://open.spotify.com/track/1SOJg04yEQDrbUKm5OR3PG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c02f462d2bd31c8130466219",
+        "https://i.scdn.co/image/ab67616d00001e02c02f462d2bd31c8130466219",
+        "https://i.scdn.co/image/ab67616d00004851c02f462d2bd31c8130466219"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1yOnCkrZgPAb04e17z86ls",
+      "type": "track",
+      "title": "23",
+      "artists": [
+        "Just Mustard"
+      ],
+      "artist_ids": [
+        "0wXaC3fHGVXbhwn5iLZMMi"
+      ],
+      "album": "Heart Under",
+      "album_id": "4YIJiNEri0QNIrrq59S7cP",
+      "album_release_date": "2022-05-27",
+      "duration_ms": 293826,
+      "isrc": "USBQU2100115",
+      "spotify_url": "https://open.spotify.com/track/1yOnCkrZgPAb04e17z86ls",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c1619a0f8a965eb182abc578",
+        "https://i.scdn.co/image/ab67616d00001e02c1619a0f8a965eb182abc578",
+        "https://i.scdn.co/image/ab67616d00004851c1619a0f8a965eb182abc578"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5JGxNbaQDvKbWvOINQsmJT",
+      "type": "track",
+      "title": "The Fall",
+      "artists": [
+        "THEATRE"
+      ],
+      "artist_ids": [
+        "3bkMM2QzmYCMgXvVGEzVTc"
+      ],
+      "album": "The Fall",
+      "album_id": "1xBoBXfB0PemI4P8ugKkHx",
+      "album_release_date": "2026-04-14",
+      "duration_ms": 259053,
+      "isrc": "GB5KW2600496",
+      "spotify_url": "https://open.spotify.com/track/5JGxNbaQDvKbWvOINQsmJT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735f3771905ad2e6481c606005",
+        "https://i.scdn.co/image/ab67616d00001e025f3771905ad2e6481c606005",
+        "https://i.scdn.co/image/ab67616d000048515f3771905ad2e6481c606005"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "41h3NPLQyDIOpER0690Yh9",
+      "type": "track",
+      "title": "Green & Blue",
+      "artists": [
+        "The Murder Capital"
+      ],
+      "artist_ids": [
+        "18M7pJRsgFVjEBZ5ufmJAp"
+      ],
+      "album": "When I Have Fears",
+      "album_id": "0VUkPkmgAlCqVkh4no3t3t",
+      "album_release_date": "2019-08-16",
+      "duration_ms": 376343,
+      "isrc": "QZFQE1900017",
+      "spotify_url": "https://open.spotify.com/track/41h3NPLQyDIOpER0690Yh9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db0d1f0c00939cff5cec0fc0",
+        "https://i.scdn.co/image/ab67616d00001e02db0d1f0c00939cff5cec0fc0",
+        "https://i.scdn.co/image/ab67616d00004851db0d1f0c00939cff5cec0fc0"
+      ],
+      "local": false
+    }
+  ]
+}

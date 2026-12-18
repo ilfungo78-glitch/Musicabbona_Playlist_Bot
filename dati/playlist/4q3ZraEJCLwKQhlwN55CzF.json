@@ -1,0 +1,191 @@
+{
+  "spotify_id": "4q3ZraEJCLwKQhlwN55CzF",
+  "name": "Musicabbona - 7 x 7 - 2026 - 47",
+  "description": "A cura de IlpoteredellaD",
+  "spotify_url": "https://open.spotify.com/playlist/4q3ZraEJCLwKQhlwN55CzF",
+  "snapshot_id": "AAAADNNdnJNzEzRNNWV5Of+nb+i7YY13",
+  "detected_at": "2026-12-18T00:21:35+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "punk rock",
+    "alternative rock",
+    "indie rock",
+    "punk",
+    "rock",
+    "2020s"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3XSCsuqhAqaVoYkYHHFrNC",
+      "type": "track",
+      "title": "You Hear Yes (feat. Mannequin Pussy and Scowl)",
+      "artists": [
+        "Destroy Boys",
+        "Mannequin Pussy",
+        "Scowl"
+      ],
+      "artist_ids": [
+        "7KeN0XX71T4fGysIYLB5J5",
+        "33yje3hgpNfdXpqdJQcrt9",
+        "6hW33nVHPElaXuG2hQ0QOp"
+      ],
+      "album": "Funeral Soundtrack #4",
+      "album_id": "612gMZhBmHiDyWwA5phdZl",
+      "album_release_date": "2024-08-09",
+      "duration_ms": 163934,
+      "isrc": "USHR22414710",
+      "spotify_url": "https://open.spotify.com/track/3XSCsuqhAqaVoYkYHHFrNC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3be61a8080304315a6dfdca",
+        "https://i.scdn.co/image/ab67616d00001e02d3be61a8080304315a6dfdca",
+        "https://i.scdn.co/image/ab67616d00004851d3be61a8080304315a6dfdca"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3z2LKPLHw0uneErgBhbSOs",
+      "type": "track",
+      "title": "drip",
+      "artists": [
+        "赤いくらげ"
+      ],
+      "artist_ids": [
+        "0OVgPZETxz47if3v1lNjOP"
+      ],
+      "album": "lucky item",
+      "album_id": "5dQj5FERvWLAEsvYaNsqWu",
+      "album_release_date": "2022-11-02",
+      "duration_ms": 173486,
+      "isrc": "TCJPU2213925",
+      "spotify_url": "https://open.spotify.com/track/3z2LKPLHw0uneErgBhbSOs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27383a6e914e39717ae19ca8d21",
+        "https://i.scdn.co/image/ab67616d00001e0283a6e914e39717ae19ca8d21",
+        "https://i.scdn.co/image/ab67616d0000485183a6e914e39717ae19ca8d21"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "61KYsWS25JXUO4fGb1138X",
+      "type": "track",
+      "title": "Usseewa",
+      "artists": [
+        "Ado"
+      ],
+      "artist_ids": [
+        "6mEQK9m2krja6X1cfsAjfl"
+      ],
+      "album": "Kyougen",
+      "album_id": "4muEF5biWb506ZojGMfHb7",
+      "album_release_date": "2022-01-26",
+      "duration_ms": 206893,
+      "isrc": "JPPO02002791",
+      "spotify_url": "https://open.spotify.com/track/61KYsWS25JXUO4fGb1138X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364381fb5ba549f149ae74560",
+        "https://i.scdn.co/image/ab67616d00001e0264381fb5ba549f149ae74560",
+        "https://i.scdn.co/image/ab67616d0000485164381fb5ba549f149ae74560"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5zLp13VVCHC8lZ10ZMjke3",
+      "type": "track",
+      "title": "Pick Your Poison",
+      "artists": [
+        "The Bridge City Sinners"
+      ],
+      "artist_ids": [
+        "67koLjNJIwd3at8sM8EAkt"
+      ],
+      "album": "Unholy Hymns",
+      "album_id": "57KLMex0JrodIDGfeGWST2",
+      "album_release_date": "2021-08-20",
+      "duration_ms": 138121,
+      "isrc": "QZES92159082",
+      "spotify_url": "https://open.spotify.com/track/5zLp13VVCHC8lZ10ZMjke3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b8604cfd1fa43e07d5e2dcb4",
+        "https://i.scdn.co/image/ab67616d00001e02b8604cfd1fa43e07d5e2dcb4",
+        "https://i.scdn.co/image/ab67616d00004851b8604cfd1fa43e07d5e2dcb4"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5zLKHjEGPXPjj8tKVYCbwV",
+      "type": "track",
+      "title": "I Walk Alone",
+      "artists": [
+        "Mecca Normal"
+      ],
+      "artist_ids": [
+        "03SVn7YqKOXJiFspILZiI7"
+      ],
+      "album": "Mecca Normal",
+      "album_id": "3KIcV5w2Lks7bGWiNfVAko",
+      "album_release_date": "1995-03-14",
+      "duration_ms": 157066,
+      "isrc": "USK110403807",
+      "spotify_url": "https://open.spotify.com/track/5zLKHjEGPXPjj8tKVYCbwV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4133b683584d5a7426779c5",
+        "https://i.scdn.co/image/ab67616d00001e02e4133b683584d5a7426779c5",
+        "https://i.scdn.co/image/ab67616d00004851e4133b683584d5a7426779c5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2BgLm3hTuXuMqtjvWKeccD",
+      "type": "track",
+      "title": "I Hate My Mom",
+      "artists": [
+        "GRLwood"
+      ],
+      "artist_ids": [
+        "0yrzVTuk6PgF51NYgfgKXe"
+      ],
+      "album": "I Sold My Soul to the Devil When I Was 12",
+      "album_id": "208prVex05pouGg881tH6x",
+      "album_release_date": "2019-08-02",
+      "duration_ms": 153051,
+      "isrc": "USGAC1900028",
+      "spotify_url": "https://open.spotify.com/track/2BgLm3hTuXuMqtjvWKeccD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a56d03fc114a1778aa32991",
+        "https://i.scdn.co/image/ab67616d00001e023a56d03fc114a1778aa32991",
+        "https://i.scdn.co/image/ab67616d000048513a56d03fc114a1778aa32991"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5BfG5DGteWgc4EqmOXLene",
+      "type": "track",
+      "title": "Rockstar",
+      "artists": [
+        "ALT BLK ERA"
+      ],
+      "artist_ids": [
+        "4FNR2qdCVKGAep4alfgt25"
+      ],
+      "album": "Rockstar",
+      "album_id": "2oxRmimSwSByG8qQlFnbb7",
+      "album_release_date": "2022-05-20",
+      "duration_ms": 148557,
+      "isrc": "QZHN92248166",
+      "spotify_url": "https://open.spotify.com/track/5BfG5DGteWgc4EqmOXLene",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c84f8f63c04e7c174e27b4c",
+        "https://i.scdn.co/image/ab67616d00001e029c84f8f63c04e7c174e27b4c",
+        "https://i.scdn.co/image/ab67616d000048519c84f8f63c04e7c174e27b4c"
+      ],
+      "local": false
+    }
+  ]
+}

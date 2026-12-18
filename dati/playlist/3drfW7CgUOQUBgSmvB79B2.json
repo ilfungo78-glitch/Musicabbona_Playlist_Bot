@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3drfW7CgUOQUBgSmvB79B2",
+  "name": "Musicabbona - 7 x 7 - 2026 - 65 - La felicità è una cosa collettiva",
+  "description": "Sette canzoni per attraversare felicità, paure, corpi, desideri, conflitti e memoria. Perché nessuno sta al mondo da solo, e forse la felicità è davvero una cosa collettiva. Selezione a cura di Lucia Isgrò. ",
+  "spotify_url": "https://open.spotify.com/playlist/3drfW7CgUOQUBgSmvB79B2",
+  "snapshot_id": "AAAADtAE6nvjZSIdKYWIEsd4eDk/e2fz",
+  "detected_at": "2026-12-17T23:40:14+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "singer-songwriter",
+    "acid rock",
+    "acoustic",
+    "alternative rock",
+    "americana"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1Ct27zwdGPNNQThSD1n49K",
+      "type": "track",
+      "title": "La felicità",
+      "artists": [
+        "Giovanni Truppi"
+      ],
+      "artist_ids": [
+        "6qSYb2AiQlXlAoa50vLx5m"
+      ],
+      "album": "Infinite possibilità per esseri finiti",
+      "album_id": "3NgJkA6n12OJKefUDGUxL4",
+      "album_release_date": "2023-04-28",
+      "duration_ms": 200811,
+      "isrc": "ITUM72201455",
+      "spotify_url": "https://open.spotify.com/track/1Ct27zwdGPNNQThSD1n49K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef8730cd1eae0d6706e17303",
+        "https://i.scdn.co/image/ab67616d00001e02ef8730cd1eae0d6706e17303",
+        "https://i.scdn.co/image/ab67616d00004851ef8730cd1eae0d6706e17303"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1HLmKz7H9QOuwTGvGPK6sf",
+      "type": "track",
+      "title": "L'Uomo Nero",
+      "artists": [
+        "Brunori Sas"
+      ],
+      "artist_ids": [
+        "2p2SZoUTvT4dbL2xXXJXwy"
+      ],
+      "album": "A Casa Tutto Bene",
+      "album_id": "1yCeu9XvzhdOkH5GuZQRNo",
+      "album_release_date": "2017-01-20",
+      "duration_ms": 267626,
+      "isrc": "ITY481725002",
+      "spotify_url": "https://open.spotify.com/track/1HLmKz7H9QOuwTGvGPK6sf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738fa5929955ef6ac8a99499af",
+        "https://i.scdn.co/image/ab67616d00001e028fa5929955ef6ac8a99499af",
+        "https://i.scdn.co/image/ab67616d000048518fa5929955ef6ac8a99499af"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5OJ36kH36hnpeMumq9qC9s",
+      "type": "track",
+      "title": "Questo Corpo",
+      "artists": [
+        "La rappresentante di lista"
+      ],
+      "artist_ids": [
+        "0YmQyGKpZgGSDxsC8iEGQU"
+      ],
+      "album": "Go Go Diva",
+      "album_id": "1c3HIEuMn8K33kMPhjhkhZ",
+      "album_release_date": "2018-12-14",
+      "duration_ms": 193102,
+      "isrc": "ITCV31806701",
+      "spotify_url": "https://open.spotify.com/track/5OJ36kH36hnpeMumq9qC9s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27394a4ab9940fc39ea171d5634",
+        "https://i.scdn.co/image/ab67616d00001e0294a4ab9940fc39ea171d5634",
+        "https://i.scdn.co/image/ab67616d0000485194a4ab9940fc39ea171d5634"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5MMqBozGEtEJJK1mCGKs6b",
+      "type": "track",
+      "title": "Il Vile",
+      "artists": [
+        "Marlene Kuntz"
+      ],
+      "artist_ids": [
+        "1koU3PYin1x0g79oU9VB4A"
+      ],
+      "album": "Il Vile",
+      "album_id": "4WeDUjjk869VuMeeX9IsLW",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 330880,
+      "isrc": "ITPOO0000049",
+      "spotify_url": "https://open.spotify.com/track/5MMqBozGEtEJJK1mCGKs6b",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a52a0f569d9174284de4111",
+        "https://i.scdn.co/image/ab67616d00001e024a52a0f569d9174284de4111",
+        "https://i.scdn.co/image/ab67616d000048514a52a0f569d9174284de4111"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4GbnjrrobeVLCl1FQ5C0OY",
+      "type": "track",
+      "title": "People Have the Power",
+      "artists": [
+        "Patti Smith"
+      ],
+      "artist_ids": [
+        "0vYkHhJ48Bs3jWcvZXvOrP"
+      ],
+      "album": "Dream Of Life",
+      "album_id": "3TxNFi3uBnjDBFlfnbmIPe",
+      "album_release_date": "1988",
+      "duration_ms": 310400,
+      "isrc": "USAR19600146",
+      "spotify_url": "https://open.spotify.com/track/4GbnjrrobeVLCl1FQ5C0OY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733763d1cb36a0f79d7a198a0a",
+        "https://i.scdn.co/image/ab67616d00001e023763d1cb36a0f79d7a198a0a",
+        "https://i.scdn.co/image/ab67616d000048513763d1cb36a0f79d7a198a0a"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1MntHPLU1T7a9W4tojbg8g",
+      "type": "track",
+      "title": "Mercedes Benz",
+      "artists": [
+        "Janis Joplin"
+      ],
+      "artist_ids": [
+        "4NgfOZCL9Ml67xzM0xzIvC"
+      ],
+      "album": "Pearl (Legacy Edition)",
+      "album_id": "3j7nicLAWXM0Fb08q9XGyf",
+      "album_release_date": "1971-01-11",
+      "duration_ms": 107866,
+      "isrc": "USSM10408486",
+      "spotify_url": "https://open.spotify.com/track/1MntHPLU1T7a9W4tojbg8g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f8c26346723dd0531696bed",
+        "https://i.scdn.co/image/ab67616d00001e026f8c26346723dd0531696bed",
+        "https://i.scdn.co/image/ab67616d000048516f8c26346723dd0531696bed"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1vEvWR8nZ3qcDYlxX0wVz4",
+      "type": "track",
+      "title": "Where Have All the Flowers Gone",
+      "artists": [
+        "Joan Baez"
+      ],
+      "artist_ids": [
+        "1EevBGfUh3RSQSGpluxgBm"
+      ],
+      "album": "Live at Forest Hill, NYC '63",
+      "album_id": "5CscAcw97z8xamSG2fWLos",
+      "album_release_date": "2013-09-01",
+      "duration_ms": 209293,
+      "isrc": "QMFMG1391397",
+      "spotify_url": "https://open.spotify.com/track/1vEvWR8nZ3qcDYlxX0wVz4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e0daf41446d014b99eb0a12",
+        "https://i.scdn.co/image/ab67616d00001e025e0daf41446d014b99eb0a12",
+        "https://i.scdn.co/image/ab67616d000048515e0daf41446d014b99eb0a12"
+      ],
+      "local": false
+    }
+  ]
+}

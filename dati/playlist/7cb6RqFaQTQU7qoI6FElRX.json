@@ -1,0 +1,141 @@
+{
+  "spotify_id": "7cb6RqFaQTQU7qoI6FElRX",
+  "name": "Deriva 031",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/7cb6RqFaQTQU7qoI6FElRX",
+  "snapshot_id": "AAAAB0HPwBIAkJjw/yxJGb24z0wyXbQs",
+  "detected_at": "2026-12-18T01:44:32+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "experimental rock",
+    "sludge metal",
+    "alternative rock",
+    "ambient",
+    "ambient black metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "787GaXaF78bTvl7ijFf0gz",
+      "type": "track",
+      "title": "Tossing Coins Into The Fountain Of Fuck",
+      "artists": [
+        "Melvins",
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "6aVjo0xHSiuW5hkasoYSR3",
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "Tossing Coins Into The Fountain Of Fuck",
+      "album_id": "4lbvv35zFeSFL6ys1mgUom",
+      "album_release_date": "2026-02-11",
+      "duration_ms": 197573,
+      "isrc": "QM5WW1501278",
+      "spotify_url": "https://open.spotify.com/track/787GaXaF78bTvl7ijFf0gz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273241135f55adaedc34eec8098",
+        "https://i.scdn.co/image/ab67616d00001e02241135f55adaedc34eec8098",
+        "https://i.scdn.co/image/ab67616d00004851241135f55adaedc34eec8098"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "21gKKYTUokTJQtJ2UeO9sd",
+      "type": "track",
+      "title": "Masks",
+      "artists": [
+        "Chat Pile"
+      ],
+      "artist_ids": [
+        "4yRSUmhuSJ3KcIMljdh4fH"
+      ],
+      "album": "Masks",
+      "album_id": "1MKBmgSsTf8RUtqHr2ckGT",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 215960,
+      "isrc": "USSUB2571701",
+      "spotify_url": "https://open.spotify.com/track/21gKKYTUokTJQtJ2UeO9sd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27303a056e530408c10f1804248",
+        "https://i.scdn.co/image/ab67616d00001e0203a056e530408c10f1804248",
+        "https://i.scdn.co/image/ab67616d0000485103a056e530408c10f1804248"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4H8L4Q02z8DBnM0m0twa5C",
+      "type": "track",
+      "title": "Godhood",
+      "artists": [
+        "Humanity's Last Breath"
+      ],
+      "artist_ids": [
+        "7nKz8GVqHk0bUGmBm6wm3E"
+      ],
+      "album": "Godhood",
+      "album_id": "7FLprZptdVc6uWnpvnbiPR",
+      "album_release_date": "2026-01-16",
+      "duration_ms": 197986,
+      "isrc": "GBDHC2448002",
+      "spotify_url": "https://open.spotify.com/track/4H8L4Q02z8DBnM0m0twa5C",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0c1479d07798d4703f944c2",
+        "https://i.scdn.co/image/ab67616d00001e02d0c1479d07798d4703f944c2",
+        "https://i.scdn.co/image/ab67616d00004851d0c1479d07798d4703f944c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3JVa8Bai4qTtm6vkip0IFW",
+      "type": "track",
+      "title": "Merciless",
+      "artists": [
+        "Body Count"
+      ],
+      "artist_ids": [
+        "5KCph1z3jaSwhtwPzoYp6i"
+      ],
+      "album": "Merciless",
+      "album_id": "4BMssodRLk2w2YFGGxxGmv",
+      "album_release_date": "2024-11-22",
+      "duration_ms": 198986,
+      "isrc": "GBDHC2446502",
+      "spotify_url": "https://open.spotify.com/track/3JVa8Bai4qTtm6vkip0IFW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732c854dfe73878e1bcb833a12",
+        "https://i.scdn.co/image/ab67616d00001e022c854dfe73878e1bcb833a12",
+        "https://i.scdn.co/image/ab67616d000048512c854dfe73878e1bcb833a12"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5nD4ygqrZby4HFZdzmzXxt",
+      "type": "track",
+      "title": "helëna",
+      "artists": [
+        "Trhä"
+      ],
+      "artist_ids": [
+        "5LCW1YUGpMpsWklZ36rp91"
+      ],
+      "album": "di nido jad - ◊untwan law¶ur dëhajt◊ejn - a∫ëtana lín bë",
+      "album_id": "1ex8HdZnfehTL2pjRIkKkA",
+      "album_release_date": "2025-06-14",
+      "duration_ms": 693698,
+      "isrc": "GX5MX2529723",
+      "spotify_url": "https://open.spotify.com/track/5nD4ygqrZby4HFZdzmzXxt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b48bb486719b9b3e42461218",
+        "https://i.scdn.co/image/ab67616d00001e02b48bb486719b9b3e42461218",
+        "https://i.scdn.co/image/ab67616d00004851b48bb486719b9b3e42461218"
+      ],
+      "local": false
+    }
+  ]
+}

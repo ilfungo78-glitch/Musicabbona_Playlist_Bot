@@ -1,0 +1,211 @@
+{
+  "spotify_id": "3xsHUUJwCUQSk9ajU96VJR",
+  "name": "Deriva 042",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/3xsHUUJwCUQSk9ajU96VJR",
+  "snapshot_id": "AAAACwihD15diH11bKZKlk7M4xq2pDn7",
+  "detected_at": "2026-12-18T01:52:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "digital hardcore",
+    "industrial",
+    "noise",
+    "punk",
+    "alternative rock",
+    "american"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "72J9IAHyFqfLDx0HkrEXU9",
+      "type": "track",
+      "title": "Start The Riot!",
+      "artists": [
+        "Atari Teenage Riot"
+      ],
+      "artist_ids": [
+        "1EMlPfrse4I1I1hA3iwhk9"
+      ],
+      "album": "Delete Yourself",
+      "album_id": "54wUk6OMtgc2dm6MXzDNIM",
+      "album_release_date": "1994",
+      "duration_ms": 220600,
+      "isrc": "GBBXA9500019",
+      "spotify_url": "https://open.spotify.com/track/72J9IAHyFqfLDx0HkrEXU9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c8f367dd3ba73dab107eaaf3",
+        "https://i.scdn.co/image/ab67616d00001e02c8f367dd3ba73dab107eaaf3",
+        "https://i.scdn.co/image/ab67616d00004851c8f367dd3ba73dab107eaaf3"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4gZKjujIdSAY8K09uvZX68",
+      "type": "track",
+      "title": "Let’s Have A Problem",
+      "artists": [
+        "Cobra Killer"
+      ],
+      "artist_ids": [
+        "1KZtYStfjoxIDmTDK9gP7v"
+      ],
+      "album": "76/77",
+      "album_id": "1ODSbHuszBbnK976pdQtns",
+      "album_release_date": "2004-07-26",
+      "duration_ms": 170560,
+      "isrc": "DEH210403801",
+      "spotify_url": "https://open.spotify.com/track/4gZKjujIdSAY8K09uvZX68",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273162c364c5e3b497dc419a0e0",
+        "https://i.scdn.co/image/ab67616d00001e02162c364c5e3b497dc419a0e0",
+        "https://i.scdn.co/image/ab67616d00004851162c364c5e3b497dc419a0e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2Ij7ipiM3xb6Ksi8IZ5Wcn",
+      "type": "track",
+      "title": "神 歌　　KAMI－UTA",
+      "artists": [
+        "The Mad Capsule Markets"
+      ],
+      "artist_ids": [
+        "4cUPXIFWrfVo8xmU1nHy0q"
+      ],
+      "album": "4 PLUGS",
+      "album_id": "0MnbPtXOHdSSv2a0PLX00K",
+      "album_release_date": "1996-01-24",
+      "duration_ms": 196287,
+      "isrc": "JPVI09529850",
+      "spotify_url": "https://open.spotify.com/track/2Ij7ipiM3xb6Ksi8IZ5Wcn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27377a7de2a4c93c281ad54597a",
+        "https://i.scdn.co/image/ab67616d00001e0277a7de2a4c93c281ad54597a",
+        "https://i.scdn.co/image/ab67616d0000485177a7de2a4c93c281ad54597a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4RdezZFzF566f0kvEn066o",
+      "type": "track",
+      "title": "In Flames",
+      "artists": [
+        "Hanin Elias"
+      ],
+      "artist_ids": [
+        "56M1ls3RwB3XSPjWGG1FXy"
+      ],
+      "album": "In Flames",
+      "album_id": "2DbCbQzqt6e5wMdNFxB7mC",
+      "album_release_date": "2000",
+      "duration_ms": 205360,
+      "isrc": "GBBXA9900597",
+      "spotify_url": "https://open.spotify.com/track/4RdezZFzF566f0kvEn066o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d677997c9735296d9da4ea4b",
+        "https://i.scdn.co/image/ab67616d00001e02d677997c9735296d9da4ea4b",
+        "https://i.scdn.co/image/ab67616d00004851d677997c9735296d9da4ea4b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "50fQpNxss8lKs7yJ6JAXo0",
+      "type": "track",
+      "title": "Red Hot Riding Hood",
+      "artists": [
+        "Lolita Storm"
+      ],
+      "artist_ids": [
+        "6YF9sFv4SPlpLL6808Gsny"
+      ],
+      "album": "Girls Fucking Shit Up",
+      "album_id": "69wksuPldtwiKixYBHCsO0",
+      "album_release_date": "2000-04-17",
+      "duration_ms": 159160,
+      "isrc": "GBBXA0000630",
+      "spotify_url": "https://open.spotify.com/track/50fQpNxss8lKs7yJ6JAXo0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f2e7d641dff5355a68406b2b",
+        "https://i.scdn.co/image/ab67616d00001e02f2e7d641dff5355a68406b2b",
+        "https://i.scdn.co/image/ab67616d00004851f2e7d641dff5355a68406b2b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5FYY2euKke55DOAN7ipvzK",
+      "type": "track",
+      "title": "Gimme Nyquil All Night Long",
+      "artists": [
+        "Ec8or"
+      ],
+      "artist_ids": [
+        "0j6rtPpOJntNlv3iad0Xcq"
+      ],
+      "album": "The One and Only High and Low",
+      "album_id": "3gxkv7qZ5XoyL81NCwkkBs",
+      "album_release_date": "2000-10-16",
+      "duration_ms": 174840,
+      "isrc": "GBBXA0000683",
+      "spotify_url": "https://open.spotify.com/track/5FYY2euKke55DOAN7ipvzK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2d2a1124520e1c9d7cf346b",
+        "https://i.scdn.co/image/ab67616d00001e02e2d2a1124520e1c9d7cf346b",
+        "https://i.scdn.co/image/ab67616d00004851e2d2a1124520e1c9d7cf346b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "25bAZ2tY3Ia5S2Ys9Mxsh9",
+      "type": "track",
+      "title": "Man-Eater",
+      "artists": [
+        "Nic Endo"
+      ],
+      "artist_ids": [
+        "6FWlPE8JNKRl3ncODbKaWe"
+      ],
+      "album": "Cold Metal Perfection",
+      "album_id": "0oI9rGg3wCd3uORHBhRt1b",
+      "album_release_date": "2001-06-04",
+      "duration_ms": 320533,
+      "isrc": "GBCAC0100149",
+      "spotify_url": "https://open.spotify.com/track/25bAZ2tY3Ia5S2Ys9Mxsh9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2a8324a8c6533b3cf59b9d2",
+        "https://i.scdn.co/image/ab67616d00001e02d2a8324a8c6533b3cf59b9d2",
+        "https://i.scdn.co/image/ab67616d00004851d2a8324a8c6533b3cf59b9d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "4sh0jseDlCk743ShIQvJjy",
+      "type": "track",
+      "title": "Dead (Too)",
+      "artists": [
+        "Christoph De Babalon"
+      ],
+      "artist_ids": [
+        "4ZrzdbajcxLidPJDPZomzz"
+      ],
+      "album": "If You're Into It I'm Out of It",
+      "album_id": "2eFiRk2G9mVxjpZQy2ouTl",
+      "album_release_date": "1997-09-15",
+      "duration_ms": 370600,
+      "isrc": "GBBXA9700308",
+      "spotify_url": "https://open.spotify.com/track/4sh0jseDlCk743ShIQvJjy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360971810a9735d46eed8310c",
+        "https://i.scdn.co/image/ab67616d00001e0260971810a9735d46eed8310c",
+        "https://i.scdn.co/image/ab67616d0000485160971810a9735d46eed8310c"
+      ],
+      "local": false
+    }
+  ]
+}

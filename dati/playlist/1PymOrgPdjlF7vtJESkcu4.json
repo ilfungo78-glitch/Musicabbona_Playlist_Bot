@@ -1,0 +1,193 @@
+{
+  "spotify_id": "1PymOrgPdjlF7vtJESkcu4",
+  "name": "Musicabbona - 7 x 7 - 2026 - 48*",
+  "description": "A cura di Salvatore Parrocchiale",
+  "spotify_url": "https://open.spotify.com/playlist/1PymOrgPdjlF7vtJESkcu4",
+  "snapshot_id": "AAAACkfuwdyspN/LCo6Q4ySbzpgiluP2",
+  "detected_at": "2026-12-17T23:57:39+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "alternative rock",
+    "ambient",
+    "experimental",
+    "idm",
+    "rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4sXXc1MviLa0lCm6xLFMhO",
+      "type": "track",
+      "title": "Flecha de Fogo",
+      "artists": [
+        "Nazaré Pereira"
+      ],
+      "artist_ids": [
+        "2pXI0wILXcSUo0c3BEd4oz"
+      ],
+      "album": "Amazônia - 1979",
+      "album_id": "4CdX3mSJHl6KvLKheZ8AXB",
+      "album_release_date": "2021-07-09",
+      "duration_ms": 212140,
+      "isrc": "QZHZ62101794",
+      "spotify_url": "https://open.spotify.com/track/4sXXc1MviLa0lCm6xLFMhO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27326998ec1de54f5336dff6706",
+        "https://i.scdn.co/image/ab67616d00001e0226998ec1de54f5336dff6706",
+        "https://i.scdn.co/image/ab67616d0000485126998ec1de54f5336dff6706"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0YVTVXDWhqoYtiRrpffj4E",
+      "type": "track",
+      "title": "Heron",
+      "artists": [
+        "Savana Funk"
+      ],
+      "artist_ids": [
+        "2t3g4JYFXvXMcvPaVw6BnG"
+      ],
+      "album": "Heron",
+      "album_id": "6BFxfsqr0HQgFS0uuDmtLe",
+      "album_release_date": "2026-01-23",
+      "duration_ms": 284586,
+      "isrc": "ITUA12400104",
+      "spotify_url": "https://open.spotify.com/track/0YVTVXDWhqoYtiRrpffj4E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734bce966885eae939c714b99b",
+        "https://i.scdn.co/image/ab67616d00001e024bce966885eae939c714b99b",
+        "https://i.scdn.co/image/ab67616d000048514bce966885eae939c714b99b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0BWll44CKXiVq24MmYqN5p",
+      "type": "track",
+      "title": "Where He At - Apparat Remix",
+      "artists": [
+        "Raz Ohara",
+        "The Odd Orchestra",
+        "Apparat"
+      ],
+      "artist_ids": [
+        "2FMUJIX6cW1Pby7my21xBO",
+        "6BOx9pkeRGPROGC2nMZviF",
+        "40Ojab0UtVQFjA76qXr8Ot"
+      ],
+      "album": "Get Physical Music Presents: Raz Ohara Collection",
+      "album_id": "6Mkqo2ITKgvB8FDAWz5bEE",
+      "album_release_date": "2008",
+      "duration_ms": 315266,
+      "isrc": "DEBE70800014",
+      "spotify_url": "https://open.spotify.com/track/0BWll44CKXiVq24MmYqN5p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be924b8344f007b73d458559",
+        "https://i.scdn.co/image/ab67616d00001e02be924b8344f007b73d458559",
+        "https://i.scdn.co/image/ab67616d00004851be924b8344f007b73d458559"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1LzNfuep1bnAUR9skqdHCK",
+      "type": "track",
+      "title": "Fade Into You",
+      "artists": [
+        "Mazzy Star"
+      ],
+      "artist_ids": [
+        "37w38cCSGgKLdayTRjna4W"
+      ],
+      "album": "So Tonight That I Might See",
+      "album_id": "5K18gTgac0q6Jma5HkV1vA",
+      "album_release_date": "1993-10-05",
+      "duration_ms": 295600,
+      "isrc": "USCA29300105",
+      "spotify_url": "https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389a392107ebd79818022b3ea",
+        "https://i.scdn.co/image/ab67616d00001e0289a392107ebd79818022b3ea",
+        "https://i.scdn.co/image/ab67616d0000485189a392107ebd79818022b3ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0rjToMdgPnJK7NoR4cVs3c",
+      "type": "track",
+      "title": "Rockcurry",
+      "artists": [
+        "Lee \"Scratch\" Perry",
+        "Mouse On Mars"
+      ],
+      "artist_ids": [
+        "1TsG4AumsMt1Tcq2nHpov9",
+        "4ZgIWfyg9BkcqnJJ2xVR3f"
+      ],
+      "album": "Spatial, No Problem.",
+      "album_id": "0SX7gjlXxpX1sTFXZYN12P",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 209056,
+      "isrc": "GBCEL2500607",
+      "spotify_url": "https://open.spotify.com/track/0rjToMdgPnJK7NoR4cVs3c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db7bf6b6361bc3940021568f",
+        "https://i.scdn.co/image/ab67616d00001e02db7bf6b6361bc3940021568f",
+        "https://i.scdn.co/image/ab67616d00004851db7bf6b6361bc3940021568f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6PibHvet9AnoCfRucgp6z7",
+      "type": "track",
+      "title": "Perfect We Are Not",
+      "artists": [
+        "Soulwax"
+      ],
+      "artist_ids": [
+        "43mWhBXSflupNLuNjM5vff"
+      ],
+      "album": "Perfect We Are Not",
+      "album_id": "67FgC6ypPA66fKErG1FtO8",
+      "album_release_date": "2026-03-25",
+      "duration_ms": 445787,
+      "isrc": "UKS362600358",
+      "spotify_url": "https://open.spotify.com/track/6PibHvet9AnoCfRucgp6z7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736694098177074c4ae3c3b69f",
+        "https://i.scdn.co/image/ab67616d00001e026694098177074c4ae3c3b69f",
+        "https://i.scdn.co/image/ab67616d000048516694098177074c4ae3c3b69f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3cJh89D0za2SW705fNBo3b",
+      "type": "track",
+      "title": "Where's Your Head At",
+      "artists": [
+        "Basement Jaxx"
+      ],
+      "artist_ids": [
+        "4YrKBkKSVeqDamzBPWVnSJ"
+      ],
+      "album": "Rooty",
+      "album_id": "6CYhVDuSbAWmy9ku7E2wrP",
+      "album_release_date": "2001-06-25",
+      "duration_ms": 285533,
+      "isrc": "GBBKS0100014",
+      "spotify_url": "https://open.spotify.com/track/3cJh89D0za2SW705fNBo3b",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bafb7763507cb58d37c774c0",
+        "https://i.scdn.co/image/ab67616d00001e02bafb7763507cb58d37c774c0",
+        "https://i.scdn.co/image/ab67616d00004851bafb7763507cb58d37c774c0"
+      ],
+      "local": false
+    }
+  ]
+}

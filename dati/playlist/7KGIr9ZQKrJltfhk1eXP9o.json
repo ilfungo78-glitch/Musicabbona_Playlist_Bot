@@ -1,0 +1,187 @@
+{
+  "spotify_id": "7KGIr9ZQKrJltfhk1eXP9o",
+  "name": "Musicabbona - 7 x 7 - 2026 - 73",
+  "description": "A cura di Davide Foti",
+  "spotify_url": "https://open.spotify.com/playlist/7KGIr9ZQKrJltfhk1eXP9o",
+  "snapshot_id": "AAAAC/72uXkwO1zwecbIi7CQQ1psEam5",
+  "detected_at": "2026-12-17T23:26:38+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "dark wave",
+    "gothic rock",
+    "indie",
+    "italian",
+    "new wave",
+    "dark"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2VkFv0nmeIbg6Zha8A0PdK",
+      "type": "track",
+      "title": "Amsterdam, Pt. 2",
+      "artists": [
+        "Diaframma"
+      ],
+      "artist_ids": [
+        "7Ij7JYPkWzIf5OOuLwD87L"
+      ],
+      "album": "Siberia",
+      "album_id": "4O7mAOBRADlo1G9JDsXtmR",
+      "album_release_date": "2006-04-20",
+      "duration_ms": 329012,
+      "isrc": "IT0680700175",
+      "spotify_url": "https://open.spotify.com/track/2VkFv0nmeIbg6Zha8A0PdK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27306a8b6cb8498de324e6f4698",
+        "https://i.scdn.co/image/ab67616d00001e0206a8b6cb8498de324e6f4698",
+        "https://i.scdn.co/image/ab67616d0000485106a8b6cb8498de324e6f4698"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3KhiRXnFCEsLVF6jSRxwq1",
+      "type": "track",
+      "title": "Sentimental Love",
+      "artists": [
+        "Neon"
+      ],
+      "artist_ids": [
+        "0Fj0yeArR8KoOFAwtI4brK"
+      ],
+      "album": "Obsessions",
+      "album_id": "27ng7RU0OAs3mREhIZm1oy",
+      "album_release_date": "1982-01-01",
+      "duration_ms": 211866,
+      "isrc": "ITF708212023",
+      "spotify_url": "https://open.spotify.com/track/3KhiRXnFCEsLVF6jSRxwq1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273742e2f30063341c9bef79b4a",
+        "https://i.scdn.co/image/ab67616d00001e02742e2f30063341c9bef79b4a",
+        "https://i.scdn.co/image/ab67616d00004851742e2f30063341c9bef79b4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3j6AsbV1R92VNpitytT2Vj",
+      "type": "track",
+      "title": "La preda",
+      "artists": [
+        "Litfiba"
+      ],
+      "artist_ids": [
+        "1HmcAWATwElCmQheMCKGI7"
+      ],
+      "album": "Desaparecido",
+      "album_id": "6WJVfv26kvoklzfhxAWAGG",
+      "album_release_date": "1985",
+      "duration_ms": 170333,
+      "isrc": "ITR008500251",
+      "spotify_url": "https://open.spotify.com/track/3j6AsbV1R92VNpitytT2Vj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a53acb368ad3f30536211a72",
+        "https://i.scdn.co/image/ab67616d00001e02a53acb368ad3f30536211a72",
+        "https://i.scdn.co/image/ab67616d00004851a53acb368ad3f30536211a72"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4q1VJyn0iTOvKbK5jl4jKg",
+      "type": "track",
+      "title": "Elena",
+      "artists": [
+        "Diaframma"
+      ],
+      "artist_ids": [
+        "7Ij7JYPkWzIf5OOuLwD87L"
+      ],
+      "album": "Siberia",
+      "album_id": "4O7mAOBRADlo1G9JDsXtmR",
+      "album_release_date": "2006-04-20",
+      "duration_ms": 252081,
+      "isrc": "IT0680700176",
+      "spotify_url": "https://open.spotify.com/track/4q1VJyn0iTOvKbK5jl4jKg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27306a8b6cb8498de324e6f4698",
+        "https://i.scdn.co/image/ab67616d00001e0206a8b6cb8498de324e6f4698",
+        "https://i.scdn.co/image/ab67616d0000485106a8b6cb8498de324e6f4698"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3qv1YpWoBco7U9WyZzIC5W",
+      "type": "track",
+      "title": "Chernobyl - Hiroshima",
+      "artists": [
+        "Incontrollabili Serpenti"
+      ],
+      "artist_ids": [
+        "52etPG3kEF9XdWvi83IPPt"
+      ],
+      "album": "Snow White and Gorbacev",
+      "album_id": "4r40QF7bUw5NHHdrEaWET7",
+      "album_release_date": "2025-03-07",
+      "duration_ms": 231962,
+      "isrc": "ITRDA2300068",
+      "spotify_url": "https://open.spotify.com/track/3qv1YpWoBco7U9WyZzIC5W",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731510e05336415b0f31118a7f",
+        "https://i.scdn.co/image/ab67616d00001e021510e05336415b0f31118a7f",
+        "https://i.scdn.co/image/ab67616d000048511510e05336415b0f31118a7f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1iWleDH5qHTDkXWdcaR9Y5",
+      "type": "track",
+      "title": "America",
+      "artists": [
+        "Moda"
+      ],
+      "artist_ids": [
+        "673QYq4baYQPjKAvhKiDSE"
+      ],
+      "album": "ChimentidanzaSilenda",
+      "album_id": "2Z2J5HJZrD10CsNMvJVviw",
+      "album_release_date": "2008-11-01",
+      "duration_ms": 242000,
+      "isrc": "USV351360179",
+      "spotify_url": "https://open.spotify.com/track/1iWleDH5qHTDkXWdcaR9Y5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273201ee9c93618635eaf3b730c",
+        "https://i.scdn.co/image/ab67616d00001e02201ee9c93618635eaf3b730c",
+        "https://i.scdn.co/image/ab67616d00004851201ee9c93618635eaf3b730c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "68T6P8YSmh6m5uzzk5GEq2",
+      "type": "track",
+      "title": "Sant'Andrea",
+      "artists": [
+        "Denovo"
+      ],
+      "artist_ids": [
+        "2wkL7lhk9Bh9SOM3giTdMu"
+      ],
+      "album": "Persuasione",
+      "album_id": "1Sx6Ob4S7cIpITyg0vdhOh",
+      "album_release_date": "1987",
+      "duration_ms": 161386,
+      "isrc": "ITB201932005",
+      "spotify_url": "https://open.spotify.com/track/68T6P8YSmh6m5uzzk5GEq2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc254bc837b1ac0ba9a052ab",
+        "https://i.scdn.co/image/ab67616d00001e02bc254bc837b1ac0ba9a052ab",
+        "https://i.scdn.co/image/ab67616d00004851bc254bc837b1ac0ba9a052ab"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2mGpE354tTBwXOt3ePGLB5",
+  "name": "Musicabbona - 7 x 7 - 2026 - 55*",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/2mGpE354tTBwXOt3ePGLB5",
+  "snapshot_id": "AAAAICJJwimDSuGrskdsycDsPgXAoO/j",
+  "detected_at": "2026-12-17T23:45:40+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "rock",
+    "downtempo",
+    "electronica",
+    "indie rock",
+    "alternative hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "01TgrylmgyEAgsdxiqEOpL",
+      "type": "track",
+      "title": "New Low",
+      "artists": [
+        "Middle Class Rut"
+      ],
+      "artist_ids": [
+        "1jl7jCbWw8fQApXAgP7vQN"
+      ],
+      "album": "No Name No Color",
+      "album_id": "75ffrFVb8rQLovdDANnEAw",
+      "album_release_date": "2010-10-04",
+      "duration_ms": 256506,
+      "isrc": "USN2F0810063",
+      "spotify_url": "https://open.spotify.com/track/01TgrylmgyEAgsdxiqEOpL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e43dbc35eb87da8e2cfbcf6",
+        "https://i.scdn.co/image/ab67616d00001e029e43dbc35eb87da8e2cfbcf6",
+        "https://i.scdn.co/image/ab67616d000048519e43dbc35eb87da8e2cfbcf6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2a4l5kfHZiCSFu4YUqfNGX",
+      "type": "track",
+      "title": "Cheap And Cheerful",
+      "artists": [
+        "The Kills"
+      ],
+      "artist_ids": [
+        "5BYuBzqmTXwUDw2rYkwExr"
+      ],
+      "album": "Midnight Boom",
+      "album_id": "3X8OMpgoNyMvOEZSKvDjbh",
+      "album_release_date": "2008-03-08",
+      "duration_ms": 148680,
+      "isrc": "GBCEL0700581",
+      "spotify_url": "https://open.spotify.com/track/2a4l5kfHZiCSFu4YUqfNGX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273160d4d0ad326af0a5825f84a",
+        "https://i.scdn.co/image/ab67616d00001e02160d4d0ad326af0a5825f84a",
+        "https://i.scdn.co/image/ab67616d00004851160d4d0ad326af0a5825f84a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2PKgrfkc1HRaN9FnGlz9o5",
+      "type": "track",
+      "title": "Romantic Rights",
+      "artists": [
+        "Death From Above 1979"
+      ],
+      "artist_ids": [
+        "18H0sAptzdwid08XGg1Lcj"
+      ],
+      "album": "You're A Woman, I'm A Machine",
+      "album_id": "5AGKxoQIJ6MKDOiITKwH9z",
+      "album_release_date": "2005-02-28",
+      "duration_ms": 195106,
+      "isrc": "CAL450490202",
+      "spotify_url": "https://open.spotify.com/track/2PKgrfkc1HRaN9FnGlz9o5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b37cf3051c810d4e5314f791",
+        "https://i.scdn.co/image/ab67616d00001e02b37cf3051c810d4e5314f791",
+        "https://i.scdn.co/image/ab67616d00004851b37cf3051c810d4e5314f791"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0Tl3EfHCLai4AVRbcI2CUK",
+      "type": "track",
+      "title": "Paper Trails",
+      "artists": [
+        "DARKSIDE"
+      ],
+      "artist_ids": [
+        "2933wDUojoQmvqSdTAE5NB"
+      ],
+      "album": "Psychic (Expanded)",
+      "album_id": "6wZnM3aquJUVS7GyuUOoQ8",
+      "album_release_date": "2023-10-19",
+      "duration_ms": 289840,
+      "isrc": "USMTD1303939",
+      "spotify_url": "https://open.spotify.com/track/0Tl3EfHCLai4AVRbcI2CUK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732edcea789eb8a672979dde90",
+        "https://i.scdn.co/image/ab67616d00001e022edcea789eb8a672979dde90",
+        "https://i.scdn.co/image/ab67616d000048512edcea789eb8a672979dde90"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3qkFIjYRInFasy2jeDZPgm",
+      "type": "track",
+      "title": "Loud Pipes",
+      "artists": [
+        "Ratatat"
+      ],
+      "artist_ids": [
+        "57dN52uHvrHOxijzpIgu3E"
+      ],
+      "album": "Classics",
+      "album_id": "7cKqnavORKemYZ41wFtx5J",
+      "album_release_date": "2006-08-22",
+      "duration_ms": 226533,
+      "isrc": "GBBKS0600074",
+      "spotify_url": "https://open.spotify.com/track/3qkFIjYRInFasy2jeDZPgm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27347c1d9294700c9b75fbaed6b",
+        "https://i.scdn.co/image/ab67616d00001e0247c1d9294700c9b75fbaed6b",
+        "https://i.scdn.co/image/ab67616d0000485147c1d9294700c9b75fbaed6b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6LKt8LQDN34jTwCZbs5N2s",
+      "type": "track",
+      "title": "Turn a Rope Round Its Axis",
+      "artists": [
+        "HVOB"
+      ],
+      "artist_ids": [
+        "6RAx8RRxoHeJIqD2d0EjOa"
+      ],
+      "album": "Trialog",
+      "album_id": "25aj5x75VPuZ9NWz36ZT6v",
+      "album_release_date": "2015-04-17",
+      "duration_ms": 389840,
+      "isrc": "DEAF71656472",
+      "spotify_url": "https://open.spotify.com/track/6LKt8LQDN34jTwCZbs5N2s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739366b8b58290ee5180115311",
+        "https://i.scdn.co/image/ab67616d00001e029366b8b58290ee5180115311",
+        "https://i.scdn.co/image/ab67616d000048519366b8b58290ee5180115311"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7KD3tcik1xG3zDLpcy1dvP",
+      "type": "track",
+      "title": "The Weight",
+      "artists": [
+        "Weval"
+      ],
+      "artist_ids": [
+        "12tZvy2xFpWSkuJ3FsfisZ"
+      ],
+      "album": "The Weight",
+      "album_id": "5zB9HVERRys2UNiyNszxIP",
+      "album_release_date": "2019-03-01",
+      "duration_ms": 286342,
+      "isrc": "DEU671900006",
+      "spotify_url": "https://open.spotify.com/track/7KD3tcik1xG3zDLpcy1dvP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e5e77122c8d25bec7450943",
+        "https://i.scdn.co/image/ab67616d00001e026e5e77122c8d25bec7450943",
+        "https://i.scdn.co/image/ab67616d000048516e5e77122c8d25bec7450943"
+      ],
+      "local": false
+    }
+  ]
+}

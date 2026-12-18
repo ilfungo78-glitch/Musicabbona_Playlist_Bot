@@ -1,0 +1,189 @@
+{
+  "spotify_id": "4vd7BuhaBuyloEVNWsMEbt",
+  "name": "Musicabbona - 7 x 7 - 2026 - 12*",
+  "description": "A cura de Il Rimanente ",
+  "spotify_url": "https://open.spotify.com/playlist/4vd7BuhaBuyloEVNWsMEbt",
+  "snapshot_id": "AAAADOSiPw5Kg4zw5dJ1nM96r1ysYOGB",
+  "detected_at": "2026-12-18T00:29:59+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "avant garde",
+    "electronic",
+    "emo",
+    "euro-pop",
+    "europop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5lZ2glpzdGQ4MLPReFYt0q",
+      "type": "track",
+      "title": "!!!Non Sto Meglio!!!!!!",
+      "artists": [
+        "EMMA"
+      ],
+      "artist_ids": [
+        "7LmO2BJsbObtMqCPcpjjhq"
+      ],
+      "album": "ERA L’INIZIO",
+      "album_id": "2RgzZRAkdstoKe6NgpTrga",
+      "album_release_date": "2025-05-22",
+      "duration_ms": 247562,
+      "isrc": "US38Y2542936",
+      "spotify_url": "https://open.spotify.com/track/5lZ2glpzdGQ4MLPReFYt0q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273140192cf868e60f581d34f12",
+        "https://i.scdn.co/image/ab67616d00001e02140192cf868e60f581d34f12",
+        "https://i.scdn.co/image/ab67616d00004851140192cf868e60f581d34f12"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0GUqlsLTqD47LDJYoojfrB",
+      "type": "track",
+      "title": "Costeene",
+      "artists": [
+        "Tare"
+      ],
+      "artist_ids": [
+        "4pY5WUGXSfiCUMFnb15oEB"
+      ],
+      "album": "GAS",
+      "album_id": "7zzqn4dW49B9XEEdmO4Xfz",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 212906,
+      "isrc": "ITNFX2500011",
+      "spotify_url": "https://open.spotify.com/track/0GUqlsLTqD47LDJYoojfrB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273050541ee22f63e5d665106e4",
+        "https://i.scdn.co/image/ab67616d00001e02050541ee22f63e5d665106e4",
+        "https://i.scdn.co/image/ab67616d00004851050541ee22f63e5d665106e4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3yoGVIY5OrRIBvNA9PYOS7",
+      "type": "track",
+      "title": "Naruto Themed Sexting",
+      "artists": [
+        "Panucci's Pizza"
+      ],
+      "artist_ids": [
+        "5GLpYMkUSUNq5kLLeBovSi"
+      ],
+      "album": "All The Toppings",
+      "album_id": "0kWAem2AsVbx5FSkfWX4GC",
+      "album_release_date": "2015-08-26",
+      "duration_ms": 182240,
+      "isrc": "USLZJ1548887",
+      "spotify_url": "https://open.spotify.com/track/3yoGVIY5OrRIBvNA9PYOS7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e277ce9b4c1baed99bd48f4",
+        "https://i.scdn.co/image/ab67616d00001e024e277ce9b4c1baed99bd48f4",
+        "https://i.scdn.co/image/ab67616d000048514e277ce9b4c1baed99bd48f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7l4yGAdkA6YkIFLIes3InP",
+      "type": "track",
+      "title": "Sickle Walk",
+      "artists": [
+        "YHWH Nailgun"
+      ],
+      "artist_ids": [
+        "2StXQyMrlYk1wWVX72InuJ"
+      ],
+      "album": "45 Pounds",
+      "album_id": "1uch3WTm8HyawghHDBsyXZ",
+      "album_release_date": "2025-03-21",
+      "duration_ms": 86242,
+      "isrc": "DEG932406942",
+      "spotify_url": "https://open.spotify.com/track/7l4yGAdkA6YkIFLIes3InP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731f46d7fcf64ec9d90acd570f",
+        "https://i.scdn.co/image/ab67616d00001e021f46d7fcf64ec9d90acd570f",
+        "https://i.scdn.co/image/ab67616d000048511f46d7fcf64ec9d90acd570f"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3AfMVDF2adgNUp0flpmVgM",
+      "type": "track",
+      "title": "Triple Sun - Remastered",
+      "artists": [
+        "Coil"
+      ],
+      "artist_ids": [
+        "37KB5e6cGsN1AQAB9Omm1U"
+      ],
+      "album": "The Ape of Naples",
+      "album_id": "5smzxuV9SnGLiB9cksqZOg",
+      "album_release_date": "2006-10-10",
+      "duration_ms": 226522,
+      "isrc": "DEPI82219703",
+      "spotify_url": "https://open.spotify.com/track/3AfMVDF2adgNUp0flpmVgM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328cac6d66db300aa9883af47",
+        "https://i.scdn.co/image/ab67616d00001e0228cac6d66db300aa9883af47",
+        "https://i.scdn.co/image/ab67616d0000485128cac6d66db300aa9883af47"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5Kx602Ua01A6videqbEsQ2",
+      "type": "track",
+      "title": "Vendetta's Theme",
+      "artists": [
+        "Ship Sket",
+        "Charlie Osborne"
+      ],
+      "artist_ids": [
+        "2RP0nzlcOL4QQV0ER0UYiH",
+        "0ZpWePI5LkEtmIG71xrsoG"
+      ],
+      "album": "InitiatriX",
+      "album_id": "7kh2ImHvQPMDq2YhdLLagw",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 144013,
+      "isrc": "USA2B2514506",
+      "spotify_url": "https://open.spotify.com/track/5Kx602Ua01A6videqbEsQ2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5f77edb523dfab02e24b944",
+        "https://i.scdn.co/image/ab67616d00001e02f5f77edb523dfab02e24b944",
+        "https://i.scdn.co/image/ab67616d00004851f5f77edb523dfab02e24b944"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3SBhkamFAVooQtvDNz4ZJb",
+      "type": "track",
+      "title": "Eternal",
+      "artists": [
+        "Holly Herndon"
+      ],
+      "artist_ids": [
+        "2c9yn5DJQd5es7YMY92ikZ"
+      ],
+      "album": "PROTO",
+      "album_id": "29sozE8XDMOHT8KK9iq4Fo",
+      "album_release_date": "2019-05-10",
+      "duration_ms": 285125,
+      "isrc": "GBAFL1800321",
+      "spotify_url": "https://open.spotify.com/track/3SBhkamFAVooQtvDNz4ZJb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a1798c16ca43b26a38e3575",
+        "https://i.scdn.co/image/ab67616d00001e023a1798c16ca43b26a38e3575",
+        "https://i.scdn.co/image/ab67616d000048513a1798c16ca43b26a38e3575"
+      ],
+      "local": false
+    }
+  ]
+}

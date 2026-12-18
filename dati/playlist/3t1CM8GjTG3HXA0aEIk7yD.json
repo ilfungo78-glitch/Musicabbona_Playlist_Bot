@@ -1,0 +1,189 @@
+{
+  "spotify_id": "3t1CM8GjTG3HXA0aEIk7yD",
+  "name": "Musicabbona - 7 x 7 - 2025/10/24",
+  "description": "A cura di Alessandro Corona aka Parallelo 44",
+  "spotify_url": "https://open.spotify.com/playlist/3t1CM8GjTG3HXA0aEIk7yD",
+  "snapshot_id": "AAAAEB+I6+zmbsPIfEggTpwx8cDek286",
+  "detected_at": "2026-12-18T01:14:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "soul",
+    "2020s",
+    "cinematic classical",
+    "dance and electronica",
+    "female vocals",
+    "funk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0RDUnNaGubiseI1W9T3YTf",
+      "type": "track",
+      "title": "I NEED YOU",
+      "artists": [
+        "Jon Batiste"
+      ],
+      "artist_ids": [
+        "0eRbECAGCLLiTyVXPBRexU"
+      ],
+      "album": "WE ARE",
+      "album_id": "6kHFkPvL2X3rZPuS3CEMUE",
+      "album_release_date": "2021-03-19",
+      "duration_ms": 157133,
+      "isrc": "USUG12003247",
+      "spotify_url": "https://open.spotify.com/track/0RDUnNaGubiseI1W9T3YTf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273185c1d65f3b51465282c1a68",
+        "https://i.scdn.co/image/ab67616d00001e02185c1d65f3b51465282c1a68",
+        "https://i.scdn.co/image/ab67616d00004851185c1d65f3b51465282c1a68"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6sGIMrtIzQjdzNndVxe397",
+      "type": "track",
+      "title": "So Easy (To Fall In Love)",
+      "artists": [
+        "Olivia Dean"
+      ],
+      "artist_ids": [
+        "00x1fYSGhdqScXBRpSj3DW"
+      ],
+      "album": "The Art of Loving",
+      "album_id": "0l8zYqoUeBYg47Gmevq9HZ",
+      "album_release_date": "2025-09-26",
+      "duration_ms": 169000,
+      "isrc": "GBUM72503087",
+      "spotify_url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+        "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "https://i.scdn.co/image/ab67616d000048519a336bfb6d40bbd90a507417"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0CRPzT2O8Rl42uI8DcVyki",
+      "type": "track",
+      "title": "Balloon Pop [Feat. Sonicwonder]",
+      "artists": [
+        "Hiromi",
+        "Sonicwonder"
+      ],
+      "artist_ids": [
+        "7DeuppKQdCVhuWrzzCBBpc",
+        "2pMFd5OZhRFfgnZHzMhq5w"
+      ],
+      "album": "OUT THERE [Feat. Sonicwonder]",
+      "album_id": "5Z1XM55fh24JfLyDWWzRRl",
+      "album_release_date": "2025-04-04",
+      "duration_ms": 377533,
+      "isrc": "USTE12404032",
+      "spotify_url": "https://open.spotify.com/track/0CRPzT2O8Rl42uI8DcVyki",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733251c5ef7ec9d7e1a95522af",
+        "https://i.scdn.co/image/ab67616d00001e023251c5ef7ec9d7e1a95522af",
+        "https://i.scdn.co/image/ab67616d000048513251c5ef7ec9d7e1a95522af"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6AlTx96GsVsQxvYBa4H9ie",
+      "type": "track",
+      "title": "Merry Christmas Mr. Lawrence",
+      "artists": [
+        "Ryuichi Sakamoto"
+      ],
+      "artist_ids": [
+        "1tcgfoMTT1szjUeaikxRjA"
+      ],
+      "album": "Opus",
+      "album_id": "7CZm15HrGX4juBQYf0xsUX",
+      "album_release_date": "2024-08-09",
+      "duration_ms": 347472,
+      "isrc": "JPB602401905",
+      "spotify_url": "https://open.spotify.com/track/6AlTx96GsVsQxvYBa4H9ie",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dd161464383fcef2af5ff87",
+        "https://i.scdn.co/image/ab67616d00001e020dd161464383fcef2af5ff87",
+        "https://i.scdn.co/image/ab67616d000048510dd161464383fcef2af5ff87"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "56qyYPJZmKzyAxch3nG5ao",
+      "type": "track",
+      "title": "Discomania",
+      "artists": [
+        "Calibro 35"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi"
+      ],
+      "album": "Exploration",
+      "album_id": "7B11zfl5c80xbidfBgoPfK",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 189186,
+      "isrc": "ITG582500012",
+      "spotify_url": "https://open.spotify.com/track/56qyYPJZmKzyAxch3nG5ao",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389eef8e362019d597a95c719",
+        "https://i.scdn.co/image/ab67616d00001e0289eef8e362019d597a95c719",
+        "https://i.scdn.co/image/ab67616d0000485189eef8e362019d597a95c719"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3Ps4koxPbaCgohddzDp3rR",
+      "type": "track",
+      "title": "Weird Guys",
+      "artists": [
+        "The Beetools"
+      ],
+      "artist_ids": [
+        "6aCEa8hqudaF1PD8KUCnOH"
+      ],
+      "album": "Soul Nova (The Magical Tones Revenge)",
+      "album_id": "0pftY39VHmWXXghgJ6HN59",
+      "album_release_date": "2024-06-01",
+      "duration_ms": 384000,
+      "isrc": "QZNWR2423760",
+      "spotify_url": "https://open.spotify.com/track/3Ps4koxPbaCgohddzDp3rR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af26b71b85222b017b3a3d1d",
+        "https://i.scdn.co/image/ab67616d00001e02af26b71b85222b017b3a3d1d",
+        "https://i.scdn.co/image/ab67616d00004851af26b71b85222b017b3a3d1d"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "257VRhwCgsdOVBbbSx8Xoy",
+      "type": "track",
+      "title": "Saturday Nite (Remastered)",
+      "artists": [
+        "Central Unit"
+      ],
+      "artist_ids": [
+        "1XVl3UmMprgCL44fxHBCJB"
+      ],
+      "album": "Loving Machinery EP (Remastered)",
+      "album_id": "0Kuhk4Afz7wPWH1kUp0mW2",
+      "album_release_date": "2012-02-17",
+      "duration_ms": 278200,
+      "isrc": "USA371636964",
+      "spotify_url": "https://open.spotify.com/track/257VRhwCgsdOVBbbSx8Xoy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731eea7ea3b495caca9f36d196",
+        "https://i.scdn.co/image/ab67616d00001e021eea7ea3b495caca9f36d196",
+        "https://i.scdn.co/image/ab67616d000048511eea7ea3b495caca9f36d196"
+      ],
+      "local": false
+    }
+  ]
+}

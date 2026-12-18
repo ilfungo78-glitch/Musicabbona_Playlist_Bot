@@ -1,0 +1,199 @@
+{
+  "spotify_id": "5TyraW3tODAIjMDFG5s9IO",
+  "name": "Musicabbona - 7 x 7 - 2026 - 52",
+  "description": "A cura di Martin",
+  "spotify_url": "https://open.spotify.com/playlist/5TyraW3tODAIjMDFG5s9IO",
+  "snapshot_id": "AAAACtQsxs/LZ7qypFouePZ5PLFAIsko",
+  "detected_at": "2026-12-17T23:58:52+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "art pop",
+    "austrian",
+    "austrian orchestra",
+    "blues",
+    "blues rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2McwRJ1l1hi1E8RJh0vFRS",
+      "type": "track",
+      "title": "Symphony No. 5: 1. Trauermarsch (In gemessenem Schritt. Streng. Wie ein Kondukt) [Symphony No.5 in C sharp minor / Part 1]",
+      "artists": [
+        "Gustav Mahler",
+        "Wiener Philharmoniker",
+        "Pierre Boulez"
+      ],
+      "artist_ids": [
+        "2ANtgfhQkKpsW6EYSDqldz",
+        "003f4bk13c6Q3gAUXv7dGJ",
+        "2prZJWfQMnIgwUKxKcBxH7"
+      ],
+      "album": "Mahler: Symphony No. 5",
+      "album_id": "2mxjaerL9JdNbLnGdCfh8Q",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 772000,
+      "isrc": "DEF059602761",
+      "spotify_url": "https://open.spotify.com/track/2McwRJ1l1hi1E8RJh0vFRS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e6aa0e42f447f00063084c2",
+        "https://i.scdn.co/image/ab67616d00001e025e6aa0e42f447f00063084c2",
+        "https://i.scdn.co/image/ab67616d000048515e6aa0e42f447f00063084c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5Cg6rWlISASMWes3eoK5V0",
+      "type": "track",
+      "title": "Stop Bajon",
+      "artists": [
+        "Tullio De Piscopo"
+      ],
+      "artist_ids": [
+        "677NtrMPiyPumrSUs8lBKk"
+      ],
+      "album": "Il Meglio di Tullio De Piscopo",
+      "album_id": "5M6Sd2A6hyRgoBj8dBxJkn",
+      "album_release_date": "1999-07-01",
+      "duration_ms": 308013,
+      "isrc": "ITS049900141",
+      "spotify_url": "https://open.spotify.com/track/5Cg6rWlISASMWes3eoK5V0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737c54e4183ace7f0b5419fed9",
+        "https://i.scdn.co/image/ab67616d00001e027c54e4183ace7f0b5419fed9",
+        "https://i.scdn.co/image/ab67616d000048517c54e4183ace7f0b5419fed9"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2mCLc4lZjbpcpXgNBrC5lY",
+      "type": "track",
+      "title": "It Looks Like Love",
+      "artists": [
+        "Goody Goody"
+      ],
+      "artist_ids": [
+        "6eFek3d0IKoYQvVCqpS5z3"
+      ],
+      "album": "Goody Goody",
+      "album_id": "0X6uATczHL4Bz1y1lruCVC",
+      "album_release_date": "2008-06-10",
+      "duration_ms": 383093,
+      "isrc": "USATL0200083",
+      "spotify_url": "https://open.spotify.com/track/2mCLc4lZjbpcpXgNBrC5lY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273899162439600cf2ab74ed9f0",
+        "https://i.scdn.co/image/ab67616d00001e02899162439600cf2ab74ed9f0",
+        "https://i.scdn.co/image/ab67616d00004851899162439600cf2ab74ed9f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0475dvQVyZv9W1K3YkmuSP",
+      "type": "track",
+      "title": "KLANTENSERVICE",
+      "artists": [
+        "Jojo Wavy",
+        "BERRY",
+        "Jetroo"
+      ],
+      "artist_ids": [
+        "4xq9B09qPeGipdrCRm7ZbQ",
+        "3RuAALNnsSot5b2MIT7sf6",
+        "1g9D2KTxZehUioFJpMW7aP"
+      ],
+      "album": "THE KRAKEN",
+      "album_id": "3Rxa4rG9xXRWQXYYzI1W4h",
+      "album_release_date": "2026-01-01",
+      "duration_ms": 203294,
+      "isrc": "QT6F62564540",
+      "spotify_url": "https://open.spotify.com/track/0475dvQVyZv9W1K3YkmuSP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273688e674c60d42a910fe95df3",
+        "https://i.scdn.co/image/ab67616d00001e02688e674c60d42a910fe95df3",
+        "https://i.scdn.co/image/ab67616d00004851688e674c60d42a910fe95df3"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "48MuspBg69FNTG9T6N9Gs8",
+      "type": "track",
+      "title": "Sincerity",
+      "artists": [
+        "Dave Ball",
+        "Genesis P-Orridge"
+      ],
+      "artist_ids": [
+        "0R4XJmyqnr0EOCmjyo1hse",
+        "1LIz0YepKcwUvVwWfMAUA6"
+      ],
+      "album": "In Strict Tempo",
+      "album_id": "4IB9VgHWHnyrDvzqHSaASt",
+      "album_release_date": "2010-09-27",
+      "duration_ms": 251200,
+      "isrc": "GBEEL8301002",
+      "spotify_url": "https://open.spotify.com/track/48MuspBg69FNTG9T6N9Gs8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396cefe7cb29e69edfd422e90",
+        "https://i.scdn.co/image/ab67616d00001e0296cefe7cb29e69edfd422e90",
+        "https://i.scdn.co/image/ab67616d0000485196cefe7cb29e69edfd422e90"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2jIyIMXAHeHSz3ip6ccMFl",
+      "type": "track",
+      "title": "Cucurrucucu Paloma - Ao Vivo",
+      "artists": [
+        "Caetano Veloso"
+      ],
+      "artist_ids": [
+        "7HGNYPmbDrMkylWqeFCOIQ"
+      ],
+      "album": "Fina Estampa Ao Vivo",
+      "album_id": "0ZqFQTHMeiBS12eyuN1WRv",
+      "album_release_date": "1995",
+      "duration_ms": 234933,
+      "isrc": "BRMCA9500069",
+      "spotify_url": "https://open.spotify.com/track/2jIyIMXAHeHSz3ip6ccMFl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4bd8cbb18c5c483c8a6e6ea",
+        "https://i.scdn.co/image/ab67616d00001e02f4bd8cbb18c5c483c8a6e6ea",
+        "https://i.scdn.co/image/ab67616d00004851f4bd8cbb18c5c483c8a6e6ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6inAzec5CPs2X1h0cAJ4m2",
+      "type": "track",
+      "title": "La Bien Pagá",
+      "artists": [
+        "Bebo Valdés",
+        "Diego El Cigala"
+      ],
+      "artist_ids": [
+        "3qeECzqe5c7ssusMaDdwbj",
+        "7mLYMGXg84miYydKwi2aRi"
+      ],
+      "album": "Lágrimas Negras",
+      "album_id": "5skz8PefKkk7huSazT5hkT",
+      "album_release_date": "2014-04-25",
+      "duration_ms": 538293,
+      "isrc": "ES40G1400008",
+      "spotify_url": "https://open.spotify.com/track/6inAzec5CPs2X1h0cAJ4m2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef98e183f43f10712ec93f18",
+        "https://i.scdn.co/image/ab67616d00001e02ef98e183f43f10712ec93f18",
+        "https://i.scdn.co/image/ab67616d00004851ef98e183f43f10712ec93f18"
+      ],
+      "local": false
+    }
+  ]
+}

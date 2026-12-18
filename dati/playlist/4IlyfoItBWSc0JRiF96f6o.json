@@ -1,0 +1,187 @@
+{
+  "spotify_id": "4IlyfoItBWSc0JRiF96f6o",
+  "name": "Musicabbona - 7 x 7 - 2026 - 19",
+  "description": "A cura di HC Lux",
+  "spotify_url": "https://open.spotify.com/playlist/4IlyfoItBWSc0JRiF96f6o",
+  "snapshot_id": "AAAAC1hTulaTnYzdyNfPsANcIgalwjhO",
+  "detected_at": "2026-12-18T00:32:53+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "experimental",
+    "heavy metal",
+    "indie rock",
+    "instrumental",
+    "math rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2VRNePCh8tcG1BzrLewxa2",
+      "type": "track",
+      "title": "Don't Let Go",
+      "artists": [
+        "Ashes of Billy"
+      ],
+      "artist_ids": [
+        "08MmGKkyLtxt58LQrBMwUT"
+      ],
+      "album": "Don't Let Go",
+      "album_id": "1tswk8EKXO2knqIWkNcmIt",
+      "album_release_date": "2025-01-30",
+      "duration_ms": 238875,
+      "isrc": "DK4V62401104",
+      "spotify_url": "https://open.spotify.com/track/2VRNePCh8tcG1BzrLewxa2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732ae3a0e72f2bb67aa1550f96",
+        "https://i.scdn.co/image/ab67616d00001e022ae3a0e72f2bb67aa1550f96",
+        "https://i.scdn.co/image/ab67616d000048512ae3a0e72f2bb67aa1550f96"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7iw9hPehHBDHCSWTtCIbXq",
+      "type": "track",
+      "title": "Dreamgirl",
+      "artists": [
+        "Strawberry Girls"
+      ],
+      "artist_ids": [
+        "4CyxMgnF71FyOWADVWxJRE"
+      ],
+      "album": "Tasmanian Glow",
+      "album_id": "6TPMkWwD9IfpKnPc3rQrGS",
+      "album_release_date": "2019-10-18",
+      "duration_ms": 173955,
+      "isrc": "USF289801870",
+      "spotify_url": "https://open.spotify.com/track/7iw9hPehHBDHCSWTtCIbXq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273346dcc921a6f2f20da7c5fad",
+        "https://i.scdn.co/image/ab67616d00001e02346dcc921a6f2f20da7c5fad",
+        "https://i.scdn.co/image/ab67616d00004851346dcc921a6f2f20da7c5fad"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2gwUPG0bY36lsjDclM8I8d",
+      "type": "track",
+      "title": "LITTLE WHITE LIES",
+      "artists": [
+        "grandson"
+      ],
+      "artist_ids": [
+        "4ZgQDCtRqZlhLswVS6MHN4"
+      ],
+      "album": "INERTIA",
+      "album_id": "5WQ2aXsGMKlakBEoHFyOqk",
+      "album_release_date": "2025-12-05",
+      "duration_ms": 139534,
+      "isrc": "QZTGW2405129",
+      "spotify_url": "https://open.spotify.com/track/2gwUPG0bY36lsjDclM8I8d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e557508e70866d90852054c5",
+        "https://i.scdn.co/image/ab67616d00001e02e557508e70866d90852054c5",
+        "https://i.scdn.co/image/ab67616d00004851e557508e70866d90852054c5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3gWCNsLOU5GqziGwoS6Lhj",
+      "type": "track",
+      "title": "Glass",
+      "artists": [
+        "Silver Snakes"
+      ],
+      "artist_ids": [
+        "4wVzbw5IECSCPEzpnGEnWN"
+      ],
+      "album": "Saboteur",
+      "album_id": "6199RVa1wH7EL61TpNXoPw",
+      "album_release_date": "2016-02-05",
+      "duration_ms": 334200,
+      "isrc": "QMMTR1500202",
+      "spotify_url": "https://open.spotify.com/track/3gWCNsLOU5GqziGwoS6Lhj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389f0541066db02057d8b053c",
+        "https://i.scdn.co/image/ab67616d00001e0289f0541066db02057d8b053c",
+        "https://i.scdn.co/image/ab67616d0000485189f0541066db02057d8b053c"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2gv1t66exYErMgPz5NYv3D",
+      "type": "track",
+      "title": "Too Late",
+      "artists": [
+        "Big Spring"
+      ],
+      "artist_ids": [
+        "5mGGqrCotZt5NvTxb6nsma"
+      ],
+      "album": "Too Late",
+      "album_id": "4KzZ8j7s6SqurgjfN8AeJI",
+      "album_release_date": "2019-09-13",
+      "duration_ms": 229325,
+      "isrc": "FR59R1967556",
+      "spotify_url": "https://open.spotify.com/track/2gv1t66exYErMgPz5NYv3D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f02cd6d1861db2b197ceadcb",
+        "https://i.scdn.co/image/ab67616d00001e02f02cd6d1861db2b197ceadcb",
+        "https://i.scdn.co/image/ab67616d00004851f02cd6d1861db2b197ceadcb"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2bXRHdLGAJo49Rotprtn41",
+      "type": "track",
+      "title": "The Limits Of Battleships",
+      "artists": [
+        "Future Of The Left"
+      ],
+      "artist_ids": [
+        "4waRXR1luGWkwHOPZUjz2W"
+      ],
+      "album": "The Peace & Truce Of Future Of The Left",
+      "album_id": "55doBdHpL7DLZ8olu2jKu7",
+      "album_release_date": "2016-04-08",
+      "duration_ms": 210653,
+      "isrc": "UK3KG1600006",
+      "spotify_url": "https://open.spotify.com/track/2bXRHdLGAJo49Rotprtn41",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2e341743a28aa9400d74625",
+        "https://i.scdn.co/image/ab67616d00001e02d2e341743a28aa9400d74625",
+        "https://i.scdn.co/image/ab67616d00004851d2e341743a28aa9400d74625"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4ImZ8dmqmUncas43Lb3bJg",
+      "type": "track",
+      "title": "Blood",
+      "artists": [
+        "Sweet Pill"
+      ],
+      "artist_ids": [
+        "0fNyhBvhR5Xw6s0EYQewUa"
+      ],
+      "album": "Where the Heart Is",
+      "album_id": "0Z8rkubmchdF0dfSUL3Pg0",
+      "album_release_date": "2022-05-25",
+      "duration_ms": 139671,
+      "isrc": "USEZ62225602",
+      "spotify_url": "https://open.spotify.com/track/4ImZ8dmqmUncas43Lb3bJg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b9368400e3af542f39b0c3c3",
+        "https://i.scdn.co/image/ab67616d00001e02b9368400e3af542f39b0c3c3",
+        "https://i.scdn.co/image/ab67616d00004851b9368400e3af542f39b0c3c3"
+      ],
+      "local": false
+    }
+  ]
+}

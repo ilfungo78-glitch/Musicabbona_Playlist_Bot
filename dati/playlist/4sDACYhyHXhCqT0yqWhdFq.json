@@ -1,0 +1,139 @@
+{
+  "spotify_id": "4sDACYhyHXhCqT0yqWhdFq",
+  "name": "Deriva 011",
+  "description": "A cura di Franco Mancuso",
+  "spotify_url": "https://open.spotify.com/playlist/4sDACYhyHXhCqT0yqWhdFq",
+  "snapshot_id": "AAAACiSR/2uPP5kZaPumC4Jw9Z21B3WY",
+  "detected_at": "2026-12-18T01:50:22+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-rock",
+    "experimental",
+    "instrumental",
+    "post-metal",
+    "atmospheric sludge metal",
+    "electronic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6G3l7UpRWBn8AlZAGou7Vs",
+      "type": "track",
+      "title": "Lifeline",
+      "artists": [
+        "A Swarm Of The Sun"
+      ],
+      "artist_ids": [
+        "0WYYIH0BaJCvkYFIO5AVTN"
+      ],
+      "album": "Zenith",
+      "album_id": "3nc6c1Baa4CZbKxD8G6Gg5",
+      "album_release_date": "2010-08-30",
+      "duration_ms": 212133,
+      "isrc": "SEXHR1000201",
+      "spotify_url": "https://open.spotify.com/track/6G3l7UpRWBn8AlZAGou7Vs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b98cee0e4d428a24695d25e6",
+        "https://i.scdn.co/image/ab67616d00001e02b98cee0e4d428a24695d25e6",
+        "https://i.scdn.co/image/ab67616d00004851b98cee0e4d428a24695d25e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2bKPtH6JcXa73bTMqGIymR",
+      "type": "track",
+      "title": "Lista",
+      "artists": [
+        "Fine Before You Came"
+      ],
+      "artist_ids": [
+        "3TZ3WMTZ0zxiQw8cKTA4wA"
+      ],
+      "album": "Villa Tempesta",
+      "album_id": "7bd1R9JvNI9iyWgN0Auuak",
+      "album_release_date": "2011-05-24",
+      "duration_ms": 222066,
+      "isrc": "FR6V80268504",
+      "spotify_url": "https://open.spotify.com/track/2bKPtH6JcXa73bTMqGIymR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a7496a97724f02d1ce15c00e",
+        "https://i.scdn.co/image/ab67616d00001e02a7496a97724f02d1ce15c00e",
+        "https://i.scdn.co/image/ab67616d00004851a7496a97724f02d1ce15c00e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6sC8fTO6Ja6BHoBmVFxJU3",
+      "type": "track",
+      "title": "The Adjustor",
+      "artists": [
+        "The Octopus Project"
+      ],
+      "artist_ids": [
+        "7EFRvnUHNLWOYVPg8AuI7o"
+      ],
+      "album": "One Ten Hundred Thousand Million",
+      "album_id": "5kObWL0SgokKNz5BmRFRDJ",
+      "album_release_date": "2005-01-25",
+      "duration_ms": 173360,
+      "isrc": "USA3K0500002",
+      "spotify_url": "https://open.spotify.com/track/6sC8fTO6Ja6BHoBmVFxJU3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273056f40339727bad2474deebc",
+        "https://i.scdn.co/image/ab67616d00001e02056f40339727bad2474deebc",
+        "https://i.scdn.co/image/ab67616d00004851056f40339727bad2474deebc"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7y9USehMh5BWR0tWXsXJ5K",
+      "type": "track",
+      "title": "Dopamine",
+      "artists": [
+        "Tides From Nebula"
+      ],
+      "artist_ids": [
+        "1CzKORB9IN0EjPEyeKBIkf"
+      ],
+      "album": "From Voodoo to Zen",
+      "album_id": "3kxzriTUAvJklocJHG7GH8",
+      "album_release_date": "2019-09-20",
+      "duration_ms": 289289,
+      "isrc": "PLB821800158",
+      "spotify_url": "https://open.spotify.com/track/7y9USehMh5BWR0tWXsXJ5K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e50241e7adfa2bce4b50e7ef",
+        "https://i.scdn.co/image/ab67616d00001e02e50241e7adfa2bce4b50e7ef",
+        "https://i.scdn.co/image/ab67616d00004851e50241e7adfa2bce4b50e7ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7KMB8SBFwzgzoxxI1WZzTB",
+      "type": "track",
+      "title": "Deesh",
+      "artists": [
+        "Mogwai"
+      ],
+      "artist_ids": [
+        "34UhPkLbtFKRq3nmfFgejG"
+      ],
+      "album": "Rave Tapes",
+      "album_id": "7qQoL1iehJ0BOctJbU1v0W",
+      "album_release_date": "2014-01-20",
+      "duration_ms": 333640,
+      "isrc": "GBGDZ1400007",
+      "spotify_url": "https://open.spotify.com/track/7KMB8SBFwzgzoxxI1WZzTB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730fb128b23c22d6332bd93e81",
+        "https://i.scdn.co/image/ab67616d00001e020fb128b23c22d6332bd93e81",
+        "https://i.scdn.co/image/ab67616d000048510fb128b23c22d6332bd93e81"
+      ],
+      "local": false
+    }
+  ]
+}

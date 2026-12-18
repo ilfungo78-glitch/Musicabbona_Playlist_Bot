@@ -1,0 +1,619 @@
+{
+  "spotify_id": "46pUZv4PukAxJ6ZwrkrfFu",
+  "name": "Musicabbona 29 - Metallo non metallo",
+  "description": "ci andiamo giù pesante? ",
+  "spotify_url": "https://open.spotify.com/playlist/46pUZv4PukAxJ6ZwrkrfFu",
+  "snapshot_id": "AAAAHpLbirzwr8zhiCFGFNCfjVagGS6N",
+  "detected_at": "2026-12-18T01:00:12+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "hardcore",
+    "post-hardcore",
+    "death metal",
+    "hardcore punk",
+    "melodic hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4mNq8ro9jvZniCEPVfxq4B",
+      "type": "track",
+      "title": "Bum-Rush",
+      "artists": [
+        "Body Count"
+      ],
+      "artist_ids": [
+        "5KCph1z3jaSwhtwPzoYp6i"
+      ],
+      "album": "Carnivore",
+      "album_id": "304v3uVECkuBPw2SAwWE8x",
+      "album_release_date": "2020-03-06",
+      "duration_ms": 203564,
+      "isrc": "GBDHC2013604",
+      "spotify_url": "https://open.spotify.com/track/4mNq8ro9jvZniCEPVfxq4B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9aeecbbcf9bee7b540b2219",
+        "https://i.scdn.co/image/ab67616d00001e02c9aeecbbcf9bee7b540b2219",
+        "https://i.scdn.co/image/ab67616d00004851c9aeecbbcf9bee7b540b2219"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1GWtUkDQk7XC35r7kTPfqx",
+      "type": "track",
+      "title": "Amazonia",
+      "artists": [
+        "Gojira"
+      ],
+      "artist_ids": [
+        "0GDGKpJFhVpcjIGF8N6Ewt"
+      ],
+      "album": "Fortitude",
+      "album_id": "3bmdzJRZ4DLRTiA6yBBQcI",
+      "album_release_date": "2021-04-30",
+      "duration_ms": 300783,
+      "isrc": "NLA322000471",
+      "spotify_url": "https://open.spotify.com/track/1GWtUkDQk7XC35r7kTPfqx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e65b8b839208a5e2504e4c21",
+        "https://i.scdn.co/image/ab67616d00001e02e65b8b839208a5e2504e4c21",
+        "https://i.scdn.co/image/ab67616d00004851e65b8b839208a5e2504e4c21"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5EehBjlQfBYKYbDVXydVpp",
+      "type": "track",
+      "title": "Aurorae",
+      "artists": [
+        "Triptykon"
+      ],
+      "artist_ids": [
+        "37fG1EQuwb6zBHyFYUGfj8"
+      ],
+      "album": "Melana Chasmata",
+      "album_id": "1grYUhn0k8XBFGRAEs5qVh",
+      "album_release_date": "2014-04-15",
+      "duration_ms": 377093,
+      "isrc": "US4E41412005",
+      "spotify_url": "https://open.spotify.com/track/5EehBjlQfBYKYbDVXydVpp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731bd466fc4a64bcd26c4a7d76",
+        "https://i.scdn.co/image/ab67616d00001e021bd466fc4a64bcd26c4a7d76",
+        "https://i.scdn.co/image/ab67616d000048511bd466fc4a64bcd26c4a7d76"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1yYajBV0wF1IXeJPdtSbHU",
+      "type": "track",
+      "title": "Calling Hours",
+      "artists": [
+        "Bane"
+      ],
+      "artist_ids": [
+        "2Fjvft2Z56VrVjmYE5TkEi"
+      ],
+      "album": "Don't Wait Up",
+      "album_id": "1UACW0dJbWFXCInQI5dyhs",
+      "album_release_date": "2014-05-09",
+      "duration_ms": 299885,
+      "isrc": "DESG40800037",
+      "spotify_url": "https://open.spotify.com/track/1yYajBV0wF1IXeJPdtSbHU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cde2da227fe31c1eb48c591d",
+        "https://i.scdn.co/image/ab67616d00001e02cde2da227fe31c1eb48c591d",
+        "https://i.scdn.co/image/ab67616d00004851cde2da227fe31c1eb48c591d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2cQgztAzl5izTMDQ7tAsaO",
+      "type": "track",
+      "title": "4 di 6",
+      "artists": [
+        "Raein"
+      ],
+      "artist_ids": [
+        "5LPQ6l1sx8EdI4WFdynS2e"
+      ],
+      "album": "Ogni nuovo inizio",
+      "album_id": "7FA89ZBzMa29BTxQBJrg3S",
+      "album_release_date": "2008",
+      "duration_ms": 124013,
+      "isrc": "QMDA61422835",
+      "spotify_url": "https://open.spotify.com/track/2cQgztAzl5izTMDQ7tAsaO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732453f18d879ba1a3893108f9",
+        "https://i.scdn.co/image/ab67616d00001e022453f18d879ba1a3893108f9",
+        "https://i.scdn.co/image/ab67616d000048512453f18d879ba1a3893108f9"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "06aAaOhylOXXBRDZW4NyP2",
+      "type": "track",
+      "title": "In Your Face",
+      "artists": [
+        "Children Of Bodom"
+      ],
+      "artist_ids": [
+        "1xUhNgw4eJDZfvumIpcz1B"
+      ],
+      "album": "Are You Dead Yet?",
+      "album_id": "05pS5w3WfctccojsLD5HuX",
+      "album_release_date": "2005-01-01",
+      "duration_ms": 255973,
+      "isrc": "FISFS0500160",
+      "spotify_url": "https://open.spotify.com/track/06aAaOhylOXXBRDZW4NyP2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273df74428b21cbe52cf7a527b3",
+        "https://i.scdn.co/image/ab67616d00001e02df74428b21cbe52cf7a527b3",
+        "https://i.scdn.co/image/ab67616d00004851df74428b21cbe52cf7a527b3"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1es8ze3yvUplQRN98gf9cQ",
+      "type": "track",
+      "title": "The Deadly Rhythm",
+      "artists": [
+        "Refused"
+      ],
+      "artist_ids": [
+        "5sdxGvwxI1TkTA6Pu2jnTb"
+      ],
+      "album": "The Shape Of Punk To Come (Deluxe Edition)",
+      "album_id": "2Us9qPHLvLoTl6HkYAPcz2",
+      "album_release_date": "1998",
+      "duration_ms": 216360,
+      "isrc": "SEVHC9801030",
+      "spotify_url": "https://open.spotify.com/track/1es8ze3yvUplQRN98gf9cQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735cc694ed1ca80fd696a0817e",
+        "https://i.scdn.co/image/ab67616d00001e025cc694ed1ca80fd696a0817e",
+        "https://i.scdn.co/image/ab67616d000048515cc694ed1ca80fd696a0817e"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5inEA69fVigA8pHvXgjCH9",
+      "type": "track",
+      "title": "Time Bomb",
+      "artists": [
+        "Dismemberment Plan"
+      ],
+      "artist_ids": [
+        "2JpHk8yju1DH1l3c9sXzOS"
+      ],
+      "album": "A People's History Of The Dismemberment Plan",
+      "album_id": "4vpnHnRYNfdnzykYawFXtL",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 301226,
+      "isrc": "US24E0410046",
+      "spotify_url": "https://open.spotify.com/track/5inEA69fVigA8pHvXgjCH9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c302482a9bea14867496957a",
+        "https://i.scdn.co/image/ab67616d00001e02c302482a9bea14867496957a",
+        "https://i.scdn.co/image/ab67616d00004851c302482a9bea14867496957a"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4ojycVidyAnWEKSMALQEER",
+      "type": "track",
+      "title": "I'm Going to Hell for This One",
+      "artists": [
+        "NOFX"
+      ],
+      "artist_ids": [
+        "4S2yOnmsWW97dT87yVoaSZ"
+      ],
+      "album": "Never Trust a Hippy",
+      "album_id": "1Rcxy3Ga4KhcVTr8a9kr14",
+      "album_release_date": "2006-02-07",
+      "duration_ms": 113533,
+      "isrc": "USFW40670806",
+      "spotify_url": "https://open.spotify.com/track/4ojycVidyAnWEKSMALQEER",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358bcc8623a008480ac2c94b3",
+        "https://i.scdn.co/image/ab67616d00001e0258bcc8623a008480ac2c94b3",
+        "https://i.scdn.co/image/ab67616d0000485158bcc8623a008480ac2c94b3"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2jfjFfmTXQGiEJiPnAZm0Y",
+      "type": "track",
+      "title": "Pure",
+      "artists": [
+        "Helmet"
+      ],
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "album": "Unsung: The Best Of Helmet 1991-1997",
+      "album_id": "4bIeWZAXDv7oiFftbioHIO",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 212373,
+      "isrc": "USIR19701145",
+      "spotify_url": "https://open.spotify.com/track/2jfjFfmTXQGiEJiPnAZm0Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3b7a924ac617276f3201839",
+        "https://i.scdn.co/image/ab67616d00001e02c3b7a924ac617276f3201839",
+        "https://i.scdn.co/image/ab67616d00004851c3b7a924ac617276f3201839"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0FwJA4tBsAmfWo1QlnX033",
+      "type": "track",
+      "title": "Forged By Neron",
+      "artists": [
+        "Mastodon"
+      ],
+      "artist_ids": [
+        "1Dvfqq39HxvCJ3GvfeIFuT"
+      ],
+      "album": "Forged By Neron",
+      "album_id": "4jdNvSi7ujZEW8KQ3gk1iD",
+      "album_release_date": "2021-05-12",
+      "duration_ms": 185120,
+      "isrc": "USC4R2105571",
+      "spotify_url": "https://open.spotify.com/track/0FwJA4tBsAmfWo1QlnX033",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27381cd9badfbfc7847f82a6b8c",
+        "https://i.scdn.co/image/ab67616d00001e0281cd9badfbfc7847f82a6b8c",
+        "https://i.scdn.co/image/ab67616d0000485181cd9badfbfc7847f82a6b8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1BRpjapakMYqubbqYqOGOg",
+      "type": "track",
+      "title": "Poison the Preacher",
+      "artists": [
+        "Municipal Waste"
+      ],
+      "artist_ids": [
+        "2Ah9OuOj7B57gPD1cbwiaE"
+      ],
+      "album": "Slime and Punishment",
+      "album_id": "5oTcwA7OoDvhtIGg49tAJZ",
+      "album_release_date": "2017-06-23",
+      "duration_ms": 121656,
+      "isrc": "DED831700214",
+      "spotify_url": "https://open.spotify.com/track/1BRpjapakMYqubbqYqOGOg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fedc5bf1f80b53323ad3f72a",
+        "https://i.scdn.co/image/ab67616d00001e02fedc5bf1f80b53323ad3f72a",
+        "https://i.scdn.co/image/ab67616d00004851fedc5bf1f80b53323ad3f72a"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1XmCjUHKK7wqOfSQeiZiUd",
+      "type": "track",
+      "title": "Tsitsushka",
+      "artists": [
+        "Thy Catafalque"
+      ],
+      "artist_ids": [
+        "4sgTqbA7htxYkRRJBPZIom"
+      ],
+      "album": "Naiv",
+      "album_id": "2eH5WM6pIPFsFylP5sbOi9",
+      "album_release_date": "2020-01-24",
+      "duration_ms": 338797,
+      "isrc": "FR33T2055202",
+      "spotify_url": "https://open.spotify.com/track/1XmCjUHKK7wqOfSQeiZiUd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5f9b224fa7c652b87061afa",
+        "https://i.scdn.co/image/ab67616d00001e02c5f9b224fa7c652b87061afa",
+        "https://i.scdn.co/image/ab67616d00004851c5f9b224fa7c652b87061afa"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1KA8taNVhk8frOKkrkvs7O",
+      "type": "track",
+      "title": "Reminders",
+      "artists": [
+        "Touché Amoré"
+      ],
+      "artist_ids": [
+        "16QCJENzcdhwka9bTKYMVB"
+      ],
+      "album": "Reminders",
+      "album_id": "0F91q76kUF4tEBvnGOtotw",
+      "album_release_date": "2020-09-30",
+      "duration_ms": 183338,
+      "isrc": "USEP42046004",
+      "spotify_url": "https://open.spotify.com/track/1KA8taNVhk8frOKkrkvs7O",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac30cdd41a53e3297b3e0eb4",
+        "https://i.scdn.co/image/ab67616d00001e02ac30cdd41a53e3297b3e0eb4",
+        "https://i.scdn.co/image/ab67616d00004851ac30cdd41a53e3297b3e0eb4"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "7BOLGsgOMicS0GLmsX940c",
+      "type": "track",
+      "title": "Stratego",
+      "artists": [
+        "Iron Maiden"
+      ],
+      "artist_ids": [
+        "6mdiAmATAx73kdxrNrnlao"
+      ],
+      "album": "Senjutsu",
+      "album_id": "3TymcPWXqsCRA5oSL0TkPU",
+      "album_release_date": "2021-09-03",
+      "duration_ms": 299946,
+      "isrc": "GBCHB2100002",
+      "spotify_url": "https://open.spotify.com/track/7BOLGsgOMicS0GLmsX940c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d651f19c9f8b28c0bbbea574",
+        "https://i.scdn.co/image/ab67616d00001e02d651f19c9f8b28c0bbbea574",
+        "https://i.scdn.co/image/ab67616d00004851d651f19c9f8b28c0bbbea574"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "2veuK4e5kkVSxODo6EvNr5",
+      "type": "track",
+      "title": "Temporary Living",
+      "artists": [
+        "As Friends Rust"
+      ],
+      "artist_ids": [
+        "2Wpkd3RYly7jJd96AEKJ4C"
+      ],
+      "album": "A Young Trophy",
+      "album_id": "2y5Z6lymK71B9mkfnY3vXh",
+      "album_release_date": "2002",
+      "duration_ms": 253680,
+      "isrc": "US3X50407103",
+      "spotify_url": "https://open.spotify.com/track/2veuK4e5kkVSxODo6EvNr5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734b58c65a627e3c3af85768f8",
+        "https://i.scdn.co/image/ab67616d00001e024b58c65a627e3c3af85768f8",
+        "https://i.scdn.co/image/ab67616d000048514b58c65a627e3c3af85768f8"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "4F8w4ChOkimryLrbU9hD2x",
+      "type": "track",
+      "title": "Untitled Samba for Kat Ex - Live",
+      "artists": [
+        "Zu"
+      ],
+      "artist_ids": [
+        "5S2qz9t9m2OSBtSLZz4tMx"
+      ],
+      "album": "Live In Helsinki",
+      "album_id": "15wS7l2fAzXT0g872ifDar",
+      "album_release_date": "2016-04-22",
+      "duration_ms": 138240,
+      "isrc": "QMFME1540066",
+      "spotify_url": "https://open.spotify.com/track/4F8w4ChOkimryLrbU9hD2x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27325cd5a2dc6a75a39250e7250",
+        "https://i.scdn.co/image/ab67616d00001e0225cd5a2dc6a75a39250e7250",
+        "https://i.scdn.co/image/ab67616d0000485125cd5a2dc6a75a39250e7250"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "7zKweXON2KcgXizqUcu7lf",
+      "type": "track",
+      "title": "The Philosopher",
+      "artists": [
+        "Death"
+      ],
+      "artist_ids": [
+        "4f5V3PQ66nIrBCqugJtaGn"
+      ],
+      "album": "Individual Thought Patterns",
+      "album_id": "03AlBfN3i9KUlXbSAPmjO6",
+      "album_release_date": "2011-10-25",
+      "duration_ms": 253106,
+      "isrc": "US2641117111",
+      "spotify_url": "https://open.spotify.com/track/7zKweXON2KcgXizqUcu7lf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273922d2c84652edb9cf1f2f9a7",
+        "https://i.scdn.co/image/ab67616d00001e02922d2c84652edb9cf1f2f9a7",
+        "https://i.scdn.co/image/ab67616d00004851922d2c84652edb9cf1f2f9a7"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "7qE329wnwsg902uW2ZbU8V",
+      "type": "track",
+      "title": "Raumdeuter",
+      "artists": [
+        "Rolo Tomassi"
+      ],
+      "artist_ids": [
+        "3uHCTHxtg3IVAvhyrYsZvI"
+      ],
+      "album": "Grievances",
+      "album_id": "2OmSVPfIPt2Z6L7ncz21Bk",
+      "album_release_date": "2015-09-01",
+      "duration_ms": 316053,
+      "isrc": "GBMLT1500663",
+      "spotify_url": "https://open.spotify.com/track/7qE329wnwsg902uW2ZbU8V",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b858e74bbf3887ca4b977004",
+        "https://i.scdn.co/image/ab67616d00001e02b858e74bbf3887ca4b977004",
+        "https://i.scdn.co/image/ab67616d00004851b858e74bbf3887ca4b977004"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "7u6ie48mbvhsW6GJhVT5hg",
+      "type": "track",
+      "title": "Puppet and Soldier",
+      "artists": [
+        "Morning Again"
+      ],
+      "artist_ids": [
+        "7dyhn9RxyZfhm2hLIKqp9z"
+      ],
+      "album": "Hand of the Martyr",
+      "album_id": "2XTFNUvJiN2P4NbfONs1QH",
+      "album_release_date": "2002-05-28",
+      "duration_ms": 190106,
+      "isrc": "US92N0500255",
+      "spotify_url": "https://open.spotify.com/track/7u6ie48mbvhsW6GJhVT5hg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb412afb339c39fe5c354cb2",
+        "https://i.scdn.co/image/ab67616d00001e02eb412afb339c39fe5c354cb2",
+        "https://i.scdn.co/image/ab67616d00004851eb412afb339c39fe5c354cb2"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "0wszR7hk4RikM191maqurO",
+      "type": "track",
+      "title": "Playing Soldier Again",
+      "artists": [
+        "Walls of Jericho"
+      ],
+      "artist_ids": [
+        "60cGRl68qyCBMqZi3tiHEU"
+      ],
+      "album": "The Bound Feed The Gagged",
+      "album_id": "36dYItcJK7jRABGi6au4D9",
+      "album_release_date": "1999-12-14",
+      "duration_ms": 129226,
+      "isrc": "US3440426201",
+      "spotify_url": "https://open.spotify.com/track/0wszR7hk4RikM191maqurO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273050a9a697db52cd0472276bb",
+        "https://i.scdn.co/image/ab67616d00001e02050a9a697db52cd0472276bb",
+        "https://i.scdn.co/image/ab67616d00004851050a9a697db52cd0472276bb"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6ODM5C0ejthyDhd31YYeVF",
+      "type": "track",
+      "title": "The Year Summer Ended in June",
+      "artists": [
+        "Misery Signals"
+      ],
+      "artist_ids": [
+        "0OSABE1yGiZK2ALQDJ0SeO"
+      ],
+      "album": "Of Malice And The Magnum Heart",
+      "album_id": "4eg2gCazX21j83fWZZylaJ",
+      "album_release_date": "2004",
+      "duration_ms": 265653,
+      "isrc": "US3H40404503",
+      "spotify_url": "https://open.spotify.com/track/6ODM5C0ejthyDhd31YYeVF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed5895a408002ae76e57aabf",
+        "https://i.scdn.co/image/ab67616d00001e02ed5895a408002ae76e57aabf",
+        "https://i.scdn.co/image/ab67616d00004851ed5895a408002ae76e57aabf"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "0C9JzWHcKsyY8AzgCM97h0",
+      "type": "track",
+      "title": "Elektra",
+      "artists": [
+        "Refused"
+      ],
+      "artist_ids": [
+        "5sdxGvwxI1TkTA6Pu2jnTb"
+      ],
+      "album": "Freedom",
+      "album_id": "5v1nEWLED30iSsHfkrF34f",
+      "album_release_date": "2015-06-29",
+      "duration_ms": 191728,
+      "isrc": "USEP41507001",
+      "spotify_url": "https://open.spotify.com/track/0C9JzWHcKsyY8AzgCM97h0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27388b6b5c1d6aa9410fcf56e5c",
+        "https://i.scdn.co/image/ab67616d00001e0288b6b5c1d6aa9410fcf56e5c",
+        "https://i.scdn.co/image/ab67616d0000485188b6b5c1d6aa9410fcf56e5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "5WGvXmLt6acluR7TfhlHUH",
+      "type": "track",
+      "title": "Inhumane Harvest",
+      "artists": [
+        "Cannibal Corpse"
+      ],
+      "artist_ids": [
+        "0yLwGBQiBqhXOvmTfH2A7n"
+      ],
+      "album": "Violence Unimagined",
+      "album_id": "1OSmlc9qUXmCPzox9m9J3l",
+      "album_release_date": "2021-04-16",
+      "duration_ms": 272994,
+      "isrc": "USMBR2014527",
+      "spotify_url": "https://open.spotify.com/track/5WGvXmLt6acluR7TfhlHUH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5c9290165a4cd1d5b37cb62",
+        "https://i.scdn.co/image/ab67616d00001e02b5c9290165a4cd1d5b37cb62",
+        "https://i.scdn.co/image/ab67616d00004851b5c9290165a4cd1d5b37cb62"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "5IUDpsPOFHsssPQY58tWdz",
+      "type": "track",
+      "title": "At The Heart Of Winter",
+      "artists": [
+        "Immortal"
+      ],
+      "artist_ids": [
+        "2mVTkiwfm4ic6DnHpmFq8K"
+      ],
+      "album": "At The Heart Of Winter",
+      "album_id": "7cuQrfE3R8cX53zLoGF6Ma",
+      "album_release_date": "1999",
+      "duration_ms": 480266,
+      "isrc": "FR6V89900077",
+      "spotify_url": "https://open.spotify.com/track/5IUDpsPOFHsssPQY58tWdz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738feebd74559c0cb4e0d1061f",
+        "https://i.scdn.co/image/ab67616d00001e028feebd74559c0cb4e0d1061f",
+        "https://i.scdn.co/image/ab67616d000048518feebd74559c0cb4e0d1061f"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2QSrnSso1UdPCriMUBelbM",
+  "name": "Musicabbona - 7 x 7 - 2026 - 06",
+  "description": "a cura di Angela Caprino",
+  "spotify_url": "https://open.spotify.com/playlist/2QSrnSso1UdPCriMUBelbM",
+  "snapshot_id": "AAAADC1gslpX6ZxL0X+TP9hBlslN6Cv+",
+  "detected_at": "2026-12-18T00:41:53+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "chanson française",
+    "folk",
+    "french",
+    "french pop",
+    "pop",
+    "r&b"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2jX5c5RFp0A9E1GDsvGxIa",
+      "type": "track",
+      "title": "Balance ton quoi",
+      "artists": [
+        "Angèle"
+      ],
+      "artist_ids": [
+        "3QVolfxko2UyCOtexhVTli"
+      ],
+      "album": "Brol",
+      "album_id": "6KSvWFf4g4PrIldtchJsTC",
+      "album_release_date": "2018-10-05",
+      "duration_ms": 189480,
+      "isrc": "BE8HB1800006",
+      "spotify_url": "https://open.spotify.com/track/2jX5c5RFp0A9E1GDsvGxIa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732433cb43f0f2f0f23b7c8b82",
+        "https://i.scdn.co/image/ab67616d00001e022433cb43f0f2f0f23b7c8b82",
+        "https://i.scdn.co/image/ab67616d000048512433cb43f0f2f0f23b7c8b82"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3ZEbmyqE8RFJLk3J79u3XU",
+      "type": "track",
+      "title": "Y'a des soirs",
+      "artists": [
+        "Maggy Bolle"
+      ],
+      "artist_ids": [
+        "1lUCijMvQhj10pdV5V0Zi0"
+      ],
+      "album": "T'as vu la vierge",
+      "album_id": "6D7KGclJZ9ASf8GCw4Ot9z",
+      "album_release_date": "2014-05-28",
+      "duration_ms": 176586,
+      "isrc": "FR26V1426930",
+      "spotify_url": "https://open.spotify.com/track/3ZEbmyqE8RFJLk3J79u3XU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273adbbfd092f7076b93c24576a",
+        "https://i.scdn.co/image/ab67616d00001e02adbbfd092f7076b93c24576a",
+        "https://i.scdn.co/image/ab67616d00004851adbbfd092f7076b93c24576a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5gqzDu9pLmBRChZOK6iRFD",
+      "type": "track",
+      "title": "Angela e il cinema",
+      "artists": [
+        "Geddo"
+      ],
+      "artist_ids": [
+        "0e1Q88N6lxeHenlbz2iNvv"
+      ],
+      "album": "Non sono mai stato qui",
+      "album_id": "4kzbLDbz5qcru8UQE9MPTg",
+      "album_release_date": "2013-01-13",
+      "duration_ms": 223500,
+      "isrc": "uscgj1716506",
+      "spotify_url": "https://open.spotify.com/track/5gqzDu9pLmBRChZOK6iRFD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739419e51752e57d7c22b9315e",
+        "https://i.scdn.co/image/ab67616d00001e029419e51752e57d7c22b9315e",
+        "https://i.scdn.co/image/ab67616d000048519419e51752e57d7c22b9315e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0jOflD1BdiH8oCccgSxUPq",
+      "type": "track",
+      "title": "Soggiorno obbligato",
+      "artists": [
+        "Roberta Barabino"
+      ],
+      "artist_ids": [
+        "6PVYaCaLw2tvRIeMCestxz"
+      ],
+      "album": "Il tempo degli animali",
+      "album_id": "6bf2Q4J6XU6SIJ2AggWFO0",
+      "album_release_date": "2019-11-08",
+      "duration_ms": 241039,
+      "isrc": "QMBZ91947038",
+      "spotify_url": "https://open.spotify.com/track/0jOflD1BdiH8oCccgSxUPq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357ed927d85ef6fb01bff7727",
+        "https://i.scdn.co/image/ab67616d00001e0257ed927d85ef6fb01bff7727",
+        "https://i.scdn.co/image/ab67616d0000485157ed927d85ef6fb01bff7727"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "69hNB559u9OVfsH08yMuUh",
+      "type": "track",
+      "title": "CANTAUTORE",
+      "artists": [
+        "MOBRICI"
+      ],
+      "artist_ids": [
+        "3BV0pd7wPcsLQzO2rNiupd"
+      ],
+      "album": "ANCHE LE SCIMMIE CADONO DAGLI ALBERI",
+      "album_id": "0x7zh2qOKeuXUBdfWT44tL",
+      "album_release_date": "2021-11-19",
+      "duration_ms": 178600,
+      "isrc": "ITUM72101181",
+      "spotify_url": "https://open.spotify.com/track/69hNB559u9OVfsH08yMuUh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273449c7755204112883cd49434",
+        "https://i.scdn.co/image/ab67616d00001e02449c7755204112883cd49434",
+        "https://i.scdn.co/image/ab67616d00004851449c7755204112883cd49434"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "68Mw9GeJ5pZHWKqeGtcIMu",
+      "type": "track",
+      "title": "Le capitaine de la barrique",
+      "artists": [
+        "La Rue Kétanou"
+      ],
+      "artist_ids": [
+        "5RJtcUSgNu7Y3X9YmZDci9"
+      ],
+      "album": "Allons voir",
+      "album_id": "6k0KTrq6hayLwdIQOfCtcq",
+      "album_release_date": "2014-01-06",
+      "duration_ms": 217306,
+      "isrc": "FR6V82087203",
+      "spotify_url": "https://open.spotify.com/track/68Mw9GeJ5pZHWKqeGtcIMu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27368feacde089b778519f2f42f",
+        "https://i.scdn.co/image/ab67616d00001e0268feacde089b778519f2f42f",
+        "https://i.scdn.co/image/ab67616d0000485168feacde089b778519f2f42f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0fkptOeZkmA7xxiE6Z60G1",
+      "type": "track",
+      "title": "Cotelon",
+      "artists": [
+        "Cocanha"
+      ],
+      "artist_ids": [
+        "1MYfw8oJJ5lQisSkMKPGHl"
+      ],
+      "album": "Puput",
+      "album_id": "05mJ5R64bYZzL0MyDkidhA",
+      "album_release_date": "2020-02-21",
+      "duration_ms": 230067,
+      "isrc": "FRQ371900019",
+      "spotify_url": "https://open.spotify.com/track/0fkptOeZkmA7xxiE6Z60G1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f69c9e2bab869b1507a34382",
+        "https://i.scdn.co/image/ab67616d00001e02f69c9e2bab869b1507a34382",
+        "https://i.scdn.co/image/ab67616d00004851f69c9e2bab869b1507a34382"
+      ],
+      "local": false
+    }
+  ]
+}

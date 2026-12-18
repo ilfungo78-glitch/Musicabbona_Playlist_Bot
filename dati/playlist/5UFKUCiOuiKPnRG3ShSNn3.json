@@ -1,0 +1,189 @@
+{
+  "spotify_id": "5UFKUCiOuiKPnRG3ShSNn3",
+  "name": "Musicabbona - 7 x 7 - 2025/12/05",
+  "description": "A cura di Mario Palladino",
+  "spotify_url": "https://open.spotify.com/playlist/5UFKUCiOuiKPnRG3ShSNn3",
+  "snapshot_id": "AAAACq2v8K1g9JWwTRE8KqTkkLbqPsI4",
+  "detected_at": "2026-12-18T01:18:20+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "ambient",
+    "classical",
+    "electronic",
+    "modern classical",
+    "post-rock",
+    "art pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3Yagxg6rtkwN01AYzA862i",
+      "type": "track",
+      "title": "Loom (feat. Bonobo)",
+      "artists": [
+        "Ólafur Arnalds",
+        "Bonobo"
+      ],
+      "artist_ids": [
+        "7E3BRXV9ZbCt5lQTCXMTia",
+        "0cmWgDlu9CwTgxPhf403hb"
+      ],
+      "album": "Loom",
+      "album_id": "2kfPunUS5HqupNVAueFmgM",
+      "album_release_date": "2020-10-15",
+      "duration_ms": 226866,
+      "isrc": "GBBBA2000030",
+      "spotify_url": "https://open.spotify.com/track/3Yagxg6rtkwN01AYzA862i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735f4cf8be08b81259d57ea024",
+        "https://i.scdn.co/image/ab67616d00001e025f4cf8be08b81259d57ea024",
+        "https://i.scdn.co/image/ab67616d000048515f4cf8be08b81259d57ea024"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5626KdflSKfeDK7RJQfSrE",
+      "type": "track",
+      "title": "Says",
+      "artists": [
+        "Nils Frahm"
+      ],
+      "artist_ids": [
+        "5gqhueRUZEa7VDnQt4HODp"
+      ],
+      "album": "Spaces",
+      "album_id": "0DFbQjp468sMiIMTrZdr5w",
+      "album_release_date": "2013-11-18",
+      "duration_ms": 498000,
+      "isrc": "GBWZD1305502",
+      "spotify_url": "https://open.spotify.com/track/5626KdflSKfeDK7RJQfSrE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27344beff2f0733508e7284acb3",
+        "https://i.scdn.co/image/ab67616d00001e0244beff2f0733508e7284acb3",
+        "https://i.scdn.co/image/ab67616d0000485144beff2f0733508e7284acb3"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4sQBgAPX981djCcsjDJvQx",
+      "type": "track",
+      "title": "Glass",
+      "artists": [
+        "Hania Rani"
+      ],
+      "artist_ids": [
+        "14YzutUdMwS9yTnI0IFBaD"
+      ],
+      "album": "Esja",
+      "album_id": "6UEnWtk3BxIxw4tJYFwm4P",
+      "album_release_date": "2019-04-05",
+      "duration_ms": 270720,
+      "isrc": "GBVTB1930007",
+      "spotify_url": "https://open.spotify.com/track/4sQBgAPX981djCcsjDJvQx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735fe48620b3d6c19bc445679b",
+        "https://i.scdn.co/image/ab67616d00001e025fe48620b3d6c19bc445679b",
+        "https://i.scdn.co/image/ab67616d000048515fe48620b3d6c19bc445679b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "31btSbfd0aHq2io3UkRKK4",
+      "type": "track",
+      "title": "Caledonian Canal",
+      "artists": [
+        "Yann Tiersen"
+      ],
+      "artist_ids": [
+        "00sazWvoTLOqg5MFwC68Um"
+      ],
+      "album": "Caledonian Canal",
+      "album_id": "1DR8DjZBlTyVHjhUTc3NNC",
+      "album_release_date": "2025-03-19",
+      "duration_ms": 132640,
+      "isrc": "FRPAH2400080",
+      "spotify_url": "https://open.spotify.com/track/31btSbfd0aHq2io3UkRKK4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b220873e3ddfa092d4b22a87",
+        "https://i.scdn.co/image/ab67616d00001e02b220873e3ddfa092d4b22a87",
+        "https://i.scdn.co/image/ab67616d00004851b220873e3ddfa092d4b22a87"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "35KiiILklye1JRRctaLUb4",
+      "type": "track",
+      "title": "Holocene",
+      "artists": [
+        "Bon Iver"
+      ],
+      "artist_ids": [
+        "4LEiUm1SRbFMgfqnQTwUbQ"
+      ],
+      "album": "Bon Iver, Bon Iver",
+      "album_id": "2LpfNj3vB5rOXfaawLcOBg",
+      "album_release_date": "2011-06-21",
+      "duration_ms": 336613,
+      "isrc": "US38Y1113503",
+      "spotify_url": "https://open.spotify.com/track/35KiiILklye1JRRctaLUb4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734b6b1547455bbecb9f6bba64",
+        "https://i.scdn.co/image/ab67616d00001e024b6b1547455bbecb9f6bba64",
+        "https://i.scdn.co/image/ab67616d000048514b6b1547455bbecb9f6bba64"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7MVP1kVxnMsh2iHKYdr11q",
+      "type": "track",
+      "title": "Recital",
+      "artists": [
+        "Eluvium"
+      ],
+      "artist_ids": [
+        "4QK3YJ6hzJdhJHE9q7kbVV"
+      ],
+      "album": "Pianoworks",
+      "album_id": "62UKBPApi9JMSaGShcOxKX",
+      "album_release_date": "2019-05-31",
+      "duration_ms": 231000,
+      "isrc": "USY6C1829901",
+      "spotify_url": "https://open.spotify.com/track/7MVP1kVxnMsh2iHKYdr11q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355646095c7b3741547d96db6",
+        "https://i.scdn.co/image/ab67616d00001e0255646095c7b3741547d96db6",
+        "https://i.scdn.co/image/ab67616d0000485155646095c7b3741547d96db6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "60RRJpMzQhh8CiKnbxhc5O",
+      "type": "track",
+      "title": "Vaka - Live",
+      "artists": [
+        "Sigur Rós"
+      ],
+      "artist_ids": [
+        "6UUrUCIZtQeOf8tC0WuzRy"
+      ],
+      "album": "Hvarf - Heim",
+      "album_id": "28WGXFGJNfTHxUoIsnIYVn",
+      "album_release_date": "2007-10-08",
+      "duration_ms": 320520,
+      "isrc": "GBKEE0700043",
+      "spotify_url": "https://open.spotify.com/track/60RRJpMzQhh8CiKnbxhc5O",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b19819836be834ecd3bbd764",
+        "https://i.scdn.co/image/ab67616d00001e02b19819836be834ecd3bbd764",
+        "https://i.scdn.co/image/ab67616d00004851b19819836be834ecd3bbd764"
+      ],
+      "local": false
+    }
+  ]
+}

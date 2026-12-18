@@ -1,0 +1,571 @@
+{
+  "spotify_id": "7puoQCr5J1qK7R098xmfoe",
+  "name": "Musicabbona 35 - Estate 2025 - IV parte",
+  "description": "",
+  "spotify_url": "https://open.spotify.com/playlist/7puoQCr5J1qK7R098xmfoe",
+  "snapshot_id": "AAAAMuOYy0RnsDWNLP6PnfLksB+smc0Q",
+  "detected_at": "2026-12-18T00:49:40+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "rock",
+    "indie rock",
+    "american",
+    "blues rock",
+    "psychedelic pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7cpfn7H6WjSJseUyRacfUE",
+      "type": "track",
+      "title": "The Summer Ends",
+      "artists": [
+        "American Football"
+      ],
+      "artist_ids": [
+        "5FwydyGVcsQllnM4xM6jw4"
+      ],
+      "album": "American Football",
+      "album_id": "70OkRXiiwdTCtZ9YiPBzPp",
+      "album_release_date": "1999-09-14",
+      "duration_ms": 286040,
+      "isrc": "US3R49900011",
+      "spotify_url": "https://open.spotify.com/track/7cpfn7H6WjSJseUyRacfUE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e734783a00588087331a0b4",
+        "https://i.scdn.co/image/ab67616d00001e021e734783a00588087331a0b4",
+        "https://i.scdn.co/image/ab67616d000048511e734783a00588087331a0b4"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5qW4s2YOQNVMgQhIsclQVt",
+      "type": "track",
+      "title": "Éternel été",
+      "artists": [
+        "Ezéchiel Pailhès"
+      ],
+      "artist_ids": [
+        "4rqegcqfzES4oBRh4n8TM1"
+      ],
+      "album": "Tout va bien",
+      "album_id": "5iav8umEvomiAD4Ohxk9yg",
+      "album_release_date": "2017-04-07",
+      "duration_ms": 204475,
+      "isrc": "FR2T01700003",
+      "spotify_url": "https://open.spotify.com/track/5qW4s2YOQNVMgQhIsclQVt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a0476329a22738f5fb066b92",
+        "https://i.scdn.co/image/ab67616d00001e02a0476329a22738f5fb066b92",
+        "https://i.scdn.co/image/ab67616d00004851a0476329a22738f5fb066b92"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4wJq75UFYtFYbMO2KBBnlw",
+      "type": "track",
+      "title": "Someone Somewhere (In Summertime)",
+      "artists": [
+        "Simple Minds"
+      ],
+      "artist_ids": [
+        "6hN9F0iuULZYWXppob22Aj"
+      ],
+      "album": "New Gold Dream (81/82/83/84)",
+      "album_id": "6dn2O3un8SV0QZ421jDdEj",
+      "album_release_date": "1982-07-15",
+      "duration_ms": 277688,
+      "isrc": "GBAAA0200605",
+      "spotify_url": "https://open.spotify.com/track/4wJq75UFYtFYbMO2KBBnlw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f587148621b34bd660ac39de",
+        "https://i.scdn.co/image/ab67616d00001e02f587148621b34bd660ac39de",
+        "https://i.scdn.co/image/ab67616d00004851f587148621b34bd660ac39de"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2foLvS833zWZvXXohR9IUX",
+      "type": "track",
+      "title": "Impressioni Di Settembre",
+      "artists": [
+        "Marlene Kuntz"
+      ],
+      "artist_ids": [
+        "1koU3PYin1x0g79oU9VB4A"
+      ],
+      "album": "Best Of",
+      "album_id": "4WKbRHZbyh3r8KDqEsxNm2",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 434480,
+      "isrc": "ITD000800323",
+      "spotify_url": "https://open.spotify.com/track/2foLvS833zWZvXXohR9IUX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399fa8c88cd21d6341f391cc1",
+        "https://i.scdn.co/image/ab67616d00001e0299fa8c88cd21d6341f391cc1",
+        "https://i.scdn.co/image/ab67616d0000485199fa8c88cd21d6341f391cc1"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3kXoKlD84c6OmIcOLfrfEs",
+      "type": "track",
+      "title": "September",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_ids": [
+        "4QQgXkCYTt3BlENzhyNETg"
+      ],
+      "album": "September (sped up + slowed)",
+      "album_id": "3p90GIjEg4gXpnLmwGGvzI",
+      "album_release_date": "1978-11-18",
+      "duration_ms": 216022,
+      "isrc": "USSM17800845",
+      "spotify_url": "https://open.spotify.com/track/3kXoKlD84c6OmIcOLfrfEs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730faf2fc17446651865ce2282",
+        "https://i.scdn.co/image/ab67616d00001e020faf2fc17446651865ce2282",
+        "https://i.scdn.co/image/ab67616d000048510faf2fc17446651865ce2282"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0wvzyQ7HcNz6ISipO3kNxm",
+      "type": "track",
+      "title": "Capire settembre",
+      "artists": [
+        "Fine Before You Came"
+      ],
+      "artist_ids": [
+        "3TZ3WMTZ0zxiQw8cKTA4wA"
+      ],
+      "album": "Ormai",
+      "album_id": "4gOvnl4Qyb64JHB42EMvMh",
+      "album_release_date": "2012-09-05",
+      "duration_ms": 239133,
+      "isrc": "FR6V81735637",
+      "spotify_url": "https://open.spotify.com/track/0wvzyQ7HcNz6ISipO3kNxm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d123af0afa48866eb8414be",
+        "https://i.scdn.co/image/ab67616d00001e023d123af0afa48866eb8414be",
+        "https://i.scdn.co/image/ab67616d000048513d123af0afa48866eb8414be"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5cDS0AxJMZkAHjuwfUomJI",
+      "type": "track",
+      "title": "Summer Breeze",
+      "artists": [
+        "Type O Negative"
+      ],
+      "artist_ids": [
+        "0blJzvevdXrp21YeI2vbco"
+      ],
+      "album": "Bloody Kisses",
+      "album_id": "127mCJhPsHAB33rOYybK04",
+      "album_release_date": "1994-05-10",
+      "duration_ms": 289240,
+      "isrc": "NLA329300710",
+      "spotify_url": "https://open.spotify.com/track/5cDS0AxJMZkAHjuwfUomJI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb7046f6f830842637b4c6bd",
+        "https://i.scdn.co/image/ab67616d00001e02bb7046f6f830842637b4c6bd",
+        "https://i.scdn.co/image/ab67616d00004851bb7046f6f830842637b4c6bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "05t7k3eVngsob06AEiFSNP",
+      "type": "track",
+      "title": "Summer Song",
+      "artists": [
+        "Ludovico Einaudi"
+      ],
+      "artist_ids": [
+        "2uFUBdaVGtyMqckSeCl0Qj"
+      ],
+      "album": "The Summer Portraits",
+      "album_id": "1WHbPQWHCi2LD1EBqq5AMs",
+      "album_release_date": "2025-01-31",
+      "duration_ms": 259946,
+      "isrc": "ITB282400077",
+      "spotify_url": "https://open.spotify.com/track/05t7k3eVngsob06AEiFSNP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e59a920f85bd811ef146678c",
+        "https://i.scdn.co/image/ab67616d00001e02e59a920f85bd811ef146678c",
+        "https://i.scdn.co/image/ab67616d00004851e59a920f85bd811ef146678c"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "5oT7HmkPkGsi0SAB10D34x",
+      "type": "track",
+      "title": "September Grass",
+      "artists": [
+        "James Taylor"
+      ],
+      "artist_ids": [
+        "0vn7UBvSQECKJm2817Yf1P"
+      ],
+      "album": "October Road (Special Edition)",
+      "album_id": "3RHJNmuwD0fnwccBv2HTif",
+      "album_release_date": "2000",
+      "duration_ms": 289960,
+      "isrc": "USSM10209288",
+      "spotify_url": "https://open.spotify.com/track/5oT7HmkPkGsi0SAB10D34x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273873e0e6e58041c9232602db0",
+        "https://i.scdn.co/image/ab67616d00001e02873e0e6e58041c9232602db0",
+        "https://i.scdn.co/image/ab67616d00004851873e0e6e58041c9232602db0"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2gGLHjvC1Dds13r6aPkEOv",
+      "type": "track",
+      "title": "Lunario di settembre",
+      "artists": [
+        "Ivano Fossati"
+      ],
+      "artist_ids": [
+        "7rDiwu1XRduWVZqDYrQf9Y"
+      ],
+      "album": "Discanto",
+      "album_id": "4RY8vGJtJMFAyI5EwHhwxG",
+      "album_release_date": "1990-09-07",
+      "duration_ms": 375600,
+      "isrc": "ITM000102298",
+      "spotify_url": "https://open.spotify.com/track/2gGLHjvC1Dds13r6aPkEOv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fee0b3a356c1465cf3679762",
+        "https://i.scdn.co/image/ab67616d00001e02fee0b3a356c1465cf3679762",
+        "https://i.scdn.co/image/ab67616d00004851fee0b3a356c1465cf3679762"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3ZffCQKLFLUvYM59XKLbVm",
+      "type": "track",
+      "title": "Wake Me up When September Ends",
+      "artists": [
+        "Green Day"
+      ],
+      "artist_ids": [
+        "7oPftvlwr6VrsViSDV7fJY"
+      ],
+      "album": "American Idiot",
+      "album_id": "5dN7F9DV0Qg1XRdIgW8rke",
+      "album_release_date": "2004-09-21",
+      "duration_ms": 285653,
+      "isrc": "USRE10400992",
+      "spotify_url": "https://open.spotify.com/track/3ZffCQKLFLUvYM59XKLbVm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308a1b1e0674086d3f1995e1b",
+        "https://i.scdn.co/image/ab67616d00001e0208a1b1e0674086d3f1995e1b",
+        "https://i.scdn.co/image/ab67616d0000485108a1b1e0674086d3f1995e1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1tr425D7noUgk7bGuT2mJu",
+      "type": "track",
+      "title": "The Last Day Of Summer",
+      "artists": [
+        "The Cure"
+      ],
+      "artist_ids": [
+        "7bu3H8JO7d0UbMoVzbo70s"
+      ],
+      "album": "Bloodflowers",
+      "album_id": "5HJmojoRWpw0GYiRjdLT6B",
+      "album_release_date": "2000-02-15",
+      "duration_ms": 335746,
+      "isrc": "GBALB9900006",
+      "spotify_url": "https://open.spotify.com/track/1tr425D7noUgk7bGuT2mJu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27304be819976cdba4bb39762b6",
+        "https://i.scdn.co/image/ab67616d00001e0204be819976cdba4bb39762b6",
+        "https://i.scdn.co/image/ab67616d0000485104be819976cdba4bb39762b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "6rovOdp3HgK1DeAMYDzoA7",
+      "type": "track",
+      "title": "Maggie May",
+      "artists": [
+        "Rod Stewart"
+      ],
+      "artist_ids": [
+        "2y8Jo9CKhJvtfeKOsYzRdT"
+      ],
+      "album": "Every Picture Tells A Story",
+      "album_id": "4VykjLwkyfKMZVLrJJVrYh",
+      "album_release_date": "1971-05-18",
+      "duration_ms": 350266,
+      "isrc": "USPR37102613",
+      "spotify_url": "https://open.spotify.com/track/6rovOdp3HgK1DeAMYDzoA7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f20825485137abccd82b9665",
+        "https://i.scdn.co/image/ab67616d00001e02f20825485137abccd82b9665",
+        "https://i.scdn.co/image/ab67616d00004851f20825485137abccd82b9665"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "657O4nJxZktsNDvBimhZ0i",
+      "type": "track",
+      "title": "Summer's Almost Gone",
+      "artists": [
+        "The Doors"
+      ],
+      "artist_ids": [
+        "22WZ7M8sxp5THdruNY3gXt"
+      ],
+      "album": "Waiting for the Sun",
+      "album_id": "0qZTwrunzX3LG45PvRghmh",
+      "album_release_date": "1968-07-03",
+      "duration_ms": 199426,
+      "isrc": "USEE19900747",
+      "spotify_url": "https://open.spotify.com/track/657O4nJxZktsNDvBimhZ0i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e3213d2798644a5935b6dce3",
+        "https://i.scdn.co/image/ab67616d00001e02e3213d2798644a5935b6dce3",
+        "https://i.scdn.co/image/ab67616d00004851e3213d2798644a5935b6dce3"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3McBKxKZLXbE4czUezk5QG",
+      "type": "track",
+      "title": "End Of Summer",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb"
+      ],
+      "album": "Deadbeat",
+      "album_id": "5WulAOx9ilWy1h8UGZ1gkI",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 432566,
+      "isrc": "USQX92502794",
+      "spotify_url": "https://open.spotify.com/track/3McBKxKZLXbE4czUezk5QG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
+        "https://i.scdn.co/image/ab67616d00001e02208500450dcd0fd294d7bd3b",
+        "https://i.scdn.co/image/ab67616d00004851208500450dcd0fd294d7bd3b"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1Sm2MPRYCHsSrTyQyosLmi",
+      "type": "track",
+      "title": "Photobooth",
+      "artists": [
+        "Death Cab for Cutie"
+      ],
+      "artist_ids": [
+        "0YrtvWJMgSdVrk3SfNjTbx"
+      ],
+      "album": "The Death Cab For Cutie Forbidden Love EP",
+      "album_id": "3yOPq9R8gpDskoMD6XC21C",
+      "album_release_date": "2000-10-24",
+      "duration_ms": 226293,
+      "isrc": "USBS50310101",
+      "spotify_url": "https://open.spotify.com/track/1Sm2MPRYCHsSrTyQyosLmi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27304cb8422176bb535106b75b0",
+        "https://i.scdn.co/image/ab67616d00001e0204cb8422176bb535106b75b0",
+        "https://i.scdn.co/image/ab67616d0000485104cb8422176bb535106b75b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "3R4lULdJ2ID9qYJxeomzRE",
+      "type": "track",
+      "title": "I've Seen Enough",
+      "artists": [
+        "Cold War Kids"
+      ],
+      "artist_ids": [
+        "6VDdCwrBM4qQaGxoAyxyJC"
+      ],
+      "album": "Loyalty To Loyalty",
+      "album_id": "6rfxGtZeDEnfS35xOuA5FO",
+      "album_release_date": "2008-09-23",
+      "duration_ms": 178933,
+      "isrc": "USCJ80800169",
+      "spotify_url": "https://open.spotify.com/track/3R4lULdJ2ID9qYJxeomzRE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736756451d7114f8791b90dd8d",
+        "https://i.scdn.co/image/ab67616d00001e026756451d7114f8791b90dd8d",
+        "https://i.scdn.co/image/ab67616d000048516756451d7114f8791b90dd8d"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "10ekgjXyZH0qP7riCcjLRA",
+      "type": "track",
+      "title": "The End of Summer",
+      "artists": [
+        "Partinico Rose"
+      ],
+      "artist_ids": [
+        "5v7APnUG6bnDwKXugxwMOh"
+      ],
+      "album": "Songs for Sad and Angry People",
+      "album_id": "4ln9wqp7xYDHcDsuGdwfPN",
+      "album_release_date": "2019-12-06",
+      "duration_ms": 246703,
+      "isrc": "TCAEO1916640",
+      "spotify_url": "https://open.spotify.com/track/10ekgjXyZH0qP7riCcjLRA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27398564d59c1e64e51c81a3d8f",
+        "https://i.scdn.co/image/ab67616d00001e0298564d59c1e64e51c81a3d8f",
+        "https://i.scdn.co/image/ab67616d0000485198564d59c1e64e51c81a3d8f"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "1NqRWlvwGEezLVrfFo4yK8",
+      "type": "track",
+      "title": "Summer's Over",
+      "artists": [
+        "VIC MENSA"
+      ],
+      "artist_ids": [
+        "27w1NoOLMX7tJMYqcetPyG"
+      ],
+      "album": "Summer's Over",
+      "album_id": "1ZiOaKhcUaQ8OVHOYnWykb",
+      "album_release_date": "2019-09-23",
+      "duration_ms": 176824,
+      "isrc": "QMJMT1902433",
+      "spotify_url": "https://open.spotify.com/track/1NqRWlvwGEezLVrfFo4yK8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d62b3dc5f6049c3ebbed757",
+        "https://i.scdn.co/image/ab67616d00001e021d62b3dc5f6049c3ebbed757",
+        "https://i.scdn.co/image/ab67616d000048511d62b3dc5f6049c3ebbed757"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "51FeytYQARk2UoFCDBZ3RG",
+      "type": "track",
+      "title": "A Summer Song",
+      "artists": [
+        "Chad & Jeremy"
+      ],
+      "artist_ids": [
+        "2UQwwYBLBvtpGHTMYzTgHi"
+      ],
+      "album": "A Summer Song",
+      "album_id": "4CoT2L5VM4bOb9r3Ux9E9C",
+      "album_release_date": "1965-01-01",
+      "duration_ms": 158413,
+      "isrc": "GBBLY0604528",
+      "spotify_url": "https://open.spotify.com/track/51FeytYQARk2UoFCDBZ3RG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734bbad2e5c0f436dcfa1480fb",
+        "https://i.scdn.co/image/ab67616d00001e024bbad2e5c0f436dcfa1480fb",
+        "https://i.scdn.co/image/ab67616d000048514bbad2e5c0f436dcfa1480fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "3Izdv0Hh2fyZC2PxSRvVWR",
+      "type": "track",
+      "title": "Last Day of Summer",
+      "artists": [
+        "Sadboys."
+      ],
+      "artist_ids": [
+        "24VJYhMoHlUHJUx81dn5Li"
+      ],
+      "album": "We Have to Exist Without a Choice",
+      "album_id": "4U4r7BgS4HfhKn3pln94XS",
+      "album_release_date": "2024-05-10",
+      "duration_ms": 261114,
+      "isrc": "SEYOK2410282",
+      "spotify_url": "https://open.spotify.com/track/3Izdv0Hh2fyZC2PxSRvVWR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273763278427b4cb8a11082f6d8",
+        "https://i.scdn.co/image/ab67616d00001e02763278427b4cb8a11082f6d8",
+        "https://i.scdn.co/image/ab67616d00004851763278427b4cb8a11082f6d8"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6M8Tqwb83RwmyGnkK7fYCt",
+      "type": "track",
+      "title": "When Summer's Through",
+      "artists": [
+        "The Chiffons"
+      ],
+      "artist_ids": [
+        "05sIdEkXAYDbDDdv3T56Oj"
+      ],
+      "album": "The 25 Songs for You",
+      "album_id": "4hcJPTJuR5To8RFLDiEWvF",
+      "album_release_date": "2026-11-20",
+      "duration_ms": 154772,
+      "isrc": "IT0412501216",
+      "spotify_url": "https://open.spotify.com/track/6M8Tqwb83RwmyGnkK7fYCt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385e5155a228b825aac6b409a",
+        "https://i.scdn.co/image/ab67616d00001e0285e5155a228b825aac6b409a",
+        "https://i.scdn.co/image/ab67616d0000485185e5155a228b825aac6b409a"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "5WmB1D3G7lVIectVsfeMDe",
+      "type": "track",
+      "title": "29 settembre",
+      "artists": [
+        "Lucio Battisti"
+      ],
+      "artist_ids": [
+        "2caOYPej26UoQOyFnzXW3G"
+      ],
+      "album": "Lucio Battisti",
+      "album_id": "6L6jMyEspy4a4B2V3Jafn7",
+      "album_release_date": "1969",
+      "duration_ms": 210613,
+      "isrc": "ITB001800110",
+      "spotify_url": "https://open.spotify.com/track/5WmB1D3G7lVIectVsfeMDe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dfb2cc3eb32065d468c502ff",
+        "https://i.scdn.co/image/ab67616d00001e02dfb2cc3eb32065d468c502ff",
+        "https://i.scdn.co/image/ab67616d00004851dfb2cc3eb32065d468c502ff"
+      ],
+      "local": false
+    }
+  ]
+}

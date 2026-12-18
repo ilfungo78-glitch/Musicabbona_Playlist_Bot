@@ -1,0 +1,191 @@
+{
+  "spotify_id": "276hwcy1dS92nVo3b5WwEL",
+  "name": "Musicabbona - 7 x 7 - 2026 - 05*",
+  "description": "A cura di Marco Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/276hwcy1dS92nVo3b5WwEL",
+  "snapshot_id": "AAAACkxs5T97dxhRaGJl8eoiMoM3PMca",
+  "detected_at": "2026-12-18T00:42:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "ambient",
+    "art rock",
+    "dubstep",
+    "house",
+    "indie rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3bluhH8qzcR5axKzJCSsCo",
+      "type": "track",
+      "title": "Sailed",
+      "artists": [
+        "Kiasmos",
+        "Ólafur Arnalds",
+        "Janus Rasmussen"
+      ],
+      "artist_ids": [
+        "6X8lhZ7YaRUBlOsOYimlyD",
+        "7E3BRXV9ZbCt5lQTCXMTia",
+        "0F2fFVawIwHt6W9az6SPaA"
+      ],
+      "album": "II",
+      "album_id": "2g6RvnZBcqrMqStFZTSDD8",
+      "album_release_date": "2024-07-05",
+      "duration_ms": 244682,
+      "isrc": "GBWZD2416803",
+      "spotify_url": "https://open.spotify.com/track/3bluhH8qzcR5axKzJCSsCo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738f6310dcdb672a5032b78a5c",
+        "https://i.scdn.co/image/ab67616d00001e028f6310dcdb672a5032b78a5c",
+        "https://i.scdn.co/image/ab67616d000048518f6310dcdb672a5032b78a5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6EbN8Dtjek4BEjL9f085HC",
+      "type": "track",
+      "title": "Nuits Sonores",
+      "artists": [
+        "Floating Points"
+      ],
+      "artist_ids": [
+        "2AR42Ur9PcchQDtEdwkv4L"
+      ],
+      "album": "Nuits Sonores / Nectarines",
+      "album_id": "3yJ6XpyjJqHNytJ3JOEqJc",
+      "album_release_date": "2014-12-08",
+      "duration_ms": 715863,
+      "isrc": "GB4HG1400008",
+      "spotify_url": "https://open.spotify.com/track/6EbN8Dtjek4BEjL9f085HC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba0622f5b843dfeb01546949",
+        "https://i.scdn.co/image/ab67616d00001e02ba0622f5b843dfeb01546949",
+        "https://i.scdn.co/image/ab67616d00004851ba0622f5b843dfeb01546949"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4UrrWRb7iCAkdrAb1pnJLu",
+      "type": "track",
+      "title": "Brand E",
+      "artists": [
+        "John Frusciante"
+      ],
+      "artist_ids": [
+        "7rN3Agir6FaZNfhf5V7mfN"
+      ],
+      "album": "Maya",
+      "album_id": "7hHWviZ8Gqrve9WBMLC8Qe",
+      "album_release_date": "2020-10-23",
+      "duration_ms": 291826,
+      "isrc": "USA2B2057777",
+      "spotify_url": "https://open.spotify.com/track/4UrrWRb7iCAkdrAb1pnJLu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730478f288034e7d502edae84e",
+        "https://i.scdn.co/image/ab67616d00001e020478f288034e7d502edae84e",
+        "https://i.scdn.co/image/ab67616d000048510478f288034e7d502edae84e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5m4o1robU6yTvFDXXSrH0F",
+      "type": "track",
+      "title": "Turnmills",
+      "artists": [
+        "Maribou State"
+      ],
+      "artist_ids": [
+        "7zrkALJ9ayRjzysp4QYoEg"
+      ],
+      "album": "Kingdoms In Colour",
+      "album_id": "70FGsJuLXPQHYdKmEZZFq9",
+      "album_release_date": "2018-09-07",
+      "duration_ms": 304001,
+      "isrc": "GBCFB1800029",
+      "spotify_url": "https://open.spotify.com/track/5m4o1robU6yTvFDXXSrH0F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a6a84a8365621d035de6147",
+        "https://i.scdn.co/image/ab67616d00001e028a6a84a8365621d035de6147",
+        "https://i.scdn.co/image/ab67616d000048518a6a84a8365621d035de6147"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2czjj0Eu2D9VLAtaJ6DhxX",
+      "type": "track",
+      "title": "Una sigaretta",
+      "artists": [
+        "Fred Buscaglione"
+      ],
+      "artist_ids": [
+        "2OZgYaqlFRoRyycKkIvkSa"
+      ],
+      "album": "IL FAVOLOSO FRED BUSCAGLIONE",
+      "album_id": "4IZiLtDxVn5hIVTn5QOndc",
+      "album_release_date": "1987",
+      "duration_ms": 185306,
+      "isrc": "ITD015902607",
+      "spotify_url": "https://open.spotify.com/track/2czjj0Eu2D9VLAtaJ6DhxX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7d2cf290e60b8b4a21bd814",
+        "https://i.scdn.co/image/ab67616d00001e02d7d2cf290e60b8b4a21bd814",
+        "https://i.scdn.co/image/ab67616d00004851d7d2cf290e60b8b4a21bd814"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "71fdBQ3BuPyeS3UJWPXfZt",
+      "type": "track",
+      "title": "Lil Maria",
+      "artists": [
+        "Bassvictim"
+      ],
+      "artist_ids": [
+        "7f8ydynRRnrJBqWxevKLcM"
+      ],
+      "album": "Forever",
+      "album_id": "7c2Tim7H0rp30NoE8dVbu5",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 164500,
+      "isrc": "QT3FA2592477",
+      "spotify_url": "https://open.spotify.com/track/71fdBQ3BuPyeS3UJWPXfZt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a39e67ff3da51f3263bfff6e",
+        "https://i.scdn.co/image/ab67616d00001e02a39e67ff3da51f3263bfff6e",
+        "https://i.scdn.co/image/ab67616d00004851a39e67ff3da51f3263bfff6e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0jhbIjhYO4LkbDFe0UWMZS",
+      "type": "track",
+      "title": "La Lune",
+      "artists": [
+        "King Krule"
+      ],
+      "artist_ids": [
+        "4wyNyxs74Ux8UIDopNjIai"
+      ],
+      "album": "The OOZ",
+      "album_id": "7D0onfXwlFnOvm1gF3nEdw",
+      "album_release_date": "2017-10-13",
+      "duration_ms": 257173,
+      "isrc": "GBBKS1700233",
+      "spotify_url": "https://open.spotify.com/track/0jhbIjhYO4LkbDFe0UWMZS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736092861560774fe0a2354504",
+        "https://i.scdn.co/image/ab67616d00001e026092861560774fe0a2354504",
+        "https://i.scdn.co/image/ab67616d000048516092861560774fe0a2354504"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "spotify_id": "6XpbXnxr9RqpLxJQiwvSW9",
+  "name": "Musicabbona - 7 x 7 - 2026 - 67*",
+  "description": "A cura di Piero Lamancusa",
+  "spotify_url": "https://open.spotify.com/playlist/6XpbXnxr9RqpLxJQiwvSW9",
+  "snapshot_id": "AAAABYwHpK07QfDS+YrCjJmqG6BskTIj",
+  "detected_at": "2026-12-18T00:28:06+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "40YzvdvmHUCy4UWe4sSJ64",
+      "type": "track",
+      "title": "nel tuo letto sento un'assemblea",
+      "artists": [
+        "LENORE"
+      ],
+      "artist_ids": [
+        "3AvVz3t2SmErEakXenKwbT"
+      ],
+      "album": "Per non aver commesso il fatto",
+      "album_id": "1lcA6qrvhFozHuIGJcVC5c",
+      "album_release_date": "2025-12-12",
+      "duration_ms": 221160,
+      "isrc": "ITQ1M2500002",
+      "spotify_url": "https://open.spotify.com/track/40YzvdvmHUCy4UWe4sSJ64",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3d499fab99d93d654975973",
+        "https://i.scdn.co/image/ab67616d00001e02b3d499fab99d93d654975973",
+        "https://i.scdn.co/image/ab67616d00004851b3d499fab99d93d654975973"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7jw22xpylcXidT3mcQChMK",
+      "type": "track",
+      "title": "Benvenuti tra i rifiuti",
+      "artists": [
+        "Faust'o"
+      ],
+      "artist_ids": [
+        "4BgqktLeGqB17L9WEVoGjV"
+      ],
+      "album": "Suicidio",
+      "album_id": "0hL1QZ2GTU2EN9auyN4DcA",
+      "album_release_date": "1995-01-11",
+      "duration_ms": 391493,
+      "isrc": "ITR007800101",
+      "spotify_url": "https://open.spotify.com/track/7jw22xpylcXidT3mcQChMK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00001e02223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00004851223143ba5b668903fa7c76ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6hiYrUi1iHJpVQXau71ypu",
+      "type": "track",
+      "title": "Elegantissimo",
+      "artists": [
+        "Giovanni Succi"
+      ],
+      "artist_ids": [
+        "7peAkZ9gXodeU3OyetuOjX"
+      ],
+      "album": "Con ghiaccio",
+      "album_id": "3m3F1OmiRNe6Unjq6tBPLL",
+      "album_release_date": "2017-09-22",
+      "duration_ms": 275226,
+      "isrc": "ITP841700057",
+      "spotify_url": "https://open.spotify.com/track/6hiYrUi1iHJpVQXau71ypu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a631f379b595713787d77dd5",
+        "https://i.scdn.co/image/ab67616d00001e02a631f379b595713787d77dd5",
+        "https://i.scdn.co/image/ab67616d00004851a631f379b595713787d77dd5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5b7WrIXu0sITiKtGHs3mtt",
+      "type": "track",
+      "title": "Cronaca Montana",
+      "artists": [
+        "PGR Per Grazia Ricevuta"
+      ],
+      "artist_ids": [
+        "2Y3CBpoxTeB5zE5qHfZUda"
+      ],
+      "album": "ConFusione (9 Canzoni Disidratate Da Franco Battiato)",
+      "album_id": "6XBL0mC21x2u8V43aXTqbH",
+      "album_release_date": "2010-01-01",
+      "duration_ms": 235040,
+      "isrc": "ITUM71001661",
+      "spotify_url": "https://open.spotify.com/track/5b7WrIXu0sITiKtGHs3mtt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739732ebc4e934cd7385b34738",
+        "https://i.scdn.co/image/ab67616d00001e029732ebc4e934cd7385b34738",
+        "https://i.scdn.co/image/ab67616d000048519732ebc4e934cd7385b34738"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6oXvGxyB9krcZ9ronoUPNE",
+      "type": "track",
+      "title": "Il coraggio di essere fragili",
+      "artists": [
+        "Ginevra Di Marco"
+      ],
+      "artist_ids": [
+        "3G5o9gJoK4bX2TUdXR2clq"
+      ],
+      "album": "KALEIDOSCOPE",
+      "album_id": "1oLyyzr4vcROyrDykpBaov",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 187853,
+      "isrc": "ITDVF2500012",
+      "spotify_url": "https://open.spotify.com/track/6oXvGxyB9krcZ9ronoUPNE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d20f74cb0863eebed0d5c29d",
+        "https://i.scdn.co/image/ab67616d00001e02d20f74cb0863eebed0d5c29d",
+        "https://i.scdn.co/image/ab67616d00004851d20f74cb0863eebed0d5c29d"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4QYmuotiKpVgRVA0uv33md",
+      "type": "track",
+      "title": "Cosa ci sarà?",
+      "artists": [
+        "Manzoni"
+      ],
+      "artist_ids": [
+        "3JdSrYJKnrsB7dU2krq0OI"
+      ],
+      "album": "ManzOni",
+      "album_id": "56GWba8Qj1U705nMSmuPei",
+      "album_release_date": "2011-01-17",
+      "duration_ms": 372040,
+      "isrc": "ITT741100005",
+      "spotify_url": "https://open.spotify.com/track/4QYmuotiKpVgRVA0uv33md",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273799f4ff4cca61525365b9c0a",
+        "https://i.scdn.co/image/ab67616d00001e02799f4ff4cca61525365b9c0a",
+        "https://i.scdn.co/image/ab67616d00004851799f4ff4cca61525365b9c0a"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2Oh51U20DsmwQ1bNmtXm78",
+      "type": "track",
+      "title": "Atene 4",
+      "artists": [
+        "Flavio Giurato"
+      ],
+      "artist_ids": [
+        "443KXEmYfRbNAvvxNDEEt6"
+      ],
+      "album": "Il Console Generale",
+      "album_id": "0YOK4u7cHffzVorb5zxOUj",
+      "album_release_date": "2026-01-16",
+      "duration_ms": 207600,
+      "isrc": "ITFBO2500586",
+      "spotify_url": "https://open.spotify.com/track/2Oh51U20DsmwQ1bNmtXm78",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7c69160bd9b5739e1818abb",
+        "https://i.scdn.co/image/ab67616d00001e02d7c69160bd9b5739e1818abb",
+        "https://i.scdn.co/image/ab67616d00004851d7c69160bd9b5739e1818abb"
+      ],
+      "local": false
+    }
+  ]
+}

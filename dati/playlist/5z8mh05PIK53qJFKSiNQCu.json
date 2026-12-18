@@ -1,0 +1,183 @@
+{
+  "spotify_id": "5z8mh05PIK53qJFKSiNQCu",
+  "name": "Musicabbona - 7 x 7 - 2026 - 57*",
+  "description": "A cura di Piero Lamancusa ",
+  "spotify_url": "https://open.spotify.com/playlist/5z8mh05PIK53qJFKSiNQCu",
+  "snapshot_id": "AAAABVj6sF7/IfhuNwTVhYIzSToCooV5",
+  "detected_at": "2026-12-18T00:39:41+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "69fukeSdagRi8VtNpuDm2s",
+      "type": "track",
+      "title": "Filikudi",
+      "artists": [
+        "Ustmamò"
+      ],
+      "artist_ids": [
+        "6EvGQTgV2JB7dBpfEy7FCW"
+      ],
+      "album": "Ustmamò",
+      "album_id": "40fK5nFl5eSEakVfeZnXZb",
+      "album_release_date": "1991-01-01",
+      "duration_ms": 270426,
+      "isrc": "ITPOO9100057",
+      "spotify_url": "https://open.spotify.com/track/69fukeSdagRi8VtNpuDm2s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b06e530aca483616e6230e31",
+        "https://i.scdn.co/image/ab67616d00001e02b06e530aca483616e6230e31",
+        "https://i.scdn.co/image/ab67616d00004851b06e530aca483616e6230e31"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3CeD5yez9PeSE6wyeUOkEe",
+      "type": "track",
+      "title": "La Notte Dei Lunghi Coltelli",
+      "artists": [
+        "Les Conchitas Gutierrez"
+      ],
+      "artist_ids": [
+        "7LDo1sHxPKR4AhooAAv9v3"
+      ],
+      "album": "Chodźmy Do Polsky",
+      "album_id": "27R2xOjm5cBALfsnUNLllm",
+      "album_release_date": "2020-06-22",
+      "duration_ms": 216216,
+      "isrc": "SE6I32058168",
+      "spotify_url": "https://open.spotify.com/track/3CeD5yez9PeSE6wyeUOkEe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aa71bb9dfab32c9b72cf84cc",
+        "https://i.scdn.co/image/ab67616d00001e02aa71bb9dfab32c9b72cf84cc",
+        "https://i.scdn.co/image/ab67616d00004851aa71bb9dfab32c9b72cf84cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2ZOdrlX6iVCu1hQY1UgKfi",
+      "type": "track",
+      "title": "Yo Odio La Política",
+      "artists": [
+        "El precio de la ira"
+      ],
+      "artist_ids": [
+        "0JkXF4FPqnyoq2mu63veXB"
+      ],
+      "album": "Yo Odio La Política",
+      "album_id": "5LZ35cHXXpqBYg622Dff5l",
+      "album_release_date": "2025-09-06",
+      "duration_ms": 233000,
+      "isrc": "QZZ7S2567836",
+      "spotify_url": "https://open.spotify.com/track/2ZOdrlX6iVCu1hQY1UgKfi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737879ece3fc534d7ef88a6198",
+        "https://i.scdn.co/image/ab67616d00001e027879ece3fc534d7ef88a6198",
+        "https://i.scdn.co/image/ab67616d000048517879ece3fc534d7ef88a6198"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "07lKfxAkwgZgs62Qhk73ro",
+      "type": "track",
+      "title": "93",
+      "artists": [
+        "Sonora de Llegar"
+      ],
+      "artist_ids": [
+        "6Zvh0z6M1QFVEvy1i8mTYV"
+      ],
+      "album": "El Ruido Necesario",
+      "album_id": "4oBMuFOWuWTbGzhHe6ggh1",
+      "album_release_date": "2018-04-20",
+      "duration_ms": 180786,
+      "isrc": "GBLFP1842940",
+      "spotify_url": "https://open.spotify.com/track/07lKfxAkwgZgs62Qhk73ro",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27303982f4751400eb8c2fd3e98",
+        "https://i.scdn.co/image/ab67616d00001e0203982f4751400eb8c2fd3e98",
+        "https://i.scdn.co/image/ab67616d0000485103982f4751400eb8c2fd3e98"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7MRjzIGkVeepREWGZhRIWq",
+      "type": "track",
+      "title": "Sr. Cobranza",
+      "artists": [
+        "Las manos de Filippi"
+      ],
+      "artist_ids": [
+        "53Ik4pv6iE2gZ7Xc4BKlFJ"
+      ],
+      "album": "20 Años",
+      "album_id": "3fV15bOif25w8ihBVBnQnD",
+      "album_release_date": "2012-10-13",
+      "duration_ms": 283040,
+      "isrc": "ARF021202770",
+      "spotify_url": "https://open.spotify.com/track/7MRjzIGkVeepREWGZhRIWq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27305bd9644f672606fc0b4e7f7",
+        "https://i.scdn.co/image/ab67616d00001e0205bd9644f672606fc0b4e7f7",
+        "https://i.scdn.co/image/ab67616d0000485105bd9644f672606fc0b4e7f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4TUg0Pr98HmbQZ9TJyMeyE",
+      "type": "track",
+      "title": "Metereopatia",
+      "artists": [
+        "Vintage Violence"
+      ],
+      "artist_ids": [
+        "0WGMKokl5OoPCHeP8Beydm"
+      ],
+      "album": "Senza paura delle rovine",
+      "album_id": "6xz3HSGH68kniJFanrMdlT",
+      "album_release_date": "2014-01-31",
+      "duration_ms": 166133,
+      "isrc": "ITZB51300101",
+      "spotify_url": "https://open.spotify.com/track/4TUg0Pr98HmbQZ9TJyMeyE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27338842a47eb39817d1e5c090a",
+        "https://i.scdn.co/image/ab67616d00001e0238842a47eb39817d1e5c090a",
+        "https://i.scdn.co/image/ab67616d0000485138842a47eb39817d1e5c090a"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0KWmFaqHtuvaybVO3O1rju",
+      "type": "track",
+      "title": "Rotta indipendente",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Hsl",
+      "album_id": "1nfBlooT0iwqq6IlUz599H",
+      "album_release_date": "2004-06-10",
+      "duration_ms": 265706,
+      "isrc": "ITBR61200029",
+      "spotify_url": "https://open.spotify.com/track/0KWmFaqHtuvaybVO3O1rju",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00001e02f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00004851f4bb170a1adf2254c357655f"
+      ],
+      "local": false
+    }
+  ]
+}

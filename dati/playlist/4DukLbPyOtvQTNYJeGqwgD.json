@@ -1,0 +1,187 @@
+{
+  "spotify_id": "4DukLbPyOtvQTNYJeGqwgD",
+  "name": "Musicabbona - 7 x 7 - 2025/08/29",
+  "description": "&quot;Ypsig Rock&quot; a cura di Musicabbona ",
+  "spotify_url": "https://open.spotify.com/playlist/4DukLbPyOtvQTNYJeGqwgD",
+  "snapshot_id": "AAAAH+eeWIVKsp1gouQXZouYmjOG+qDL",
+  "detected_at": "2026-12-18T01:27:38+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-punk",
+    "alternative rock",
+    "art rock",
+    "indie",
+    "indie rock",
+    "alt pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "315G6ddLuNaTafl5ukFZIi",
+      "type": "track",
+      "title": "Tono metallico standard",
+      "artists": [
+        "Offlaga Disco Pax"
+      ],
+      "artist_ids": [
+        "7vml5svtVh2qBJxrzMHnps"
+      ],
+      "album": "Socialismo Tascabile (Prove Tecniche di Trasmissione)",
+      "album_id": "7nx9BOLXUMHhihDwh9Av0x",
+      "album_release_date": "2005-03-07",
+      "duration_ms": 300360,
+      "isrc": "IT0500504005",
+      "spotify_url": "https://open.spotify.com/track/315G6ddLuNaTafl5ukFZIi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731769fc3af7f79e27f4881514",
+        "https://i.scdn.co/image/ab67616d00001e021769fc3af7f79e27f4881514",
+        "https://i.scdn.co/image/ab67616d000048511769fc3af7f79e27f4881514"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6UujMCzNxqaU5RooRvww1P",
+      "type": "track",
+      "title": "Nearly Daffodils",
+      "artists": [
+        "English Teacher"
+      ],
+      "artist_ids": [
+        "5H9IFTRxSICj24uxO15ScU"
+      ],
+      "album": "This Could Be Texas",
+      "album_id": "4gd3XcQ7dR37m8GimBfiYT",
+      "album_release_date": "2024-04-12",
+      "duration_ms": 226585,
+      "isrc": "GBUM72308035",
+      "spotify_url": "https://open.spotify.com/track/6UujMCzNxqaU5RooRvww1P",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736cc7c430c1c388fccab8c9ea",
+        "https://i.scdn.co/image/ab67616d00001e026cc7c430c1c388fccab8c9ea",
+        "https://i.scdn.co/image/ab67616d000048516cc7c430c1c388fccab8c9ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "31urhIUG28rfxy6PzU6hQq",
+      "type": "track",
+      "title": "Sweet",
+      "artists": [
+        "Porridge Radio"
+      ],
+      "artist_ids": [
+        "4vAQ4M7vgItwBtmBTgRu48"
+      ],
+      "album": "Every Bad (Expanded Edition)",
+      "album_id": "5SyZ2QPyDPteAM9i1AYlfA",
+      "album_release_date": "2020-03-13",
+      "duration_ms": 222840,
+      "isrc": "US38W2039302",
+      "spotify_url": "https://open.spotify.com/track/31urhIUG28rfxy6PzU6hQq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731ebd04b31cac36941c1be994",
+        "https://i.scdn.co/image/ab67616d00001e021ebd04b31cac36941c1be994",
+        "https://i.scdn.co/image/ab67616d000048511ebd04b31cac36941c1be994"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "77oKfNLyXNAWYPTmpCCFNT",
+      "type": "track",
+      "title": "Big Dick Energy",
+      "artists": [
+        "Lambrini Girls"
+      ],
+      "artist_ids": [
+        "6VR4TJ20WGiho2xZWMuuWb"
+      ],
+      "album": "Who Let The Dogs Out",
+      "album_id": "4GzF4Yg3GSkKi4hAzmjBKV",
+      "album_release_date": "2025-01-10",
+      "duration_ms": 256799,
+      "isrc": "DED622500018",
+      "spotify_url": "https://open.spotify.com/track/77oKfNLyXNAWYPTmpCCFNT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8c6fca043ed3e87f90fbffa",
+        "https://i.scdn.co/image/ab67616d00001e02a8c6fca043ed3e87f90fbffa",
+        "https://i.scdn.co/image/ab67616d00004851a8c6fca043ed3e87f90fbffa"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7fPSC9JGH8DjQEtKSvBEkh",
+      "type": "track",
+      "title": "Make It Lower",
+      "artists": [
+        "Carpetman"
+      ],
+      "artist_ids": [
+        "3zzOs4npAwsNSmwFYDzdHx"
+      ],
+      "album": "Make It Lower",
+      "album_id": "7tU1NjzQjw8TJguJdDimZO",
+      "album_release_date": "2024-12-19",
+      "duration_ms": 247384,
+      "isrc": "QZZ4J2401846",
+      "spotify_url": "https://open.spotify.com/track/7fPSC9JGH8DjQEtKSvBEkh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e78c5172ca493db551ada87",
+        "https://i.scdn.co/image/ab67616d00001e028e78c5172ca493db551ada87",
+        "https://i.scdn.co/image/ab67616d000048518e78c5172ca493db551ada87"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0xDcb79YbOWM9izkdd26gi",
+      "type": "track",
+      "title": "Break the Tension",
+      "artists": [
+        "Maruja"
+      ],
+      "artist_ids": [
+        "71ISXR7gtIq5E2AdI3jGf0"
+      ],
+      "album": "Break the Tension",
+      "album_id": "4oMSL9GDnGiU7wkFjkChvo",
+      "album_release_date": "2024-10-03",
+      "duration_ms": 225186,
+      "isrc": "GBARL2401380",
+      "spotify_url": "https://open.spotify.com/track/0xDcb79YbOWM9izkdd26gi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ecba4ce10c01ab1be9f2e937",
+        "https://i.scdn.co/image/ab67616d00001e02ecba4ce10c01ab1be9f2e937",
+        "https://i.scdn.co/image/ab67616d00004851ecba4ce10c01ab1be9f2e937"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "26MbqCVq9mydR56AZlvwfn",
+      "type": "track",
+      "title": "Lemonade",
+      "artists": [
+        "CocoRosie"
+      ],
+      "artist_ids": [
+        "05fo024EFotg9songSENOZ"
+      ],
+      "album": "Grey Oceans",
+      "album_id": "0WqA5bPu4RjVnnYp6EeS1N",
+      "album_release_date": "2010-05-11",
+      "duration_ms": 313546,
+      "isrc": "USTG31033508",
+      "spotify_url": "https://open.spotify.com/track/26MbqCVq9mydR56AZlvwfn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed9051d74eec86e3f0b1d93a",
+        "https://i.scdn.co/image/ab67616d00001e02ed9051d74eec86e3f0b1d93a",
+        "https://i.scdn.co/image/ab67616d00004851ed9051d74eec86e3f0b1d93a"
+      ],
+      "local": false
+    }
+  ]
+}

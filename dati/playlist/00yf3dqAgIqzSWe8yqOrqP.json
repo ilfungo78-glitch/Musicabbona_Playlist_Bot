@@ -1,0 +1,139 @@
+{
+  "spotify_id": "00yf3dqAgIqzSWe8yqOrqP",
+  "name": "Deriva 002",
+  "description": "A cura di Enzo Bilardo ",
+  "spotify_url": "https://open.spotify.com/playlist/00yf3dqAgIqzSWe8yqOrqP",
+  "snapshot_id": "AAAACTV1h7yEauAj/5B8N8kv8OtXZC+/",
+  "detected_at": "2026-12-18T01:51:43+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hardcore",
+    "metalcore",
+    "mathcore",
+    "melodic hardcore",
+    "melodic metalcore",
+    "metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2Kn9ZLazk6yQT3nnXKBN2M",
+      "type": "track",
+      "title": "Ben Burton Park",
+      "artists": [
+        "Quadiliacha"
+      ],
+      "artist_ids": [
+        "5CfXc1Gfgnqb4bHOGSzsWl"
+      ],
+      "album": "Es Muerto",
+      "album_id": "0XX6KWFkhxLWpWzgEZ2yxF",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 167903,
+      "isrc": "QM6MZ1979123",
+      "spotify_url": "https://open.spotify.com/track/2Kn9ZLazk6yQT3nnXKBN2M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273190ef0140c0a3df599c21c42",
+        "https://i.scdn.co/image/ab67616d00001e02190ef0140c0a3df599c21c42",
+        "https://i.scdn.co/image/ab67616d00004851190ef0140c0a3df599c21c42"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "372BF42P11JVHeOl64OpoD",
+      "type": "track",
+      "title": "Yearbook Signing Party",
+      "artists": [
+        "In Reverent Fear"
+      ],
+      "artist_ids": [
+        "41zVqyDJCibcb23jNPFObY"
+      ],
+      "album": "Written In The A.M.",
+      "album_id": "0ojYDpuAXfBv7MppDUEqp2",
+      "album_release_date": "2003-06-15",
+      "duration_ms": 303920,
+      "isrc": "QZHNC2149606",
+      "spotify_url": "https://open.spotify.com/track/372BF42P11JVHeOl64OpoD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732bd74d631b3068dccb96c4ef",
+        "https://i.scdn.co/image/ab67616d00001e022bd74d631b3068dccb96c4ef",
+        "https://i.scdn.co/image/ab67616d000048512bd74d631b3068dccb96c4ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5qonKXM5Uh1I7PB75Xhx86",
+      "type": "track",
+      "title": "Nerdy",
+      "artists": [
+        "Poison The Well"
+      ],
+      "artist_ids": [
+        "71t8oi0TjZ9Op6JRrVqaBx"
+      ],
+      "album": "The Opposite of December... A Season of Separation",
+      "album_id": "6mmNgiTBec2A1jp8N3XMHq",
+      "album_release_date": "1999-12-14",
+      "duration_ms": 163238,
+      "isrc": "QM24S1836879",
+      "spotify_url": "https://open.spotify.com/track/5qonKXM5Uh1I7PB75Xhx86",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d1bab7ef2e9ce36ce3f942d",
+        "https://i.scdn.co/image/ab67616d00001e023d1bab7ef2e9ce36ce3f942d",
+        "https://i.scdn.co/image/ab67616d000048513d1bab7ef2e9ce36ce3f942d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6ODM5C0ejthyDhd31YYeVF",
+      "type": "track",
+      "title": "The Year Summer Ended in June",
+      "artists": [
+        "Misery Signals"
+      ],
+      "artist_ids": [
+        "0OSABE1yGiZK2ALQDJ0SeO"
+      ],
+      "album": "Of Malice And The Magnum Heart",
+      "album_id": "4eg2gCazX21j83fWZZylaJ",
+      "album_release_date": "2004",
+      "duration_ms": 265653,
+      "isrc": "US3H40404503",
+      "spotify_url": "https://open.spotify.com/track/6ODM5C0ejthyDhd31YYeVF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed5895a408002ae76e57aabf",
+        "https://i.scdn.co/image/ab67616d00001e02ed5895a408002ae76e57aabf",
+        "https://i.scdn.co/image/ab67616d00004851ed5895a408002ae76e57aabf"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7KtDyOebYIoEFOCGFu8YZh",
+      "type": "track",
+      "title": "Song of nature",
+      "artists": [
+        "Naiad"
+      ],
+      "artist_ids": [
+        "3GpNbTxYVNyYAXLSYbIZUW"
+      ],
+      "album": "Hardcore Emotion",
+      "album_id": "0FnHsGnNWlYmepJsoc1eKs",
+      "album_release_date": "2003-06-26",
+      "duration_ms": 240240,
+      "isrc": "DEAF71104313",
+      "spotify_url": "https://open.spotify.com/track/7KtDyOebYIoEFOCGFu8YZh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c06468a9ae502b69819b2166",
+        "https://i.scdn.co/image/ab67616d00001e02c06468a9ae502b69819b2166",
+        "https://i.scdn.co/image/ab67616d00004851c06468a9ae502b69819b2166"
+      ],
+      "local": false
+    }
+  ]
+}

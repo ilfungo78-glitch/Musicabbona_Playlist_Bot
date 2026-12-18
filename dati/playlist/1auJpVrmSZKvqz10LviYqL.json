@@ -1,0 +1,187 @@
+{
+  "spotify_id": "1auJpVrmSZKvqz10LviYqL",
+  "name": "Musicabbona - 7 x 7 - 2025/05/30",
+  "description": "A cura di Fabrizio Scibilia ",
+  "spotify_url": "https://open.spotify.com/playlist/1auJpVrmSZKvqz10LviYqL",
+  "snapshot_id": "AAAADzu5tKvNQt5eXPlJTbFl1hNAJG2X",
+  "detected_at": "2026-12-18T01:33:00+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "ambient",
+    "downtempo",
+    "electronica",
+    "funk",
+    "funk rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3ZzhV6JIDKWvWR7wiKWD0C",
+      "type": "track",
+      "title": "La femme d'argent",
+      "artists": [
+        "Air"
+      ],
+      "artist_ids": [
+        "1P6U1dCeHxPui5pIrGmndZ"
+      ],
+      "album": "Moon Safari",
+      "album_id": "5dmYtZVJ1bG9RyrZBRrkOA",
+      "album_release_date": "1998-01-16",
+      "duration_ms": 426614,
+      "isrc": "FRS639700550",
+      "spotify_url": "https://open.spotify.com/track/3ZzhV6JIDKWvWR7wiKWD0C",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f175f7e9aa80290164db00a3",
+        "https://i.scdn.co/image/ab67616d00001e02f175f7e9aa80290164db00a3",
+        "https://i.scdn.co/image/ab67616d00004851f175f7e9aa80290164db00a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2dh5yxyclzvhL1EzOsI8US",
+      "type": "track",
+      "title": "Funk No1",
+      "artists": [
+        "TOKYO GROOVE JYOSHI"
+      ],
+      "artist_ids": [
+        "0aEJ3yohg6aTje0kzKTz5c"
+      ],
+      "album": "TOKYO GROOVE",
+      "album_id": "0CzoxH4bA1s13AIns01k6a",
+      "album_release_date": "2020-11-22",
+      "duration_ms": 308000,
+      "isrc": "TCJPN2007397",
+      "spotify_url": "https://open.spotify.com/track/2dh5yxyclzvhL1EzOsI8US",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e5264d06f121bde839ad4c4",
+        "https://i.scdn.co/image/ab67616d00001e029e5264d06f121bde839ad4c4",
+        "https://i.scdn.co/image/ab67616d000048519e5264d06f121bde839ad4c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7zhkbU7kuJ1bZckANbaTEe",
+      "type": "track",
+      "title": "Liberation Front",
+      "artists": [
+        "Thievery Corporation"
+      ],
+      "artist_ids": [
+        "25KNo5GDS6ZpLkjasaecA3"
+      ],
+      "album": "The Richest Man In Babylon",
+      "album_id": "22Y3wMfU6Bm0rtnjaljDSn",
+      "album_release_date": "2003-01-14",
+      "duration_ms": 304026,
+      "isrc": "USA2P0501142",
+      "spotify_url": "https://open.spotify.com/track/7zhkbU7kuJ1bZckANbaTEe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f9ad61ff13105727454dd50",
+        "https://i.scdn.co/image/ab67616d00001e023f9ad61ff13105727454dd50",
+        "https://i.scdn.co/image/ab67616d000048513f9ad61ff13105727454dd50"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6NNfA0ej3KbnbJ5O1rT0vZ",
+      "type": "track",
+      "title": "Super Strut",
+      "artists": [
+        "Deodato"
+      ],
+      "artist_ids": [
+        "0hE3uA2w3guHeKvuc7BpRr"
+      ],
+      "album": "Deodato 2",
+      "album_id": "4pT8cou1GIAT9TfaaY20RN",
+      "album_release_date": "1973",
+      "duration_ms": 536826,
+      "isrc": "USSM10113331",
+      "spotify_url": "https://open.spotify.com/track/6NNfA0ej3KbnbJ5O1rT0vZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fed066f8a948c46f7eaac477",
+        "https://i.scdn.co/image/ab67616d00001e02fed066f8a948c46f7eaac477",
+        "https://i.scdn.co/image/ab67616d00004851fed066f8a948c46f7eaac477"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5s9oHzGiQYtFtV2ESIVG8S",
+      "type": "track",
+      "title": "Giulia Mon Amour",
+      "artists": [
+        "Calibro 35"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi"
+      ],
+      "album": "Giulia Mon Amour / Notte in Bovisa",
+      "album_id": "2zIg0Z77ybu2rjP4vCSNWv",
+      "album_release_date": "2013-09-23",
+      "duration_ms": 217733,
+      "isrc": "ITG581300058",
+      "spotify_url": "https://open.spotify.com/track/5s9oHzGiQYtFtV2ESIVG8S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f14933131ca32985b9bafec3",
+        "https://i.scdn.co/image/ab67616d00001e02f14933131ca32985b9bafec3",
+        "https://i.scdn.co/image/ab67616d00004851f14933131ca32985b9bafec3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4Y1igB1GDncJvt7ezbV3cW",
+      "type": "track",
+      "title": "Suspirium",
+      "artists": [
+        "Thom Yorke"
+      ],
+      "artist_ids": [
+        "4CvTDPKA6W06DRfBnZKrau"
+      ],
+      "album": "Suspiria (Music for the Luca Guadagnino Film)",
+      "album_id": "2UehMLybYgLuuNHRNJpbCB",
+      "album_release_date": "2018-10-26",
+      "duration_ms": 201768,
+      "isrc": "GB4YG1800147",
+      "spotify_url": "https://open.spotify.com/track/4Y1igB1GDncJvt7ezbV3cW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732cb0db99d7cf0db7c1546e5c",
+        "https://i.scdn.co/image/ab67616d00001e022cb0db99d7cf0db7c1546e5c",
+        "https://i.scdn.co/image/ab67616d000048512cb0db99d7cf0db7c1546e5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "26nXtAXEGkdPfBlrFj2rDg",
+      "type": "track",
+      "title": "Dear Mr. Man",
+      "artists": [
+        "Prince"
+      ],
+      "artist_ids": [
+        "5a2EaR3hamoenG9rDuVn8j"
+      ],
+      "album": "Musicology",
+      "album_id": "1jy9Nciz47PNHiUB7FxAjK",
+      "album_release_date": "2004-04-20",
+      "duration_ms": 254573,
+      "isrc": "USQX91801966",
+      "spotify_url": "https://open.spotify.com/track/26nXtAXEGkdPfBlrFj2rDg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328b476821e82d2ba009b0361",
+        "https://i.scdn.co/image/ab67616d00001e0228b476821e82d2ba009b0361",
+        "https://i.scdn.co/image/ab67616d0000485128b476821e82d2ba009b0361"
+      ],
+      "local": false
+    }
+  ]
+}

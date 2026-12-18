@@ -1,0 +1,189 @@
+{
+  "spotify_id": "4Q5LZOTfUzic4o59IVutWK",
+  "name": "Musicabbona - 7 x 7 - 2026 - 38",
+  "description": "A cura di Edoardo",
+  "spotify_url": "https://open.spotify.com/playlist/4Q5LZOTfUzic4o59IVutWK",
+  "snapshot_id": "AAAABPmx113PNXzsasHl1f67yuLCrTxD",
+  "detected_at": "2026-12-18T00:06:14+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "bossa nova",
+    "contemporary jazz",
+    "death by covid-19",
+    "easy listening",
+    "electronic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6ToLDO9Mh5nV4UvAgIDo3W",
+      "type": "track",
+      "title": "Raisins Under the Sun (feat. Shabaka Hutchings)",
+      "artists": [
+        "Yussef Dayes",
+        "Shabaka Hutchings"
+      ],
+      "artist_ids": [
+        "2rspptKP0lPBdlJJAJHqht",
+        "2lrCkW8oiUfuiouUjVvM1o"
+      ],
+      "album": "Black Classical Music",
+      "album_id": "2A5yzYdLTVTLQaCp4CTKwG",
+      "album_release_date": "2023-09-08",
+      "duration_ms": 271826,
+      "isrc": "GBAYE2300247",
+      "spotify_url": "https://open.spotify.com/track/6ToLDO9Mh5nV4UvAgIDo3W",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a48a83dbca69315055069a0c",
+        "https://i.scdn.co/image/ab67616d00001e02a48a83dbca69315055069a0c",
+        "https://i.scdn.co/image/ab67616d00004851a48a83dbca69315055069a0c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "11lbXJg7UJGxZrJnEMLlHL",
+      "type": "track",
+      "title": "Yamaha",
+      "artists": [
+        "Aleksandir"
+      ],
+      "artist_ids": [
+        "671aO7xxWHFDZ4Y115H89b"
+      ],
+      "album": "Yamaha",
+      "album_id": "3tgESXi5Dnf8IGdyLsXzkd",
+      "album_release_date": "2018-06-15",
+      "duration_ms": 388484,
+      "isrc": "UK6821801370",
+      "spotify_url": "https://open.spotify.com/track/11lbXJg7UJGxZrJnEMLlHL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cc3cc283dfcb597322b0f3a1",
+        "https://i.scdn.co/image/ab67616d00001e02cc3cc283dfcb597322b0f3a1",
+        "https://i.scdn.co/image/ab67616d00004851cc3cc283dfcb597322b0f3a1"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1WGLQma2V7f98w3b7t5lRm",
+      "type": "track",
+      "title": "Walk Faster",
+      "artists": [
+        "Macadam Crocodile"
+      ],
+      "artist_ids": [
+        "2GVOp47xQ4z3ASdqsmCMoX"
+      ],
+      "album": "Walk Faster",
+      "album_id": "6ISRCU2YOQLqtZmgFmw0jq",
+      "album_release_date": "2023-06-29",
+      "duration_ms": 213465,
+      "isrc": "FRPGV2300074",
+      "spotify_url": "https://open.spotify.com/track/1WGLQma2V7f98w3b7t5lRm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c074a844ee6a76232c2bbb07",
+        "https://i.scdn.co/image/ab67616d00001e02c074a844ee6a76232c2bbb07",
+        "https://i.scdn.co/image/ab67616d00004851c074a844ee6a76232c2bbb07"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4AA1JmBpy3Bx5ZLAnJxOto",
+      "type": "track",
+      "title": "Me Pongo Colorada",
+      "artists": [
+        "Papá Levante"
+      ],
+      "artist_ids": [
+        "4gb13Uvpvz0EFEHtmYdgDf"
+      ],
+      "album": "Tomalacate",
+      "album_id": "0tp5aBBT7GRafCQt0Nvgi2",
+      "album_release_date": "2000-01-01",
+      "duration_ms": 251560,
+      "isrc": "ES6410001515",
+      "spotify_url": "https://open.spotify.com/track/4AA1JmBpy3Bx5ZLAnJxOto",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e83a0ae66872374d7d3711cc",
+        "https://i.scdn.co/image/ab67616d00001e02e83a0ae66872374d7d3711cc",
+        "https://i.scdn.co/image/ab67616d00004851e83a0ae66872374d7d3711cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0f7iz1qAWSz61BdHTXbzvC",
+      "type": "track",
+      "title": "Dance of Maria",
+      "artists": [
+        "Elias Rahbani"
+      ],
+      "artist_ids": [
+        "2DDCp0fnUwgy0cYI99GEyS"
+      ],
+      "album": "Mosaic of the Orient",
+      "album_id": "35V308120K0txY7JUMoN6M",
+      "album_release_date": "1992-01-01",
+      "duration_ms": 167293,
+      "isrc": "FR10S2034480",
+      "spotify_url": "https://open.spotify.com/track/0f7iz1qAWSz61BdHTXbzvC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f00c810ed5b1bc5f35abcfac",
+        "https://i.scdn.co/image/ab67616d00001e02f00c810ed5b1bc5f35abcfac",
+        "https://i.scdn.co/image/ab67616d00004851f00c810ed5b1bc5f35abcfac"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "68pDys3d4esHKAntxrVFW5",
+      "type": "track",
+      "title": "Olha a Pipa",
+      "artists": [
+        "Jorge Ben Jor"
+      ],
+      "artist_ids": [
+        "5JYtpnUKxAzXfHEYpOeeit"
+      ],
+      "album": "Alô Alô, Como Vai?",
+      "album_id": "0FUD8ug6knwMxpVzAQRmEi",
+      "album_release_date": "1980",
+      "duration_ms": 262933,
+      "isrc": "BRSGL8000008",
+      "spotify_url": "https://open.spotify.com/track/68pDys3d4esHKAntxrVFW5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273784211aa0ee50dac0643f0f4",
+        "https://i.scdn.co/image/ab67616d00001e02784211aa0ee50dac0643f0f4",
+        "https://i.scdn.co/image/ab67616d00004851784211aa0ee50dac0643f0f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "72MfFeKxnBCeuwN62QnshP",
+      "type": "track",
+      "title": "Chaser",
+      "artists": [
+        "Piero Umiliani"
+      ],
+      "artist_ids": [
+        "5sD7Cf3SaTVcrg81GQi1Xk"
+      ],
+      "album": "Il corpo (Original Motion Picture Soundtrack)",
+      "album_id": "1KfQM65RrgBkiNblI9Jxc7",
+      "album_release_date": "1974-01-01",
+      "duration_ms": 88241,
+      "isrc": "ITH750900095",
+      "spotify_url": "https://open.spotify.com/track/72MfFeKxnBCeuwN62QnshP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273408cbf2831df2bf01c7c8b50",
+        "https://i.scdn.co/image/ab67616d00001e02408cbf2831df2bf01c7c8b50",
+        "https://i.scdn.co/image/ab67616d00004851408cbf2831df2bf01c7c8b50"
+      ],
+      "local": false
+    }
+  ]
+}

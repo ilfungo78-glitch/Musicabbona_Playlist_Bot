@@ -1,0 +1,35 @@
+# --- Ambiente Python e sistema ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# --- Credenziali, token e configurazioni sensibili ---
+config.json
+google_oauth_client.json
+int
+Moduli/Qobuz/config.json
+Moduli/Qobuz/Qobuz
+Moduli/Tidal/ClientID Tidal Musicabbona Playlist.txt
+
+# --- Dati locali, token, cache e database ---
+dati/*.json
+dati/*.sqlite3
+dati/*.html
+dati/da_elaborare/
+dati/playlist/
+
+# --- Moduli esterni: profili browser, checkpoint e dati generati ---
+Moduli/Amazon/amazon_profile/
+Moduli/Amazon/*.json
+Moduli/Qobuz/Dati/
+Moduli/ClientID Tidal Musicabbona Playlist.txt
+Moduli/Qobuz/qobuz_profile/
+Moduli/Tidal/Dati/
+
+# --- File di test e vecchi backup manuali ---
+*test*
+*_backup*

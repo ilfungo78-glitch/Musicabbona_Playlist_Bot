@@ -1,0 +1,189 @@
+{
+  "spotify_id": "4F5AgBvnVDeNbsOVpsnCNz",
+  "name": "Musicabbona - 7 x 7 - 2026 - 49",
+  "description": "A cura di Oliviero Holly Manzoni",
+  "spotify_url": "https://open.spotify.com/playlist/4F5AgBvnVDeNbsOVpsnCNz",
+  "snapshot_id": "AAAABHnjgb0epOc1KwKjoUnDPnJ2EFl+",
+  "detected_at": "2026-12-17T23:58:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "idm",
+    "ambient",
+    "microhouse",
+    "minimal techno",
+    "techno"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0HZtVLVL6oLU9WobKQxqGu",
+      "type": "track",
+      "title": "Lido",
+      "artists": [
+        "BICEP"
+      ],
+      "artist_ids": [
+        "73A3bLnfnz5BoQjb4gNCga"
+      ],
+      "album": "Isles",
+      "album_id": "0EdtTRCl3J22AnWrNpH1w9",
+      "album_release_date": "2021-01-22",
+      "duration_ms": 200240,
+      "isrc": "GBCFB2000319",
+      "spotify_url": "https://open.spotify.com/track/0HZtVLVL6oLU9WobKQxqGu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737002b491db4917f96f10283a",
+        "https://i.scdn.co/image/ab67616d00001e027002b491db4917f96f10283a",
+        "https://i.scdn.co/image/ab67616d000048517002b491db4917f96f10283a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6wCzw5IqESBnDNCA3dNjky",
+      "type": "track",
+      "title": "Each Moment Like The First",
+      "artists": [
+        "James Holden",
+        "The Animal Spirits"
+      ],
+      "artist_ids": [
+        "15e0X6NuMsVuHi7AZhcfyI",
+        "6t0p2TibXdntIfITSruWa0"
+      ],
+      "album": "The Animal Spirits",
+      "album_id": "1OiBJ2dEBhgza6geCcYslZ",
+      "album_release_date": "2017-11-03",
+      "duration_ms": 297040,
+      "isrc": "GBUZD1705004",
+      "spotify_url": "https://open.spotify.com/track/6wCzw5IqESBnDNCA3dNjky",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273380e157881beaea5708b8aff",
+        "https://i.scdn.co/image/ab67616d00001e02380e157881beaea5708b8aff",
+        "https://i.scdn.co/image/ab67616d00004851380e157881beaea5708b8aff"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "61PBeKtmejZGdVQl511mDF",
+      "type": "track",
+      "title": "Bad Kingdom - Lulu's Version",
+      "artists": [
+        "Apparat"
+      ],
+      "artist_ids": [
+        "40Ojab0UtVQFjA76qXr8Ot"
+      ],
+      "album": "Soundtracks: Stay Still",
+      "album_id": "7wuoVYQAevEWrktkq8MqNA",
+      "album_release_date": "2020-05-22",
+      "duration_ms": 237038,
+      "isrc": "DEX262000420",
+      "spotify_url": "https://open.spotify.com/track/61PBeKtmejZGdVQl511mDF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ed9d19d3cb5a17c06975ef5",
+        "https://i.scdn.co/image/ab67616d00001e024ed9d19d3cb5a17c06975ef5",
+        "https://i.scdn.co/image/ab67616d000048514ed9d19d3cb5a17c06975ef5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "320ePMZ8X0ugeffZk0wNzY",
+      "type": "track",
+      "title": "Dreamer's Wake",
+      "artists": [
+        "Rival Consoles"
+      ],
+      "artist_ids": [
+        "05lIUgmmsmTX2N9dCKc8rC"
+      ],
+      "album": "Persona",
+      "album_id": "1BI2mpiBt99NlNvLka4QhG",
+      "album_release_date": "2018-04-13",
+      "duration_ms": 304162,
+      "isrc": "GBWZD1810908",
+      "spotify_url": "https://open.spotify.com/track/320ePMZ8X0ugeffZk0wNzY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732f0ec5b8a0c24cfa943bc3b4",
+        "https://i.scdn.co/image/ab67616d00001e022f0ec5b8a0c24cfa943bc3b4",
+        "https://i.scdn.co/image/ab67616d000048512f0ec5b8a0c24cfa943bc3b4"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2pNrsLyhT4YCD5IlTf25pm",
+      "type": "track",
+      "title": "Cypress",
+      "artists": [
+        "Grandbrothers"
+      ],
+      "artist_ids": [
+        "62Jwsvqi7hW8TR9rAcfBXY"
+      ],
+      "album": "Elsewhere",
+      "album_id": "60oQTnw08DNgBLkBoCBYF2",
+      "album_release_date": "2025-09-26",
+      "duration_ms": 271362,
+      "isrc": "DEVU52546085",
+      "spotify_url": "https://open.spotify.com/track/2pNrsLyhT4YCD5IlTf25pm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27384fd64fea094ccd0183a8390",
+        "https://i.scdn.co/image/ab67616d00001e0284fd64fea094ccd0183a8390",
+        "https://i.scdn.co/image/ab67616d0000485184fd64fea094ccd0183a8390"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7Cjwgp1aDa7gcbWKJDQAgC",
+      "type": "track",
+      "title": "Reflect",
+      "artists": [
+        "Max Cooper"
+      ],
+      "artist_ids": [
+        "0WSSKmoRbxqLf3MnXInQ2J"
+      ],
+      "album": "Reflect",
+      "album_id": "5HX1I06K15jFjyYAkS445E",
+      "album_release_date": "2020-09-04",
+      "duration_ms": 325289,
+      "isrc": "FRX202018424",
+      "spotify_url": "https://open.spotify.com/track/7Cjwgp1aDa7gcbWKJDQAgC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff3382666e049258bdca3662",
+        "https://i.scdn.co/image/ab67616d00001e02ff3382666e049258bdca3662",
+        "https://i.scdn.co/image/ab67616d00004851ff3382666e049258bdca3662"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "53k0rPq5qhzslsjB3XBdl8",
+      "type": "track",
+      "title": "Looped",
+      "artists": [
+        "Kiasmos"
+      ],
+      "artist_ids": [
+        "6X8lhZ7YaRUBlOsOYimlyD"
+      ],
+      "album": "Looped",
+      "album_id": "28ca0l17GEvV86ZuPAND8g",
+      "album_release_date": "2015-04-18",
+      "duration_ms": 377402,
+      "isrc": "GBWZD1506601",
+      "spotify_url": "https://open.spotify.com/track/53k0rPq5qhzslsjB3XBdl8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732c97f5f49b3f9b3fff0636a0",
+        "https://i.scdn.co/image/ab67616d00001e022c97f5f49b3f9b3fff0636a0",
+        "https://i.scdn.co/image/ab67616d000048512c97f5f49b3f9b3fff0636a0"
+      ],
+      "local": false
+    }
+  ]
+}

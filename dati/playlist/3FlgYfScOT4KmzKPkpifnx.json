@@ -1,0 +1,189 @@
+{
+  "spotify_id": "3FlgYfScOT4KmzKPkpifnx",
+  "name": "Musicabbona - 7 x 7 - 2026 - 66",
+  "description": "A cura de IlpoteredellaD",
+  "spotify_url": "https://open.spotify.com/playlist/3FlgYfScOT4KmzKPkpifnx",
+  "snapshot_id": "AAAADENcJCjxdP9LNyDVUQQViRVSnKgE",
+  "detected_at": "2026-12-18T00:18:02+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "avant-garde metal",
+    "metal",
+    "art pop",
+    "australia",
+    "avant-garde",
+    "dark cabaret"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "22t28uO1vo5zM2yWCgGJGN",
+      "type": "track",
+      "title": "koinosyadanki feat H ZETTRIO",
+      "artists": [
+        "ATARASHII GAKKO!",
+        "H ZETTRIO"
+      ],
+      "artist_ids": [
+        "4OfU76YhPU04wlmbVFFgTJ",
+        "5Ga4ie7tlXW9Fc6ObLbSCY"
+      ],
+      "album": "maenarawanai",
+      "album_id": "3HmOMYSlIlHBPwSHl3POgb",
+      "album_release_date": "2018-03-21",
+      "duration_ms": 255600,
+      "isrc": "JPVI01765600",
+      "spotify_url": "https://open.spotify.com/track/22t28uO1vo5zM2yWCgGJGN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358d5af98a7cf5c8491c124a5",
+        "https://i.scdn.co/image/ab67616d00001e0258d5af98a7cf5c8491c124a5",
+        "https://i.scdn.co/image/ab67616d0000485158d5af98a7cf5c8491c124a5"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0Y2xorKSVxA4xqaLNM9cug",
+      "type": "track",
+      "title": "BMX Terminator",
+      "artists": [
+        "Troldhaugen"
+      ],
+      "artist_ids": [
+        "1QGGbVQUyQPNKGH6eZd2yG"
+      ],
+      "album": "Idio+syncrasies",
+      "album_id": "10JK6pvcQrXF5gCB11LVK8",
+      "album_release_date": "2017-09-22",
+      "duration_ms": 227280,
+      "isrc": "AUAJ11700024",
+      "spotify_url": "https://open.spotify.com/track/0Y2xorKSVxA4xqaLNM9cug",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d39b18fa3415dd7ef62dcf8e",
+        "https://i.scdn.co/image/ab67616d00001e02d39b18fa3415dd7ef62dcf8e",
+        "https://i.scdn.co/image/ab67616d00004851d39b18fa3415dd7ef62dcf8e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3HLuBL9dmr7nAdTSnxa9Rc",
+      "type": "track",
+      "title": "Celebremos Lo Inevitable",
+      "artists": [
+        "Diablo Swing Orchestra"
+      ],
+      "artist_ids": [
+        "2cbWJP4X5b9sKEDW80uc5r"
+      ],
+      "album": "Swagger & Stroll Down The Rabbit Hole",
+      "album_id": "3ZAWIIIWwe5ZmfY4fLZ8Y0",
+      "album_release_date": "2021-02-11",
+      "duration_ms": 294040,
+      "isrc": "GBUM72103376",
+      "spotify_url": "https://open.spotify.com/track/3HLuBL9dmr7nAdTSnxa9Rc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731bdba826aab9c358664df697",
+        "https://i.scdn.co/image/ab67616d00001e021bdba826aab9c358664df697",
+        "https://i.scdn.co/image/ab67616d000048511bdba826aab9c358664df697"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0nlB1D49IK9YdqHIoMfPhC",
+      "type": "track",
+      "title": "Ullyses - Remastered",
+      "artists": [
+        "Dead Can Dance"
+      ],
+      "artist_ids": [
+        "6sq7prp0tj9Abn89khmfja"
+      ],
+      "album": "The Serpent's Egg (Remastered)",
+      "album_id": "6Y2JtITG6uG0UiA8bnowPl",
+      "album_release_date": "1988-10-24",
+      "duration_ms": 309613,
+      "isrc": "GBAFL0700023",
+      "spotify_url": "https://open.spotify.com/track/0nlB1D49IK9YdqHIoMfPhC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396532527bfaa6eec94406415",
+        "https://i.scdn.co/image/ab67616d00001e0296532527bfaa6eec94406415",
+        "https://i.scdn.co/image/ab67616d0000485196532527bfaa6eec94406415"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1mDJJiCchmOtGO6BK6MRGz",
+      "type": "track",
+      "title": "Fear Is The Mind Killer",
+      "artists": [
+        "Zheani"
+      ],
+      "artist_ids": [
+        "75xNYf2GU5wtQqBrd74SlY"
+      ],
+      "album": "Eight",
+      "album_id": "4l6tRSrfQiyio3Ec7wwO5j",
+      "album_release_date": "2018-04-18",
+      "duration_ms": 153011,
+      "isrc": "GBK3W2101857",
+      "spotify_url": "https://open.spotify.com/track/1mDJJiCchmOtGO6BK6MRGz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273441a595288b7ca98db31e195",
+        "https://i.scdn.co/image/ab67616d00001e02441a595288b7ca98db31e195",
+        "https://i.scdn.co/image/ab67616d00004851441a595288b7ca98db31e195"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5HV0EyPWnLuEtoUkDBVsiT",
+      "type": "track",
+      "title": "Red Comes In Many Shades",
+      "artists": [
+        "U.S. Girls"
+      ],
+      "artist_ids": [
+        "3AHFDfqhSqPBecjQDIOIJA"
+      ],
+      "album": "Half Free",
+      "album_id": "6J0S5axsvUCr69kYZ0GkAT",
+      "album_release_date": "2015-09-25",
+      "duration_ms": 312813,
+      "isrc": "GBAFL1500051",
+      "spotify_url": "https://open.spotify.com/track/5HV0EyPWnLuEtoUkDBVsiT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399dc3839267368b4ea260f22",
+        "https://i.scdn.co/image/ab67616d00001e0299dc3839267368b4ea260f22",
+        "https://i.scdn.co/image/ab67616d0000485199dc3839267368b4ea260f22"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "54swBEVsyjqlwckV8JPVZw",
+      "type": "track",
+      "title": "デザート・シアター",
+      "artists": [
+        "きくおはな"
+      ],
+      "artist_ids": [
+        "1GBV8C0PfGVH1G5QRqHt5k"
+      ],
+      "album": "第一幕",
+      "album_id": "61LtVJlmKKinmd80gtNOry",
+      "album_release_date": "2016-03-30",
+      "duration_ms": 242573,
+      "isrc": "JPT361600014",
+      "spotify_url": "https://open.spotify.com/track/54swBEVsyjqlwckV8JPVZw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733569660dd7eba1489a07d36d",
+        "https://i.scdn.co/image/ab67616d00001e023569660dd7eba1489a07d36d",
+        "https://i.scdn.co/image/ab67616d000048513569660dd7eba1489a07d36d"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "spotify_id": "3RRld6S40pfB6GNhjmebWb",
+  "name": "Musicabbona Extra 01 - Thomas Bangalter",
+  "description": "Extra vi porta playlist dalle scelte dei musicisti. Si comincia con una selecta tratta da un dj set di Thomas Bangalter (Daft Punk) per The Lot Radio. ",
+  "spotify_url": "https://open.spotify.com/playlist/3RRld6S40pfB6GNhjmebWb",
+  "snapshot_id": "AAAAEyC3QCd8QPsQivIhFgO7ZIfgruhj",
+  "detected_at": "2026-12-17T23:54:39+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "ambient",
+    "classical",
+    "experimental",
+    "pop",
+    "2-step"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5wTyvcSlg7Mkq5emZ1unym",
+      "type": "track",
+      "title": "Diamorphoses",
+      "artists": [
+        "Iannis Xenakis"
+      ],
+      "artist_ids": [
+        "399s62PfwKlLnrLvBjWFYB"
+      ],
+      "album": "Orient, Occident / Diamorphoses",
+      "album_id": "36ZrNlp01AU2s8AjXksIc2",
+      "album_release_date": "2019-06-26",
+      "duration_ms": 412039,
+      "isrc": "QM6N21998522",
+      "spotify_url": "https://open.spotify.com/track/5wTyvcSlg7Mkq5emZ1unym",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27302f5709a991704365cba1832",
+        "https://i.scdn.co/image/ab67616d00001e0202f5709a991704365cba1832",
+        "https://i.scdn.co/image/ab67616d0000485102f5709a991704365cba1832"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5fyLsa0vh9xkeDlseiLPWi",
+      "type": "track",
+      "title": "Sequent 'C' - Steven Wilson 2018 Stereo Remix",
+      "artists": [
+        "Tangerine Dream",
+        "Steven Wilson"
+      ],
+      "artist_ids": [
+        "1BGN1IdyiSR0ZYrkoKNchl",
+        "4X42BfuhWCAZ2swiVze9O0"
+      ],
+      "album": "Phaedra (Deluxe Version)",
+      "album_id": "6wugThEUTAa6BdI2hsqm5n",
+      "album_release_date": "1974-02-20",
+      "duration_ms": 140598,
+      "isrc": "GBUM71807126",
+      "spotify_url": "https://open.spotify.com/track/5fyLsa0vh9xkeDlseiLPWi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273921345b3e2cf2166ee3ffa6a",
+        "https://i.scdn.co/image/ab67616d00001e02921345b3e2cf2166ee3ffa6a",
+        "https://i.scdn.co/image/ab67616d00004851921345b3e2cf2166ee3ffa6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0xUu72yWRxhXfUmIkK6Hof",
+      "type": "track",
+      "title": "Bangalter: Mirage: Part VI",
+      "artists": [
+        "Thomas Bangalter"
+      ],
+      "artist_ids": [
+        "41vv2Tj1knysv6MuFUmdwi"
+      ],
+      "album": "Mirage - Ballet for 16 Dancers",
+      "album_id": "7jcfOpT19mSmqfhN4d0vIz",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 365720,
+      "isrc": "GBPFW2600057",
+      "spotify_url": "https://open.spotify.com/track/0xUu72yWRxhXfUmIkK6Hof",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737c2f641f994f8c17ee95c2c0",
+        "https://i.scdn.co/image/ab67616d00001e027c2f641f994f8c17ee95c2c0",
+        "https://i.scdn.co/image/ab67616d000048517c2f641f994f8c17ee95c2c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1FK8nF8RAPmSIAxlL9lyI5",
+      "type": "track",
+      "title": "Portals",
+      "artists": [
+        "Jana Irmert"
+      ],
+      "artist_ids": [
+        "5se7p5ecqNmrnR1Dsnjffw"
+      ],
+      "album": "Portals",
+      "album_id": "334QgBEYhsOPpbx8lcsri4",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 965500,
+      "isrc": "FR9W12536790",
+      "spotify_url": "https://open.spotify.com/track/1FK8nF8RAPmSIAxlL9lyI5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737324f55dc36a81a6159d9151",
+        "https://i.scdn.co/image/ab67616d00001e027324f55dc36a81a6159d9151",
+        "https://i.scdn.co/image/ab67616d000048517324f55dc36a81a6159d9151"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7oNUrt2RS4t7E3l7StaR1K",
+      "type": "track",
+      "title": "Terretektorh",
+      "artists": [
+        "Iannis Xenakis",
+        "Residentie Orkest The Hague",
+        "Arturo Tamayo"
+      ],
+      "artist_ids": [
+        "399s62PfwKlLnrLvBjWFYB",
+        "7pg0eWJiUKh1suxONZmNbT",
+        "5LZsegaUU9a4Dd9rlODgvB"
+      ],
+      "album": "Xenakis: Orchestral Works",
+      "album_id": "79sjuyyttW4LnQDAm935WS",
+      "album_release_date": "2017-10-27",
+      "duration_ms": 890965,
+      "isrc": "US4BP1729902",
+      "spotify_url": "https://open.spotify.com/track/7oNUrt2RS4t7E3l7StaR1K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736d3729ae5997d2165a27a084",
+        "https://i.scdn.co/image/ab67616d00001e026d3729ae5997d2165a27a084",
+        "https://i.scdn.co/image/ab67616d000048516d3729ae5997d2165a27a084"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6deIQBN1orN0bHQUo62key",
+      "type": "track",
+      "title": "Spectral Analysis",
+      "artists": [
+        "The Voidz"
+      ],
+      "artist_ids": [
+        "4nUBBtLtzqZGpdiynTJbYJ"
+      ],
+      "album": "Like All Before You",
+      "album_id": "7h0Y4HcaDsuLnXeYmvY7ai",
+      "album_release_date": "2024-09-20",
+      "duration_ms": 226777,
+      "isrc": "QZNJY2424809",
+      "spotify_url": "https://open.spotify.com/track/6deIQBN1orN0bHQUo62key",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ee5737c5a60216441f49e376",
+        "https://i.scdn.co/image/ab67616d00001e02ee5737c5a60216441f49e376",
+        "https://i.scdn.co/image/ab67616d00004851ee5737c5a60216441f49e376"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1vglwdQGlV57LwQsprEmz8",
+      "type": "track",
+      "title": "Luciérnagas en los manglares",
+      "artists": [
+        "Oksana Linde"
+      ],
+      "artist_ids": [
+        "1uw253RRnz7eeOGwv4upOx"
+      ],
+      "album": "Travesías",
+      "album_id": "5DvBuvzPtimhWCYyGtUHlG",
+      "album_release_date": "2025-02-21",
+      "duration_ms": 149586,
+      "isrc": "ES71G2503460",
+      "spotify_url": "https://open.spotify.com/track/1vglwdQGlV57LwQsprEmz8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27315f955df9e1c515b8271b049",
+        "https://i.scdn.co/image/ab67616d00001e0215f955df9e1c515b8271b049",
+        "https://i.scdn.co/image/ab67616d0000485115f955df9e1c515b8271b049"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "79cVFC9tcll7AhnOjJOlme",
+      "type": "track",
+      "title": "Mark II",
+      "artists": [
+        "Nala Sinephro"
+      ],
+      "artist_ids": [
+        "2h5syT5XdsQgKLq8Yn1klO"
+      ],
+      "album": "The Smashing Machine (Original Motion Picture Soundtrack)",
+      "album_id": "3LPmqGCKhFHS5Fw8WyaKY8",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 89711,
+      "isrc": "GBBPW2502088",
+      "spotify_url": "https://open.spotify.com/track/79cVFC9tcll7AhnOjJOlme",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737480c3a1462158576c99a94b",
+        "https://i.scdn.co/image/ab67616d00001e027480c3a1462158576c99a94b",
+        "https://i.scdn.co/image/ab67616d000048517480c3a1462158576c99a94b"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4KzJD185ZIyz4e0jXSkRvG",
+      "type": "track",
+      "title": "String quartet (Two blooms) [2009]",
+      "artists": [
+        "Catherine Lamb",
+        "JACK Quartet",
+        "Christopher Otto",
+        "Austin Wulliman",
+        "John Pickford Richards",
+        "Jay Campbell"
+      ],
+      "artist_ids": [
+        "5WCqOH492vzHr8lC7SNlXT",
+        "5IIlEwQ9WqXulFI8JZ8QNw",
+        "28e2mFjN4DUa9x2tKeOgRv",
+        "58ccmwVqMZGhibLt4Xtg3w",
+        "0NP70hG8KLphEEZRnsPHuO",
+        "2n02TI7cJ00BWtByoqYEMD"
+      ],
+      "album": "Catherine Lamb: String Quartets",
+      "album_id": "4peFjgpioNr36xW83oHxCj",
+      "album_release_date": "2021-12-01",
+      "duration_ms": 2804476,
+      "isrc": "ATK941801001",
+      "spotify_url": "https://open.spotify.com/track/4KzJD185ZIyz4e0jXSkRvG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e488e3e978a7090a07cbe45f",
+        "https://i.scdn.co/image/ab67616d00001e02e488e3e978a7090a07cbe45f",
+        "https://i.scdn.co/image/ab67616d00004851e488e3e978a7090a07cbe45f"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1jTXefLXwvs308K5hf31mV",
+      "type": "track",
+      "title": "Enfer – Les portes (1e contrainte) I - La bête",
+      "artists": [
+        "Bernard Parmegiani",
+        "François Bayle"
+      ],
+      "artist_ids": [
+        "5F5PIdJtRh6MsFIKa3KY3y",
+        "6b8rrNcSgsJwZEtVroBoLb"
+      ],
+      "album": "Divine Comédie",
+      "album_id": "7E9bS2Cc7cjyURQmbItxoD",
+      "album_release_date": "1972",
+      "duration_ms": 111733,
+      "isrc": "FR9W12439515",
+      "spotify_url": "https://open.spotify.com/track/1jTXefLXwvs308K5hf31mV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27382626be13f47a5b82f7e2530",
+        "https://i.scdn.co/image/ab67616d00001e0282626be13f47a5b82f7e2530",
+        "https://i.scdn.co/image/ab67616d0000485182626be13f47a5b82f7e2530"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "5s41P958zWdhEdYmWj19gZ",
+      "type": "track",
+      "title": "Resurrectionem",
+      "artists": [
+        "Jerskin Fendrix"
+      ],
+      "artist_ids": [
+        "42ktBPs67SvwvkWZDtn6TW"
+      ],
+      "album": "Bugonia (Original Motion Picture Soundtrack)",
+      "album_id": "1JPinIOfLOeC1BPZhqEb7X",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 133658,
+      "isrc": "USQ4E2401455",
+      "spotify_url": "https://open.spotify.com/track/5s41P958zWdhEdYmWj19gZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a788e62270de56c2a0db5d6d",
+        "https://i.scdn.co/image/ab67616d00001e02a788e62270de56c2a0db5d6d",
+        "https://i.scdn.co/image/ab67616d00004851a788e62270de56c2a0db5d6d"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5kadOt1O3LrIV46dns9v7u",
+      "type": "track",
+      "title": "Archangel",
+      "artists": [
+        "Burial"
+      ],
+      "artist_ids": [
+        "0uCCBpmg6MrPb1KY2msceF"
+      ],
+      "album": "Untrue",
+      "album_id": "1oLxSFO8bJwsU2OmZY4cdU",
+      "album_release_date": "2007-11-05",
+      "duration_ms": 240426,
+      "isrc": "GBLZC0700013",
+      "spotify_url": "https://open.spotify.com/track/5kadOt1O3LrIV46dns9v7u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730ea5498497e5bdcdb59a687a",
+        "https://i.scdn.co/image/ab67616d00001e020ea5498497e5bdcdb59a687a",
+        "https://i.scdn.co/image/ab67616d000048510ea5498497e5bdcdb59a687a"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1CaTIckDNXtzUypdTOAghF",
+      "type": "track",
+      "title": "Polynomial-C",
+      "artists": [
+        "Aphex Twin"
+      ],
+      "artist_ids": [
+        "6kBDZFXuLrZgHnvmPu9NsG"
+      ],
+      "album": "Xylem Tube EP",
+      "album_id": "6Lvdji4Bkcr17XHwVZyRfX",
+      "album_release_date": "1992",
+      "duration_ms": 286506,
+      "isrc": "BEZ350800070",
+      "spotify_url": "https://open.spotify.com/track/1CaTIckDNXtzUypdTOAghF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e24a621e24e0d5072bf6fc5",
+        "https://i.scdn.co/image/ab67616d00001e029e24a621e24e0d5072bf6fc5",
+        "https://i.scdn.co/image/ab67616d000048519e24a621e24e0d5072bf6fc5"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4fZsxjAzoSXO0RNLlasIax",
+      "type": "track",
+      "title": "Babble",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "artist_ids": [
+        "29XOeO6KIWxGthejQqn793"
+      ],
+      "album": "1983",
+      "album_id": "2WdDBUfqvkdZ7hsudUNs5m",
+      "album_release_date": "2026-04-17",
+      "duration_ms": 53267,
+      "isrc": "GBCFB2500632",
+      "spotify_url": "https://open.spotify.com/track/4fZsxjAzoSXO0RNLlasIax",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f842c9eac41960e2cbe7261",
+        "https://i.scdn.co/image/ab67616d00001e026f842c9eac41960e2cbe7261",
+        "https://i.scdn.co/image/ab67616d000048516f842c9eac41960e2cbe7261"
+      ],
+      "local": false
+    }
+  ]
+}

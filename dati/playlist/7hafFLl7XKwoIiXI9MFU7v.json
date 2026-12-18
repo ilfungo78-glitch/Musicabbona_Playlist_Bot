@@ -1,0 +1,837 @@
+{
+  "spotify_id": "7hafFLl7XKwoIiXI9MFU7v",
+  "name": "Musicabbona 47 - Hip-hop italiano - gli anni '90",
+  "description": "Playlist collettiva che racconta la scena hip-hop degli anni novanta. Le prime Posse, la formazione delle scene locali, l&#x27;evoluzione della tecnica e dei beat dai primi passi nell&#x27;underground fino alla conquista del successo commerciale. ",
+  "spotify_url": "https://open.spotify.com/playlist/7hafFLl7XKwoIiXI9MFU7v",
+  "snapshot_id": "AAAA0AkFL7TOuDqEc/WaYYRKNGNbauuR",
+  "detected_at": "2026-12-17T23:39:44+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "electronic",
+    "psy-trance",
+    "psychedelic",
+    "psychedelic trance",
+    "psytrance"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6hJHfB6ZT50nD4YyJQSrby",
+      "type": "track",
+      "title": "Batti il tuo tempo",
+      "artists": [
+        "Onda Rossa Posse"
+      ],
+      "artist_ids": [
+        "6iCVXebCk7VBGfCRen1iGo"
+      ],
+      "album": "Onda rossa posse",
+      "album_id": "3FP3Sr3qtXeZrxiwKcg7V4",
+      "album_release_date": "1990-01-01",
+      "duration_ms": 297240,
+      "isrc": "ITBR61200036",
+      "spotify_url": "https://open.spotify.com/track/6hJHfB6ZT50nD4YyJQSrby",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a314ebb5d3d0a51e3dbe817",
+        "https://i.scdn.co/image/ab67616d00001e023a314ebb5d3d0a51e3dbe817",
+        "https://i.scdn.co/image/ab67616d000048513a314ebb5d3d0a51e3dbe817"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0nm1oTKwUhXyQ9by2NMMf2",
+      "type": "track",
+      "title": "Fight da faida - Original Version",
+      "artists": [
+        "Frankie hi-nrg mc"
+      ],
+      "artist_ids": [
+        "15tvxTXbemwnKQq1aRoPpI"
+      ],
+      "album": "Fight da faida",
+      "album_id": "0V7I5biUrCTpWe4uxTWd69",
+      "album_release_date": "2013-07-20",
+      "duration_ms": 283832,
+      "isrc": "ITI029200007",
+      "spotify_url": "https://open.spotify.com/track/0nm1oTKwUhXyQ9by2NMMf2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273750f2e5c44556e712923925d",
+        "https://i.scdn.co/image/ab67616d00001e02750f2e5c44556e712923925d",
+        "https://i.scdn.co/image/ab67616d00004851750f2e5c44556e712923925d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6txHBNRt26NJ4dfURy49vv",
+      "type": "track",
+      "title": "Fottuto terrone",
+      "artists": [
+        "Nuovi Briganti"
+      ],
+      "artist_ids": [
+        "5lfigfDrL9AF3gAth1swaS"
+      ],
+      "album": "Fottuto terrone",
+      "album_id": "2bhhlKsOZOchLS6ZTQ5H0e",
+      "album_release_date": "1993-06-01",
+      "duration_ms": 253124,
+      "isrc": "ITZB51810002",
+      "spotify_url": "https://open.spotify.com/track/6txHBNRt26NJ4dfURy49vv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730ec9a6aa22afcfdb1852d01f",
+        "https://i.scdn.co/image/ab67616d00001e020ec9a6aa22afcfdb1852d01f",
+        "https://i.scdn.co/image/ab67616d000048510ec9a6aa22afcfdb1852d01f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6ne3ofJbU2NZQCrzvZPaEh",
+      "type": "track",
+      "title": "Lo straniero",
+      "artists": [
+        "Sangue Misto"
+      ],
+      "artist_ids": [
+        "2aLBxDxa6Mt4i36cUY7lTL"
+      ],
+      "album": "SXM",
+      "album_id": "5JVXc3bFttHELmo19la6dL",
+      "album_release_date": "1994-01-14",
+      "duration_ms": 250786,
+      "isrc": "IT0501600865",
+      "spotify_url": "https://open.spotify.com/track/6ne3ofJbU2NZQCrzvZPaEh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b29175d6b42e2e6f00ab6660",
+        "https://i.scdn.co/image/ab67616d00001e02b29175d6b42e2e6f00ab6660",
+        "https://i.scdn.co/image/ab67616d00004851b29175d6b42e2e6f00ab6660"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6GM4NfQs7uEPUnP9kQqLrC",
+      "type": "track",
+      "title": "Giorno dopo giorno - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "B-boy maniaco (Remastered)",
+      "album_id": "6GDwC5wSQqd09Z9O9jMSAN",
+      "album_release_date": "2013-03-19",
+      "duration_ms": 268173,
+      "isrc": "ITI029600147",
+      "spotify_url": "https://open.spotify.com/track/6GM4NfQs7uEPUnP9kQqLrC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00001e02020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00004851020fe176132c11cc958741ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0cAKrGmIL3vf9zs6ybamY2",
+      "type": "track",
+      "title": "Down with Da Nation",
+      "artists": [
+        "The Next Diffusion"
+      ],
+      "artist_ids": [
+        "6MkBqJIBAkNrvzRBCxy8Yj"
+      ],
+      "album": "Dritto Dal cuore (Straight from da heart)",
+      "album_id": "4SYuIIioFPReaCdfUjK4mW",
+      "album_release_date": "2014-07-15",
+      "duration_ms": 317440,
+      "isrc": "ITE011006917",
+      "spotify_url": "https://open.spotify.com/track/0cAKrGmIL3vf9zs6ybamY2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d832093162996348ad04cb7c",
+        "https://i.scdn.co/image/ab67616d00001e02d832093162996348ad04cb7c",
+        "https://i.scdn.co/image/ab67616d00004851d832093162996348ad04cb7c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7IY4o5xqxEFrQSsyLJr8cG",
+      "type": "track",
+      "title": "La raje",
+      "artists": [
+        "Lou X"
+      ],
+      "artist_ids": [
+        "71iSKM6kyU1jpEy61Idmzx"
+      ],
+      "album": "A volte ritorno",
+      "album_id": "5jSqRzW2LuzCdyUW6gmrsS",
+      "album_release_date": "1995",
+      "duration_ms": 368266,
+      "isrc": "ITB009500217",
+      "spotify_url": "https://open.spotify.com/track/7IY4o5xqxEFrQSsyLJr8cG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739ba7ba0bf87695e20abf894f",
+        "https://i.scdn.co/image/ab67616d00001e029ba7ba0bf87695e20abf894f",
+        "https://i.scdn.co/image/ab67616d000048519ba7ba0bf87695e20abf894f"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5B2Ud7Yr1YKVnmJeAPEMah",
+      "type": "track",
+      "title": "Immigrato totale",
+      "artists": [
+        "Piombo a Tempo"
+      ],
+      "artist_ids": [
+        "6dJoBAPKGzm38GhbLAXDdB"
+      ],
+      "album": "Cattivi maestri",
+      "album_id": "63qjdemHnbk0tAmDNvvmgF",
+      "album_release_date": "2014-07-15",
+      "duration_ms": 397453,
+      "isrc": "ITE011006929",
+      "spotify_url": "https://open.spotify.com/track/5B2Ud7Yr1YKVnmJeAPEMah",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730a3473e5ac29390fed1a4898",
+        "https://i.scdn.co/image/ab67616d00001e020a3473e5ac29390fed1a4898",
+        "https://i.scdn.co/image/ab67616d000048510a3473e5ac29390fed1a4898"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4jlK5mY4Uld2Gf4ekF14uM",
+      "type": "track",
+      "title": "Muto",
+      "artists": [
+        "Amnk"
+      ],
+      "artist_ids": [
+        "2m901pXeKvDitUDeKz9Mo0"
+      ],
+      "album": "Muto",
+      "album_id": "4TqhgDY49c21tsGwyFjhiM",
+      "album_release_date": "2014-07-15",
+      "duration_ms": 205897,
+      "isrc": "ITE011006630",
+      "spotify_url": "https://open.spotify.com/track/4jlK5mY4Uld2Gf4ekF14uM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273970cf77a56b3d99ac2f93061",
+        "https://i.scdn.co/image/ab67616d00001e02970cf77a56b3d99ac2f93061",
+        "https://i.scdn.co/image/ab67616d00004851970cf77a56b3d99ac2f93061"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1FhGzYHqVFhM7C7QpUOwxI",
+      "type": "track",
+      "title": "Fastidio",
+      "artists": [
+        "Kaos"
+      ],
+      "artist_ids": [
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "Fastidio",
+      "album_id": "4CkC4KUaYSNmzwJOnVJyx0",
+      "album_release_date": "1995-12-10",
+      "duration_ms": 332373,
+      "isrc": "TCABL1391798",
+      "spotify_url": "https://open.spotify.com/track/1FhGzYHqVFhM7C7QpUOwxI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f44a9659ce5e8cf7862f855a",
+        "https://i.scdn.co/image/ab67616d00001e02f44a9659ce5e8cf7862f855a",
+        "https://i.scdn.co/image/ab67616d00004851f44a9659ce5e8cf7862f855a"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "134Ntz0aFWx3ddGBNV09Ks",
+      "type": "track",
+      "title": "Solo Hardcore",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Odio Pieno",
+      "album_id": "4OzxfmcyUrMc5SXxbcaV65",
+      "album_release_date": "1997",
+      "duration_ms": 194786,
+      "isrc": "ITI029600197",
+      "spotify_url": "https://open.spotify.com/track/134Ntz0aFWx3ddGBNV09Ks",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d00001e021d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d000048511d6d6fda083d6f8628c801d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7dLaTKLPzgYgZtXkqssABS",
+      "type": "track",
+      "title": "In movimento",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Conflitto",
+      "album_id": "1NleQdmAx1kLVXfDVGQf3w",
+      "album_release_date": "1996",
+      "duration_ms": 262373,
+      "isrc": "ITBR61200058",
+      "spotify_url": "https://open.spotify.com/track/7dLaTKLPzgYgZtXkqssABS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00001e02d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00004851d1eed9745da26af7c2d80a83"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "4IjD7qn15AWt9lPqChWgTz",
+      "type": "track",
+      "title": "Stai come il merlo",
+      "artists": [
+        "Speaker Cenzou"
+      ],
+      "artist_ids": [
+        "4wee115Lsk48uYo28SGE4F"
+      ],
+      "album": "Il Bambino Cattivo",
+      "album_id": "3b5dqWKRNerLXuOKYEGvVO",
+      "album_release_date": "2014-07-15",
+      "duration_ms": 318093,
+      "isrc": "ITE011006850",
+      "spotify_url": "https://open.spotify.com/track/4IjD7qn15AWt9lPqChWgTz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27344021b3a47bc2d6ebcb6d052",
+        "https://i.scdn.co/image/ab67616d00001e0244021b3a47bc2d6ebcb6d052",
+        "https://i.scdn.co/image/ab67616d0000485144021b3a47bc2d6ebcb6d052"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4FNyQWltAc8ul28ZBKBozf",
+      "type": "track",
+      "title": "Rest In Rip - Remastered",
+      "artists": [
+        "Sa Razza"
+      ],
+      "artist_ids": [
+        "4dXn0oPfBMdcdyUoqXjhe2"
+      ],
+      "album": "Wessisla (Remastered)",
+      "album_id": "3ODd8Qn7mKnJpgXdbVb0Dt",
+      "album_release_date": "1996-10-20",
+      "duration_ms": 322015,
+      "isrc": "ITHRM2100020",
+      "spotify_url": "https://open.spotify.com/track/4FNyQWltAc8ul28ZBKBozf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273def666a61fe6f0f9febab566",
+        "https://i.scdn.co/image/ab67616d00001e02def666a61fe6f0f9febab566",
+        "https://i.scdn.co/image/ab67616d00004851def666a61fe6f0f9febab566"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "0pP7l6e90cqqEiIyGbFul0",
+      "type": "track",
+      "title": "Passo Dopo Passo",
+      "artists": [
+        "Flycat"
+      ],
+      "artist_ids": [
+        "53K1qbj1gSlIomwzHkqtHk"
+      ],
+      "album": "Per Spyder-7 R.I.P",
+      "album_id": "2hJff2lIw2yOY235oyzqE7",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 319426,
+      "isrc": "USHM22441895",
+      "spotify_url": "https://open.spotify.com/track/0pP7l6e90cqqEiIyGbFul0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b777ac68fabae0dd360d5d4b",
+        "https://i.scdn.co/image/ab67616d00001e02b777ac68fabae0dd360d5d4b",
+        "https://i.scdn.co/image/ab67616d00004851b777ac68fabae0dd360d5d4b"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "13u51ZjWUme0mP5Wyc9j5Q",
+      "type": "track",
+      "title": "Rispettane L'Aroma",
+      "artists": [
+        "Otierre",
+        "La Pina"
+      ],
+      "artist_ids": [
+        "7jjy5J6t0Yz7RnvqBSpkeQ",
+        "4rYRulP5rzQM1rzPXkW4Um"
+      ],
+      "album": "Dalla Sede",
+      "album_id": "08OJeXma1lT27vS12xghMj",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 294306,
+      "isrc": "IT8009706120",
+      "spotify_url": "https://open.spotify.com/track/13u51ZjWUme0mP5Wyc9j5Q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d31faa77c7be1cd05690f44",
+        "https://i.scdn.co/image/ab67616d00001e022d31faa77c7be1cd05690f44",
+        "https://i.scdn.co/image/ab67616d000048512d31faa77c7be1cd05690f44"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "1QTCXrDO0uo6DX73esUtZB",
+      "type": "track",
+      "title": "1997 Fuga da Roma",
+      "artists": [
+        "Piotta"
+      ],
+      "artist_ids": [
+        "1BOlQSV8XJgH0adrCt1wUx"
+      ],
+      "album": "L'Ottavo Re",
+      "album_id": "3bdL1pfPlr1Qw15OanMGmj",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 180520,
+      "isrc": "ITJ792000053",
+      "spotify_url": "https://open.spotify.com/track/1QTCXrDO0uo6DX73esUtZB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a87d918de4f5374311e6aaef",
+        "https://i.scdn.co/image/ab67616d00001e02a87d918de4f5374311e6aaef",
+        "https://i.scdn.co/image/ab67616d00004851a87d918de4f5374311e6aaef"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3rhv0tHFEuARMUO3CppoCx",
+      "type": "track",
+      "title": "La notte",
+      "artists": [
+        "Rawl MC"
+      ],
+      "artist_ids": [
+        "2UoJhRQx6WddpleOOGe93h"
+      ],
+      "album": "Solo di notte",
+      "album_id": "7IKAPFBfeVJy3BIQs5jB7A",
+      "album_release_date": "1997-05-23",
+      "duration_ms": 225594,
+      "isrc": "ITHRM1900052",
+      "spotify_url": "https://open.spotify.com/track/3rhv0tHFEuARMUO3CppoCx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4175f5d918a258831d7bee2",
+        "https://i.scdn.co/image/ab67616d00001e02e4175f5d918a258831d7bee2",
+        "https://i.scdn.co/image/ab67616d00004851e4175f5d918a258831d7bee2"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "0ddbUehYRS8r68IPgYOpOV",
+      "type": "track",
+      "title": "Autodafè",
+      "artists": [
+        "Frankie hi-nrg mc"
+      ],
+      "artist_ids": [
+        "15tvxTXbemwnKQq1aRoPpI"
+      ],
+      "album": "La Morte Dei Miracoli & Diff. Coupling",
+      "album_id": "1iMtC9ZMR2zqC74aNP510k",
+      "album_release_date": "1998-05-12",
+      "duration_ms": 241480,
+      "isrc": "ITB009700237",
+      "spotify_url": "https://open.spotify.com/track/0ddbUehYRS8r68IPgYOpOV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739407e43722be1fb06baf1c5a",
+        "https://i.scdn.co/image/ab67616d00001e029407e43722be1fb06baf1c5a",
+        "https://i.scdn.co/image/ab67616d000048519407e43722be1fb06baf1c5a"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "0ddtSlijjPBF2wllYXXeiu",
+      "type": "track",
+      "title": "Strategie Dell'Universo",
+      "artists": [
+        "Neffa",
+        "Kaos",
+        "Chico Mdee",
+        "Sean",
+        "Skyzo",
+        "Stile",
+        "Dj Double S",
+        "Zak"
+      ],
+      "artist_ids": [
+        "54dqxLAclwu0QSaTwCyCaF",
+        "6dc3JHS8S3eL0ONta0niWB",
+        "65PTy8VhfLZr64mWIff2ek",
+        "4FVOcSxCCvonNnyHWvJzhb",
+        "1Fun8sa8Idhy3oZ0TZJOr1",
+        "2rWjGFc6tGdbePwJdrUFRR",
+        "6dtsFkULezFnergRkRlQv0",
+        "4ZdkDuXJvDvHYm1CkzLKsU"
+      ],
+      "album": "107 Elementi",
+      "album_id": "6FVB7bR0jpYAZWEXy6aj1o",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 294973,
+      "isrc": "IT7009813280",
+      "spotify_url": "https://open.spotify.com/track/0ddtSlijjPBF2wllYXXeiu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734b3a711d51751c31656ea551",
+        "https://i.scdn.co/image/ab67616d00001e024b3a711d51751c31656ea551",
+        "https://i.scdn.co/image/ab67616d000048514b3a711d51751c31656ea551"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "5VQalreOw9uYsHriadyYM5",
+      "type": "track",
+      "title": "A Testa Alta",
+      "artists": [
+        "La Pina"
+      ],
+      "artist_ids": [
+        "4rYRulP5rzQM1rzPXkW4Um"
+      ],
+      "album": "Piovono Angeli",
+      "album_id": "0S8H2DUTssmxQcUANPfKaf",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 292600,
+      "isrc": "IT8009807650",
+      "spotify_url": "https://open.spotify.com/track/5VQalreOw9uYsHriadyYM5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e3219a4657ebf590c1237fc3",
+        "https://i.scdn.co/image/ab67616d00001e02e3219a4657ebf590c1237fc3",
+        "https://i.scdn.co/image/ab67616d00004851e3219a4657ebf590c1237fc3"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "0sbuBdKkArTG8ZbLttBc4k",
+      "type": "track",
+      "title": "L'aria Che Respiro",
+      "artists": [
+        "Poeti Onirici"
+      ],
+      "artist_ids": [
+        "0xdmKNd9L5VlFvEEyiVl9R"
+      ],
+      "album": "L'aria Che Respiro",
+      "album_id": "6lDUl9hRwSnMQFw8BPslzB",
+      "album_release_date": "1999",
+      "duration_ms": 268213,
+      "isrc": "ITH850500017",
+      "spotify_url": "https://open.spotify.com/track/0sbuBdKkArTG8ZbLttBc4k",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273574569262026cca881965bd6",
+        "https://i.scdn.co/image/ab67616d00001e02574569262026cca881965bd6",
+        "https://i.scdn.co/image/ab67616d00004851574569262026cca881965bd6"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "21MUCrLHHhKtEmbchcDrUU",
+      "type": "track",
+      "title": "Foto di gruppo",
+      "artists": [
+        "Bassi Maestro"
+      ],
+      "artist_ids": [
+        "4sQiXz6GYok2zyqMSHG0MX"
+      ],
+      "album": "Foto di gruppo",
+      "album_id": "2UQSlF4e2FTGWqVQFQAicC",
+      "album_release_date": "1998-08-01",
+      "duration_ms": 211788,
+      "isrc": "ITL600900100",
+      "spotify_url": "https://open.spotify.com/track/21MUCrLHHhKtEmbchcDrUU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb5b1eec8fafefb6c9889ff1",
+        "https://i.scdn.co/image/ab67616d00001e02cb5b1eec8fafefb6c9889ff1",
+        "https://i.scdn.co/image/ab67616d00004851cb5b1eec8fafefb6c9889ff1"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "4Brnuh4tUX3Odk3rYAH3aC",
+      "type": "track",
+      "title": "Scienza Doppia H",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Scienza Doppia H",
+      "album_id": "3u4WgJNCy0yd3nToIOpCjo",
+      "album_release_date": "1998",
+      "duration_ms": 339959,
+      "isrc": "ITI029800027",
+      "spotify_url": "https://open.spotify.com/track/4Brnuh4tUX3Odk3rYAH3aC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00001e02dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00004851dd31adacb9dbc121b3b4fe33"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "02dPYyOsX37zLFlDNLTgtq",
+      "type": "track",
+      "title": "Senza te",
+      "artists": [
+        "DJ Gruff",
+        "Karima",
+        "Giuliano",
+        "King Palma",
+        "Kikke",
+        "Alessio Manna"
+      ],
+      "artist_ids": [
+        "6CaMYv7NbgNHh8npP6rzdi",
+        "6e4PwrSrYPtaxeVxZuOZbi",
+        "0kWtto3RDiA8i3dtd2vu66",
+        "6bCGjBed8ANgcgMrBGmeH7",
+        "71zPNrl9MAejSveChJ52tT",
+        "1i7lH0oU8dSDc6c3CePZa5"
+      ],
+      "album": "O tutto o niente",
+      "album_id": "245xljZrNkDddszpEYUOmI",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 244586,
+      "isrc": "ITC899900026",
+      "spotify_url": "https://open.spotify.com/track/02dPYyOsX37zLFlDNLTgtq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce9b83b67daf820926ab93c8",
+        "https://i.scdn.co/image/ab67616d00001e02ce9b83b67daf820926ab93c8",
+        "https://i.scdn.co/image/ab67616d00004851ce9b83b67daf820926ab93c8"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "3Lu40v7sou5DzJYZlpb5K2",
+      "type": "track",
+      "title": "Odissea",
+      "artists": [
+        "La Famiglia"
+      ],
+      "artist_ids": [
+        "2Dp6kkagMaUkH171W6LSbH"
+      ],
+      "album": "41° Parallelo",
+      "album_id": "4ydo466RtpL8mVKQ0MxrFN",
+      "album_release_date": "1998-10-29",
+      "duration_ms": 300572,
+      "isrc": "ITA279802308",
+      "spotify_url": "https://open.spotify.com/track/3Lu40v7sou5DzJYZlpb5K2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735ea9750d241b305225a4fc13",
+        "https://i.scdn.co/image/ab67616d00001e025ea9750d241b305225a4fc13",
+        "https://i.scdn.co/image/ab67616d000048515ea9750d241b305225a4fc13"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "36pzqH7yKnD8re2r17CUwF",
+      "type": "track",
+      "title": "L'Incognita",
+      "artists": [
+        "Neffa"
+      ],
+      "artist_ids": [
+        "54dqxLAclwu0QSaTwCyCaF"
+      ],
+      "album": "Chico Pisco",
+      "album_id": "1jrbZu9ir8N5jydnX9hURa",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 222186,
+      "isrc": "IT7009915870",
+      "spotify_url": "https://open.spotify.com/track/36pzqH7yKnD8re2r17CUwF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc4e5b32658b62c188facadc",
+        "https://i.scdn.co/image/ab67616d00001e02fc4e5b32658b62c188facadc",
+        "https://i.scdn.co/image/ab67616d00004851fc4e5b32658b62c188facadc"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "5ZSIWkoUsoBJRBsd4y8bat",
+      "type": "track",
+      "title": "Cose Preziose (Variante Di Lunenberg)",
+      "artists": [
+        "Kaos"
+      ],
+      "artist_ids": [
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "-/-/-/-/-(L'attesa)",
+      "album_id": "2waIIOam7135wbnonjurOS",
+      "album_release_date": "2000-01-05",
+      "duration_ms": 277826,
+      "isrc": "TCABL1393133",
+      "spotify_url": "https://open.spotify.com/track/5ZSIWkoUsoBJRBsd4y8bat",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f7eec68c9f587d8844d9385",
+        "https://i.scdn.co/image/ab67616d00001e023f7eec68c9f587d8844d9385",
+        "https://i.scdn.co/image/ab67616d000048513f7eec68c9f587d8844d9385"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "2kBNWgqqqbDQlGIUCnKpWl",
+      "type": "track",
+      "title": "Trilogia del tatami",
+      "artists": [
+        "Melma e merda"
+      ],
+      "artist_ids": [
+        "6DriyzuKAwiXTVfSX0ZE1C"
+      ],
+      "album": "Merda e melma",
+      "album_id": "0g7xECPX4LI67tHX580SxG",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 380013,
+      "isrc": "ITH850500171",
+      "spotify_url": "https://open.spotify.com/track/2kBNWgqqqbDQlGIUCnKpWl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ab9fcc91d2d97fd7cd6d3b2",
+        "https://i.scdn.co/image/ab67616d00001e026ab9fcc91d2d97fd7cd6d3b2",
+        "https://i.scdn.co/image/ab67616d000048516ab9fcc91d2d97fd7cd6d3b2"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "0hwl2mc5bjOjt6oFmbWPqj",
+      "type": "track",
+      "title": "Filosofi noir sezam pt one",
+      "artists": [
+        "Fuori Fase"
+      ],
+      "artist_ids": [
+        "7xCXuSGTSt3RGFJjJmUnmq"
+      ],
+      "album": "E.P.",
+      "album_id": "1sW0VRH4c0kitzqXJ2CHxV",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 289533,
+      "isrc": "ITH850500113",
+      "spotify_url": "https://open.spotify.com/track/0hwl2mc5bjOjt6oFmbWPqj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d8e6dd0c1de696637ccefbe5",
+        "https://i.scdn.co/image/ab67616d00001e02d8e6dd0c1de696637ccefbe5",
+        "https://i.scdn.co/image/ab67616d00004851d8e6dd0c1de696637ccefbe5"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "60PU9NR74L8eNe9DONUZ9c",
+      "type": "track",
+      "title": "Dio lodato per sta chanche",
+      "artists": [
+        "Joe Cassano"
+      ],
+      "artist_ids": [
+        "5ZPb4m701cVcj87M0qbqtL"
+      ],
+      "album": "Dio lodato",
+      "album_id": "6iiuGZ0pt2tLbHXYJwx8JH",
+      "album_release_date": "2000-01-28",
+      "duration_ms": 260219,
+      "isrc": "TCAFE2099672",
+      "spotify_url": "https://open.spotify.com/track/60PU9NR74L8eNe9DONUZ9c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b94e2c6891790382cca46917",
+        "https://i.scdn.co/image/ab67616d00001e02b94e2c6891790382cca46917",
+        "https://i.scdn.co/image/ab67616d00004851b94e2c6891790382cca46917"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "2ulEzGgqYrp5siuZoMZ53L",
+      "type": "track",
+      "title": "Succo alla pera col gin",
+      "artists": [
+        "Sottotono"
+      ],
+      "artist_ids": [
+        "7y9fjudnPW7IIhom2ZES3N"
+      ],
+      "album": "Sotto effetto stono",
+      "album_id": "63h7JtAfYi7W0e4lbGtzEE",
+      "album_release_date": "1997-03-10",
+      "duration_ms": 232000,
+      "isrc": "ITQ009701161",
+      "spotify_url": "https://open.spotify.com/track/2ulEzGgqYrp5siuZoMZ53L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2fcd58cea503d63036f7e8c",
+        "https://i.scdn.co/image/ab67616d00001e02e2fcd58cea503d63036f7e8c",
+        "https://i.scdn.co/image/ab67616d00004851e2fcd58cea503d63036f7e8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "5CfHJoj86jnM0OeQoEkBZV",
+      "type": "track",
+      "title": "A 30 miglia di mare",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Banditi",
+      "album_id": "3lyAVOFkeeZJr9HfwT1heT",
+      "album_release_date": "2016-09-30",
+      "duration_ms": 188386,
+      "isrc": "ITB009900172",
+      "spotify_url": "https://open.spotify.com/track/5CfHJoj86jnM0OeQoEkBZV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dc5e9fa47d54020b62d02e1",
+        "https://i.scdn.co/image/ab67616d00001e020dc5e9fa47d54020b62d02e1",
+        "https://i.scdn.co/image/ab67616d000048510dc5e9fa47d54020b62d02e1"
+      ],
+      "local": false
+    }
+  ]
+}

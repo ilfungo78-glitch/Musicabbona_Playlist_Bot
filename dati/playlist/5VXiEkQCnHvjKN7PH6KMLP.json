@@ -1,0 +1,217 @@
+{
+  "spotify_id": "5VXiEkQCnHvjKN7PH6KMLP",
+  "name": "Musicabbona 38 - il meglio di febbraio",
+  "description": "Playlist collettiva con brani tratti da alcuni dei migliori album di Febbraio 2026",
+  "spotify_url": "https://open.spotify.com/playlist/5VXiEkQCnHvjKN7PH6KMLP",
+  "snapshot_id": "AAAADsg5wV7Gxu/K8FPsm3gKgQNzz0LV",
+  "detected_at": "2026-12-18T00:27:32+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "electronic",
+    "ambient",
+    "experimental",
+    "indie",
+    "indie rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3IhEIS5XQqd5zSCIvqWYo9",
+      "type": "track",
+      "title": "Opioid",
+      "artists": [
+        "Felsmann + Tiley",
+        "Pet Deaths"
+      ],
+      "artist_ids": [
+        "01OXxPlQj4h9zfK5qjU96P",
+        "3iPEsc0kMbbEZTeffKAa3x"
+      ],
+      "album": "God Is Lonelier",
+      "album_id": "1OYaHaWBHBw65u9HjVIuaH",
+      "album_release_date": "2026-01-07",
+      "duration_ms": 174566,
+      "isrc": "UKP672500003",
+      "spotify_url": "https://open.spotify.com/track/3IhEIS5XQqd5zSCIvqWYo9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730db41950dd64cbd8b850d630",
+        "https://i.scdn.co/image/ab67616d00001e020db41950dd64cbd8b850d630",
+        "https://i.scdn.co/image/ab67616d000048510db41950dd64cbd8b850d630"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "23dfqX3nRspRfHtVgOVU95",
+      "type": "track",
+      "title": "Glimmerine",
+      "artists": [
+        "Apparat"
+      ],
+      "artist_ids": [
+        "40Ojab0UtVQFjA76qXr8Ot"
+      ],
+      "album": "A Hum Of Maybe",
+      "album_id": "0qnPF8Sh3L9DIutZZDpRLI",
+      "album_release_date": "2026-02-20",
+      "duration_ms": 363797,
+      "isrc": "GBR8R2500380",
+      "spotify_url": "https://open.spotify.com/track/23dfqX3nRspRfHtVgOVU95",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732c0d966f5c05f62c31e0f498",
+        "https://i.scdn.co/image/ab67616d00001e022c0d966f5c05f62c31e0f498",
+        "https://i.scdn.co/image/ab67616d000048512c0d966f5c05f62c31e0f498"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0nEYh4no9kWWeLih8xTSUy",
+      "type": "track",
+      "title": "Pepperina",
+      "artists": [
+        "Gus Englehorn"
+      ],
+      "artist_ids": [
+        "5DL9yEXrWKddfCe8SxM08Z"
+      ],
+      "album": "The Broken Balladeer",
+      "album_id": "2og9h9PQh1ZsZvVBYxNSy1",
+      "album_release_date": "2026-02-27",
+      "duration_ms": 205748,
+      "isrc": "QT6E52538169",
+      "spotify_url": "https://open.spotify.com/track/0nEYh4no9kWWeLih8xTSUy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc5a6817e3b1a9955369313d",
+        "https://i.scdn.co/image/ab67616d00001e02fc5a6817e3b1a9955369313d",
+        "https://i.scdn.co/image/ab67616d00004851fc5a6817e3b1a9955369313d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "57x2Y9k1aLgsVdz4Il1DJM",
+      "type": "track",
+      "title": "60K",
+      "artists": [
+        "Shelf Lives"
+      ],
+      "artist_ids": [
+        "2RgHe4GuLjWoJmgdAOVubr"
+      ],
+      "album": "hypernormaL",
+      "album_id": "2kaNGwWABBse2ye1s8XmBI",
+      "album_release_date": "2026-02-27",
+      "duration_ms": 150493,
+      "isrc": "UK4MC2500344",
+      "spotify_url": "https://open.spotify.com/track/57x2Y9k1aLgsVdz4Il1DJM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e675242d7579f16b093e8040",
+        "https://i.scdn.co/image/ab67616d00001e02e675242d7579f16b093e8040",
+        "https://i.scdn.co/image/ab67616d00004851e675242d7579f16b093e8040"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1Z4nCjwrGdfo7Uknd6a7z3",
+      "type": "track",
+      "title": "Metal Giants",
+      "artists": [
+        "Rufige Kru",
+        "Goldie",
+        "Submotive"
+      ],
+      "artist_ids": [
+        "0MgahdBy1vfsp1loFoGIAm",
+        "2SYqJ3uDLLXZNyZdLKBy4M",
+        "18IDmJ9TpGsEp3mQqixaUE"
+      ],
+      "album": "Metal Giants",
+      "album_id": "3A81F6fAlXPdjfVi4O50xy",
+      "album_release_date": "2026-02-13",
+      "duration_ms": 364268,
+      "isrc": "GBAAP2500766",
+      "spotify_url": "https://open.spotify.com/track/1Z4nCjwrGdfo7Uknd6a7z3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736359c8ca4ef9fe293a492747",
+        "https://i.scdn.co/image/ab67616d00001e026359c8ca4ef9fe293a492747",
+        "https://i.scdn.co/image/ab67616d000048516359c8ca4ef9fe293a492747"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5cPAqyGwaEYCczpdBP2yF2",
+      "type": "track",
+      "title": "cannibal world",
+      "artists": [
+        "Nothing"
+      ],
+      "artist_ids": [
+        "60mqEPQp1eNjuwt1Z4yL4J"
+      ],
+      "album": "a short history of decay",
+      "album_id": "7euwYFDlezb1aLOvEE4p2P",
+      "album_release_date": "2026-02-27",
+      "duration_ms": 269120,
+      "isrc": "QMCE72629502",
+      "spotify_url": "https://open.spotify.com/track/5cPAqyGwaEYCczpdBP2yF2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319848dd29dea227271dcd16b",
+        "https://i.scdn.co/image/ab67616d00001e0219848dd29dea227271dcd16b",
+        "https://i.scdn.co/image/ab67616d0000485119848dd29dea227271dcd16b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "52wrDCbeWsiPwv8n5qatD1",
+      "type": "track",
+      "title": "Sevastopol",
+      "artists": [
+        "Mandy, Indiana"
+      ],
+      "artist_ids": [
+        "2nDJxXJ7PtW7eLpFXcGH3u"
+      ],
+      "album": "URGH",
+      "album_id": "2W2pytiTdjR0VArgmbQD3M",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 142287,
+      "isrc": "US5NR2637301",
+      "spotify_url": "https://open.spotify.com/track/52wrDCbeWsiPwv8n5qatD1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273515f91e90266ff3cdc78e7c8",
+        "https://i.scdn.co/image/ab67616d00001e02515f91e90266ff3cdc78e7c8",
+        "https://i.scdn.co/image/ab67616d00004851515f91e90266ff3cdc78e7c8"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "2QXQk39jiS0zHGVMCMemef",
+      "type": "track",
+      "title": "Bad Wolf",
+      "artists": [
+        "Puscifer"
+      ],
+      "artist_ids": [
+        "2pAajGWerK3ghwToNWFENS"
+      ],
+      "album": "Normal Isn't",
+      "album_id": "4iFytIyjG6Irorn84cgsKa",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 291520,
+      "isrc": "QMRSZ2501795",
+      "spotify_url": "https://open.spotify.com/track/2QXQk39jiS0zHGVMCMemef",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27322f842a98ff914754b11c853",
+        "https://i.scdn.co/image/ab67616d00001e0222f842a98ff914754b11c853",
+        "https://i.scdn.co/image/ab67616d0000485122f842a98ff914754b11c853"
+      ],
+      "local": false
+    }
+  ]
+}

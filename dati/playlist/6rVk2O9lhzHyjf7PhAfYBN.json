@@ -1,0 +1,187 @@
+{
+  "spotify_id": "6rVk2O9lhzHyjf7PhAfYBN",
+  "name": "Musicabbona - 7 x 7 - 2025/05/09",
+  "description": "A cura di Peppe Ragno",
+  "spotify_url": "https://open.spotify.com/playlist/6rVk2O9lhzHyjf7PhAfYBN",
+  "snapshot_id": "AAAADKLnj8nDN6d8gfgPmrhkPdesYeFK",
+  "detected_at": "2026-12-18T01:35:24+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "progressive rock",
+    "singer-songwriter",
+    "european",
+    "jazz fusion",
+    "pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0shd28Sf34Cv7gGlYJYmZJ",
+      "type": "track",
+      "title": "Sarah' Ngweha",
+      "artists": [
+        "Aktuala"
+      ],
+      "artist_ids": [
+        "3aaSEjMUNeNJRU2MgkXldn"
+      ],
+      "album": "Aktuala",
+      "album_id": "22qdMo2KfX77Gcegp6SP8w",
+      "album_release_date": "2013-10-22",
+      "duration_ms": 342741,
+      "isrc": "NLHR51396989",
+      "spotify_url": "https://open.spotify.com/track/0shd28Sf34Cv7gGlYJYmZJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27348aec73fee96cc4bfa4e7fcf",
+        "https://i.scdn.co/image/ab67616d00001e0248aec73fee96cc4bfa4e7fcf",
+        "https://i.scdn.co/image/ab67616d0000485148aec73fee96cc4bfa4e7fcf"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "55MSseKIi1mBqp1YFkpyXJ",
+      "type": "track",
+      "title": "La rabbia",
+      "artists": [
+        "Ivan Graziani"
+      ],
+      "artist_ids": [
+        "6UBVuFUOlakH7cwOKHleHJ"
+      ],
+      "album": "Ivan Graziani - Per gli amici",
+      "album_id": "3EnVc2OcJPlYQMwjFyRlvH",
+      "album_release_date": "2024-01-26",
+      "duration_ms": 201253,
+      "isrc": "ITM382300349",
+      "spotify_url": "https://open.spotify.com/track/55MSseKIi1mBqp1YFkpyXJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be0babbf2f410c6d5867770f",
+        "https://i.scdn.co/image/ab67616d00001e02be0babbf2f410c6d5867770f",
+        "https://i.scdn.co/image/ab67616d00004851be0babbf2f410c6d5867770f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3n6URniUFgNrXQEadxzlSu",
+      "type": "track",
+      "title": "Areknames",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Pollution",
+      "album_id": "3ZMIvjtdKwQ75xll79vWk4",
+      "album_release_date": "1973-01-01",
+      "duration_ms": 307346,
+      "isrc": "ITB007371634",
+      "spotify_url": "https://open.spotify.com/track/3n6URniUFgNrXQEadxzlSu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27365ad2036979d31a7e87814fe",
+        "https://i.scdn.co/image/ab67616d00001e0265ad2036979d31a7e87814fe",
+        "https://i.scdn.co/image/ab67616d0000485165ad2036979d31a7e87814fe"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5v8XTDBHRf2ifcdEYhXyRi",
+      "type": "track",
+      "title": "Anidride solforosa",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Anidride Solforosa",
+      "album_id": "4UzWzFWDcYRmkmB8e3y2Io",
+      "album_release_date": "1975",
+      "duration_ms": 316842,
+      "isrc": "ITB007401224",
+      "spotify_url": "https://open.spotify.com/track/5v8XTDBHRf2ifcdEYhXyRi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dfcd6d5d10f676e0f7a5abbf",
+        "https://i.scdn.co/image/ab67616d00001e02dfcd6d5d10f676e0f7a5abbf",
+        "https://i.scdn.co/image/ab67616d00004851dfcd6d5d10f676e0f7a5abbf"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7iJRDuQtJckzS69Pjyqi1Y",
+      "type": "track",
+      "title": "La realtà non esiste",
+      "artists": [
+        "Claudio Rocchi"
+      ],
+      "artist_ids": [
+        "3GkQYqqevVe77z4LPLXNp7"
+      ],
+      "album": "Volo Magico N.1",
+      "album_id": "7uGOBp73gD94Mb1DnksISf",
+      "album_release_date": "1971-05-31",
+      "duration_ms": 152506,
+      "isrc": "ITB007171020",
+      "spotify_url": "https://open.spotify.com/track/7iJRDuQtJckzS69Pjyqi1Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273005d019f6cd90f2fa5b71cca",
+        "https://i.scdn.co/image/ab67616d00001e02005d019f6cd90f2fa5b71cca",
+        "https://i.scdn.co/image/ab67616d00004851005d019f6cd90f2fa5b71cca"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "12eQCEtz8AdyBEVPfJk9ke",
+      "type": "track",
+      "title": "Oro caldo",
+      "artists": [
+        "Osanna"
+      ],
+      "artist_ids": [
+        "3lX6ZPxT3OWfRN9Hj32D6h"
+      ],
+      "album": "Palepoli",
+      "album_id": "2uD05USBtLChvv33269hoE",
+      "album_release_date": "1973",
+      "duration_ms": 1108240,
+      "isrc": "ITD017200697",
+      "spotify_url": "https://open.spotify.com/track/12eQCEtz8AdyBEVPfJk9ke",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa28e2ac3255a016acb8c60f",
+        "https://i.scdn.co/image/ab67616d00001e02fa28e2ac3255a016acb8c60f",
+        "https://i.scdn.co/image/ab67616d00004851fa28e2ac3255a016acb8c60f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7e6W5inuKkpkAhGlLxu3q3",
+      "type": "track",
+      "title": "Campagna - B",
+      "artists": [
+        "Napoli Centrale"
+      ],
+      "artist_ids": [
+        "4kNBFzbIZQn9Id0P9RWc5t"
+      ],
+      "album": "Napoli Centrale",
+      "album_id": "0Y8S719ucex5x5JHj7ivQW",
+      "album_release_date": "1975-07-20",
+      "duration_ms": 380613,
+      "isrc": "ITB007570617",
+      "spotify_url": "https://open.spotify.com/track/7e6W5inuKkpkAhGlLxu3q3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00001e02ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00004851ed434627bbf6e0d27fdd97a6"
+      ],
+      "local": false
+    }
+  ]
+}

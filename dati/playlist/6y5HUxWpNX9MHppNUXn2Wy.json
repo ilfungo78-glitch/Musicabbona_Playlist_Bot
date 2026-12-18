@@ -1,0 +1,189 @@
+{
+  "spotify_id": "6y5HUxWpNX9MHppNUXn2Wy",
+  "name": "Musicabbona - 7 x 7 - 2025/04/18",
+  "description": "A cura di Bartolo Mancuso",
+  "spotify_url": "https://open.spotify.com/playlist/6y5HUxWpNX9MHppNUXn2Wy",
+  "snapshot_id": "AAAACjNKfvW8pJkWzwL9Ua4TLgI59Yt8",
+  "detected_at": "2026-12-18T01:37:03+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "hardcore hip hop",
+    "rap",
+    "alternative rap",
+    "boom bap",
+    "conscious hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7kfoaY852LugKcwjUDPdkS",
+      "type": "track",
+      "title": "Intro",
+      "artists": [
+        "Rosa White"
+      ],
+      "artist_ids": [
+        "2agskCTMI2qQlg7yEPTntQ"
+      ],
+      "album": "Ossidiana",
+      "album_id": "7f9mLD8eu8r31WpxsMLdGh",
+      "album_release_date": "2018-11-10",
+      "duration_ms": 133590,
+      "isrc": "QZES71820336",
+      "spotify_url": "https://open.spotify.com/track/7kfoaY852LugKcwjUDPdkS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396a71661f1589c7e327b7ad5",
+        "https://i.scdn.co/image/ab67616d00001e0296a71661f1589c7e327b7ad5",
+        "https://i.scdn.co/image/ab67616d0000485196a71661f1589c7e327b7ad5"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6cNKQMBHY9Yt94fDQVA94t",
+      "type": "track",
+      "title": "S.U.N.S.H.I.N.E.",
+      "artists": [
+        "Rancore",
+        "DJ Myke"
+      ],
+      "artist_ids": [
+        "5DkmrXKeWgDS86KKEw45o6",
+        "0agw9rAVju2v0Ot1OHYt7O"
+      ],
+      "album": "S.U.N.S.H.I.N.E.",
+      "album_id": "2rBPoiJrMVtV74pQK5zGQ0",
+      "album_release_date": "2015-07-16",
+      "duration_ms": 473322,
+      "isrc": "ITO031500001",
+      "spotify_url": "https://open.spotify.com/track/6cNKQMBHY9Yt94fDQVA94t",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba6b66e57ab3b8f3a9d05695",
+        "https://i.scdn.co/image/ab67616d00001e02ba6b66e57ab3b8f3a9d05695",
+        "https://i.scdn.co/image/ab67616d00004851ba6b66e57ab3b8f3a9d05695"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6DUO3HK4paBwcAxn3LQl2m",
+      "type": "track",
+      "title": "American Made",
+      "artists": [
+        "Lordz Of Brooklyn"
+      ],
+      "artist_ids": [
+        "1vB0OxIN5EkOy1ecfizFL3"
+      ],
+      "album": "All In The Family",
+      "album_id": "28WT8i2pKzLxk7qUJhVkcl",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 204960,
+      "isrc": "USSM10902365",
+      "spotify_url": "https://open.spotify.com/track/6DUO3HK4paBwcAxn3LQl2m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734be688d9056e85564d8ca117",
+        "https://i.scdn.co/image/ab67616d00001e024be688d9056e85564d8ca117",
+        "https://i.scdn.co/image/ab67616d000048514be688d9056e85564d8ca117"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6AknCCsxOsrJ2mkSdCtET1",
+      "type": "track",
+      "title": "Agust D",
+      "artists": [
+        "Agust D"
+      ],
+      "artist_ids": [
+        "5RmQ8k4l3HZ8JoPb4mNsML"
+      ],
+      "album": "Agust D",
+      "album_id": "1qHUxg0YIm6caZQrDJvDdk",
+      "album_release_date": "2016-08-16",
+      "duration_ms": 234082,
+      "isrc": "USA2P2316842",
+      "spotify_url": "https://open.spotify.com/track/6AknCCsxOsrJ2mkSdCtET1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d50c63294b5dd4f6b7f79429",
+        "https://i.scdn.co/image/ab67616d00001e02d50c63294b5dd4f6b7f79429",
+        "https://i.scdn.co/image/ab67616d00004851d50c63294b5dd4f6b7f79429"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "28AvvchUP85ihRe9xCzcfB",
+      "type": "track",
+      "title": "Da Joint",
+      "artists": [
+        "EPMD"
+      ],
+      "artist_ids": [
+        "3zpKjsMg2gw1St5WcWoUJN"
+      ],
+      "album": "Back In Business",
+      "album_id": "1Qt9lGRPR8IVorUnjscB3u",
+      "album_release_date": "1997-09-16",
+      "duration_ms": 208360,
+      "isrc": "USRL19700573",
+      "spotify_url": "https://open.spotify.com/track/28AvvchUP85ihRe9xCzcfB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730b32162c6f11792784b93ca6",
+        "https://i.scdn.co/image/ab67616d00001e020b32162c6f11792784b93ca6",
+        "https://i.scdn.co/image/ab67616d000048510b32162c6f11792784b93ca6"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "16iug9bP0ijjeABppD14QJ",
+      "type": "track",
+      "title": "Paura??!",
+      "artists": [
+        "Kaos"
+      ],
+      "artist_ids": [
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "-/-/-/-/-(L'attesa)",
+      "album_id": "2waIIOam7135wbnonjurOS",
+      "album_release_date": "2000-01-05",
+      "duration_ms": 257105,
+      "isrc": "TCABL1394152",
+      "spotify_url": "https://open.spotify.com/track/16iug9bP0ijjeABppD14QJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f7eec68c9f587d8844d9385",
+        "https://i.scdn.co/image/ab67616d00001e023f7eec68c9f587d8844d9385",
+        "https://i.scdn.co/image/ab67616d000048513f7eec68c9f587d8844d9385"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "66IQDeNfl4Lu0LamXmyJ9f",
+      "type": "track",
+      "title": "Cinquième soleil",
+      "artists": [
+        "Keny Arkana"
+      ],
+      "artist_ids": [
+        "0Q5EUbHvUWlYpSwmKKbUSF"
+      ],
+      "album": "Désobéissance",
+      "album_id": "66L2kn3kYP5k1RN2ZHI4Jv",
+      "album_release_date": "2008-04-07",
+      "duration_ms": 411506,
+      "isrc": "FR6P10800260",
+      "spotify_url": "https://open.spotify.com/track/66IQDeNfl4Lu0LamXmyJ9f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5ba2f7aa1f57a338155f3ab",
+        "https://i.scdn.co/image/ab67616d00001e02f5ba2f7aa1f57a338155f3ab",
+        "https://i.scdn.co/image/ab67616d00004851f5ba2f7aa1f57a338155f3ab"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "spotify_id": "0VzrswDsWzUi2EXSF5zqPv",
+  "name": "Deriva 024",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/0VzrswDsWzUi2EXSF5zqPv",
+  "snapshot_id": "AAAACNqn9Nnk+DNxJpW1vjMQfTLoM3dl",
+  "detected_at": "2026-12-18T01:47:01+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-hardcore",
+    "screamo",
+    "hardcore",
+    "emo",
+    "emocore",
+    "experimental"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2KIfZC3EHO37bRRtO2POJt",
+      "type": "track",
+      "title": "pulpit",
+      "artists": [
+        "Old Gray"
+      ],
+      "artist_ids": [
+        "6s42sZbLh06iCqpdOs1J2Y"
+      ],
+      "album": "Slow Burn",
+      "album_id": "0exCfaGQmJPDh0NjUCAJok",
+      "album_release_date": "2016-12-09",
+      "duration_ms": 75818,
+      "isrc": "TCACS1657443",
+      "spotify_url": "https://open.spotify.com/track/2KIfZC3EHO37bRRtO2POJt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5d58307c738eb4991805624",
+        "https://i.scdn.co/image/ab67616d00001e02f5d58307c738eb4991805624",
+        "https://i.scdn.co/image/ab67616d00004851f5d58307c738eb4991805624"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6xUSgnDRwj5UoTsgBY6A6G",
+      "type": "track",
+      "title": "Girl's Got A Face Like Murder",
+      "artists": [
+        "Fear Before The March Of Flames"
+      ],
+      "artist_ids": [
+        "4sGnh5atNR6I2OHURlmlMq"
+      ],
+      "album": "Odd How People Shake",
+      "album_id": "11CvXBGaIQeP8bmxRhPcwB",
+      "album_release_date": "2003-06-17",
+      "duration_ms": 116133,
+      "isrc": "USEK70302404",
+      "spotify_url": "https://open.spotify.com/track/6xUSgnDRwj5UoTsgBY6A6G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27314b9b650c8c4100514f2f14b",
+        "https://i.scdn.co/image/ab67616d00001e0214b9b650c8c4100514f2f14b",
+        "https://i.scdn.co/image/ab67616d0000485114b9b650c8c4100514f2f14b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "65e1XVh1Q3CKpDFYiAWKtP",
+      "type": "track",
+      "title": "Panorama",
+      "artists": [
+        "Children of Fall"
+      ],
+      "artist_ids": [
+        "3nObMfqDBJUUXojjU2kyzp"
+      ],
+      "album": "Bonjour Tristesse",
+      "album_id": "4kanBW5Umv2uTFqJvLhBuB",
+      "album_release_date": "2005-03-11",
+      "duration_ms": 288146,
+      "isrc": "uscgj1444955",
+      "spotify_url": "https://open.spotify.com/track/65e1XVh1Q3CKpDFYiAWKtP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273883dae6881931395ffb9e334",
+        "https://i.scdn.co/image/ab67616d00001e02883dae6881931395ffb9e334",
+        "https://i.scdn.co/image/ab67616d00004851883dae6881931395ffb9e334"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0iKCTKxqRCJJi7XcbhPk0y",
+      "type": "track",
+      "title": "Not in My Name",
+      "artists": [
+        "Majority Rule"
+      ],
+      "artist_ids": [
+        "0m8LdPaYngBiO35DsxjcfS"
+      ],
+      "album": "Document 12",
+      "album_id": "0lPNK5BFBPhWxZtGK9Vnuc",
+      "album_release_date": "2002-07-23",
+      "duration_ms": 294240,
+      "isrc": "QM6N21706734",
+      "spotify_url": "https://open.spotify.com/track/0iKCTKxqRCJJi7XcbhPk0y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308e8c83f6f02e69be2c8e9fa",
+        "https://i.scdn.co/image/ab67616d00001e0208e8c83f6f02e69be2c8e9fa",
+        "https://i.scdn.co/image/ab67616d0000485108e8c83f6f02e69be2c8e9fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3VFgV8YrcUoJDGc6mFpqyY",
+      "type": "track",
+      "title": "Rather Be Dead",
+      "artists": [
+        "Refused"
+      ],
+      "artist_ids": [
+        "5sdxGvwxI1TkTA6Pu2jnTb"
+      ],
+      "album": "Songs to Fan the Flames of Discontent",
+      "album_id": "7pUnB7fz8UVMbXRsMIx9ML",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 194426,
+      "isrc": "SEUHA9600101",
+      "spotify_url": "https://open.spotify.com/track/3VFgV8YrcUoJDGc6mFpqyY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f703f19c3b5ac5b990232f88",
+        "https://i.scdn.co/image/ab67616d00001e02f703f19c3b5ac5b990232f88",
+        "https://i.scdn.co/image/ab67616d00004851f703f19c3b5ac5b990232f88"
+      ],
+      "local": false
+    }
+  ]
+}

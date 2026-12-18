@@ -1,0 +1,963 @@
+{
+  "spotify_id": "0aV1AJ1OWIk89ve4XPzxNv",
+  "name": "Musicabbona 02 -  vintage",
+  "description": "Qui sono finite le prime condivisioni di brani del millennio scorso",
+  "spotify_url": "https://open.spotify.com/playlist/0aV1AJ1OWIk89ve4XPzxNv",
+  "snapshot_id": "AAAALhBC+Nx5QbMV3wst3RWI4lET5f66",
+  "detected_at": "2026-12-18T02:30:37+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "pop",
+    "rock",
+    "blues",
+    "singer-songwriter",
+    "soul"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4i7y29WSOKTEyYAwBGaU07",
+      "type": "track",
+      "title": "Malamore - 3S Take1",
+      "artists": [
+        "Enzo Carella"
+      ],
+      "artist_ids": [
+        "5OJ0DNeHpHq7b6fHWRaPp9"
+      ],
+      "album": "Barbara e altri Carella",
+      "album_id": "21F0EWtwLcajf9MFKn1Tdo",
+      "album_release_date": "1979",
+      "duration_ms": 199840,
+      "isrc": "ITB008470832",
+      "spotify_url": "https://open.spotify.com/track/4i7y29WSOKTEyYAwBGaU07",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f03dbc81a2e97d79c75bb8a8",
+        "https://i.scdn.co/image/ab67616d00001e02f03dbc81a2e97d79c75bb8a8",
+        "https://i.scdn.co/image/ab67616d00004851f03dbc81a2e97d79c75bb8a8"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0Dp10PzmS62GXD61Y4BTpa",
+      "type": "track",
+      "title": "A Berlino... Va Bene - Remastered 2017",
+      "artists": [
+        "Garbo"
+      ],
+      "artist_ids": [
+        "7klJT9ZfZwUiXaprwIxbso"
+      ],
+      "album": "A Berlino... Va Bene",
+      "album_id": "08Ar7kwlW7myxRhGMVteDo",
+      "album_release_date": "2017-09-15",
+      "duration_ms": 244866,
+      "isrc": "ITUM71700972",
+      "spotify_url": "https://open.spotify.com/track/0Dp10PzmS62GXD61Y4BTpa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ab2ab9e43dcae2a86a756caf",
+        "https://i.scdn.co/image/ab67616d00001e02ab2ab9e43dcae2a86a756caf",
+        "https://i.scdn.co/image/ab67616d00004851ab2ab9e43dcae2a86a756caf"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6Iwh2aHXJRTYsLnxU1J8TY",
+      "type": "track",
+      "title": "Io Non Piango",
+      "artists": [
+        "Franco Califano"
+      ],
+      "artist_ids": [
+        "1Bkzb6WJ348VTlTrnJuqIz"
+      ],
+      "album": "Franco Califano",
+      "album_id": "5ZDf2XUrac5dQKrkLG3fxl",
+      "album_release_date": "2000-11-25",
+      "duration_ms": 172000,
+      "isrc": "ITB007770546",
+      "spotify_url": "https://open.spotify.com/track/6Iwh2aHXJRTYsLnxU1J8TY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318c03d7a8206f4c565f89fd9",
+        "https://i.scdn.co/image/ab67616d00001e0218c03d7a8206f4c565f89fd9",
+        "https://i.scdn.co/image/ab67616d0000485118c03d7a8206f4c565f89fd9"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2JOJBxwRHWYcdXiOxZmoFv",
+      "type": "track",
+      "title": "Minnie the Moocher (Theme Song)",
+      "artists": [
+        "Cab Calloway"
+      ],
+      "artist_ids": [
+        "03cwCzIWQ8BRmXjGPDAL04"
+      ],
+      "album": "Best Of The Big Bands",
+      "album_id": "2EY7dWuTxkOrm4CDllJmZk",
+      "album_release_date": "1989",
+      "duration_ms": 194133,
+      "isrc": "USSM10026333",
+      "spotify_url": "https://open.spotify.com/track/2JOJBxwRHWYcdXiOxZmoFv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b39f51cebeac12f8977e4200",
+        "https://i.scdn.co/image/ab67616d00001e02b39f51cebeac12f8977e4200",
+        "https://i.scdn.co/image/ab67616d00004851b39f51cebeac12f8977e4200"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4doriH8kJ7AGMWZYtSVXEt",
+      "type": "track",
+      "title": "Hang 'Em High",
+      "artists": [
+        "Jackie Mittoo"
+      ],
+      "artist_ids": [
+        "6UTUjmko5raD927Hbx960a"
+      ],
+      "album": "Soul Jazz Records presents STUDIO ONE FUNK",
+      "album_id": "4qPgrgV1NcHRoxN3ZLE0C5",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 231480,
+      "isrc": "GBHWT0500219",
+      "spotify_url": "https://open.spotify.com/track/4doriH8kJ7AGMWZYtSVXEt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d379e6f255368f596ea090d",
+        "https://i.scdn.co/image/ab67616d00001e027d379e6f255368f596ea090d",
+        "https://i.scdn.co/image/ab67616d000048517d379e6f255368f596ea090d"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0aV2IIKsqAq6IRwcuSMZBS",
+      "type": "track",
+      "title": "Corso Buenos Aires",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Come E' Profondo Il Mare",
+      "album_id": "4oPGvQbkyAwifMQWeIPl4s",
+      "album_release_date": "1977-02-22",
+      "duration_ms": 280848,
+      "isrc": "ITB007700963",
+      "spotify_url": "https://open.spotify.com/track/0aV2IIKsqAq6IRwcuSMZBS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379750137a39be25e07f5324d",
+        "https://i.scdn.co/image/ab67616d00001e0279750137a39be25e07f5324d",
+        "https://i.scdn.co/image/ab67616d0000485179750137a39be25e07f5324d"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5TTCGeFbhFdkAtRa8pUEOv",
+      "type": "track",
+      "title": "Jodi E La Scimmietta",
+      "artists": [
+        "Antonello Venditti"
+      ],
+      "artist_ids": [
+        "3hYLJPJuDyblFKersEaFd6"
+      ],
+      "album": "Ullalla",
+      "album_id": "1RSK8cON5u3ML2JQCGhDDc",
+      "album_release_date": "1976-02-15",
+      "duration_ms": 392133,
+      "isrc": "ITB007600682",
+      "spotify_url": "https://open.spotify.com/track/5TTCGeFbhFdkAtRa8pUEOv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739d4410605f7ade15826a15d5",
+        "https://i.scdn.co/image/ab67616d00001e029d4410605f7ade15826a15d5",
+        "https://i.scdn.co/image/ab67616d000048519d4410605f7ade15826a15d5"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5NqnaC3uh3SotSBdkkwekV",
+      "type": "track",
+      "title": "Cara droga",
+      "artists": [
+        "Franco Simone"
+      ],
+      "artist_ids": [
+        "1u2U27ckhq5LxPzOy3ZHoa"
+      ],
+      "album": "Italian Classics: Franco Simone Collection, Vol. 2",
+      "album_id": "5AlJMqnvJdIbeY0qPbhp4n",
+      "album_release_date": "2010-01-09",
+      "duration_ms": 215628,
+      "isrc": "ITA647700493",
+      "spotify_url": "https://open.spotify.com/track/5NqnaC3uh3SotSBdkkwekV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5019d405ae2a6b2cafd52e3",
+        "https://i.scdn.co/image/ab67616d00001e02c5019d405ae2a6b2cafd52e3",
+        "https://i.scdn.co/image/ab67616d00004851c5019d405ae2a6b2cafd52e3"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6w2lmfIYSkF2kFOyRKna63",
+      "type": "track",
+      "title": "E la chiamano estate",
+      "artists": [
+        "Bruno Martino"
+      ],
+      "artist_ids": [
+        "7lvbHG1Uu4BcTYWqaqOpwi"
+      ],
+      "album": "Bruno Martino",
+      "album_id": "2lV4iazOInJAXKPJrDTM6y",
+      "album_release_date": "2001-03-14",
+      "duration_ms": 224733,
+      "isrc": "ITB007271231",
+      "spotify_url": "https://open.spotify.com/track/6w2lmfIYSkF2kFOyRKna63",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307e99d6e552a2238509f2b37",
+        "https://i.scdn.co/image/ab67616d00001e0207e99d6e552a2238509f2b37",
+        "https://i.scdn.co/image/ab67616d0000485107e99d6e552a2238509f2b37"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1kPBT8S2wJFNAyBMnGVZgL",
+      "type": "track",
+      "title": "I'd Rather Go Blind",
+      "artists": [
+        "Etta James"
+      ],
+      "artist_ids": [
+        "0iOVhN3tnSvgDbcg25JoJb"
+      ],
+      "album": "Tell Mama",
+      "album_id": "4ReJ59T4YxC62WkfyVTWpr",
+      "album_release_date": "1968-04-18",
+      "duration_ms": 156653,
+      "isrc": "USMC16746346",
+      "spotify_url": "https://open.spotify.com/track/1kPBT8S2wJFNAyBMnGVZgL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737649604d1b27be1c78c466e9",
+        "https://i.scdn.co/image/ab67616d00001e027649604d1b27be1c78c466e9",
+        "https://i.scdn.co/image/ab67616d000048517649604d1b27be1c78c466e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0KOE1hat4SIer491XKk4Pa",
+      "type": "track",
+      "title": "A Change Is Gonna Come",
+      "artists": [
+        "Sam Cooke"
+      ],
+      "artist_ids": [
+        "6hnWRPzGGKiapVX1UCdEAC"
+      ],
+      "album": "Ain't That Good News",
+      "album_id": "2NFd4ApYFitFtJhGTSfDdP",
+      "album_release_date": "1964-03-01",
+      "duration_ms": 191160,
+      "isrc": "USA176420220",
+      "spotify_url": "https://open.spotify.com/track/0KOE1hat4SIer491XKk4Pa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737329db55d8ec4e851b694aa1",
+        "https://i.scdn.co/image/ab67616d00001e027329db55d8ec4e851b694aa1",
+        "https://i.scdn.co/image/ab67616d000048517329db55d8ec4e851b694aa1"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "63xdwScd1Ai1GigAwQxE8y",
+      "type": "track",
+      "title": "Let's Stay Together",
+      "artists": [
+        "Al Green"
+      ],
+      "artist_ids": [
+        "3dkbV4qihUeMsqN4vBGg93"
+      ],
+      "album": "Let's Stay Together",
+      "album_id": "58eMx3QrTkiRmGGbSz2XL0",
+      "album_release_date": "1972",
+      "duration_ms": 199396,
+      "isrc": "US2HK0913701",
+      "spotify_url": "https://open.spotify.com/track/63xdwScd1Ai1GigAwQxE8y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a1fc113a6858d0824d9aaf38",
+        "https://i.scdn.co/image/ab67616d00001e02a1fc113a6858d0824d9aaf38",
+        "https://i.scdn.co/image/ab67616d00004851a1fc113a6858d0824d9aaf38"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1RHsmfhU7x3uW7X1FcMpxF",
+      "type": "track",
+      "title": "Ahi Maria",
+      "artists": [
+        "Rino Gaetano"
+      ],
+      "artist_ids": [
+        "5RRPSRJpISAWEPOeSfYuhV"
+      ],
+      "album": "Resta Vile Maschio, Dove Vai",
+      "album_id": "6JsAcLYwZx7DpaB7FaHXBo",
+      "album_release_date": "1979-03-21",
+      "duration_ms": 335957,
+      "isrc": "ITB007900802",
+      "spotify_url": "https://open.spotify.com/track/1RHsmfhU7x3uW7X1FcMpxF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c4eb412bbb4a8db1b9c9d44",
+        "https://i.scdn.co/image/ab67616d00001e020c4eb412bbb4a8db1b9c9d44",
+        "https://i.scdn.co/image/ab67616d000048510c4eb412bbb4a8db1b9c9d44"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5UwtYhAuYDyV9QoeOPoHLa",
+      "type": "track",
+      "title": "Ta ra ta ta",
+      "artists": [
+        "Mina"
+      ],
+      "artist_ids": [
+        "3HL1CyOnDLFJo1Rr8YBlKy"
+      ],
+      "album": "Studio Uno '66",
+      "album_id": "5VJwsvkoleg0ueybquIjT1",
+      "album_release_date": "1966",
+      "duration_ms": 129785,
+      "isrc": "ITA646600144",
+      "spotify_url": "https://open.spotify.com/track/5UwtYhAuYDyV9QoeOPoHLa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ad3795dc48fb790c5e103036",
+        "https://i.scdn.co/image/ab67616d00001e02ad3795dc48fb790c5e103036",
+        "https://i.scdn.co/image/ab67616d00004851ad3795dc48fb790c5e103036"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3YrkBKiYOmY8TBj3HMKTmi",
+      "type": "track",
+      "title": "Oggi non è domani",
+      "artists": [
+        "Enzo Carella"
+      ],
+      "artist_ids": [
+        "5OJ0DNeHpHq7b6fHWRaPp9"
+      ],
+      "album": "Oggi non è domani",
+      "album_id": "0iMOiARYpU5qnzd4Oj3jsH",
+      "album_release_date": "2007-05-18",
+      "duration_ms": 253293,
+      "isrc": "ITB000600720",
+      "spotify_url": "https://open.spotify.com/track/3YrkBKiYOmY8TBj3HMKTmi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc250673775cafb2e115b3a5",
+        "https://i.scdn.co/image/ab67616d00001e02fc250673775cafb2e115b3a5",
+        "https://i.scdn.co/image/ab67616d00004851fc250673775cafb2e115b3a5"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1Ie9q5GMkbBjUtvNKS1P2X",
+      "type": "track",
+      "title": "Io Canterò Politico",
+      "artists": [
+        "Bruno Lauzi"
+      ],
+      "artist_ids": [
+        "69lP1pS5aRVxgyvi0uOYbg"
+      ],
+      "album": "Un'ora con...",
+      "album_id": "1y8LN0l34vW03WQskKSGxd",
+      "album_release_date": "2012-09-25",
+      "duration_ms": 152640,
+      "isrc": "ITB007700766",
+      "spotify_url": "https://open.spotify.com/track/1Ie9q5GMkbBjUtvNKS1P2X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ae96c64707654236e884e6d",
+        "https://i.scdn.co/image/ab67616d00001e023ae96c64707654236e884e6d",
+        "https://i.scdn.co/image/ab67616d000048513ae96c64707654236e884e6d"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "1Alz6Yn0NVhbm9Qy0zfEy3",
+      "type": "track",
+      "title": "Cuando Tenga la Tierra",
+      "artists": [
+        "Mercedes Sosa"
+      ],
+      "artist_ids": [
+        "2HvyR5FsU37QMqVzIbGwl7"
+      ],
+      "album": "La Negra - The Definitive Collection",
+      "album_id": "0a46V30Rb49IYla0NQQaqe",
+      "album_release_date": "2011-08-29",
+      "duration_ms": 252520,
+      "isrc": "ARF097300007",
+      "spotify_url": "https://open.spotify.com/track/1Alz6Yn0NVhbm9Qy0zfEy3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273862ab2326bbd5ad648c8f636",
+        "https://i.scdn.co/image/ab67616d00001e02862ab2326bbd5ad648c8f636",
+        "https://i.scdn.co/image/ab67616d00004851862ab2326bbd5ad648c8f636"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "1zxwRYrGhHr6wD5Gbpi770",
+      "type": "track",
+      "title": "This Is My Life (La Vita)",
+      "artists": [
+        "Shirley Bassey"
+      ],
+      "artist_ids": [
+        "090VebphoycdEyH165iMqc"
+      ],
+      "album": "This Is My Life",
+      "album_id": "5zaGnEAhkZRxNEbj4j2FDN",
+      "album_release_date": "1968-01-01",
+      "duration_ms": 196906,
+      "isrc": "USEM39500108",
+      "spotify_url": "https://open.spotify.com/track/1zxwRYrGhHr6wD5Gbpi770",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be2a41afb21dba7b9aa34829",
+        "https://i.scdn.co/image/ab67616d00001e02be2a41afb21dba7b9aa34829",
+        "https://i.scdn.co/image/ab67616d00004851be2a41afb21dba7b9aa34829"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3LhSWvr02ZOYL5IMd3nm1t",
+      "type": "track",
+      "title": "Gianna",
+      "artists": [
+        "Rino Gaetano"
+      ],
+      "artist_ids": [
+        "5RRPSRJpISAWEPOeSfYuhV"
+      ],
+      "album": "Nuntereggae Più",
+      "album_id": "3WwM7Hzi7soS5ZHUqCQvhT",
+      "album_release_date": "1978-09-01",
+      "duration_ms": 233000,
+      "isrc": "ITB008400565",
+      "spotify_url": "https://open.spotify.com/track/3LhSWvr02ZOYL5IMd3nm1t",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e17eb3b43553fe4b10830100",
+        "https://i.scdn.co/image/ab67616d00001e02e17eb3b43553fe4b10830100",
+        "https://i.scdn.co/image/ab67616d00004851e17eb3b43553fe4b10830100"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "2sFOegO2VgjXG02V30XAdO",
+      "type": "track",
+      "title": "Sciuri sciuri",
+      "artists": [
+        "Gabriella Ferri"
+      ],
+      "artist_ids": [
+        "1jCCF3u76pcirD53yGxstE"
+      ],
+      "album": "Sciuri sciuri - Vitti 'na crozza",
+      "album_id": "5FM98qshWEUnV8QQ1aiOm2",
+      "album_release_date": "1964-01-01",
+      "duration_ms": 167418,
+      "isrc": "ITN731690572",
+      "spotify_url": "https://open.spotify.com/track/2sFOegO2VgjXG02V30XAdO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e7c4e1ecd19063610cf700f",
+        "https://i.scdn.co/image/ab67616d00001e026e7c4e1ecd19063610cf700f",
+        "https://i.scdn.co/image/ab67616d000048516e7c4e1ecd19063610cf700f"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "1p68C7iUT7tbrujS4oRHGF",
+      "type": "track",
+      "title": "It Ain't Gonna Work",
+      "artists": [
+        "Joe Tex"
+      ],
+      "artist_ids": [
+        "5TbXjzD8tYgMD5JU2g2F8q"
+      ],
+      "album": "The Funk Collection: Vol. 4",
+      "album_id": "1TtPjUVDGhvAsOeWBLQOvM",
+      "album_release_date": "2013-11-19",
+      "duration_ms": 185837,
+      "isrc": "USJGN0802980",
+      "spotify_url": "https://open.spotify.com/track/1p68C7iUT7tbrujS4oRHGF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc8cd1a05aea412e957245e1",
+        "https://i.scdn.co/image/ab67616d00001e02bc8cd1a05aea412e957245e1",
+        "https://i.scdn.co/image/ab67616d00004851bc8cd1a05aea412e957245e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "7z8k3RfRusbuAV4EGLFQO9",
+      "type": "track",
+      "title": "Coração Do Mar",
+      "artists": [
+        "Elza Soares"
+      ],
+      "artist_ids": [
+        "4cn4gMq0KXORHeYA45PcBi"
+      ],
+      "album": "A mulher do fim do mundo (The Woman at the End of the World)",
+      "album_id": "04oZYBMy7UzHp49OAuOlFl",
+      "album_release_date": "2016-06-10",
+      "duration_ms": 81840,
+      "isrc": "BRGK41500011",
+      "spotify_url": "https://open.spotify.com/track/7z8k3RfRusbuAV4EGLFQO9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e13227869cbd5a88271cc757",
+        "https://i.scdn.co/image/ab67616d00001e02e13227869cbd5a88271cc757",
+        "https://i.scdn.co/image/ab67616d00004851e13227869cbd5a88271cc757"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "7C61eLVtmzLTR2Oo2J7Pl5",
+      "type": "track",
+      "title": "Ma che buffa che sei",
+      "artists": [
+        "Piero Ciampi"
+      ],
+      "artist_ids": [
+        "1TCxiJqttWjWeHXtO10Scu"
+      ],
+      "album": "Bobo Rondelli canta Piero Ciampi",
+      "album_id": "0hoS1dRAUKA9yEeCAC9xmt",
+      "album_release_date": "2016-03-11",
+      "duration_ms": 172466,
+      "isrc": "ITB008400307",
+      "spotify_url": "https://open.spotify.com/track/7C61eLVtmzLTR2Oo2J7Pl5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d452509fbaf1716eed47cdc6",
+        "https://i.scdn.co/image/ab67616d00001e02d452509fbaf1716eed47cdc6",
+        "https://i.scdn.co/image/ab67616d00004851d452509fbaf1716eed47cdc6"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "1DX6HpaNraMgKByqcybz1p",
+      "type": "track",
+      "title": "Ha tutte le carte in regola",
+      "artists": [
+        "Piero Ciampi"
+      ],
+      "artist_ids": [
+        "1TCxiJqttWjWeHXtO10Scu"
+      ],
+      "album": "Andare Camminare Lavorare",
+      "album_id": "61d8ZmBc0QwFjIjyUQ9e82",
+      "album_release_date": "2001-07-17",
+      "duration_ms": 221640,
+      "isrc": "ITB008400317",
+      "spotify_url": "https://open.spotify.com/track/1DX6HpaNraMgKByqcybz1p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273524512bb67a6c148d0e2f3d9",
+        "https://i.scdn.co/image/ab67616d00001e02524512bb67a6c148d0e2f3d9",
+        "https://i.scdn.co/image/ab67616d00004851524512bb67a6c148d0e2f3d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "0uLTrtB3YjBruC38wPQO93",
+      "type": "track",
+      "title": "Borghesia - 2006 Digital Remaster",
+      "artists": [
+        "Claudio Lolli"
+      ],
+      "artist_ids": [
+        "6x919AU6p0wfsUAdWV6M5K"
+      ],
+      "album": "Aspettando Godot",
+      "album_id": "3jMshSTmKL3fZAml6GDq5T",
+      "album_release_date": "1972-02-22",
+      "duration_ms": 332173,
+      "isrc": "ITD000600400",
+      "spotify_url": "https://open.spotify.com/track/0uLTrtB3YjBruC38wPQO93",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e144b7379472831785d1bf9c",
+        "https://i.scdn.co/image/ab67616d00001e02e144b7379472831785d1bf9c",
+        "https://i.scdn.co/image/ab67616d00004851e144b7379472831785d1bf9c"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "0TSl7L0lPkLmmGZisZ9TZo",
+      "type": "track",
+      "title": "Un bimbo sul Leone (with Adriano Celentano)",
+      "artists": [
+        "Fiorella Mannoia",
+        "Adriano Celentano"
+      ],
+      "artist_ids": [
+        "5VxhGHbcuvqTLRUWzBUN8L",
+        "1yq9UuPp5DIb5w6eswGbKV"
+      ],
+      "album": "Fiorella",
+      "album_id": "2UAZKaxzqIAVFbEbcPCxUd",
+      "album_release_date": "2014-11-20",
+      "duration_ms": 249613,
+      "isrc": "ITAK71400022",
+      "spotify_url": "https://open.spotify.com/track/0TSl7L0lPkLmmGZisZ9TZo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a8ca3c9f1a4fcc959647f66",
+        "https://i.scdn.co/image/ab67616d00001e028a8ca3c9f1a4fcc959647f66",
+        "https://i.scdn.co/image/ab67616d000048518a8ca3c9f1a4fcc959647f66"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "3GovYjetTL228Pnjc6434s",
+      "type": "track",
+      "title": "Quizas, Quizas, Quizas (Perhaps, Perhaps, Perhaps) - Remastered 2003",
+      "artists": [
+        "Nat King Cole"
+      ],
+      "artist_ids": [
+        "7v4imS0moSyGdXyLgVTIV7"
+      ],
+      "album": "The Classic Singles",
+      "album_id": "0wy2RgqPtPVDgMHsBprY7I",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 164573,
+      "isrc": "USCA20300589",
+      "spotify_url": "https://open.spotify.com/track/3GovYjetTL228Pnjc6434s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731de1fdcb1188126fccdcbce6",
+        "https://i.scdn.co/image/ab67616d00001e021de1fdcb1188126fccdcbce6",
+        "https://i.scdn.co/image/ab67616d000048511de1fdcb1188126fccdcbce6"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "4OAjziGAAAWPzlVg6jt96s",
+      "type": "track",
+      "title": "María Mi Amor",
+      "artists": [
+        "Pablo Abraira"
+      ],
+      "artist_ids": [
+        "6QnIyyQUQv86IVvflNtw5S"
+      ],
+      "album": "30 de Febrero",
+      "album_id": "15FJCQ2sZEaJLC9eo9TOFD",
+      "album_release_date": "1977",
+      "duration_ms": 231613,
+      "isrc": "ESA011401976",
+      "spotify_url": "https://open.spotify.com/track/4OAjziGAAAWPzlVg6jt96s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ad1f56ebe07354833b60caf9",
+        "https://i.scdn.co/image/ab67616d00001e02ad1f56ebe07354833b60caf9",
+        "https://i.scdn.co/image/ab67616d00004851ad1f56ebe07354833b60caf9"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "3sSi7rkknbzSNc02yac6Tz",
+      "type": "track",
+      "title": "Pezzi di vetro",
+      "artists": [
+        "Francesco De Gregori"
+      ],
+      "artist_ids": [
+        "16FJYC4FqKhZXiXIzMI4ul"
+      ],
+      "album": "Rimmel",
+      "album_id": "5c1TMPBpOc4qJebACcOm7K",
+      "album_release_date": "1975-11-27",
+      "duration_ms": 187733,
+      "isrc": "ITB007401290",
+      "spotify_url": "https://open.spotify.com/track/3sSi7rkknbzSNc02yac6Tz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27361f0a08db269d1d99e913a58",
+        "https://i.scdn.co/image/ab67616d00001e0261f0a08db269d1d99e913a58",
+        "https://i.scdn.co/image/ab67616d0000485161f0a08db269d1d99e913a58"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "1Sr4RnfU7JVaRKuhNrfI5h",
+      "type": "track",
+      "title": "La voglia, la pazzia (Se ela quisesse)",
+      "artists": [
+        "Ornella Vanoni",
+        "Toquinho",
+        "Vinícius de Moraes"
+      ],
+      "artist_ids": [
+        "4MR6tQyIrWK82b56cYPBDv",
+        "7rPqFVgJYARiFsLDlN6W6y",
+        "5HlnN6xF2MD87KhGRmCRTd"
+      ],
+      "album": "La voglia la pazzia l'incoscienza l'allegria",
+      "album_id": "5O6YBiSMJZ4qB5opZCJHGH",
+      "album_release_date": "1976-10-25",
+      "duration_ms": 173866,
+      "isrc": "ITR007601026",
+      "spotify_url": "https://open.spotify.com/track/1Sr4RnfU7JVaRKuhNrfI5h",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735a95d4af6138b232cef13e2e",
+        "https://i.scdn.co/image/ab67616d00001e025a95d4af6138b232cef13e2e",
+        "https://i.scdn.co/image/ab67616d000048515a95d4af6138b232cef13e2e"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "3UgWZwO5KqlfujQn53UW3I",
+      "type": "track",
+      "title": "Theme From \"Shaft\"",
+      "artists": [
+        "Isaac Hayes"
+      ],
+      "artist_ids": [
+        "3IKV7o6WPphDB7cCWXaG3E"
+      ],
+      "album": "Top 50 Funk Hits",
+      "album_id": "5OHvSXMjGR0uLscJgDiEuJ",
+      "album_release_date": "2019-08-16",
+      "duration_ms": 276198,
+      "isrc": "USFI87100050",
+      "spotify_url": "https://open.spotify.com/track/3UgWZwO5KqlfujQn53UW3I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732bc7be7fda45648f3d435c82",
+        "https://i.scdn.co/image/ab67616d00001e022bc7be7fda45648f3d435c82",
+        "https://i.scdn.co/image/ab67616d000048512bc7be7fda45648f3d435c82"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "6QNituTkkKGGuhpNuNre5D",
+      "type": "track",
+      "title": "My Name Is Pimp (Mack's Theme)",
+      "artists": [
+        "Big Chief"
+      ],
+      "artist_ids": [
+        "538oTy9TocLBma8h65UA9R"
+      ],
+      "album": "Mack Avenue Skullgame",
+      "album_id": "1tfmztWebzoh5xScPGoMPB",
+      "album_release_date": "1993-09-01",
+      "duration_ms": 258693,
+      "isrc": "USSUB0310313",
+      "spotify_url": "https://open.spotify.com/track/6QNituTkkKGGuhpNuNre5D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc6827a3bf3bb7d91d2113c0",
+        "https://i.scdn.co/image/ab67616d00001e02dc6827a3bf3bb7d91d2113c0",
+        "https://i.scdn.co/image/ab67616d00004851dc6827a3bf3bb7d91d2113c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "4vQPj9Zh7cyoeqEy8oitmz",
+      "type": "track",
+      "title": "(Ain't That) Good News",
+      "artists": [
+        "Sam Cooke"
+      ],
+      "artist_ids": [
+        "6hnWRPzGGKiapVX1UCdEAC"
+      ],
+      "album": "Ain't That Good News",
+      "album_id": "2NFd4ApYFitFtJhGTSfDdP",
+      "album_release_date": "1964-03-01",
+      "duration_ms": 148266,
+      "isrc": "USA176320010",
+      "spotify_url": "https://open.spotify.com/track/4vQPj9Zh7cyoeqEy8oitmz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737329db55d8ec4e851b694aa1",
+        "https://i.scdn.co/image/ab67616d00001e027329db55d8ec4e851b694aa1",
+        "https://i.scdn.co/image/ab67616d000048517329db55d8ec4e851b694aa1"
+      ],
+      "local": false
+    },
+    {
+      "position": 34,
+      "spotify_id": "2fC7IQAPSYMmWKwByJ7bIv",
+      "type": "track",
+      "title": "Niente piu",
+      "artists": [
+        "Léo Ferré"
+      ],
+      "artist_ids": [
+        "6NB0vY1HQgkUpCBsm5eAvo"
+      ],
+      "album": "La Solitudine",
+      "album_id": "768LG38K6io0o3XPbO41Fo",
+      "album_release_date": "2013-01-01",
+      "duration_ms": 226840,
+      "isrc": "FRZ017202180",
+      "spotify_url": "https://open.spotify.com/track/2fC7IQAPSYMmWKwByJ7bIv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739d79e8d576fda8455c04522e",
+        "https://i.scdn.co/image/ab67616d00001e029d79e8d576fda8455c04522e",
+        "https://i.scdn.co/image/ab67616d000048519d79e8d576fda8455c04522e"
+      ],
+      "local": false
+    },
+    {
+      "position": 35,
+      "spotify_id": "0eVqzI49YTsh1HEIPYcX40",
+      "type": "track",
+      "title": "Hello Brother",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "artist_ids": [
+        "19eLuQmk9aCobbVDHc6eek"
+      ],
+      "album": "What A Wonderful World",
+      "album_id": "19UoBHanqMth4tk0rFw5RJ",
+      "album_release_date": "1968",
+      "duration_ms": 209426,
+      "isrc": "USMC19915281",
+      "spotify_url": "https://open.spotify.com/track/0eVqzI49YTsh1HEIPYcX40",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273601c5174eb7d0073bb79764f",
+        "https://i.scdn.co/image/ab67616d00001e02601c5174eb7d0073bb79764f",
+        "https://i.scdn.co/image/ab67616d00004851601c5174eb7d0073bb79764f"
+      ],
+      "local": false
+    },
+    {
+      "position": 36,
+      "spotify_id": "31MOjWj3CT3dCQsMV2b8Wu",
+      "type": "track",
+      "title": "Blue Monday '88",
+      "artists": [
+        "New Order"
+      ],
+      "artist_ids": [
+        "0yNLKJebCb8Aueb54LYya3"
+      ],
+      "album": "The Best of New Order",
+      "album_id": "6cjugjFHB3T1alJxAffyxQ",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 244720,
+      "isrc": "GBANP9400071",
+      "spotify_url": "https://open.spotify.com/track/31MOjWj3CT3dCQsMV2b8Wu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385e36c64e60da20606d89897",
+        "https://i.scdn.co/image/ab67616d00001e0285e36c64e60da20606d89897",
+        "https://i.scdn.co/image/ab67616d0000485185e36c64e60da20606d89897"
+      ],
+      "local": false
+    },
+    {
+      "position": 37,
+      "spotify_id": "6I7TNJP6ZqPxGNUBeNiy14",
+      "type": "track",
+      "title": "Palladium",
+      "artists": [
+        "Weather Report"
+      ],
+      "artist_ids": [
+        "162DCkd8aDKwvjBb74Gu8b"
+      ],
+      "album": "Heavy Weather",
+      "album_id": "2M9F2yYsUvqiBPwUGeNvn1",
+      "album_release_date": "1977-03-01",
+      "duration_ms": 289356,
+      "isrc": "USSM17700265",
+      "spotify_url": "https://open.spotify.com/track/6I7TNJP6ZqPxGNUBeNiy14",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731016655ec3d59ac9b33f8650",
+        "https://i.scdn.co/image/ab67616d00001e021016655ec3d59ac9b33f8650",
+        "https://i.scdn.co/image/ab67616d000048511016655ec3d59ac9b33f8650"
+      ],
+      "local": false
+    },
+    {
+      "position": 38,
+      "spotify_id": "0e91cPm3SlWUMoiwVBxbTb",
+      "type": "track",
+      "title": "Mea Culpa - 2006 Digital Remaster",
+      "artists": [
+        "Brian Eno",
+        "David Byrne"
+      ],
+      "artist_ids": [
+        "7MSUfLeTdDEoZiJPDSBXgi",
+        "20vuBdFblWUo2FCOvUzusB"
+      ],
+      "album": "My Life In The Bush Of Ghosts",
+      "album_id": "1m08xZXMNDVCYU7VgUGsme",
+      "album_release_date": "1981-02-01",
+      "duration_ms": 297560,
+      "isrc": "GBAAA0500385",
+      "spotify_url": "https://open.spotify.com/track/0e91cPm3SlWUMoiwVBxbTb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2f057dd3f3c982fad238bbe",
+        "https://i.scdn.co/image/ab67616d00001e02e2f057dd3f3c982fad238bbe",
+        "https://i.scdn.co/image/ab67616d00004851e2f057dd3f3c982fad238bbe"
+      ],
+      "local": false
+    },
+    {
+      "position": 39,
+      "spotify_id": "4xWHFJR122msba5eMYhefI",
+      "type": "track",
+      "title": "No Tears",
+      "artists": [
+        "Tuxedomoon"
+      ],
+      "artist_ids": [
+        "4zn0m3hBUQVl6Nf36Sb0A6"
+      ],
+      "album": "Desire / No Tears",
+      "album_id": "3NEbXlYYrP9uydRMU83cz5",
+      "album_release_date": "1978",
+      "duration_ms": 339866,
+      "isrc": "BEG207800010",
+      "spotify_url": "https://open.spotify.com/track/4xWHFJR122msba5eMYhefI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c5df5e05d411776eff33062",
+        "https://i.scdn.co/image/ab67616d00001e029c5df5e05d411776eff33062",
+        "https://i.scdn.co/image/ab67616d000048519c5df5e05d411776eff33062"
+      ],
+      "local": false
+    }
+  ]
+}

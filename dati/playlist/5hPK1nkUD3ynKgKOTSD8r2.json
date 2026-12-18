@@ -1,0 +1,343 @@
+{
+  "spotify_id": "5hPK1nkUD3ynKgKOTSD8r2",
+  "name": "Musicabbona 37 - il meglio di gennaio",
+  "description": "",
+  "spotify_url": "https://open.spotify.com/playlist/5hPK1nkUD3ynKgKOTSD8r2",
+  "snapshot_id": "AAAAKl/ZuSC+QUAPlCdWnoB/Sf4XL+xu",
+  "detected_at": "2026-12-18T00:31:56+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "experimental hip hop",
+    "hip hop",
+    "ambient",
+    "art rock",
+    "atmospheric black metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5FJ0uVXFYOvBzclhvrBFU3",
+      "type": "track",
+      "title": "Dream Life",
+      "artists": [
+        "Marta Del Grandi"
+      ],
+      "artist_ids": [
+        "05E477LFSZYN1svLmKnrYh"
+      ],
+      "album": "Dream Life",
+      "album_id": "39X15SMr1uG8aCugIqiHpM",
+      "album_release_date": "2026-01-30",
+      "duration_ms": 240790,
+      "isrc": "GBCKK2581302",
+      "spotify_url": "https://open.spotify.com/track/5FJ0uVXFYOvBzclhvrBFU3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e641aa516914353098bd05e5",
+        "https://i.scdn.co/image/ab67616d00001e02e641aa516914353098bd05e5",
+        "https://i.scdn.co/image/ab67616d00004851e641aa516914353098bd05e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6Rd4gsyAv0VmhzK89dU5Yj",
+      "type": "track",
+      "title": "LLUVIA",
+      "artists": [
+        "GRTSCH",
+        "Karen y Los Remedios"
+      ],
+      "artist_ids": [
+        "0UuPYvwZmo6lXXvi1S5mLK",
+        "6uSvvhlipeAh7lrqB9VTmv"
+      ],
+      "album": "LLUVIA",
+      "album_id": "0FtB0rq1WIiKjr8eBDoxwy",
+      "album_release_date": "2026-01-22",
+      "duration_ms": 221033,
+      "isrc": "MXUM72503419",
+      "spotify_url": "https://open.spotify.com/track/6Rd4gsyAv0VmhzK89dU5Yj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337c070a32f710cfff9d1f442",
+        "https://i.scdn.co/image/ab67616d00001e0237c070a32f710cfff9d1f442",
+        "https://i.scdn.co/image/ab67616d0000485137c070a32f710cfff9d1f442"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "460P7Wb1yUxM79dyIyxhTw",
+      "type": "track",
+      "title": "They're Coming! The Birds!",
+      "artists": [
+        "Ulver"
+      ],
+      "artist_ids": [
+        "6bYFkBNvayh3nGqxcPp7Sv"
+      ],
+      "album": "Neverland",
+      "album_id": "1vOLtrJxMEZi9vkCX3O0Yw",
+      "album_release_date": "2025-12-31",
+      "duration_ms": 173498,
+      "isrc": "DES562612541",
+      "spotify_url": "https://open.spotify.com/track/460P7Wb1yUxM79dyIyxhTw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2b1d40653f0b121cae75b0c",
+        "https://i.scdn.co/image/ab67616d00001e02d2b1d40653f0b121cae75b0c",
+        "https://i.scdn.co/image/ab67616d00004851d2b1d40653f0b121cae75b0c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "17WDLVqhKOT0BYrj7HrggU",
+      "type": "track",
+      "title": "Fed up of Their Lies",
+      "artists": [
+        "Youth Avoiders"
+      ],
+      "artist_ids": [
+        "5Sz7bq7jRVhcwYRY1VRbEw"
+      ],
+      "album": "Defiance",
+      "album_id": "7tBrrpQh8bRgYoa2p1ad5B",
+      "album_release_date": "2026-01-08",
+      "duration_ms": 113786,
+      "isrc": "CH6542609276",
+      "spotify_url": "https://open.spotify.com/track/17WDLVqhKOT0BYrj7HrggU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a34ebf310663d4f496aab26e",
+        "https://i.scdn.co/image/ab67616d00001e02a34ebf310663d4f496aab26e",
+        "https://i.scdn.co/image/ab67616d00004851a34ebf310663d4f496aab26e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "72OgiOKGfKZLoALDBRu58p",
+      "type": "track",
+      "title": "Morire vista mare",
+      "artists": [
+        "Tutti Fenomeni"
+      ],
+      "artist_ids": [
+        "13jvLDXME7yplEwCweRivE"
+      ],
+      "album": "Lunedì",
+      "album_id": "0n9Mdq5RwqIXEqmiarJvFo",
+      "album_release_date": "2026-01-23",
+      "duration_ms": 206905,
+      "isrc": "IT3GN2500175",
+      "spotify_url": "https://open.spotify.com/track/72OgiOKGfKZLoALDBRu58p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ac796f9023c1910efb68457",
+        "https://i.scdn.co/image/ab67616d00001e024ac796f9023c1910efb68457",
+        "https://i.scdn.co/image/ab67616d000048514ac796f9023c1910efb68457"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0AEZdvWZC9OGeNpqLCZOLH",
+      "type": "track",
+      "title": "Send",
+      "artists": [
+        "PVA"
+      ],
+      "artist_ids": [
+        "2d2ElnqC2cMPp7zcSyv3yG"
+      ],
+      "album": "No More Like This",
+      "album_id": "12DsfLStHj9iTWgbNQVoRK",
+      "album_release_date": "2026-01-23",
+      "duration_ms": 225831,
+      "isrc": "QMB622510004",
+      "spotify_url": "https://open.spotify.com/track/0AEZdvWZC9OGeNpqLCZOLH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef8b60c9d60902cc5711b32f",
+        "https://i.scdn.co/image/ab67616d00001e02ef8b60c9d60902cc5711b32f",
+        "https://i.scdn.co/image/ab67616d00004851ef8b60c9d60902cc5711b32f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6R5J8hj4Nh8qSubFuI5gPc",
+      "type": "track",
+      "title": "Don't Give It Up",
+      "artists": [
+        "Samm Henshaw"
+      ],
+      "artist_ids": [
+        "1Q2mS59tFYLm2KGFoCgWN4"
+      ],
+      "album": "It Could Be Worse",
+      "album_id": "1mRgtlHEIpq6xOg71TxGqV",
+      "album_release_date": "2026-01-19",
+      "duration_ms": 166793,
+      "isrc": "QMFMF2509232",
+      "spotify_url": "https://open.spotify.com/track/6R5J8hj4Nh8qSubFuI5gPc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c676ad066b098c785a8751e",
+        "https://i.scdn.co/image/ab67616d00001e026c676ad066b098c785a8751e",
+        "https://i.scdn.co/image/ab67616d000048516c676ad066b098c785a8751e"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5FYaSV8TLF7qvonB1BDOw0",
+      "type": "track",
+      "title": "ROBBERY (feat. Doechii)",
+      "artists": [
+        "A$AP Rocky",
+        "Doechii"
+      ],
+      "artist_ids": [
+        "13ubrt8QOOCPljQ2FL1Kca",
+        "4E2rKHVDssGJm2SCDOMMJB"
+      ],
+      "album": "Don't Be Dumb",
+      "album_id": "4itKk52E9ZCdWUQcFAkud9",
+      "album_release_date": "2026-01-16",
+      "duration_ms": 235206,
+      "isrc": "USRC12502334",
+      "spotify_url": "https://open.spotify.com/track/5FYaSV8TLF7qvonB1BDOw0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be35d523672e13da3debc413",
+        "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413",
+        "https://i.scdn.co/image/ab67616d00004851be35d523672e13da3debc413"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "10K4pWXaBl1ePjxZ0B3ggM",
+      "type": "track",
+      "title": "Rasclott",
+      "artists": [
+        "DJ Dremond",
+        "Elcamino",
+        "Boldy James"
+      ],
+      "artist_ids": [
+        "37A7vu9zmtoZ2IVrANl3fy",
+        "54jJabxN5Xa0aMGK4mYdVg",
+        "4fpwOzxFRMVGfd197dKIdY"
+      ],
+      "album": "Detroit Institute of Art Volume 1",
+      "album_id": "3rCcGTmxI5l0hOYTEP4bOB",
+      "album_release_date": "2026-01-01",
+      "duration_ms": 282708,
+      "isrc": "QT6EZ2537350",
+      "spotify_url": "https://open.spotify.com/track/10K4pWXaBl1ePjxZ0B3ggM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360ab1409c44c2f0b787a2ebd",
+        "https://i.scdn.co/image/ab67616d00001e0260ab1409c44c2f0b787a2ebd",
+        "https://i.scdn.co/image/ab67616d0000485160ab1409c44c2f0b787a2ebd"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1wlYr1YDvk1Y7NBYdIdi6N",
+      "type": "track",
+      "title": "In My Town",
+      "artists": [
+        "By Storm",
+        "Injury Reserve"
+      ],
+      "artist_ids": [
+        "1YUIjQ3ugjokiyb908LpVO",
+        "3nf2EaHj8HikLNdaiW3v73"
+      ],
+      "album": "My Ghosts Go Ghost",
+      "album_id": "3PVx0nf16eZmTOiTu33UaK",
+      "album_release_date": "2026-01-30",
+      "duration_ms": 422068,
+      "isrc": "QM24S2503576",
+      "spotify_url": "https://open.spotify.com/track/1wlYr1YDvk1Y7NBYdIdi6N",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734809455af0038a74f82459ae",
+        "https://i.scdn.co/image/ab67616d00001e024809455af0038a74f82459ae",
+        "https://i.scdn.co/image/ab67616d000048514809455af0038a74f82459ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "7F4xLLEDq4GTVjvgRzDdeh",
+      "type": "track",
+      "title": "everyday fishing",
+      "artists": [
+        "Stickerbush",
+        "heavensouls"
+      ],
+      "artist_ids": [
+        "2wMCljuDDzLrEjYCk10P7B",
+        "4H5ErCSnjrZpJYcwiJobCR"
+      ],
+      "album": "DARKLIGHT",
+      "album_id": "2opoEWX4bFShzn4d46H8fu",
+      "album_release_date": "2026-01-05",
+      "duration_ms": 215500,
+      "isrc": "QT6EV2564828",
+      "spotify_url": "https://open.spotify.com/track/7F4xLLEDq4GTVjvgRzDdeh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273abf7b5e5c03e073e7b903ebd",
+        "https://i.scdn.co/image/ab67616d00001e02abf7b5e5c03e073e7b903ebd",
+        "https://i.scdn.co/image/ab67616d00004851abf7b5e5c03e073e7b903ebd"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7gIsmMYCcyuzSPnpMWqD5X",
+      "type": "track",
+      "title": "ZAGGA DAT",
+      "artists": [
+        "BXKS"
+      ],
+      "artist_ids": [
+        "2YEOMpI5fq8pz4BeJjoAsQ"
+      ],
+      "album": "ZAGGA DAT",
+      "album_id": "2f9Ojh9Dzjvc3ZB7a3nuhI",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 128503,
+      "isrc": "GBBKS2500166",
+      "spotify_url": "https://open.spotify.com/track/7gIsmMYCcyuzSPnpMWqD5X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a49aa2ba2ff63faa8405516b",
+        "https://i.scdn.co/image/ab67616d00001e02a49aa2ba2ff63faa8405516b",
+        "https://i.scdn.co/image/ab67616d00004851a49aa2ba2ff63faa8405516b"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "7vP4xEireQJ0ciDCtNmA3N",
+      "type": "track",
+      "title": "Golgotha",
+      "artists": [
+        "Zu"
+      ],
+      "artist_ids": [
+        "5S2qz9t9m2OSBtSLZz4tMx"
+      ],
+      "album": "Golgotha",
+      "album_id": "1jrb28PbBRzHAhbu3ft8aa",
+      "album_release_date": "2025-10-14",
+      "duration_ms": 433600,
+      "isrc": "DES562612796",
+      "spotify_url": "https://open.spotify.com/track/7vP4xEireQJ0ciDCtNmA3N",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736d64bf0f0c20ff882b4e02a0",
+        "https://i.scdn.co/image/ab67616d00001e026d64bf0f0c20ff882b4e02a0",
+        "https://i.scdn.co/image/ab67616d000048516d64bf0f0c20ff882b4e02a0"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "spotify_id": "0vr9x53I4homySvUbxHvfW",
+  "name": "Deriva 004",
+  "description": "A cura di Davide Fidone ",
+  "spotify_url": "https://open.spotify.com/playlist/0vr9x53I4homySvUbxHvfW",
+  "snapshot_id": "AAAACNvyargxPbhqDSZX+bs2IVUS2Iw0",
+  "detected_at": "2026-12-18T01:51:22+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "metal",
+    "noise rock",
+    "post-punk",
+    "alternative metal",
+    "black metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0xpB4ZWk42s7RW7DyEjxRr",
+      "type": "track",
+      "title": "3 Di 3",
+      "artists": [
+        "Marlene Kuntz"
+      ],
+      "artist_ids": [
+        "1koU3PYin1x0g79oU9VB4A"
+      ],
+      "album": "Il Vile",
+      "album_id": "4WeDUjjk869VuMeeX9IsLW",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 283376,
+      "isrc": "ITPOO0000039",
+      "spotify_url": "https://open.spotify.com/track/0xpB4ZWk42s7RW7DyEjxRr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a52a0f569d9174284de4111",
+        "https://i.scdn.co/image/ab67616d00001e024a52a0f569d9174284de4111",
+        "https://i.scdn.co/image/ab67616d000048514a52a0f569d9174284de4111"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3F8BbMfoBWnYkG3p2mP0EA",
+      "type": "track",
+      "title": "Purr",
+      "artists": [
+        "Sonic Youth"
+      ],
+      "artist_ids": [
+        "5UqTO8smerMvxHYA5xsXb6"
+      ],
+      "album": "Dirty",
+      "album_id": "05Zo2yt4reflRVNXFOYxDD",
+      "album_release_date": "1992",
+      "duration_ms": 262093,
+      "isrc": "USGF19948514",
+      "spotify_url": "https://open.spotify.com/track/3F8BbMfoBWnYkG3p2mP0EA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357fa1aac612a130fd53f9973",
+        "https://i.scdn.co/image/ab67616d00001e0257fa1aac612a130fd53f9973",
+        "https://i.scdn.co/image/ab67616d0000485157fa1aac612a130fd53f9973"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5uunXHE4kIW6uS4HWAXaOQ",
+      "type": "track",
+      "title": "Silvera",
+      "artists": [
+        "Gojira"
+      ],
+      "artist_ids": [
+        "0GDGKpJFhVpcjIGF8N6Ewt"
+      ],
+      "album": "Magma",
+      "album_id": "7D7V6M05UIOTjLdqbwRX0w",
+      "album_release_date": "2016-06-17",
+      "duration_ms": 212653,
+      "isrc": "NLA321600031",
+      "spotify_url": "https://open.spotify.com/track/5uunXHE4kIW6uS4HWAXaOQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273422c622517ea0bd7eda33e08",
+        "https://i.scdn.co/image/ab67616d00001e02422c622517ea0bd7eda33e08",
+        "https://i.scdn.co/image/ab67616d00004851422c622517ea0bd7eda33e08"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "67SrmhaqPVnHVPYTAP5jVR",
+      "type": "track",
+      "title": "Tenebrarum Oratorium - Andamento II / Erotic Compendyum - Rerecorded",
+      "artists": [
+        "Moonspell"
+      ],
+      "artist_ids": [
+        "17bYSQ9ZRnreVnJjE5X2x6"
+      ],
+      "album": "Under Satanæ (Remastered 2022, Rerecorded)",
+      "album_id": "0IY9CoYH5zMaKAvSoYCvWB",
+      "album_release_date": "2007-10-12",
+      "duration_ms": 375706,
+      "isrc": "PT1GX1800134",
+      "spotify_url": "https://open.spotify.com/track/67SrmhaqPVnHVPYTAP5jVR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734905cdbce373e3213c7f70ea",
+        "https://i.scdn.co/image/ab67616d00001e024905cdbce373e3213c7f70ea",
+        "https://i.scdn.co/image/ab67616d000048514905cdbce373e3213c7f70ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2tBDqXLR0vb78suPz8qwHl",
+      "type": "track",
+      "title": "Jizzlobber",
+      "artists": [
+        "Faith No More"
+      ],
+      "artist_ids": [
+        "6GbCJZrI318Ybm8mY36Of5"
+      ],
+      "album": "Angel Dust",
+      "album_id": "59GwovfBk0Kp2HJw1G7E5Q",
+      "album_release_date": "1992-06-08",
+      "duration_ms": 398666,
+      "isrc": "GBAAP0000872",
+      "spotify_url": "https://open.spotify.com/track/2tBDqXLR0vb78suPz8qwHl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733fc240b0c09f7ffcba4bc3fc",
+        "https://i.scdn.co/image/ab67616d00001e023fc240b0c09f7ffcba4bc3fc",
+        "https://i.scdn.co/image/ab67616d000048513fc240b0c09f7ffcba4bc3fc"
+      ],
+      "local": false
+    }
+  ]
+}

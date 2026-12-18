@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3ZsVvQR9tWMB3xDVxY5IBy",
+  "name": "Musicabbona - 7 x 7 - 2025/08/01",
+  "description": "A cura di Francesca ",
+  "spotify_url": "https://open.spotify.com/playlist/3ZsVvQR9tWMB3xDVxY5IBy",
+  "snapshot_id": "AAAAC8PZ5O6O5BUDOxV/8/hO7xSF42dw",
+  "detected_at": "2026-12-18T01:28:55+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "downtempo",
+    "post-dubstep",
+    "trip hop",
+    "ambient",
+    "chillout"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0a305UvajxKyHUyo3ysOjm",
+      "type": "track",
+      "title": "Do We Know Time?",
+      "artists": [
+        "Planet Opal"
+      ],
+      "artist_ids": [
+        "79u3gvhlSLQxzZNqn0voXp"
+      ],
+      "album": "46AB081222 / Do We Know Time?",
+      "album_id": "4OFnBc6YFCCri4kN5fur2p",
+      "album_release_date": "2023-05-19",
+      "duration_ms": 383310,
+      "isrc": "ITYBK2300021",
+      "spotify_url": "https://open.spotify.com/track/0a305UvajxKyHUyo3ysOjm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273106a27f274e35c7145361f22",
+        "https://i.scdn.co/image/ab67616d00001e02106a27f274e35c7145361f22",
+        "https://i.scdn.co/image/ab67616d00004851106a27f274e35c7145361f22"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "27D9YN3uHPD3PTXvzNtbto",
+      "type": "track",
+      "title": "Still Summer",
+      "artists": [
+        "Jamie xx"
+      ],
+      "artist_ids": [
+        "7A0awCXkE1FtSU8B0qwOJQ"
+      ],
+      "album": "In Waves",
+      "album_id": "57MSBg5pBQZH5bfLVDmeuP",
+      "album_release_date": "2024-09-20",
+      "duration_ms": 205638,
+      "isrc": "UK7MC2400054",
+      "spotify_url": "https://open.spotify.com/track/27D9YN3uHPD3PTXvzNtbto",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27314b5583615b195556a3882ac",
+        "https://i.scdn.co/image/ab67616d00001e0214b5583615b195556a3882ac",
+        "https://i.scdn.co/image/ab67616d0000485114b5583615b195556a3882ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0Me8LVlQXI5pQPBfNRLaRU",
+      "type": "track",
+      "title": "Taps",
+      "artists": [
+        "Mount Kimbie"
+      ],
+      "artist_ids": [
+        "3NUtpWpGDoffm3RCGhSHtl"
+      ],
+      "album": "Maybes",
+      "album_id": "0rBLPbzVbyLa5FBP68v60X",
+      "album_release_date": "2009-03-16",
+      "duration_ms": 191746,
+      "isrc": "GBHQT0900006",
+      "spotify_url": "https://open.spotify.com/track/0Me8LVlQXI5pQPBfNRLaRU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fe6df99aba945aeca7dfaa53",
+        "https://i.scdn.co/image/ab67616d00001e02fe6df99aba945aeca7dfaa53",
+        "https://i.scdn.co/image/ab67616d00004851fe6df99aba945aeca7dfaa53"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3N2UhXZI4Gf64Ku3cCjz2g",
+      "type": "track",
+      "title": "Inertia Creeps",
+      "artists": [
+        "Massive Attack"
+      ],
+      "artist_ids": [
+        "6FXMGgJwohJLUSr5nVlf9X"
+      ],
+      "album": "Mezzanine",
+      "album_id": "49MNmJhZQewjt06rpwp6QR",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 357133,
+      "isrc": "GBAAA9800329",
+      "spotify_url": "https://open.spotify.com/track/3N2UhXZI4Gf64Ku3cCjz2g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+        "https://i.scdn.co/image/ab67616d00001e022fcb0a3c7a66e516b11cd26e",
+        "https://i.scdn.co/image/ab67616d000048512fcb0a3c7a66e516b11cd26e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "068KPJISmxyjh0pdetMKdP",
+      "type": "track",
+      "title": "Sweet Anecdote",
+      "artists": [
+        "Sea Lemon"
+      ],
+      "artist_ids": [
+        "6Oy4STraI9APdMoCO5te6w"
+      ],
+      "album": "Sweet Anecdote",
+      "album_id": "4xRY5qShEwYdF3QwB33Q6C",
+      "album_release_date": "2024-10-31",
+      "duration_ms": 216013,
+      "isrc": "QMBZ92499317",
+      "spotify_url": "https://open.spotify.com/track/068KPJISmxyjh0pdetMKdP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e277d06a49e46516266765ea",
+        "https://i.scdn.co/image/ab67616d00001e02e277d06a49e46516266765ea",
+        "https://i.scdn.co/image/ab67616d00004851e277d06a49e46516266765ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4t75DCF0iP2G6xqJSSOqzr",
+      "type": "track",
+      "title": "Maritime Tatami",
+      "artists": [
+        "Victrola"
+      ],
+      "artist_ids": [
+        "78fJG9YbSnDiJJQjpCOPFe"
+      ],
+      "album": "Maritime Tatami",
+      "album_id": "5qSNnRoniyYT64F4nqK518",
+      "album_release_date": "2014-01-14",
+      "duration_ms": 502632,
+      "isrc": "USQY51741707",
+      "spotify_url": "https://open.spotify.com/track/4t75DCF0iP2G6xqJSSOqzr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b2070d0ca8fd0a811afbc710",
+        "https://i.scdn.co/image/ab67616d00001e02b2070d0ca8fd0a811afbc710",
+        "https://i.scdn.co/image/ab67616d00004851b2070d0ca8fd0a811afbc710"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "046ebSoM0LeJEIlXTujdDB",
+      "type": "track",
+      "title": "Expander",
+      "artists": [
+        "Bonobo"
+      ],
+      "artist_ids": [
+        "0cmWgDlu9CwTgxPhf403hb"
+      ],
+      "album": "Expander",
+      "album_id": "4MaNMdGcSvFRxTp0JixzYJ",
+      "album_release_date": "2024-08-14",
+      "duration_ms": 251428,
+      "isrc": "GBCFB2400961",
+      "spotify_url": "https://open.spotify.com/track/046ebSoM0LeJEIlXTujdDB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342e2220d269870bcb5aa5d9b",
+        "https://i.scdn.co/image/ab67616d00001e0242e2220d269870bcb5aa5d9b",
+        "https://i.scdn.co/image/ab67616d0000485142e2220d269870bcb5aa5d9b"
+      ],
+      "local": false
+    }
+  ]
+}

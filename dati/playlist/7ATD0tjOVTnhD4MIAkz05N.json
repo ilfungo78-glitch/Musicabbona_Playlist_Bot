@@ -1,0 +1,633 @@
+{
+  "spotify_id": "7ATD0tjOVTnhD4MIAkz05N",
+  "name": "Musicabbona 25 - Italians do It better",
+  "description": "Non la solita Italia",
+  "spotify_url": "https://open.spotify.com/playlist/7ATD0tjOVTnhD4MIAkz05N",
+  "snapshot_id": "AAAAI8A5Q/wo17uCzkYSAzy92EfyoDWT",
+  "detected_at": "2026-12-18T01:08:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "pop",
+    "electronic",
+    "alternative hip hop",
+    "alternative r&b",
+    "art punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "69jYSQCrrCQe4IIJkgh213",
+      "type": "track",
+      "title": "Tomorrow - 2008 Remaster",
+      "artists": [
+        "CCCP – Fedeli Alla Linea",
+        "Amanda Lear"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0",
+        "0Xkd9GsWwOYETVF0kPXZIG"
+      ],
+      "album": "Enjoy CCCP (2008 Remastered Edition)",
+      "album_id": "40ttFfMpxBrPeWzm0N9uV2",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 242586,
+      "isrc": "ITD000700395",
+      "spotify_url": "https://open.spotify.com/track/69jYSQCrrCQe4IIJkgh213",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb8c3ad7e866c87e679ea88a",
+        "https://i.scdn.co/image/ab67616d00001e02eb8c3ad7e866c87e679ea88a",
+        "https://i.scdn.co/image/ab67616d00004851eb8c3ad7e866c87e679ea88a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4XvEGJVGZLyjQ2Gc7rXrYP",
+      "type": "track",
+      "title": "Innocuo sogno di rivolta",
+      "artists": [
+        "Dino Fumaretto"
+      ],
+      "artist_ids": [
+        "3DPMgYtihg4USOuCCiyRiJ"
+      ],
+      "album": "Coma",
+      "album_id": "59ZeqyTmY6r0BXMjWKcHUY",
+      "album_release_date": "2019-03-01",
+      "duration_ms": 134785,
+      "isrc": "QM4TW1945807",
+      "spotify_url": "https://open.spotify.com/track/4XvEGJVGZLyjQ2Gc7rXrYP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c50aa4435acc0aeb64d82537",
+        "https://i.scdn.co/image/ab67616d00001e02c50aa4435acc0aeb64d82537",
+        "https://i.scdn.co/image/ab67616d00004851c50aa4435acc0aeb64d82537"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "309h2vWt3qANiEVP2yzxER",
+      "type": "track",
+      "title": "Il desiderio preso per la coda",
+      "artists": [
+        "Umberto Maria Giardini"
+      ],
+      "artist_ids": [
+        "1jUnq1j9h7jwhefWzS8r95"
+      ],
+      "album": "La dieta dell'imperatrice",
+      "album_id": "3VIPoiC8AX4P35uY8C3KrY",
+      "album_release_date": "2012-10-05",
+      "duration_ms": 234586,
+      "isrc": "ITP841200094",
+      "spotify_url": "https://open.spotify.com/track/309h2vWt3qANiEVP2yzxER",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273562e8bf92a4502e38a8d9187",
+        "https://i.scdn.co/image/ab67616d00001e02562e8bf92a4502e38a8d9187",
+        "https://i.scdn.co/image/ab67616d00004851562e8bf92a4502e38a8d9187"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0YJiN71s9gIJVDm3Rjrdzm",
+      "type": "track",
+      "title": "Sarà",
+      "artists": [
+        "La rappresentante di lista"
+      ],
+      "artist_ids": [
+        "0YmQyGKpZgGSDxsC8iEGQU"
+      ],
+      "album": "My Mamma",
+      "album_id": "6HDpIK6j126R0D5xfbuIDx",
+      "album_release_date": "2022-02-11",
+      "duration_ms": 250653,
+      "isrc": "ITCV32108508",
+      "spotify_url": "https://open.spotify.com/track/0YJiN71s9gIJVDm3Rjrdzm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737c8b021c012e623a97fa791a",
+        "https://i.scdn.co/image/ab67616d00001e027c8b021c012e623a97fa791a",
+        "https://i.scdn.co/image/ab67616d000048517c8b021c012e623a97fa791a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6WVSjBksHbfBVhvZew41iY",
+      "type": "track",
+      "title": "VOCE",
+      "artists": [
+        "Madame"
+      ],
+      "artist_ids": [
+        "1vgQksyJ0IVz8y9XerEOy3"
+      ],
+      "album": "MADAME",
+      "album_id": "7oF6ed3aSHU6aDD4MD3LIr",
+      "album_release_date": "2021-06-03",
+      "duration_ms": 211410,
+      "isrc": "ITZ042100004",
+      "spotify_url": "https://open.spotify.com/track/6WVSjBksHbfBVhvZew41iY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ccb55cd765166e424ca0540",
+        "https://i.scdn.co/image/ab67616d00001e023ccb55cd765166e424ca0540",
+        "https://i.scdn.co/image/ab67616d000048513ccb55cd765166e424ca0540"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7JN9sBQlDTi55zeH1zDMxY",
+      "type": "track",
+      "title": "Le torri di maddaloni",
+      "artists": [
+        "Corde Oblique",
+        "Irfan"
+      ],
+      "artist_ids": [
+        "2GjsEox2Zh6hdrFGq8EbUF",
+        "3BKRHy30ifxgYVDRgzrtmh"
+      ],
+      "album": "The Moon Is a Dry Bone",
+      "album_id": "6Md55XUOqZKCZCgZr7CxpH",
+      "album_release_date": "2020-04-03",
+      "duration_ms": 252946,
+      "isrc": "FR10S2084087",
+      "spotify_url": "https://open.spotify.com/track/7JN9sBQlDTi55zeH1zDMxY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737396660e1f954899166e3507",
+        "https://i.scdn.co/image/ab67616d00001e027396660e1f954899166e3507",
+        "https://i.scdn.co/image/ab67616d000048517396660e1f954899166e3507"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1B5MR7uV8UOrOUtINQtP51",
+      "type": "track",
+      "title": "Hanno bendato il mio cuore",
+      "artists": [
+        "VonDatty",
+        "Lara Martelli"
+      ],
+      "artist_ids": [
+        "7uY2pBXQqjFoIoFRMdsB4I",
+        "5bbUVGu1esomTgekx9jau8"
+      ],
+      "album": "Nemico pubblico",
+      "album_id": "1xRzsilCV39AEgzoNjLx2h",
+      "album_release_date": "2021-01-15",
+      "duration_ms": 289964,
+      "isrc": "ITP072002280",
+      "spotify_url": "https://open.spotify.com/track/1B5MR7uV8UOrOUtINQtP51",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27373da74b258965d69f44ab377",
+        "https://i.scdn.co/image/ab67616d00001e0273da74b258965d69f44ab377",
+        "https://i.scdn.co/image/ab67616d0000485173da74b258965d69f44ab377"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "6AGHwKtMpmtNpizf8wmoHc",
+      "type": "track",
+      "title": "Visioni",
+      "artists": [
+        "Nuovo Sistema"
+      ],
+      "artist_ids": [
+        "5KjqIOvz6jJdVxIuHF44Vi"
+      ],
+      "album": "Remastered",
+      "album_id": "0fjWXtWqAXA6nQ76MvPNuc",
+      "album_release_date": "2021-10-27",
+      "duration_ms": 207320,
+      "isrc": "ITA641707737",
+      "spotify_url": "https://open.spotify.com/track/6AGHwKtMpmtNpizf8wmoHc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c1bcc1e01d8584bda3641d5",
+        "https://i.scdn.co/image/ab67616d00001e023c1bcc1e01d8584bda3641d5",
+        "https://i.scdn.co/image/ab67616d000048513c1bcc1e01d8584bda3641d5"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7eXdUamQmMUY9iUwtVrQcp",
+      "type": "track",
+      "title": "Cioccolato I.A.C.P.",
+      "artists": [
+        "Offlaga Disco Pax"
+      ],
+      "artist_ids": [
+        "7vml5svtVh2qBJxrzMHnps"
+      ],
+      "album": "Bachelite",
+      "album_id": "46uuhG6Wp2ELqhJucKZiJ5",
+      "album_release_date": "2008-02-04",
+      "duration_ms": 559480,
+      "isrc": "IT0500804506",
+      "spotify_url": "https://open.spotify.com/track/7eXdUamQmMUY9iUwtVrQcp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731ac0c3c3e797393b01ed3ab2",
+        "https://i.scdn.co/image/ab67616d00001e021ac0c3c3e797393b01ed3ab2",
+        "https://i.scdn.co/image/ab67616d000048511ac0c3c3e797393b01ed3ab2"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1lmVZJCXVJiWLVUkNIGlo4",
+      "type": "track",
+      "title": "Corazzata potemkin",
+      "artists": [
+        "Andreotti"
+      ],
+      "artist_ids": [
+        "4A2XLQQao9kRsNKf4YfKxJ"
+      ],
+      "album": "Corazzata potemkin",
+      "album_id": "0rgnZLhwjQXvyLvzjWCq2r",
+      "album_release_date": "2020-10-22",
+      "duration_ms": 219724,
+      "isrc": "CH6541634503",
+      "spotify_url": "https://open.spotify.com/track/1lmVZJCXVJiWLVUkNIGlo4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d344cbcf7996d0199c04991",
+        "https://i.scdn.co/image/ab67616d00001e021d344cbcf7996d0199c04991",
+        "https://i.scdn.co/image/ab67616d000048511d344cbcf7996d0199c04991"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "6smin7q9rWtdKtuWeH427S",
+      "type": "track",
+      "title": "Pungi",
+      "artists": [
+        "Altre di B"
+      ],
+      "artist_ids": [
+        "7gHvb6j40CCF43HVJH19Ub"
+      ],
+      "album": "Pungi",
+      "album_id": "2aA3KUKnn2vgiSHft05bvY",
+      "album_release_date": "2017-06-09",
+      "duration_ms": 202748,
+      "isrc": "QM6MZ1781565",
+      "spotify_url": "https://open.spotify.com/track/6smin7q9rWtdKtuWeH427S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f25e0c679ce25d47135791d6",
+        "https://i.scdn.co/image/ab67616d00001e02f25e0c679ce25d47135791d6",
+        "https://i.scdn.co/image/ab67616d00004851f25e0c679ce25d47135791d6"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "13FqBlS17bGw3Khh6VqnYf",
+      "type": "track",
+      "title": "Majorana",
+      "artists": [
+        "Colapesce",
+        "Dimartino"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf",
+        "1k3zqz5SgrYCE0wpcfJX3g"
+      ],
+      "album": "I Mortali",
+      "album_id": "3kttrq1CFeQc2CuRMXYC33",
+      "album_release_date": "2020-06-05",
+      "duration_ms": 256760,
+      "isrc": "IT3GN2000032",
+      "spotify_url": "https://open.spotify.com/track/13FqBlS17bGw3Khh6VqnYf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d03eee0a1ebed6bd0c84268a",
+        "https://i.scdn.co/image/ab67616d00001e02d03eee0a1ebed6bd0c84268a",
+        "https://i.scdn.co/image/ab67616d00004851d03eee0a1ebed6bd0c84268a"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "4cQTsrYV2elxhAKEfyhTxh",
+      "type": "track",
+      "title": "hiver",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "IRA",
+      "album_id": "4WhBN2WPPxAU5M5Tpw56PL",
+      "album_release_date": "2021-05-14",
+      "duration_ms": 394706,
+      "isrc": "ITFBO2100023",
+      "spotify_url": "https://open.spotify.com/track/4cQTsrYV2elxhAKEfyhTxh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f8c0dbd0c0f01ae2dc51f0a7",
+        "https://i.scdn.co/image/ab67616d00001e02f8c0dbd0c0f01ae2dc51f0a7",
+        "https://i.scdn.co/image/ab67616d00004851f8c0dbd0c0f01ae2dc51f0a7"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "06gTI0BANI1z0HkiKPkM7t",
+      "type": "track",
+      "title": "Pietre Roventi",
+      "artists": [
+        "Populous"
+      ],
+      "artist_ids": [
+        "5Uy8Skuxzxf38jMDTndKIU"
+      ],
+      "album": "Stasi",
+      "album_id": "2ujVgmWjfYJHYYmDeiWjeh",
+      "album_release_date": "2021-06-11",
+      "duration_ms": 324520,
+      "isrc": "ITP842100002",
+      "spotify_url": "https://open.spotify.com/track/06gTI0BANI1z0HkiKPkM7t",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730cd3b52085c90a70e4c77eee",
+        "https://i.scdn.co/image/ab67616d00001e020cd3b52085c90a70e4c77eee",
+        "https://i.scdn.co/image/ab67616d000048510cd3b52085c90a70e4c77eee"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2OV46Fzu3lVUI2V8cr2VRC",
+      "type": "track",
+      "title": "Mercedes Benz (C'eravamo Tanto Armati)",
+      "artists": [
+        "Cordepazze"
+      ],
+      "artist_ids": [
+        "4kw7iboCyzuQ5dA5FM0mdL"
+      ],
+      "album": "I Giorni Migliori",
+      "album_id": "4vOSy7HDULvyyelGqp5hmo",
+      "album_release_date": "2022-05-10",
+      "duration_ms": 223256,
+      "isrc": "IT0BB2100001",
+      "spotify_url": "https://open.spotify.com/track/2OV46Fzu3lVUI2V8cr2VRC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27365c1593f82b67c6a4bf433f6",
+        "https://i.scdn.co/image/ab67616d00001e0265c1593f82b67c6a4bf433f6",
+        "https://i.scdn.co/image/ab67616d0000485165c1593f82b67c6a4bf433f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "63mSqSMFIX63kyfuCJ1kgK",
+      "type": "track",
+      "title": "Sette Spade",
+      "artists": [
+        "Cesare Basile"
+      ],
+      "artist_ids": [
+        "7xpCcqbco7QJYDnI4qumgr"
+      ],
+      "album": "Sette Pietre Per Tenere Il Diavolo A Bada",
+      "album_id": "1k1U77W8XwgItnOKiffRmY",
+      "album_release_date": "2011-03-11",
+      "duration_ms": 153440,
+      "isrc": "USA371158332",
+      "spotify_url": "https://open.spotify.com/track/63mSqSMFIX63kyfuCJ1kgK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f46a6b9429e160086b64fbb9",
+        "https://i.scdn.co/image/ab67616d00001e02f46a6b9429e160086b64fbb9",
+        "https://i.scdn.co/image/ab67616d00004851f46a6b9429e160086b64fbb9"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "0dyKWEdVVgX0Rr9Rv6kyL0",
+      "type": "track",
+      "title": "Meriterete",
+      "artists": [
+        "Bachi Da Pietra"
+      ],
+      "artist_ids": [
+        "17E3eee30nez6YfwVxhHzH"
+      ],
+      "album": "Reset",
+      "album_id": "7leKNie76495PFdnkKX15D",
+      "album_release_date": "2021-05-07",
+      "duration_ms": 215000,
+      "isrc": "ITT742100037",
+      "spotify_url": "https://open.spotify.com/track/0dyKWEdVVgX0Rr9Rv6kyL0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27330a32e4c172d44b347de2ef3",
+        "https://i.scdn.co/image/ab67616d00001e0230a32e4c172d44b347de2ef3",
+        "https://i.scdn.co/image/ab67616d0000485130a32e4c172d44b347de2ef3"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3RFsUV5kfQnXAaRL7HRV8e",
+      "type": "track",
+      "title": "Primo Treno Per Marte",
+      "artists": [
+        "Gianluca Grignani"
+      ],
+      "artist_ids": [
+        "0H1InhXaXQPL1aj0mvHemU"
+      ],
+      "album": "The Platinum Collection",
+      "album_id": "5l3pCy5UhmqF4DDLvLRStW",
+      "album_release_date": "2015-02-12",
+      "duration_ms": 310946,
+      "isrc": "IT7009506030",
+      "spotify_url": "https://open.spotify.com/track/3RFsUV5kfQnXAaRL7HRV8e",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273295a625768d54448a78d4d68",
+        "https://i.scdn.co/image/ab67616d00001e02295a625768d54448a78d4d68",
+        "https://i.scdn.co/image/ab67616d00004851295a625768d54448a78d4d68"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "2rR2faSbnQZKxoghktNsU4",
+      "type": "track",
+      "title": "E poi finisco per amarti",
+      "artists": [
+        "Motta"
+      ],
+      "artist_ids": [
+        "1gRsYpSd9fR8x92ppdlCg3"
+      ],
+      "album": "Semplice",
+      "album_id": "1Ag4qFMsMvVviH3vEJtXi4",
+      "album_release_date": "2021-04-29",
+      "duration_ms": 225750,
+      "isrc": "ITZ042100043",
+      "spotify_url": "https://open.spotify.com/track/2rR2faSbnQZKxoghktNsU4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273796e77bc9002e5028bf45016",
+        "https://i.scdn.co/image/ab67616d00001e02796e77bc9002e5028bf45016",
+        "https://i.scdn.co/image/ab67616d00004851796e77bc9002e5028bf45016"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "4bjv0nPawIzURBzX9HjKat",
+      "type": "track",
+      "title": "Canto Degli Sciagurati",
+      "artists": [
+        "Massimo Zamboni"
+      ],
+      "artist_ids": [
+        "12qGb5EgU4bIV2ISnwAIQq"
+      ],
+      "album": "La Mia Patria Attuale",
+      "album_id": "1ppKe54CSa1Oda2V7V1E9I",
+      "album_release_date": "2022-01-21",
+      "duration_ms": 263253,
+      "isrc": "ITP0P2100002",
+      "spotify_url": "https://open.spotify.com/track/4bjv0nPawIzURBzX9HjKat",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b61dd5b8058b6cd06190947",
+        "https://i.scdn.co/image/ab67616d00001e026b61dd5b8058b6cd06190947",
+        "https://i.scdn.co/image/ab67616d000048516b61dd5b8058b6cd06190947"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "1AwYq64pvqwtqKc4y71PAO",
+      "type": "track",
+      "title": "Penelope (feat. Silvia Calderoni)",
+      "artists": [
+        "Rachele Bastreghi",
+        "Silvia Calderoni"
+      ],
+      "artist_ids": [
+        "3HYc75gfN9DrNB75ld2u57",
+        "7KFv5fyxL9IuHIdvZrXO1v"
+      ],
+      "album": "Psychodonna",
+      "album_id": "4T9ijWdDw9frYsoDGKCrwm",
+      "album_release_date": "2021-04-30",
+      "duration_ms": 242946,
+      "isrc": "ITQ002100110",
+      "spotify_url": "https://open.spotify.com/track/1AwYq64pvqwtqKc4y71PAO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739de3fb207fbc0849b45960bd",
+        "https://i.scdn.co/image/ab67616d00001e029de3fb207fbc0849b45960bd",
+        "https://i.scdn.co/image/ab67616d000048519de3fb207fbc0849b45960bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "4tuwamaOo3QJquXaFaaGOX",
+      "type": "track",
+      "title": "El Sendero",
+      "artists": [
+        "Caparezza",
+        "Mishel Domenssain"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB",
+        "5C67FsELHfTY9LGuOcTE8z"
+      ],
+      "album": "Exuvia",
+      "album_id": "3IUDXM1LSMIryQTo9qKBDX",
+      "album_release_date": "2021-05-06",
+      "duration_ms": 229302,
+      "isrc": "ITUM72100153",
+      "spotify_url": "https://open.spotify.com/track/4tuwamaOo3QJquXaFaaGOX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4c513fb0eda9ab33fef64a7",
+        "https://i.scdn.co/image/ab67616d00001e02a4c513fb0eda9ab33fef64a7",
+        "https://i.scdn.co/image/ab67616d00004851a4c513fb0eda9ab33fef64a7"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "6HzdlHJV9lbvRB1xM9axiz",
+      "type": "track",
+      "title": "Al mio locale",
+      "artists": [
+        "Crucchi Gang",
+        "Von Wegen Lisbeth"
+      ],
+      "artist_ids": [
+        "3ArPx3d8MOwCmBx9UDkQig",
+        "0uNoScPvcAL4krqNZfeJBq"
+      ],
+      "album": "Crucchi Gang",
+      "album_id": "1HiOMGrMZK1I9xUjpKvqth",
+      "album_release_date": "2020-09-25",
+      "duration_ms": 224352,
+      "isrc": "DEUM72003919",
+      "spotify_url": "https://open.spotify.com/track/6HzdlHJV9lbvRB1xM9axiz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273048c4277a1a628f725198af6",
+        "https://i.scdn.co/image/ab67616d00001e02048c4277a1a628f725198af6",
+        "https://i.scdn.co/image/ab67616d00004851048c4277a1a628f725198af6"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "19DpcYlfb5RFN7xT5bExgW",
+      "type": "track",
+      "title": "Bassodromo",
+      "artists": [
+        "Vonneumann"
+      ],
+      "artist_ids": [
+        "6PD1pwGsl9FXBqip7BspQp"
+      ],
+      "album": "NorN",
+      "album_id": "3WiYiQDYRt4JNmYxrH6yVY",
+      "album_release_date": "2017-11-10",
+      "duration_ms": 444560,
+      "isrc": "QMDJH1750821",
+      "spotify_url": "https://open.spotify.com/track/19DpcYlfb5RFN7xT5bExgW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed6a1cfc316db263dcef3295",
+        "https://i.scdn.co/image/ab67616d00001e02ed6a1cfc316db263dcef3295",
+        "https://i.scdn.co/image/ab67616d00004851ed6a1cfc316db263dcef3295"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "2lfAdxTXoRyn2RSD9iG3en",
+      "type": "track",
+      "title": "Senza un perchè",
+      "artists": [
+        "Nada"
+      ],
+      "artist_ids": [
+        "37x1MqNXlCtuLLYSXYX7jA"
+      ],
+      "album": "L'apertura",
+      "album_id": "0unbcZogQX9KCqdYq8ZNuK",
+      "album_release_date": "2005-11-11",
+      "duration_ms": 165746,
+      "isrc": "ITC700500197",
+      "spotify_url": "https://open.spotify.com/track/2lfAdxTXoRyn2RSD9iG3en",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c9e1205bfb43d06260930ed",
+        "https://i.scdn.co/image/ab67616d00001e024c9e1205bfb43d06260930ed",
+        "https://i.scdn.co/image/ab67616d000048514c9e1205bfb43d06260930ed"
+      ],
+      "local": false
+    }
+  ]
+}

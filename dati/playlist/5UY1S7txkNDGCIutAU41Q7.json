@@ -1,0 +1,163 @@
+{
+  "spotify_id": "5UY1S7txkNDGCIutAU41Q7",
+  "name": "Deriva 034",
+  "description": "A cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/5UY1S7txkNDGCIutAU41Q7",
+  "snapshot_id": "AAAACOyXuekwlXMIaW1OcIeMaxOtJxrL",
+  "detected_at": "2026-12-18T01:43:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "alemanha",
+    "comedy",
+    "comedy rock",
+    "finlandia",
+    "finnish"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0SPHbfBIe0mdRnae2MWuzr",
+      "type": "track",
+      "title": "Drink",
+      "artists": [
+        "Alestorm"
+      ],
+      "artist_ids": [
+        "3OpqU68JpZlzvjAJj3B2Da"
+      ],
+      "album": "Sunset on the Golden Age",
+      "album_id": "72D0zzcevLTiS9XSEJ1hg7",
+      "album_release_date": "2014-08-04",
+      "duration_ms": 202586,
+      "isrc": "ATN261454602",
+      "spotify_url": "https://open.spotify.com/track/0SPHbfBIe0mdRnae2MWuzr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a451cb46d1d0d795a0ea45ec",
+        "https://i.scdn.co/image/ab67616d00001e02a451cb46d1d0d795a0ea45ec",
+        "https://i.scdn.co/image/ab67616d00004851a451cb46d1d0d795a0ea45ec"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5VfwBcdXmDNCQsbfyinIdV",
+      "type": "track",
+      "title": "BEER!!!1",
+      "artists": [
+        "Psychostick"
+      ],
+      "artist_ids": [
+        "2kfVqdz3lJshqH9GUHhtMr"
+      ],
+      "album": "We Couldn't Think of a Title",
+      "album_id": "07h0ozG4hEy9nprnQVG9Ou",
+      "album_release_date": "2003-05-16",
+      "duration_ms": 134572,
+      "isrc": "USB760600607",
+      "spotify_url": "https://open.spotify.com/track/5VfwBcdXmDNCQsbfyinIdV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cd9e37abb26735367ac92039",
+        "https://i.scdn.co/image/ab67616d00001e02cd9e37abb26735367ac92039",
+        "https://i.scdn.co/image/ab67616d00004851cd9e37abb26735367ac92039"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "77XvDMSo4i4gCAS0BZE99I",
+      "type": "track",
+      "title": "R.I.B. (Rest in Beer)",
+      "artists": [
+        "Tankard"
+      ],
+      "artist_ids": [
+        "0lKpKsvjBKLUeyVIAPHUy1"
+      ],
+      "album": "R.I.B.",
+      "album_id": "1H302MNTz4EAE4E7qeSCYB",
+      "album_release_date": "2014-06-20",
+      "duration_ms": 305413,
+      "isrc": "DED831400386",
+      "spotify_url": "https://open.spotify.com/track/77XvDMSo4i4gCAS0BZE99I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bf4117881584c8f70c2add22",
+        "https://i.scdn.co/image/ab67616d00001e02bf4117881584c8f70c2add22",
+        "https://i.scdn.co/image/ab67616d00004851bf4117881584c8f70c2add22"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2ZUnCY8wraoXUOZnbpH5gy",
+      "type": "track",
+      "title": "Beer,Metal,Atack!",
+      "artists": [
+        "Securis Mortis"
+      ],
+      "artist_ids": [
+        "5JCkctxl7UDlDLRdvOJ4Is"
+      ],
+      "album": "Beer,Metal,Atack!",
+      "album_id": "4vKYfpEhTfHJjRmcuXHlCL",
+      "album_release_date": "2025-11-29",
+      "duration_ms": 186700,
+      "isrc": "QT6FG2557152",
+      "spotify_url": "https://open.spotify.com/track/2ZUnCY8wraoXUOZnbpH5gy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27367d14faa8d60566b55b5f657",
+        "https://i.scdn.co/image/ab67616d00001e0267d14faa8d60566b55b5f657",
+        "https://i.scdn.co/image/ab67616d0000485167d14faa8d60566b55b5f657"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "396eCAbVXk7jMFpxStWADS",
+      "type": "track",
+      "title": "Beer Beer",
+      "artists": [
+        "Korpiklaani"
+      ],
+      "artist_ids": [
+        "521Yl3LUvD7G9dMRO4fpCy"
+      ],
+      "album": "Voice of Wilderness",
+      "album_id": "15AKn90DRcnCZml5AIbFab",
+      "album_release_date": "2005",
+      "duration_ms": 179866,
+      "isrc": "ATN260516109",
+      "spotify_url": "https://open.spotify.com/track/396eCAbVXk7jMFpxStWADS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735da35ac148d4cd37483daccd",
+        "https://i.scdn.co/image/ab67616d00001e025da35ac148d4cd37483daccd",
+        "https://i.scdn.co/image/ab67616d000048515da35ac148d4cd37483daccd"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5T61RJtcnVb9pgepq4aOvs",
+      "type": "track",
+      "title": "A chi non beve birra Dio neghi anche l'acqua",
+      "artists": [
+        "Gozzilla & le tre bambine coi baffi"
+      ],
+      "artist_ids": [
+        "6cZK4XZSS2XeGwDg1KElnU"
+      ],
+      "album": "Gozzilla & le tre bambine coi baffi",
+      "album_id": "7qnnmsyN8QQuIhWSPz2I9b",
+      "album_release_date": "2018-03-05",
+      "duration_ms": 166570,
+      "isrc": "GB-SMU-48-20929",
+      "spotify_url": "https://open.spotify.com/track/5T61RJtcnVb9pgepq4aOvs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735c53a303832be7bc414a8574",
+        "https://i.scdn.co/image/ab67616d00001e025c53a303832be7bc414a8574",
+        "https://i.scdn.co/image/ab67616d000048515c53a303832be7bc414a8574"
+      ],
+      "local": false
+    }
+  ]
+}

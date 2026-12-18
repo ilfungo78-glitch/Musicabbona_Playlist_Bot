@@ -1,0 +1,1799 @@
+{
+  "spotify_id": "0bLqK9NX9P0L7LufxTMavO",
+  "name": "Musicabbona 06 - 2020/1",
+  "description": "Le condivisioni di inizio 2020",
+  "spotify_url": "https://open.spotify.com/playlist/0bLqK9NX9P0L7LufxTMavO",
+  "snapshot_id": "AAAAdMejFtVohii+q41vQYMhf9FH6fpM",
+  "detected_at": "2026-12-18T02:23:11+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "rock",
+    "indie rock",
+    "hip hop",
+    "pop",
+    "electronica"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "25YZNnjldnOc1dvMCp8yFm",
+      "type": "track",
+      "title": "Dhalem (Tyrant)",
+      "artists": [
+        "EMEL"
+      ],
+      "artist_ids": [
+        "06MtOym27ALcfdtVOsRcaA"
+      ],
+      "album": "Kelmti Horra (Bonus Track Version)",
+      "album_id": "2yvI7vZRNliIB2bQOwDGTT",
+      "album_release_date": "2012-01-24",
+      "duration_ms": 235306,
+      "isrc": "FRZ141131030",
+      "spotify_url": "https://open.spotify.com/track/25YZNnjldnOc1dvMCp8yFm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27380bb106f874db8b39f314614",
+        "https://i.scdn.co/image/ab67616d00001e0280bb106f874db8b39f314614",
+        "https://i.scdn.co/image/ab67616d0000485180bb106f874db8b39f314614"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1WbE2nMLvQ2eHL9psOrEiz",
+      "type": "track",
+      "title": "Goat Head",
+      "artists": [
+        "Brittany Howard"
+      ],
+      "artist_ids": [
+        "4XquDVA8pkg5Lx91No1JxB"
+      ],
+      "album": "Jaime",
+      "album_id": "5xQrvHK0YbNaFslrvJYMNR",
+      "album_release_date": "2019-09-20",
+      "duration_ms": 192400,
+      "isrc": "USATO1900068",
+      "spotify_url": "https://open.spotify.com/track/1WbE2nMLvQ2eHL9psOrEiz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735cf1c828dc2c293b9b790cc8",
+        "https://i.scdn.co/image/ab67616d00001e025cf1c828dc2c293b9b790cc8",
+        "https://i.scdn.co/image/ab67616d000048515cf1c828dc2c293b9b790cc8"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0SZYjju9N0c05arSlyFkzD",
+      "type": "track",
+      "title": "Plumas",
+      "artists": [
+        "Fémina"
+      ],
+      "artist_ids": [
+        "6Saxi5uCjuMzIGcqqvTumR"
+      ],
+      "album": "Perlas & Conchas",
+      "album_id": "2KQaaRXoshRbFQXuaVAoFo",
+      "album_release_date": "2019-04-05",
+      "duration_ms": 240257,
+      "isrc": "GBGLW1800227",
+      "spotify_url": "https://open.spotify.com/track/0SZYjju9N0c05arSlyFkzD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27325181e0f809a2c1039949d1c",
+        "https://i.scdn.co/image/ab67616d00001e0225181e0f809a2c1039949d1c",
+        "https://i.scdn.co/image/ab67616d0000485125181e0f809a2c1039949d1c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6nbNqryZXIVPnK2yRIVcbs",
+      "type": "track",
+      "title": "Words out of the Haze",
+      "artists": [
+        "Lee Ranaldo",
+        "Raül Refree"
+      ],
+      "artist_ids": [
+        "4tXPSo0qk91VMP3wFxL0Fo",
+        "5TPIp7TiaJOVn2sZ4s4JDy"
+      ],
+      "album": "Names of North End Women",
+      "album_id": "4KMVueblKCLbHpKG1nfs4O",
+      "album_release_date": "2020-02-21",
+      "duration_ms": 287040,
+      "isrc": "GBR8R1900305",
+      "spotify_url": "https://open.spotify.com/track/6nbNqryZXIVPnK2yRIVcbs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c022bf784abd9833c831424",
+        "https://i.scdn.co/image/ab67616d00001e026c022bf784abd9833c831424",
+        "https://i.scdn.co/image/ab67616d000048516c022bf784abd9833c831424"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0vU8JGmZqsWWeCDKZ1ihLr",
+      "type": "track",
+      "title": "Alone, Omen 3",
+      "artists": [
+        "King Krule"
+      ],
+      "artist_ids": [
+        "4wyNyxs74Ux8UIDopNjIai"
+      ],
+      "album": "Man Alive!",
+      "album_id": "45aznJm3etg3c6dMRmYARJ",
+      "album_release_date": "2020-02-21",
+      "duration_ms": 167253,
+      "isrc": "GBBKS1900142",
+      "spotify_url": "https://open.spotify.com/track/0vU8JGmZqsWWeCDKZ1ihLr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be61bae68acce1a240f29c83",
+        "https://i.scdn.co/image/ab67616d00001e02be61bae68acce1a240f29c83",
+        "https://i.scdn.co/image/ab67616d00004851be61bae68acce1a240f29c83"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1ZdhOMWyFR8Iv9eylMGYg2",
+      "type": "track",
+      "title": "Mount Everest",
+      "artists": [
+        "Labrinth"
+      ],
+      "artist_ids": [
+        "2feDdbD5araYcm6JhFHHw7"
+      ],
+      "album": "Imagination & the Misfit Kid",
+      "album_id": "0FSsRH1jeZqKbGcHwq3UO0",
+      "album_release_date": "2019-11-22",
+      "duration_ms": 157497,
+      "isrc": "GBHMU1800032",
+      "spotify_url": "https://open.spotify.com/track/1ZdhOMWyFR8Iv9eylMGYg2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4c03429788f0aff263a5fc6",
+        "https://i.scdn.co/image/ab67616d00001e02e4c03429788f0aff263a5fc6",
+        "https://i.scdn.co/image/ab67616d00004851e4c03429788f0aff263a5fc6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2DYdcFUs9kTVgOrpaJqsUm",
+      "type": "track",
+      "title": "Another Story",
+      "artists": [
+        "Turi",
+        "Shaone"
+      ],
+      "artist_ids": [
+        "3g1lYR9Y4xwS9tNHAS6iIU",
+        "5mdnw3MePwGUK8S4uKNMfq"
+      ],
+      "album": "Lealtà e rispetto",
+      "album_id": "1iOIFjcKd1RGjRFwkcKxz2",
+      "album_release_date": "2009",
+      "duration_ms": 248053,
+      "isrc": "ITC890900086",
+      "spotify_url": "https://open.spotify.com/track/2DYdcFUs9kTVgOrpaJqsUm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb942f50a1fe4fec5d64399a",
+        "https://i.scdn.co/image/ab67616d00001e02cb942f50a1fe4fec5d64399a",
+        "https://i.scdn.co/image/ab67616d00004851cb942f50a1fe4fec5d64399a"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5JWAEgHFdgvpL9leXClXiC",
+      "type": "track",
+      "title": "Scomparire",
+      "artists": [
+        "Giovanni Truppi"
+      ],
+      "artist_ids": [
+        "6qSYb2AiQlXlAoa50vLx5m"
+      ],
+      "album": "Solopiano",
+      "album_id": "5TtWsIbJwsBXE6MQlRKpyc",
+      "album_release_date": "2017-03-07",
+      "duration_ms": 345040,
+      "isrc": "IT0HP1701004",
+      "spotify_url": "https://open.spotify.com/track/5JWAEgHFdgvpL9leXClXiC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273535012eeec09f7de86b92bac",
+        "https://i.scdn.co/image/ab67616d00001e02535012eeec09f7de86b92bac",
+        "https://i.scdn.co/image/ab67616d00004851535012eeec09f7de86b92bac"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6C2WXdMMndPrnhSJJolPu8",
+      "type": "track",
+      "title": "Reckoning Song (One Day)",
+      "artists": [
+        "Asaf Avidan & the Mojos"
+      ],
+      "artist_ids": [
+        "2TwepUY7feaTuipStcyzLZ"
+      ],
+      "album": "The Reckoning",
+      "album_id": "4KWNqJMnq6lpI47qv1sHTJ",
+      "album_release_date": "2008-04-03",
+      "duration_ms": 166813,
+      "isrc": "IL6170800063",
+      "spotify_url": "https://open.spotify.com/track/6C2WXdMMndPrnhSJJolPu8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e267534a769e287d36a5a244",
+        "https://i.scdn.co/image/ab67616d00001e02e267534a769e287d36a5a244",
+        "https://i.scdn.co/image/ab67616d00004851e267534a769e287d36a5a244"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "4xhnuL6d5Ke7AKgOKUhNuI",
+      "type": "track",
+      "title": "Rospo",
+      "artists": [
+        "Quintorigo"
+      ],
+      "artist_ids": [
+        "4guRW6Wa0XPtSNDy5yDkjP"
+      ],
+      "album": "Rospo",
+      "album_id": "78g5TYAMwHKSSj9aK37guY",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 220693,
+      "isrc": "ITH009900004",
+      "spotify_url": "https://open.spotify.com/track/4xhnuL6d5Ke7AKgOKUhNuI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27386a98784d45566f721a4772e",
+        "https://i.scdn.co/image/ab67616d00001e0286a98784d45566f721a4772e",
+        "https://i.scdn.co/image/ab67616d0000485186a98784d45566f721a4772e"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "4AQwwsz0ztRx4YKNb1GdBB",
+      "type": "track",
+      "title": "Theme - From \"Eternal Sunshine of the Spotless Mind\"/Score",
+      "artists": [
+        "Jon Brion"
+      ],
+      "artist_ids": [
+        "57YJQe0ayvIaRZJ3PW5nFP"
+      ],
+      "album": "Eternal Sunshine Of The Spotless Mind",
+      "album_id": "5yOO5ZvqDZx5Sr8jOGtWRR",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 143933,
+      "isrc": "USHR10420982",
+      "spotify_url": "https://open.spotify.com/track/4AQwwsz0ztRx4YKNb1GdBB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735eb9cb335bcd4b42afdb87e5",
+        "https://i.scdn.co/image/ab67616d00001e025eb9cb335bcd4b42afdb87e5",
+        "https://i.scdn.co/image/ab67616d000048515eb9cb335bcd4b42afdb87e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7zecUVb4DCwf42vcv3fcbP",
+      "type": "track",
+      "title": "Red Right Hand - Peaky Blinders Theme;Flood Remix",
+      "artists": [
+        "Nick Cave & The Bad Seeds",
+        "Flood"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q",
+        "1JsTlF91kOnZRmyPj3io7B"
+      ],
+      "album": "Red Right Hand (Theme from 'Peaky Blinders')",
+      "album_id": "31M6xnqksyqCJazdzP46iQ",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 380613,
+      "isrc": "GB5KW1499411",
+      "spotify_url": "https://open.spotify.com/track/7zecUVb4DCwf42vcv3fcbP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ec81caa3da9d6a413f550d01",
+        "https://i.scdn.co/image/ab67616d00001e02ec81caa3da9d6a413f550d01",
+        "https://i.scdn.co/image/ab67616d00004851ec81caa3da9d6a413f550d01"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0OzqJ60BW3hVxfAl9hQagH",
+      "type": "track",
+      "title": "Do Hipsters Love Sun (Ra)?",
+      "artists": [
+        "The Dining Rooms"
+      ],
+      "artist_ids": [
+        "399t4qwl1M9sMlOtlxVP7e"
+      ],
+      "album": "Do Hipsters Love Sun (Ra)?",
+      "album_id": "5Me9M8rHULa8bPL9AcduMI",
+      "album_release_date": "2015-11-06",
+      "duration_ms": 194733,
+      "isrc": "ITO0P1500108",
+      "spotify_url": "https://open.spotify.com/track/0OzqJ60BW3hVxfAl9hQagH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d6f1fd08548aabe73af98820",
+        "https://i.scdn.co/image/ab67616d00001e02d6f1fd08548aabe73af98820",
+        "https://i.scdn.co/image/ab67616d00004851d6f1fd08548aabe73af98820"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "7719Sky5SFoI44JEzEqLDZ",
+      "type": "track",
+      "title": "Sergio leone",
+      "artists": [
+        "Colle Der Fomento",
+        "Kaos One"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u",
+        "1RFdjZ9IJTz0g3QmbV3kUh"
+      ],
+      "album": "Adversus",
+      "album_id": "2biz6ijv7eDRc1TjCwz9Kk",
+      "album_release_date": "2018-11-16",
+      "duration_ms": 214240,
+      "isrc": "TCADX1886175",
+      "spotify_url": "https://open.spotify.com/track/7719Sky5SFoI44JEzEqLDZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737074cd2a38948559c0025e9e",
+        "https://i.scdn.co/image/ab67616d00001e027074cd2a38948559c0025e9e",
+        "https://i.scdn.co/image/ab67616d000048517074cd2a38948559c0025e9e"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "6fsypiJHyWmeINsOLC1cos",
+      "type": "track",
+      "title": "Gatteka",
+      "artists": [
+        "Ghostemane"
+      ],
+      "artist_ids": [
+        "3uL4UpqShC4p2x1dJutoRW"
+      ],
+      "album": "N / O / I / S / E",
+      "album_id": "2W5rUof3EANdwzqAMtAWhF",
+      "album_release_date": "2018-10-10",
+      "duration_ms": 112510,
+      "isrc": "TCADW1896681",
+      "spotify_url": "https://open.spotify.com/track/6fsypiJHyWmeINsOLC1cos",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5ea1cb4ed9ef489db89597f",
+        "https://i.scdn.co/image/ab67616d00001e02b5ea1cb4ed9ef489db89597f",
+        "https://i.scdn.co/image/ab67616d00004851b5ea1cb4ed9ef489db89597f"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "72juCSMBkKmTM31lsO7q6R",
+      "type": "track",
+      "title": "Grist",
+      "artists": [
+        "Drumcorps"
+      ],
+      "artist_ids": [
+        "6EjKG35nRHw9t8ypwDunOB"
+      ],
+      "album": "Grist",
+      "album_id": "1aD0w53anMq1hOm2R8ZwMn",
+      "album_release_date": "2006-07-17",
+      "duration_ms": 343880,
+      "isrc": "TCAAZ1137946",
+      "spotify_url": "https://open.spotify.com/track/72juCSMBkKmTM31lsO7q6R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e44d0500ac22b3e464c1bd5c",
+        "https://i.scdn.co/image/ab67616d00001e02e44d0500ac22b3e464c1bd5c",
+        "https://i.scdn.co/image/ab67616d00004851e44d0500ac22b3e464c1bd5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "25l6ONwpufIZDPolPJ1K9M",
+      "type": "track",
+      "title": "Speedcrank",
+      "artists": [
+        "Squarepusher"
+      ],
+      "artist_ids": [
+        "4mtHSXwIHihO6MWNq5Qoko"
+      ],
+      "album": "Be Up A Hello",
+      "album_id": "1zcfHeYC0sEQs3D3fCAr4m",
+      "album_release_date": "2020-01-31",
+      "duration_ms": 353022,
+      "isrc": "GBBPW1900252",
+      "spotify_url": "https://open.spotify.com/track/25l6ONwpufIZDPolPJ1K9M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a6fb6dd7e0b6f366aa0fa321",
+        "https://i.scdn.co/image/ab67616d00001e02a6fb6dd7e0b6f366aa0fa321",
+        "https://i.scdn.co/image/ab67616d00004851a6fb6dd7e0b6f366aa0fa321"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "1emMY2OLCsYyIUorQfTodT",
+      "type": "track",
+      "title": "Happy 1942",
+      "artists": [
+        "Apocalypse Lounge",
+        "Giovanni Succi",
+        "Francesa Amati"
+      ],
+      "artist_ids": [
+        "25fVHvO8opXwjnPVV9sVmY",
+        "7peAkZ9gXodeU3OyetuOjX",
+        "0dhnbX8MBOjPevTTyBN6Wd"
+      ],
+      "album": "Apocalypse Lounge",
+      "album_id": "1Hov1UtJV9Th6XZK1DfhYo",
+      "album_release_date": "2020-01-10",
+      "duration_ms": 269013,
+      "isrc": "ITGMJ1800003",
+      "spotify_url": "https://open.spotify.com/track/1emMY2OLCsYyIUorQfTodT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27321689d3a4b894988c32104b8",
+        "https://i.scdn.co/image/ab67616d00001e0221689d3a4b894988c32104b8",
+        "https://i.scdn.co/image/ab67616d0000485121689d3a4b894988c32104b8"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "4rcmAxhJxslfLXUu9bD17L",
+      "type": "track",
+      "title": "Tapparella",
+      "artists": [
+        "Elio e le Storie Tese"
+      ],
+      "artist_ids": [
+        "61r4cE4aoOD50wPNhQ5fF7"
+      ],
+      "album": "Eat The Phikis",
+      "album_id": "5QQIRcwF74XAQNtBEaUpFY",
+      "album_release_date": "1996",
+      "duration_ms": 400640,
+      "isrc": "ITS019700052",
+      "spotify_url": "https://open.spotify.com/track/4rcmAxhJxslfLXUu9bD17L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735c458faf863b74095335e84f",
+        "https://i.scdn.co/image/ab67616d00001e025c458faf863b74095335e84f",
+        "https://i.scdn.co/image/ab67616d000048515c458faf863b74095335e84f"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "7vcQGjxUsapxyZEkeS32Ki",
+      "type": "track",
+      "title": "Take My Breath Away",
+      "artists": [
+        "Klimt 1918"
+      ],
+      "artist_ids": [
+        "3EHIhKBG9cPcg0PtFk4uBL"
+      ],
+      "album": "Sentimentale Jugend",
+      "album_id": "1HFzj9Z0JOF7sZLoX0hrYF",
+      "album_release_date": "2016-11-18",
+      "duration_ms": 251546,
+      "isrc": "DES561517707",
+      "spotify_url": "https://open.spotify.com/track/7vcQGjxUsapxyZEkeS32Ki",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c9c027816b3dfa1cb847cd3",
+        "https://i.scdn.co/image/ab67616d00001e026c9c027816b3dfa1cb847cd3",
+        "https://i.scdn.co/image/ab67616d000048516c9c027816b3dfa1cb847cd3"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "5epjKq2BxcaRizYaABs26S",
+      "type": "track",
+      "title": "Fascite necroide",
+      "artists": [
+        "Bachi Da Pietra"
+      ],
+      "artist_ids": [
+        "17E3eee30nez6YfwVxhHzH"
+      ],
+      "album": "Necroide",
+      "album_id": "6jP388qJs9o6EuCgFv1Hnb",
+      "album_release_date": "2015-09-25",
+      "duration_ms": 280986,
+      "isrc": "ITP841500130",
+      "spotify_url": "https://open.spotify.com/track/5epjKq2BxcaRizYaABs26S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff2b21252637f8358a288b9f",
+        "https://i.scdn.co/image/ab67616d00001e02ff2b21252637f8358a288b9f",
+        "https://i.scdn.co/image/ab67616d00004851ff2b21252637f8358a288b9f"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "0hwlv06sGbJ9CQWIFm4m6j",
+      "type": "track",
+      "title": "List & Heel",
+      "artists": [
+        "Defeater"
+      ],
+      "artist_ids": [
+        "1L3hqVCHSL1Ajy3m0z1bAT"
+      ],
+      "album": "Defeater",
+      "album_id": "1zu0hVMxzCynLQg4wOIjAr",
+      "album_release_date": "2019-05-10",
+      "duration_ms": 167006,
+      "isrc": "USEP41859002",
+      "spotify_url": "https://open.spotify.com/track/0hwlv06sGbJ9CQWIFm4m6j",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f998dceacec979807309301c",
+        "https://i.scdn.co/image/ab67616d00001e02f998dceacec979807309301c",
+        "https://i.scdn.co/image/ab67616d00004851f998dceacec979807309301c"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "798mI116dJdZ12n9CkdflI",
+      "type": "track",
+      "title": "Time for Us",
+      "artists": [
+        "Nicolas Jaar"
+      ],
+      "artist_ids": [
+        "5a0etAzO5V26gvlbmHzT9W"
+      ],
+      "album": "Time for Us",
+      "album_id": "1b6TEbqt3BVA43BtMnL7Yk",
+      "album_release_date": "2010-01-25",
+      "duration_ms": 460184,
+      "isrc": "DECY50919081",
+      "spotify_url": "https://open.spotify.com/track/798mI116dJdZ12n9CkdflI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730abe1cb2589474eae9e970d9",
+        "https://i.scdn.co/image/ab67616d00001e020abe1cb2589474eae9e970d9",
+        "https://i.scdn.co/image/ab67616d000048510abe1cb2589474eae9e970d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "3pihS07XVQEavaS9n7kObt",
+      "type": "track",
+      "title": "Licking An Orchid",
+      "artists": [
+        "Yves Tumor",
+        "james K"
+      ],
+      "artist_ids": [
+        "0qu422H5MOoQxGjd4IzHbS",
+        "25BObiRSDCMwVrBGIVaLIf"
+      ],
+      "album": "Safe In The Hands of Love",
+      "album_id": "1IpYZkYoYCjXTYMDEW8Ksk",
+      "album_release_date": "2018-09-05",
+      "duration_ms": 278311,
+      "isrc": "GBBPW1800123",
+      "spotify_url": "https://open.spotify.com/track/3pihS07XVQEavaS9n7kObt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5533d680fa116232aa10cbc",
+        "https://i.scdn.co/image/ab67616d00001e02f5533d680fa116232aa10cbc",
+        "https://i.scdn.co/image/ab67616d00004851f5533d680fa116232aa10cbc"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "6gNyWXWnOmNwhHmrqCoq6z",
+      "type": "track",
+      "title": "Is This Power",
+      "artists": [
+        "The Field"
+      ],
+      "artist_ids": [
+        "23MIhFHpoOuhtEHZDrrnCS"
+      ],
+      "album": "Looping State Of Mind",
+      "album_id": "3fASgexUtIr2a7jAGaIeNP",
+      "album_release_date": "2011-09-05",
+      "duration_ms": 519013,
+      "isrc": "DEU671100155",
+      "spotify_url": "https://open.spotify.com/track/6gNyWXWnOmNwhHmrqCoq6z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b9b906bbbc83a99d8dd5216",
+        "https://i.scdn.co/image/ab67616d00001e025b9b906bbbc83a99d8dd5216",
+        "https://i.scdn.co/image/ab67616d000048515b9b906bbbc83a99d8dd5216"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "11rZStHBOOGP7JkQFbdjhg",
+      "type": "track",
+      "title": "Hyperbaric rendez-vous",
+      "artists": [
+        "Maisie",
+        "Piotta"
+      ],
+      "artist_ids": [
+        "5utLhMwUWQhmapx2oxGbMe",
+        "1BOlQSV8XJgH0adrCt1wUx"
+      ],
+      "album": "Maledette Rockstar",
+      "album_id": "58x8FoIedG0epQILwgd9oI",
+      "album_release_date": "2018-01-19",
+      "duration_ms": 222640,
+      "isrc": "IT0501600985",
+      "spotify_url": "https://open.spotify.com/track/11rZStHBOOGP7JkQFbdjhg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734fe706504625d4629e3eae7e",
+        "https://i.scdn.co/image/ab67616d00001e024fe706504625d4629e3eae7e",
+        "https://i.scdn.co/image/ab67616d000048514fe706504625d4629e3eae7e"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "5fYt1sJp81kCQUF4IxyQYj",
+      "type": "track",
+      "title": "Nimby",
+      "artists": [
+        "submeet"
+      ],
+      "artist_ids": [
+        "6SAIZaRRwCFli7jLs5HEgN"
+      ],
+      "album": "Terminal",
+      "album_id": "2t08UQFFKNVXknygAAYREn",
+      "album_release_date": "2020-01-24",
+      "duration_ms": 246608,
+      "isrc": "QZHNC1919035",
+      "spotify_url": "https://open.spotify.com/track/5fYt1sJp81kCQUF4IxyQYj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396f2f3a627094baba122fccf",
+        "https://i.scdn.co/image/ab67616d00001e0296f2f3a627094baba122fccf",
+        "https://i.scdn.co/image/ab67616d0000485196f2f3a627094baba122fccf"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "4XMzpgcJ3q6GsNVNpno208",
+      "type": "track",
+      "title": "Hikmet",
+      "artists": [
+        "Tutti Fenomeni"
+      ],
+      "artist_ids": [
+        "13jvLDXME7yplEwCweRivE"
+      ],
+      "album": "Merce Funebre",
+      "album_id": "596fRdoCpJOtEHuhHHJX8M",
+      "album_release_date": "2020-01-17",
+      "duration_ms": 204230,
+      "isrc": "IT3GN1900136",
+      "spotify_url": "https://open.spotify.com/track/4XMzpgcJ3q6GsNVNpno208",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737e753a4308caa93963f7ee3b",
+        "https://i.scdn.co/image/ab67616d00001e027e753a4308caa93963f7ee3b",
+        "https://i.scdn.co/image/ab67616d000048517e753a4308caa93963f7ee3b"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "0ulYMQjOkKFJixm9vvrWk4",
+      "type": "track",
+      "title": "Everything Else Has Gone Wrong",
+      "artists": [
+        "Bombay Bicycle Club"
+      ],
+      "artist_ids": [
+        "3pTE9iaJTkWns3mxpNQlJV"
+      ],
+      "album": "Everything Else Has Gone Wrong",
+      "album_id": "11yHtE6IzOk6elh9cJzldJ",
+      "album_release_date": "2020-01-17",
+      "duration_ms": 249760,
+      "isrc": "GB2DY1900393",
+      "spotify_url": "https://open.spotify.com/track/0ulYMQjOkKFJixm9vvrWk4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735bc7404d0cac37b3f5231170",
+        "https://i.scdn.co/image/ab67616d00001e025bc7404d0cac37b3f5231170",
+        "https://i.scdn.co/image/ab67616d000048515bc7404d0cac37b3f5231170"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "3p2kVvJZX1sSdcHniF5uyt",
+      "type": "track",
+      "title": "I Am Emotional",
+      "artists": [
+        "5K HD"
+      ],
+      "artist_ids": [
+        "6ZMLkcfjNwPGCAlL7LvMyr"
+      ],
+      "album": "High Performer",
+      "album_id": "2Ylq2B1k3vfpmZqPmYsGlq",
+      "album_release_date": "2019-09-06",
+      "duration_ms": 286700,
+      "isrc": "ATT801911004",
+      "spotify_url": "https://open.spotify.com/track/3p2kVvJZX1sSdcHniF5uyt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7ab0913705cecba14c767ba",
+        "https://i.scdn.co/image/ab67616d00001e02d7ab0913705cecba14c767ba",
+        "https://i.scdn.co/image/ab67616d00004851d7ab0913705cecba14c767ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "11BD3uR2MuTQq1p9TiwqJs",
+      "type": "track",
+      "title": "Prima di parlare",
+      "artists": [
+        "Luca Gemma",
+        "Volwo",
+        "Edda"
+      ],
+      "artist_ids": [
+        "2cgBSVjmI3zOZL32sfnInE",
+        "5eDJ5Aln1oro2XUCdPqcWW",
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "Prima di Parlare",
+      "album_id": "3DLFIJBQIntuu3L1FIlHJW",
+      "album_release_date": "2020-03-02",
+      "duration_ms": 270104,
+      "isrc": "ITT562000353",
+      "spotify_url": "https://open.spotify.com/track/11BD3uR2MuTQq1p9TiwqJs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a26c3d479482e4b1ed84029f",
+        "https://i.scdn.co/image/ab67616d00001e02a26c3d479482e4b1ed84029f",
+        "https://i.scdn.co/image/ab67616d00004851a26c3d479482e4b1ed84029f"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "26qvxre8pKtLTatKPYAR8Q",
+      "type": "track",
+      "title": "Super Zodiac",
+      "artists": [
+        "The Comet Is Coming"
+      ],
+      "artist_ids": [
+        "0Z5FMozvx15nUSUA6a9kkU"
+      ],
+      "album": "Trust In The Lifeforce Of The Deep Mystery",
+      "album_id": "2mvz0NPBCPTbSEgRViuDLK",
+      "album_release_date": "2019-03-15",
+      "duration_ms": 241680,
+      "isrc": "USUM71820728",
+      "spotify_url": "https://open.spotify.com/track/26qvxre8pKtLTatKPYAR8Q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef177fbe4b4fe7c99ea5bb8e",
+        "https://i.scdn.co/image/ab67616d00001e02ef177fbe4b4fe7c99ea5bb8e",
+        "https://i.scdn.co/image/ab67616d00004851ef177fbe4b4fe7c99ea5bb8e"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "0PL7AWHsbdfccrnhGZb5ix",
+      "type": "track",
+      "title": "Ummon",
+      "artists": [
+        "SLIFT"
+      ],
+      "artist_ids": [
+        "0x9HCT7ZZlOEfLSVCDi5SO"
+      ],
+      "album": "UMMON",
+      "album_id": "0mDB0OdwVTHh6cb70Fcdxq",
+      "album_release_date": "2020-02-28",
+      "duration_ms": 345311,
+      "isrc": "FRQ031915701",
+      "spotify_url": "https://open.spotify.com/track/0PL7AWHsbdfccrnhGZb5ix",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27336ad26c42bd81ec6185308ed",
+        "https://i.scdn.co/image/ab67616d00001e0236ad26c42bd81ec6185308ed",
+        "https://i.scdn.co/image/ab67616d0000485136ad26c42bd81ec6185308ed"
+      ],
+      "local": false
+    },
+    {
+      "position": 34,
+      "spotify_id": "6ZXoX3GiljGiuQpGCjWJI3",
+      "type": "track",
+      "title": "He Would Have Laughed",
+      "artists": [
+        "Deerhunter"
+      ],
+      "artist_ids": [
+        "38zTZcuN7nFvVJ6auhc6V3"
+      ],
+      "album": "Halcyon Digest",
+      "album_id": "1HUMjB15ARg96KIypcGzYY",
+      "album_release_date": "2010-09-27",
+      "duration_ms": 449373,
+      "isrc": "GBAFL1000189",
+      "spotify_url": "https://open.spotify.com/track/6ZXoX3GiljGiuQpGCjWJI3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d318ae2be517350a5fc717bb",
+        "https://i.scdn.co/image/ab67616d00001e02d318ae2be517350a5fc717bb",
+        "https://i.scdn.co/image/ab67616d00004851d318ae2be517350a5fc717bb"
+      ],
+      "local": false
+    },
+    {
+      "position": 35,
+      "spotify_id": "6VPvz8SZWRFEoawyUTvQTt",
+      "type": "track",
+      "title": "Everyone Acts Crazy Nowadays",
+      "artists": [
+        "Unknown Mortal Orchestra"
+      ],
+      "artist_ids": [
+        "1LeVJ5GPeYDOVUjxx1y7Rp"
+      ],
+      "album": "Sex & Food",
+      "album_id": "7c2Xfq7aQKzs0KdSI3K7Rc",
+      "album_release_date": "2018-04-06",
+      "duration_ms": 254973,
+      "isrc": "US38Y1832208",
+      "spotify_url": "https://open.spotify.com/track/6VPvz8SZWRFEoawyUTvQTt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aa839bb04931542d830c73b1",
+        "https://i.scdn.co/image/ab67616d00001e02aa839bb04931542d830c73b1",
+        "https://i.scdn.co/image/ab67616d00004851aa839bb04931542d830c73b1"
+      ],
+      "local": false
+    },
+    {
+      "position": 36,
+      "spotify_id": "3bnQQOIJmLpMCtoVXG5vHI",
+      "type": "track",
+      "title": "WE COME FROM NAPOLI",
+      "artists": [
+        "LIBERATO",
+        "3D",
+        "GAIKA"
+      ],
+      "artist_ids": [
+        "4X89u81dkCXBSGo8i2DhMW",
+        "2llW014gADxquCnADOG4zf",
+        "543QE1sqcqcNAL8JSK4Jzd"
+      ],
+      "album": "WE COME FROM NAPOLI",
+      "album_id": "46THcJ8q0J9BMK7j4xDXX3",
+      "album_release_date": "2020-02-14",
+      "duration_ms": 255831,
+      "isrc": "FR0ML2000060",
+      "spotify_url": "https://open.spotify.com/track/3bnQQOIJmLpMCtoVXG5vHI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27325bcf4bca36b01521f518671",
+        "https://i.scdn.co/image/ab67616d00001e0225bcf4bca36b01521f518671",
+        "https://i.scdn.co/image/ab67616d0000485125bcf4bca36b01521f518671"
+      ],
+      "local": false
+    },
+    {
+      "position": 37,
+      "spotify_id": "2B611GL5WoYWzPYDN74xkY",
+      "type": "track",
+      "title": "Ordinary Pleasure",
+      "artists": [
+        "Toro y Moi"
+      ],
+      "artist_ids": [
+        "6O4EGCCb6DoIiR6B1QCQgp"
+      ],
+      "album": "Outer Peace",
+      "album_id": "4pFkx4K1rttqZkreCB2P4R",
+      "album_release_date": "2019-01-18",
+      "duration_ms": 183752,
+      "isrc": "US22N1913102",
+      "spotify_url": "https://open.spotify.com/track/2B611GL5WoYWzPYDN74xkY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f432484dd2ef435358497dc1",
+        "https://i.scdn.co/image/ab67616d00001e02f432484dd2ef435358497dc1",
+        "https://i.scdn.co/image/ab67616d00004851f432484dd2ef435358497dc1"
+      ],
+      "local": false
+    },
+    {
+      "position": 38,
+      "spotify_id": "3cB9Nh3v4QKNpBMns11UFE",
+      "type": "track",
+      "title": "Santa Marinella",
+      "artists": [
+        "Gogol Bordello"
+      ],
+      "artist_ids": [
+        "2SVw939fwuqSobLjF8u78b"
+      ],
+      "album": "Gypsy Punks: Underdog World Strike",
+      "album_id": "0IbsuP7S4Mc3dm033jFUle",
+      "album_release_date": "2005-08-23",
+      "duration_ms": 328413,
+      "isrc": "USA6G0527113",
+      "spotify_url": "https://open.spotify.com/track/3cB9Nh3v4QKNpBMns11UFE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731aaed8f8bca0164b5a34e925",
+        "https://i.scdn.co/image/ab67616d00001e021aaed8f8bca0164b5a34e925",
+        "https://i.scdn.co/image/ab67616d000048511aaed8f8bca0164b5a34e925"
+      ],
+      "local": false
+    },
+    {
+      "position": 39,
+      "spotify_id": "6lkBUo1eF422uPCrFJrVEQ",
+      "type": "track",
+      "title": "Ilaló",
+      "artists": [
+        "Chancha Via Circuito",
+        "Mateo Kingman"
+      ],
+      "artist_ids": [
+        "6E8vZ5lkpXbXlkgHhbVJSl",
+        "223se9o877Y4jHzwlDcGNx"
+      ],
+      "album": "Bienaventuranza",
+      "album_id": "76BZ7Sf6cZOweCJNHB0uiY",
+      "album_release_date": "2018-06-08",
+      "duration_ms": 300721,
+      "isrc": "USCCW1610778",
+      "spotify_url": "https://open.spotify.com/track/6lkBUo1eF422uPCrFJrVEQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac900e201648db7a13a4c7f6",
+        "https://i.scdn.co/image/ab67616d00001e02ac900e201648db7a13a4c7f6",
+        "https://i.scdn.co/image/ab67616d00004851ac900e201648db7a13a4c7f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 40,
+      "spotify_id": "6GJnObvzy4CN3DaEP822V6",
+      "type": "track",
+      "title": "Ho!",
+      "artists": [
+        "Sara Hebe",
+        "Ramiro Jota"
+      ],
+      "artist_ids": [
+        "4pFUriuYqqAmBCvqF9o6LW",
+        "643hBnrVfRzLm6Kz9YYfga"
+      ],
+      "album": "Colectivo Vacio",
+      "album_id": "7qrmgjYX2rjzBE1zZOOIgq",
+      "album_release_date": "2015",
+      "duration_ms": 262506,
+      "isrc": "ART0G1207237",
+      "spotify_url": "https://open.spotify.com/track/6GJnObvzy4CN3DaEP822V6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27332ece4a7aeadbcd402a8f5ba",
+        "https://i.scdn.co/image/ab67616d00001e0232ece4a7aeadbcd402a8f5ba",
+        "https://i.scdn.co/image/ab67616d0000485132ece4a7aeadbcd402a8f5ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 41,
+      "spotify_id": "5oITbJrBuHtPZmegGJNEe9",
+      "type": "track",
+      "title": "Villa Donde",
+      "artists": [
+        "King Coya"
+      ],
+      "artist_ids": [
+        "0HrREC22dh7WCLLtf5Tewy"
+      ],
+      "album": "Cumbias de Villa Donde",
+      "album_id": "0B5POekKz5Y2hWzKkLLCQa",
+      "album_release_date": "2012-09-24",
+      "duration_ms": 284000,
+      "isrc": "GBGLW1100146",
+      "spotify_url": "https://open.spotify.com/track/5oITbJrBuHtPZmegGJNEe9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc8d6cec4fc13e64c2b5e350",
+        "https://i.scdn.co/image/ab67616d00001e02dc8d6cec4fc13e64c2b5e350",
+        "https://i.scdn.co/image/ab67616d00004851dc8d6cec4fc13e64c2b5e350"
+      ],
+      "local": false
+    },
+    {
+      "position": 42,
+      "spotify_id": "7fr9IB3PJ4ANJ1n3V0KmYV",
+      "type": "track",
+      "title": "Conflitto",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Conflitto",
+      "album_id": "1NleQdmAx1kLVXfDVGQf3w",
+      "album_release_date": "1996",
+      "duration_ms": 253493,
+      "isrc": "ITBR61200061",
+      "spotify_url": "https://open.spotify.com/track/7fr9IB3PJ4ANJ1n3V0KmYV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00001e02d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00004851d1eed9745da26af7c2d80a83"
+      ],
+      "local": false
+    },
+    {
+      "position": 43,
+      "spotify_id": "5rU8jSdCxh8Yg9GdrTh6Im",
+      "type": "track",
+      "title": "Blatte",
+      "artists": [
+        "Colombre",
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "6pVyScwe03hSEWuNs0qeJ1",
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "Pulviscolo",
+      "album_id": "5jK4lHdVPB2c3ifomzX7e5",
+      "album_release_date": "2017-03-17",
+      "duration_ms": 236333,
+      "isrc": "ITR451798702",
+      "spotify_url": "https://open.spotify.com/track/5rU8jSdCxh8Yg9GdrTh6Im",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312a5328f4ebcf3da24a7c3a2",
+        "https://i.scdn.co/image/ab67616d00001e0212a5328f4ebcf3da24a7c3a2",
+        "https://i.scdn.co/image/ab67616d0000485112a5328f4ebcf3da24a7c3a2"
+      ],
+      "local": false
+    },
+    {
+      "position": 44,
+      "spotify_id": "0uD3Fn7qBShBus8b1F2QEo",
+      "type": "track",
+      "title": "Fidati di me",
+      "artists": [
+        "Angelo Sicurella"
+      ],
+      "artist_ids": [
+        "4XzWm8JvD5zjPTEBgaaQmD"
+      ],
+      "album": "Yuki O",
+      "album_id": "0tU7hUwDtlOhP6QQFCHs5d",
+      "album_release_date": "2017-11-17",
+      "duration_ms": 235359,
+      "isrc": "QM6P41789999",
+      "spotify_url": "https://open.spotify.com/track/0uD3Fn7qBShBus8b1F2QEo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a12fcf9f26e8791ce0155a0",
+        "https://i.scdn.co/image/ab67616d00001e028a12fcf9f26e8791ce0155a0",
+        "https://i.scdn.co/image/ab67616d000048518a12fcf9f26e8791ce0155a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 45,
+      "spotify_id": "0dE9ro91KUtV5Xi7bDPy6b",
+      "type": "track",
+      "title": "Coastal Brake",
+      "artists": [
+        "Tycho"
+      ],
+      "artist_ids": [
+        "5oOhM2DFWab8XhSdQiITry"
+      ],
+      "album": "Dive",
+      "album_id": "3I3PmRvn5iFY8i6zzvEcci",
+      "album_release_date": "2011-10-04",
+      "duration_ms": 334129,
+      "isrc": "US2J71104505",
+      "spotify_url": "https://open.spotify.com/track/0dE9ro91KUtV5Xi7bDPy6b",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ce6bb858321ae9bbd66d7a2",
+        "https://i.scdn.co/image/ab67616d00001e026ce6bb858321ae9bbd66d7a2",
+        "https://i.scdn.co/image/ab67616d000048516ce6bb858321ae9bbd66d7a2"
+      ],
+      "local": false
+    },
+    {
+      "position": 46,
+      "spotify_id": "1VPUpUwtbpoRVXt0txVU0w",
+      "type": "track",
+      "title": "S.O.B.",
+      "artists": [
+        "Nathaniel Rateliff & The Night Sweats"
+      ],
+      "artist_ids": [
+        "02seUFsFQP7TH4hLrTj77o"
+      ],
+      "album": "Nathaniel Rateliff & The Night Sweats",
+      "album_id": "1uJRMyfjWu3255ihMnNuj4",
+      "album_release_date": "2015-08-21",
+      "duration_ms": 247613,
+      "isrc": "USC4R1503363",
+      "spotify_url": "https://open.spotify.com/track/1VPUpUwtbpoRVXt0txVU0w",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e564c5e6be9e9cace137b989",
+        "https://i.scdn.co/image/ab67616d00001e02e564c5e6be9e9cace137b989",
+        "https://i.scdn.co/image/ab67616d00004851e564c5e6be9e9cace137b989"
+      ],
+      "local": false
+    },
+    {
+      "position": 47,
+      "spotify_id": "4PYoZG09IfJFPawUYlZIqL",
+      "type": "track",
+      "title": "Antinferno",
+      "artists": [
+        "Claver Gold",
+        "Murubutu",
+        "Davide Shorty"
+      ],
+      "artist_ids": [
+        "65U1A6j2pIHfZXLoitJFXz",
+        "1UAY1hWd5x69hPVXMXIeri",
+        "5nZ6WgYH6mSPf2YaKXOZso"
+      ],
+      "album": "Infernum",
+      "album_id": "3HH6dnNnW6be9n5b8RFEs5",
+      "album_release_date": "2020-03-31",
+      "duration_ms": 188801,
+      "isrc": "ITRSE2000044",
+      "spotify_url": "https://open.spotify.com/track/4PYoZG09IfJFPawUYlZIqL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273609011e8072ec339db8e5454",
+        "https://i.scdn.co/image/ab67616d00001e02609011e8072ec339db8e5454",
+        "https://i.scdn.co/image/ab67616d00004851609011e8072ec339db8e5454"
+      ],
+      "local": false
+    },
+    {
+      "position": 48,
+      "spotify_id": "1kApVIYmoRT4CKt8Wh1ZXB",
+      "type": "track",
+      "title": "Agathon",
+      "artists": [
+        "Sufjan Stevens",
+        "Lowell Brams"
+      ],
+      "artist_ids": [
+        "4MXUO7sVCaFgFjoTI5ox5c",
+        "1hCuN7zeXgcoLq6Ys1UOe4"
+      ],
+      "album": "Aporia",
+      "album_id": "5gWWMy8wggZzv84wbLuQPT",
+      "album_release_date": "2020-03-24",
+      "duration_ms": 182620,
+      "isrc": "US64G2013704",
+      "spotify_url": "https://open.spotify.com/track/1kApVIYmoRT4CKt8Wh1ZXB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ed402b28e0d2d87fef8d783",
+        "https://i.scdn.co/image/ab67616d00001e028ed402b28e0d2d87fef8d783",
+        "https://i.scdn.co/image/ab67616d000048518ed402b28e0d2d87fef8d783"
+      ],
+      "local": false
+    },
+    {
+      "position": 49,
+      "spotify_id": "7azopOdwmGKQ3HGwb4rrmk",
+      "type": "track",
+      "title": "Draculo",
+      "artists": [
+        "Otto Von Schirach"
+      ],
+      "artist_ids": [
+        "5LNKJqTTwBurtQ79xMK8Ai"
+      ],
+      "album": "Draculo",
+      "album_id": "1Vmfrr2ZmhPKwC6Zr6C4mr",
+      "album_release_date": "2018-06-08",
+      "duration_ms": 205141,
+      "isrc": "DEOE81800062",
+      "spotify_url": "https://open.spotify.com/track/7azopOdwmGKQ3HGwb4rrmk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a746c0380be7a7898057ad9f",
+        "https://i.scdn.co/image/ab67616d00001e02a746c0380be7a7898057ad9f",
+        "https://i.scdn.co/image/ab67616d00004851a746c0380be7a7898057ad9f"
+      ],
+      "local": false
+    },
+    {
+      "position": 50,
+      "spotify_id": "5P5Fjl6GC9DaPdQVJCEeq9",
+      "type": "track",
+      "title": "Conversazione con Marco sui destini dell'umanità",
+      "artists": [
+        "Giovanni Truppi"
+      ],
+      "artist_ids": [
+        "6qSYb2AiQlXlAoa50vLx5m"
+      ],
+      "album": "Giovanni Truppi",
+      "album_id": "1Gv571Zs2QwrnTTJ28vC7p",
+      "album_release_date": "2015-01-23",
+      "duration_ms": 176080,
+      "isrc": "IT0HP1402006",
+      "spotify_url": "https://open.spotify.com/track/5P5Fjl6GC9DaPdQVJCEeq9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce12c1474e9c3386df75230d",
+        "https://i.scdn.co/image/ab67616d00001e02ce12c1474e9c3386df75230d",
+        "https://i.scdn.co/image/ab67616d00004851ce12c1474e9c3386df75230d"
+      ],
+      "local": false
+    },
+    {
+      "position": 51,
+      "spotify_id": "7J8UvrUKN9AJBvIA5LvQXI",
+      "type": "track",
+      "title": "Pôr do Sol",
+      "artists": [
+        "Sango"
+      ],
+      "artist_ids": [
+        "7e3FtKBIPLrIVm8g1FJMVg"
+      ],
+      "album": "Da Rocinha 2",
+      "album_id": "2EJfEUh4dS9uCD3xhvO0Kv",
+      "album_release_date": "2014-01-23",
+      "duration_ms": 165727,
+      "isrc": "QM24S1832200",
+      "spotify_url": "https://open.spotify.com/track/7J8UvrUKN9AJBvIA5LvQXI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b12e9b3fa2ca81dea3955369",
+        "https://i.scdn.co/image/ab67616d00001e02b12e9b3fa2ca81dea3955369",
+        "https://i.scdn.co/image/ab67616d00004851b12e9b3fa2ca81dea3955369"
+      ],
+      "local": false
+    },
+    {
+      "position": 52,
+      "spotify_id": "4cXucH0rDylHojd2Vv9pYb",
+      "type": "track",
+      "title": "Superspleen",
+      "artists": [
+        "Non voglio che Clara"
+      ],
+      "artist_ids": [
+        "4jDt43nqRwLtTC3JATSf31"
+      ],
+      "album": "Superspleen vol.1",
+      "album_id": "2fohoXCivY4gdBYuMz1N33",
+      "album_release_date": "2020-02-28",
+      "duration_ms": 221171,
+      "isrc": "ITYBK1900012",
+      "spotify_url": "https://open.spotify.com/track/4cXucH0rDylHojd2Vv9pYb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d8e3333af2f0a594572a3e40",
+        "https://i.scdn.co/image/ab67616d00001e02d8e3333af2f0a594572a3e40",
+        "https://i.scdn.co/image/ab67616d00004851d8e3333af2f0a594572a3e40"
+      ],
+      "local": false
+    },
+    {
+      "position": 53,
+      "spotify_id": "4xnabFaAUpxLPsXkSODwiO",
+      "type": "track",
+      "title": "L'Arvulu Rossu",
+      "artists": [
+        "Cesare Basile",
+        "Hugo Race",
+        "Alfio Antico",
+        "Gino Robair"
+      ],
+      "artist_ids": [
+        "7xpCcqbco7QJYDnI4qumgr",
+        "6thoVTIStufhPSPgGT9AWe",
+        "6hhvaRCYHX2EkRSRImkSY6",
+        "0Zm0qPKsq5ssCXYouLrfeC"
+      ],
+      "album": "Cummeddia",
+      "album_id": "4ZaCwiDHQ44ubMJguwotkw",
+      "album_release_date": "2019-10-11",
+      "duration_ms": 198613,
+      "isrc": "QM6P41993797",
+      "spotify_url": "https://open.spotify.com/track/4xnabFaAUpxLPsXkSODwiO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737b1090055e6fb5e18a8717e0",
+        "https://i.scdn.co/image/ab67616d00001e027b1090055e6fb5e18a8717e0",
+        "https://i.scdn.co/image/ab67616d000048517b1090055e6fb5e18a8717e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 54,
+      "spotify_id": "4zjuPxRdniuN7LZzI5aQNA",
+      "type": "track",
+      "title": "Memory Cascades",
+      "artists": [
+        "Isan"
+      ],
+      "artist_ids": [
+        "7a7MvRxJIoVblndypH8XgC"
+      ],
+      "album": "Lamenting Machine",
+      "album_id": "3Rm8z6VSy3SUhbM7PDBmue",
+      "album_release_date": "2019-10-18",
+      "duration_ms": 279626,
+      "isrc": "DEX261916902",
+      "spotify_url": "https://open.spotify.com/track/4zjuPxRdniuN7LZzI5aQNA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ec2b65b322fe4abd24fb9a4e",
+        "https://i.scdn.co/image/ab67616d00001e02ec2b65b322fe4abd24fb9a4e",
+        "https://i.scdn.co/image/ab67616d00004851ec2b65b322fe4abd24fb9a4e"
+      ],
+      "local": false
+    },
+    {
+      "position": 55,
+      "spotify_id": "5sogWK5j3QRvDhPtIpuLDQ",
+      "type": "track",
+      "title": "The Number Song",
+      "artists": [
+        "DJ Shadow"
+      ],
+      "artist_ids": [
+        "5CE2IfdYZEQGIDsfiRm8SI"
+      ],
+      "album": "Endtroducing.....",
+      "album_id": "4wvqGLk1HThPA0b5lzRK2l",
+      "album_release_date": "1996-09-16",
+      "duration_ms": 274266,
+      "isrc": "GBAQH9600067",
+      "spotify_url": "https://open.spotify.com/track/5sogWK5j3QRvDhPtIpuLDQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ce8e9530b875fb9d01a11d8",
+        "https://i.scdn.co/image/ab67616d00001e028ce8e9530b875fb9d01a11d8",
+        "https://i.scdn.co/image/ab67616d000048518ce8e9530b875fb9d01a11d8"
+      ],
+      "local": false
+    },
+    {
+      "position": 56,
+      "spotify_id": "4Rocg4FgpJdJdo4vZsIXnB",
+      "type": "track",
+      "title": "Soulful of Child",
+      "artists": [
+        "Daedelus"
+      ],
+      "artist_ids": [
+        "1YRGQOk4Mk9EpM6nTJhXtK"
+      ],
+      "album": "Invention",
+      "album_id": "7baU6ijrV59D0cWyESqRj6",
+      "album_release_date": "2002-04-30",
+      "duration_ms": 129333,
+      "isrc": "US25X1085115",
+      "spotify_url": "https://open.spotify.com/track/4Rocg4FgpJdJdo4vZsIXnB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae895cd8ec8f462d5b5d6be7",
+        "https://i.scdn.co/image/ab67616d00001e02ae895cd8ec8f462d5b5d6be7",
+        "https://i.scdn.co/image/ab67616d00004851ae895cd8ec8f462d5b5d6be7"
+      ],
+      "local": false
+    },
+    {
+      "position": 57,
+      "spotify_id": "0qE7saWvUZ8tKfrnUYiucX",
+      "type": "track",
+      "title": "The Ballað Of The Broken Birdie Records - 2019 Remaster",
+      "artists": [
+        "múm"
+      ],
+      "artist_ids": [
+        "4mw86zm4QZIL8SksdyE6OU"
+      ],
+      "album": "Yesterday Was Dramatic – Today Is OK (20th Anniversary Edition)",
+      "album_id": "3EKLdsitvjY7hfD46VNhBg",
+      "album_release_date": "2019-08-30",
+      "duration_ms": 325550,
+      "isrc": "DEX261905807",
+      "spotify_url": "https://open.spotify.com/track/0qE7saWvUZ8tKfrnUYiucX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac7863a57972cad02657d713",
+        "https://i.scdn.co/image/ab67616d00001e02ac7863a57972cad02657d713",
+        "https://i.scdn.co/image/ab67616d00004851ac7863a57972cad02657d713"
+      ],
+      "local": false
+    },
+    {
+      "position": 58,
+      "spotify_id": "3VK37XqepCdlh5Ba1QPD2e",
+      "type": "track",
+      "title": "Salty",
+      "artists": [
+        "KAZU"
+      ],
+      "artist_ids": [
+        "0prgQn2c68gb0HZvimE9bo"
+      ],
+      "album": "Adult Baby",
+      "album_id": "1D9xxWHDHaJYLbHXrliWpZ",
+      "album_release_date": "2019-09-13",
+      "duration_ms": 307907,
+      "isrc": "ITC491800014",
+      "spotify_url": "https://open.spotify.com/track/3VK37XqepCdlh5Ba1QPD2e",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27390c16d1a8cacf4cf489f0f96",
+        "https://i.scdn.co/image/ab67616d00001e0290c16d1a8cacf4cf489f0f96",
+        "https://i.scdn.co/image/ab67616d0000485190c16d1a8cacf4cf489f0f96"
+      ],
+      "local": false
+    },
+    {
+      "position": 59,
+      "spotify_id": "3Y6fBBxxJKvadLy6hSS1OA",
+      "type": "track",
+      "title": "Mafia e parrini",
+      "artists": [
+        "Colapesce"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf"
+      ],
+      "album": "Un meraviglioso declino (Deluxe Edition)",
+      "album_id": "4HH18eZsouxeMrrwieUo0l",
+      "album_release_date": "2013-02-26",
+      "duration_ms": 291653,
+      "isrc": "IT0501332219",
+      "spotify_url": "https://open.spotify.com/track/3Y6fBBxxJKvadLy6hSS1OA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d00001e021665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d000048511665d1315f6cf693575e6720"
+      ],
+      "local": false
+    },
+    {
+      "position": 60,
+      "spotify_id": "2ZsbtrFluQsuzsJMApF6yw",
+      "type": "track",
+      "title": "I Never Dream",
+      "artists": [
+        "Against All Logic"
+      ],
+      "artist_ids": [
+        "0ngUeF0DGpYmPec80MqSi1"
+      ],
+      "album": "2012 - 2017",
+      "album_id": "1uzfGk9vxMXfaZ2avqwxod",
+      "album_release_date": "2018-02-17",
+      "duration_ms": 405992,
+      "isrc": "GBKPL1899465",
+      "spotify_url": "https://open.spotify.com/track/2ZsbtrFluQsuzsJMApF6yw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e50f5b92bba4875bb776756",
+        "https://i.scdn.co/image/ab67616d00001e021e50f5b92bba4875bb776756",
+        "https://i.scdn.co/image/ab67616d000048511e50f5b92bba4875bb776756"
+      ],
+      "local": false
+    },
+    {
+      "position": 61,
+      "spotify_id": "09ZGF6mwJVzw5jxqbtT53E",
+      "type": "track",
+      "title": "Hope There's Someone",
+      "artists": [
+        "Antony and the Johnsons"
+      ],
+      "artist_ids": [
+        "4fxp616ALtFWnXfwxnjLzW"
+      ],
+      "album": "I Am A Bird Now",
+      "album_id": "0hiJeb1ycFFXyW12j61sfB",
+      "album_release_date": "2005",
+      "duration_ms": 261200,
+      "isrc": "US38W0510527",
+      "spotify_url": "https://open.spotify.com/track/09ZGF6mwJVzw5jxqbtT53E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d24ac1e4c8a0820593c20dfd",
+        "https://i.scdn.co/image/ab67616d00001e02d24ac1e4c8a0820593c20dfd",
+        "https://i.scdn.co/image/ab67616d00004851d24ac1e4c8a0820593c20dfd"
+      ],
+      "local": false
+    },
+    {
+      "position": 62,
+      "spotify_id": "0YC5TgugAfEBTO3kF7ywPg",
+      "type": "track",
+      "title": "I'm New Here",
+      "artists": [
+        "Gil Scott-Heron",
+        "Makaya McCraven"
+      ],
+      "artist_ids": [
+        "0kEfub5RzlZOB2zGomqVSU",
+        "5FnpXrrMdJVZCK54oHWqUa"
+      ],
+      "album": "We're New Again - A Reimagining by Makaya McCraven",
+      "album_id": "7AiWJCZ2HArLkWG8HdPgIQ",
+      "album_release_date": "2020-02-07",
+      "duration_ms": 253453,
+      "isrc": "GBBKS1900177",
+      "spotify_url": "https://open.spotify.com/track/0YC5TgugAfEBTO3kF7ywPg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396065be89fc099cc72fbe5c9",
+        "https://i.scdn.co/image/ab67616d00001e0296065be89fc099cc72fbe5c9",
+        "https://i.scdn.co/image/ab67616d0000485196065be89fc099cc72fbe5c9"
+      ],
+      "local": false
+    },
+    {
+      "position": 63,
+      "spotify_id": "0DSIv9DJruGLaRRLKKgit3",
+      "type": "track",
+      "title": "NY Is Killing Me",
+      "artists": [
+        "Gil Scott-Heron",
+        "Jamie xx"
+      ],
+      "artist_ids": [
+        "0kEfub5RzlZOB2zGomqVSU",
+        "7A0awCXkE1FtSU8B0qwOJQ"
+      ],
+      "album": "We're New Here",
+      "album_id": "3tjP8SLyGerhquO9eMOlWy",
+      "album_release_date": "2011-02-21",
+      "duration_ms": 343866,
+      "isrc": "GBBKS1000342",
+      "spotify_url": "https://open.spotify.com/track/0DSIv9DJruGLaRRLKKgit3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc5c8ac78bf92936cc7466b3",
+        "https://i.scdn.co/image/ab67616d00001e02fc5c8ac78bf92936cc7466b3",
+        "https://i.scdn.co/image/ab67616d00004851fc5c8ac78bf92936cc7466b3"
+      ],
+      "local": false
+    },
+    {
+      "position": 64,
+      "spotify_id": "3erVTN6B2GC5S5Vk7C8Bce",
+      "type": "track",
+      "title": "L'imprevedibile soccorso",
+      "artists": [
+        "Laghisecchi"
+      ],
+      "artist_ids": [
+        "19KTG75Q4CJJkuZGiMQH7t"
+      ],
+      "album": "Radical kitsch",
+      "album_id": "5DE3Lhp7NcpBGNZbAZvMkJ",
+      "album_release_date": "1998",
+      "duration_ms": 272600,
+      "isrc": "FRX281992917",
+      "spotify_url": "https://open.spotify.com/track/3erVTN6B2GC5S5Vk7C8Bce",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dbbb0cd2d45bbdd1c4026da9",
+        "https://i.scdn.co/image/ab67616d00001e02dbbb0cd2d45bbdd1c4026da9",
+        "https://i.scdn.co/image/ab67616d00004851dbbb0cd2d45bbdd1c4026da9"
+      ],
+      "local": false
+    },
+    {
+      "position": 65,
+      "spotify_id": "6f0tuDWkjViKrG71yQRBYR",
+      "type": "track",
+      "title": "Are You OK?",
+      "artists": [
+        "Camilla Sparksss"
+      ],
+      "artist_ids": [
+        "5RxUFk1D177dFGqFOUh2rg"
+      ],
+      "album": "Brutal",
+      "album_id": "4JobCnueEDjlkwvPmRLeJO",
+      "album_release_date": "2019-04-05",
+      "duration_ms": 245026,
+      "isrc": "CHA011900012",
+      "spotify_url": "https://open.spotify.com/track/6f0tuDWkjViKrG71yQRBYR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4c2e1da7492107604925fa8",
+        "https://i.scdn.co/image/ab67616d00001e02e4c2e1da7492107604925fa8",
+        "https://i.scdn.co/image/ab67616d00004851e4c2e1da7492107604925fa8"
+      ],
+      "local": false
+    },
+    {
+      "position": 66,
+      "spotify_id": "55Xmw4ktRJg9dY1LPZgX4x",
+      "type": "track",
+      "title": "Holiday",
+      "artists": [
+        "Vampire Weekend"
+      ],
+      "artist_ids": [
+        "5BvJzeQpmsdsFp4HGUYUEx"
+      ],
+      "album": "Contra",
+      "album_id": "0zeAijecFGZOS4OaRdPVz5",
+      "album_release_date": "2010-01-11",
+      "duration_ms": 138293,
+      "isrc": "GBBKS0900319",
+      "spotify_url": "https://open.spotify.com/track/55Xmw4ktRJg9dY1LPZgX4x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732efbbd3b97ac33268266b805",
+        "https://i.scdn.co/image/ab67616d00001e022efbbd3b97ac33268266b805",
+        "https://i.scdn.co/image/ab67616d000048512efbbd3b97ac33268266b805"
+      ],
+      "local": false
+    },
+    {
+      "position": 67,
+      "spotify_id": "5j3PJTmmixe7o8kwSVMGS3",
+      "type": "track",
+      "title": "Folía",
+      "artists": [
+        "Wagner Pa",
+        "Spain"
+      ],
+      "artist_ids": [
+        "41aAhqbvLsMYUqnlzPlGjr",
+        "0qah0DNUoQTN71BD0AXdcM"
+      ],
+      "album": "Brazuca Matraca",
+      "album_id": "2uza1LJE4N2lIAYChoJ7x0",
+      "album_release_date": "2003-09-09",
+      "duration_ms": 218306,
+      "isrc": "ESA031428440",
+      "spotify_url": "https://open.spotify.com/track/5j3PJTmmixe7o8kwSVMGS3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f7b96f314b80aa7ef21cc5c0",
+        "https://i.scdn.co/image/ab67616d00001e02f7b96f314b80aa7ef21cc5c0",
+        "https://i.scdn.co/image/ab67616d00004851f7b96f314b80aa7ef21cc5c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 68,
+      "spotify_id": "1kZL5Q4uzQLkhK0LUexoFQ",
+      "type": "track",
+      "title": "Do You Know",
+      "artists": [
+        "Tirzah"
+      ],
+      "artist_ids": [
+        "6f5lOlSFJw9K79gaNnmWAd"
+      ],
+      "album": "Devotion",
+      "album_id": "15GocbF7ybkkPP03YXtLqv",
+      "album_release_date": "2018-08-10",
+      "duration_ms": 217306,
+      "isrc": "GBCEL1800126",
+      "spotify_url": "https://open.spotify.com/track/1kZL5Q4uzQLkhK0LUexoFQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273281b57bfec5391971863c05a",
+        "https://i.scdn.co/image/ab67616d00001e02281b57bfec5391971863c05a",
+        "https://i.scdn.co/image/ab67616d00004851281b57bfec5391971863c05a"
+      ],
+      "local": false
+    },
+    {
+      "position": 69,
+      "spotify_id": "0Y0PNMYhTGmDDb5iPU5dnw",
+      "type": "track",
+      "title": "Bangkok blues",
+      "artists": [
+        "Salvo Ruolo"
+      ],
+      "artist_ids": [
+        "2mazM3kf44QI1Jem5dS9Ov"
+      ],
+      "album": "Vivere ci stanca",
+      "album_id": "1eJMlMiF9LFt2NN6x6jYKX",
+      "album_release_date": "2011-09-26",
+      "duration_ms": 401866,
+      "isrc": "ITR891100100",
+      "spotify_url": "https://open.spotify.com/track/0Y0PNMYhTGmDDb5iPU5dnw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e61120e8234f6bf40e56f432",
+        "https://i.scdn.co/image/ab67616d00001e02e61120e8234f6bf40e56f432",
+        "https://i.scdn.co/image/ab67616d00004851e61120e8234f6bf40e56f432"
+      ],
+      "local": false
+    },
+    {
+      "position": 70,
+      "spotify_id": "3IjHy89TBmOOK8nXYgqqo7",
+      "type": "track",
+      "title": "Animal Chin",
+      "artists": [
+        "Jaga Jazzist"
+      ],
+      "artist_ids": [
+        "68HFSFMCZzyRjkkm9bv5Vt"
+      ],
+      "album": "A Living Room Hush",
+      "album_id": "79yZ6f40ABeqdqh1yqRgiS",
+      "album_release_date": "2001",
+      "duration_ms": 187226,
+      "isrc": "GBCFB0202007",
+      "spotify_url": "https://open.spotify.com/track/3IjHy89TBmOOK8nXYgqqo7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b54ec40992b902c78cce6fc2",
+        "https://i.scdn.co/image/ab67616d00001e02b54ec40992b902c78cce6fc2",
+        "https://i.scdn.co/image/ab67616d00004851b54ec40992b902c78cce6fc2"
+      ],
+      "local": false
+    },
+    {
+      "position": 71,
+      "spotify_id": "0z6Yv9yhF9j2X49i97mCKy",
+      "type": "track",
+      "title": "Take It Back",
+      "artists": [
+        "Swindle",
+        "D Double E",
+        "Kiko Bun"
+      ],
+      "artist_ids": [
+        "1gH9xoeNySnEkCtR2kbPiQ",
+        "6bwkMlweHsBCpI2a0C5nnN",
+        "7yMruV2Y0a7ib9RLj9mLQQ"
+      ],
+      "album": "No More Normal",
+      "album_id": "52mvZ6YiPFEy2bPRPoKCb5",
+      "album_release_date": "2019-01-25",
+      "duration_ms": 214573,
+      "isrc": "GBMEF1801120",
+      "spotify_url": "https://open.spotify.com/track/0z6Yv9yhF9j2X49i97mCKy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e970111ab1102a1fffeb87d",
+        "https://i.scdn.co/image/ab67616d00001e025e970111ab1102a1fffeb87d",
+        "https://i.scdn.co/image/ab67616d000048515e970111ab1102a1fffeb87d"
+      ],
+      "local": false
+    },
+    {
+      "position": 72,
+      "spotify_id": "4BUZp1Eh00MfKNzQEHzZhE",
+      "type": "track",
+      "title": "Sfida Segreta",
+      "artists": [
+        "Deda"
+      ],
+      "artist_ids": [
+        "4KN711o3mFp6SBoV6ApRmG"
+      ],
+      "album": "Il Campo Dei Miracoli (Selected Beats From The Playground)",
+      "album_id": "5YR99PB6EFGjzr2CeYaMMK",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 99397,
+      "isrc": "CBEYJ2569521",
+      "spotify_url": "https://open.spotify.com/track/4BUZp1Eh00MfKNzQEHzZhE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e148108c46a814979cd34c2e",
+        "https://i.scdn.co/image/ab67616d00001e02e148108c46a814979cd34c2e",
+        "https://i.scdn.co/image/ab67616d00004851e148108c46a814979cd34c2e"
+      ],
+      "local": false
+    }
+  ]
+}

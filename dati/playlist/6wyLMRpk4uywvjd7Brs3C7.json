@@ -1,0 +1,577 @@
+{
+  "spotify_id": "6wyLMRpk4uywvjd7Brs3C7",
+  "name": "Musicabbona 32 - Estate 2025 - I parte (21/6 - 13/7)",
+  "description": "playlist di canzoni &quot;estive&quot; 🙂 una per ogni giorno dell&#x27;estate ☀️⛱️",
+  "spotify_url": "https://open.spotify.com/playlist/6wyLMRpk4uywvjd7Brs3C7",
+  "snapshot_id": "AAAAHDa+ie522EVbTLZE8e8ZfI6JtzGY",
+  "detected_at": "2026-12-18T00:54:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "blues",
+    "italian",
+    "pop",
+    "singer-songwriter",
+    "rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0QcwEDbtwX8ylH4vthoovI",
+      "type": "track",
+      "title": "Summer On A Solitary Beach - Remastered 2021",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "La Voce Del Padrone (Remastered 2021)",
+      "album_id": "3vHxkAyC36Bi581ZUysCtZ",
+      "album_release_date": "1981",
+      "duration_ms": 297658,
+      "isrc": "ITUM72001397",
+      "spotify_url": "https://open.spotify.com/track/0QcwEDbtwX8ylH4vthoovI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730ee9f0fa1c9d0c93d7344ed9",
+        "https://i.scdn.co/image/ab67616d00001e020ee9f0fa1c9d0c93d7344ed9",
+        "https://i.scdn.co/image/ab67616d000048510ee9f0fa1c9d0c93d7344ed9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0IrEgqskXHRECFdarnfNuM",
+      "type": "track",
+      "title": "Estate",
+      "artists": [
+        "Bruno Martino"
+      ],
+      "artist_ids": [
+        "7lvbHG1Uu4BcTYWqaqOpwi"
+      ],
+      "album": "Bruno Martino",
+      "album_id": "2lV4iazOInJAXKPJrDTM6y",
+      "album_release_date": "2001-03-14",
+      "duration_ms": 188400,
+      "isrc": "ITB007271239",
+      "spotify_url": "https://open.spotify.com/track/0IrEgqskXHRECFdarnfNuM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307e99d6e552a2238509f2b37",
+        "https://i.scdn.co/image/ab67616d00001e0207e99d6e552a2238509f2b37",
+        "https://i.scdn.co/image/ab67616d0000485107e99d6e552a2238509f2b37"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1AsCxLAvSfilIM9ubCf89B",
+      "type": "track",
+      "title": "Maracaibo",
+      "artists": [
+        "Lu Colombo"
+      ],
+      "artist_ids": [
+        "5pxKcg9uA5SYFZZmTj4kUk"
+      ],
+      "album": "Aurora",
+      "album_id": "40dxLKkrj0AqkArRXJQb9J",
+      "album_release_date": "1984-01-01",
+      "duration_ms": 233744,
+      "isrc": "ITD008400017",
+      "spotify_url": "https://open.spotify.com/track/1AsCxLAvSfilIM9ubCf89B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f7c06c26348f9b6c870f666b",
+        "https://i.scdn.co/image/ab67616d00001e02f7c06c26348f9b6c870f666b",
+        "https://i.scdn.co/image/ab67616d00004851f7c06c26348f9b6c870f666b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "61muv9lHtgN18qbm9oK9pH",
+      "type": "track",
+      "title": "Cumbia Sobre El Mar",
+      "artists": [
+        "Quantic",
+        "Flowering Inferno",
+        "Nidia Gongora"
+      ],
+      "artist_ids": [
+        "5ZMwoAjeDtLJ0XRwRTgaK8",
+        "2JLqcc3mwS4Xf7xZuYwK0p",
+        "5Ln6VxkwRDdAH40Lel6Yj8"
+      ],
+      "album": "Dog With a Rope (Quantic Presenta Flowering Inferno)",
+      "album_id": "0NiH3ROfMf9ZGYj07RP0B0",
+      "album_release_date": "2010-07-19",
+      "duration_ms": 377293,
+      "isrc": "GBEUE0901804",
+      "spotify_url": "https://open.spotify.com/track/61muv9lHtgN18qbm9oK9pH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273675aaffb852ce8cd438b593a",
+        "https://i.scdn.co/image/ab67616d00001e02675aaffb852ce8cd438b593a",
+        "https://i.scdn.co/image/ab67616d00004851675aaffb852ce8cd438b593a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2sXSCcK7DEic6QG8PR23PX",
+      "type": "track",
+      "title": "Ultimo amore - 2018 Remaster",
+      "artists": [
+        "Vinicio Capossela"
+      ],
+      "artist_ids": [
+        "6FlxhoUGATC40TALMesaFM"
+      ],
+      "album": "Modì (2018 Remaster)",
+      "album_id": "3rmQMFTM3SeYNwYCZ7rVy8",
+      "album_release_date": "1991-10-28",
+      "duration_ms": 409600,
+      "isrc": "ITQ001800255",
+      "spotify_url": "https://open.spotify.com/track/2sXSCcK7DEic6QG8PR23PX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb45688b1f020093b85782cd",
+        "https://i.scdn.co/image/ab67616d00001e02fb45688b1f020093b85782cd",
+        "https://i.scdn.co/image/ab67616d00004851fb45688b1f020093b85782cd"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5iL8qkj8K1XZ7ibJlBLb2U",
+      "type": "track",
+      "title": "Mare sopra e sotto",
+      "artists": [
+        "Enzo Carella"
+      ],
+      "artist_ids": [
+        "5OJ0DNeHpHq7b6fHWRaPp9"
+      ],
+      "album": "Sfinge",
+      "album_id": "35JBlxCx7XjzZDD5XbR76s",
+      "album_release_date": "1981",
+      "duration_ms": 218174,
+      "isrc": "ITB008100467",
+      "spotify_url": "https://open.spotify.com/track/5iL8qkj8K1XZ7ibJlBLb2U",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27313f40fdc40d3dda4a9a99dc8",
+        "https://i.scdn.co/image/ab67616d00001e0213f40fdc40d3dda4a9a99dc8",
+        "https://i.scdn.co/image/ab67616d0000485113f40fdc40d3dda4a9a99dc8"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6fHXOGDMpnJk9I1JbNruEr",
+      "type": "track",
+      "title": "Summertime",
+      "artists": [
+        "Sam Cooke"
+      ],
+      "artist_ids": [
+        "6hnWRPzGGKiapVX1UCdEAC"
+      ],
+      "album": "The Best of Sam Cooke",
+      "album_id": "2Dpw2XUAsBvuNdNLarNzz8",
+      "album_release_date": "1962",
+      "duration_ms": 142748,
+      "isrc": "USRC10501178",
+      "spotify_url": "https://open.spotify.com/track/6fHXOGDMpnJk9I1JbNruEr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ae06030ae3a8dd0d3cc25ae",
+        "https://i.scdn.co/image/ab67616d00001e028ae06030ae3a8dd0d3cc25ae",
+        "https://i.scdn.co/image/ab67616d000048518ae06030ae3a8dd0d3cc25ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "79aMjIs2kRlKVen4MtHaVX",
+      "type": "track",
+      "title": "Tutti al mare",
+      "artists": [
+        "Virginiana Miller"
+      ],
+      "artist_ids": [
+        "6NGMOEzlFqBGNk3dfsRphx"
+      ],
+      "album": "Gelaterie sconsacrate",
+      "album_id": "18zH1kBVHMW70ozWrX6hIt",
+      "album_release_date": "2012-05-29",
+      "duration_ms": 314880,
+      "isrc": "ITZI51200002",
+      "spotify_url": "https://open.spotify.com/track/79aMjIs2kRlKVen4MtHaVX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738c9fa46324290cee02935900",
+        "https://i.scdn.co/image/ab67616d00001e028c9fa46324290cee02935900",
+        "https://i.scdn.co/image/ab67616d000048518c9fa46324290cee02935900"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "2LoX6CYqqR4Oz7WOl0MtC8",
+      "type": "track",
+      "title": "Quale allegria",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Come E' Profondo Il Mare",
+      "album_id": "4oPGvQbkyAwifMQWeIPl4s",
+      "album_release_date": "1977-02-22",
+      "duration_ms": 271957,
+      "isrc": "ITB007700967",
+      "spotify_url": "https://open.spotify.com/track/2LoX6CYqqR4Oz7WOl0MtC8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379750137a39be25e07f5324d",
+        "https://i.scdn.co/image/ab67616d00001e0279750137a39be25e07f5324d",
+        "https://i.scdn.co/image/ab67616d0000485179750137a39be25e07f5324d"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2bwxqGKS5GPXfNanAIRe2p",
+      "type": "track",
+      "title": "Seven Days in Sunny June",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "artist_ids": [
+        "6J7biCazzYhU3gM9j1wfid"
+      ],
+      "album": "Dynamite",
+      "album_id": "0NDOtCzyOSoSXwENIWFvMW",
+      "album_release_date": "2005-06-15",
+      "duration_ms": 237866,
+      "isrc": "GBBBN0500206",
+      "spotify_url": "https://open.spotify.com/track/2bwxqGKS5GPXfNanAIRe2p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273951fbcfd4b08a3a19f158ab5",
+        "https://i.scdn.co/image/ab67616d00001e02951fbcfd4b08a3a19f158ab5",
+        "https://i.scdn.co/image/ab67616d00004851951fbcfd4b08a3a19f158ab5"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0TPr5hnZsUpJcibgC9U4OS",
+      "type": "track",
+      "title": "Luglio, agosto, settembre (nero)",
+      "artists": [
+        "Area"
+      ],
+      "artist_ids": [
+        "6o2PxnpsrQ352kwYlEwjvR"
+      ],
+      "album": "Arbeit Macht Frei",
+      "album_id": "4YLKvXEwd8vCNpZ7MN36YS",
+      "album_release_date": "1973",
+      "duration_ms": 263320,
+      "isrc": "ITK197300001",
+      "spotify_url": "https://open.spotify.com/track/0TPr5hnZsUpJcibgC9U4OS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e93626e6937daacafb8f03d3",
+        "https://i.scdn.co/image/ab67616d00001e02e93626e6937daacafb8f03d3",
+        "https://i.scdn.co/image/ab67616d00004851e93626e6937daacafb8f03d3"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "6CqX2ZEoFm854CRVAbmhby",
+      "type": "track",
+      "title": "July Tree",
+      "artists": [
+        "Nina Simone"
+      ],
+      "artist_ids": [
+        "7G1GBhoKtEPnP86X2PvEYO"
+      ],
+      "album": "I Put A Spell On You",
+      "album_id": "3ofZeSWPHZOE5WC2tNZDez",
+      "album_release_date": "1965-06-01",
+      "duration_ms": 160866,
+      "isrc": "USPR36560018",
+      "spotify_url": "https://open.spotify.com/track/6CqX2ZEoFm854CRVAbmhby",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273892abb1ade35b4863b29e051",
+        "https://i.scdn.co/image/ab67616d00001e02892abb1ade35b4863b29e051",
+        "https://i.scdn.co/image/ab67616d00004851892abb1ade35b4863b29e051"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "2uzlv8PjqsVvF1DhEahyhy",
+      "type": "track",
+      "title": "In the Summertime",
+      "artists": [
+        "Mungo Jerry"
+      ],
+      "artist_ids": [
+        "2mbvqMGpwLsakeH45p1Jrb"
+      ],
+      "album": "In the Summertime",
+      "album_id": "17JTrT5dXyWYs0xmsnunp7",
+      "album_release_date": "2000-01-01",
+      "duration_ms": 211880,
+      "isrc": "GBAJE7000049",
+      "spotify_url": "https://open.spotify.com/track/2uzlv8PjqsVvF1DhEahyhy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c71f323289b18028b82b822",
+        "https://i.scdn.co/image/ab67616d00001e029c71f323289b18028b82b822",
+        "https://i.scdn.co/image/ab67616d000048519c71f323289b18028b82b822"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5Qnrgqy1pAm9GyNQOgyVFz",
+      "type": "track",
+      "title": "Fourth of July",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "artist_ids": [
+        "4MXUO7sVCaFgFjoTI5ox5c"
+      ],
+      "album": "Carrie & Lowell",
+      "album_id": "64xtjfsPHNHch0CZ7fPTjS",
+      "album_release_date": "2015-03-31",
+      "duration_ms": 279316,
+      "isrc": "US64G1509906",
+      "spotify_url": "https://open.spotify.com/track/5Qnrgqy1pAm9GyNQOgyVFz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273820e2ac14772ae3162c6d479",
+        "https://i.scdn.co/image/ab67616d00001e02820e2ac14772ae3162c6d479",
+        "https://i.scdn.co/image/ab67616d00004851820e2ac14772ae3162c6d479"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2bdUkiK4p2wuaqzcBLm1zc",
+      "type": "track",
+      "title": "4th Of July",
+      "artists": [
+        "Soundgarden"
+      ],
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "album": "Superunknown (Deluxe Edition)",
+      "album_id": "29sTacnS0qA9xri6YS8xLA",
+      "album_release_date": "1994-03-09",
+      "duration_ms": 308866,
+      "isrc": "USAM19400013",
+      "spotify_url": "https://open.spotify.com/track/2bdUkiK4p2wuaqzcBLm1zc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae6d8e36136353d550b2587d",
+        "https://i.scdn.co/image/ab67616d00001e02ae6d8e36136353d550b2587d",
+        "https://i.scdn.co/image/ab67616d00004851ae6d8e36136353d550b2587d"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6pa63bus7BPu8g8rvJISSj",
+      "type": "track",
+      "title": "Summerholidays Vs. Punkroutine",
+      "artists": [
+        "Refused"
+      ],
+      "artist_ids": [
+        "5sdxGvwxI1TkTA6Pu2jnTb"
+      ],
+      "album": "The Shape Of Punk To Come (Deluxe Edition)",
+      "album_id": "2Us9qPHLvLoTl6HkYAPcz2",
+      "album_release_date": "1998",
+      "duration_ms": 243520,
+      "isrc": "SEVHC9801040",
+      "spotify_url": "https://open.spotify.com/track/6pa63bus7BPu8g8rvJISSj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735cc694ed1ca80fd696a0817e",
+        "https://i.scdn.co/image/ab67616d00001e025cc694ed1ca80fd696a0817e",
+        "https://i.scdn.co/image/ab67616d000048515cc694ed1ca80fd696a0817e"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "0L0YpmnegkIsIcZeuocVts",
+      "type": "track",
+      "title": "Talassa",
+      "artists": [
+        "Colapesce"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf"
+      ],
+      "album": "Un meraviglioso declino (Deluxe Edition)",
+      "album_id": "4HH18eZsouxeMrrwieUo0l",
+      "album_release_date": "2013-02-26",
+      "duration_ms": 185480,
+      "isrc": "IT0501332203",
+      "spotify_url": "https://open.spotify.com/track/0L0YpmnegkIsIcZeuocVts",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d00001e021665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d000048511665d1315f6cf693575e6720"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2JKRZGp4LwT9GGbcXtx2sw",
+      "type": "track",
+      "title": "Summer Wine",
+      "artists": [
+        "Nancy Sinatra",
+        "Lee Hazlewood"
+      ],
+      "artist_ids": [
+        "3IZrrNonYELubLPJmqOci2",
+        "2aVHDjRHRM7dcFkGwahXLG"
+      ],
+      "album": "Nancy & Lee",
+      "album_id": "4XI8r5L0ewd7VMsF64YcIl",
+      "album_release_date": "1968-03",
+      "duration_ms": 224278,
+      "isrc": "USASE0510168",
+      "spotify_url": "https://open.spotify.com/track/2JKRZGp4LwT9GGbcXtx2sw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730ce2ddbce9fbc378b5d8d4b0",
+        "https://i.scdn.co/image/ab67616d00001e020ce2ddbce9fbc378b5d8d4b0",
+        "https://i.scdn.co/image/ab67616d000048510ce2ddbce9fbc378b5d8d4b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "2vXVfpRRCin0m7b26He4aw",
+      "type": "track",
+      "title": "Summer Wind - 2008 Remastered",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "artist_ids": [
+        "1Mxqyy3pSjf8kZZL4QVxS0"
+      ],
+      "album": "Nothing But The Best (2008 Remastered)",
+      "album_id": "3i67sGIVw8EBlgfSRv3Lj2",
+      "album_release_date": "2008-05-13",
+      "duration_ms": 175346,
+      "isrc": "USRH10723030",
+      "spotify_url": "https://open.spotify.com/track/2vXVfpRRCin0m7b26He4aw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b81d66d1416afa139d12767b",
+        "https://i.scdn.co/image/ab67616d00001e02b81d66d1416afa139d12767b",
+        "https://i.scdn.co/image/ab67616d00004851b81d66d1416afa139d12767b"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "2yRpU5LYvJ07bvsAokKrZG",
+      "type": "track",
+      "title": "L'estate Di Laura - Prod. by Pino Presti - 2024 Remaster",
+      "artists": [
+        "Pino Presti"
+      ],
+      "artist_ids": [
+        "0TXzV75amzLHeZueaodr9s"
+      ],
+      "album": "1st Round",
+      "album_id": "0vHK6llP4Qm0nYvr3VPh8y",
+      "album_release_date": "1976",
+      "duration_ms": 242064,
+      "isrc": "ITF252400668",
+      "spotify_url": "https://open.spotify.com/track/2yRpU5LYvJ07bvsAokKrZG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273571b24a8c0a1d280fc7202fe",
+        "https://i.scdn.co/image/ab67616d00001e02571b24a8c0a1d280fc7202fe",
+        "https://i.scdn.co/image/ab67616d00004851571b24a8c0a1d280fc7202fe"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "3LZjb7ih6Ln4fNPqu4x6T4",
+      "type": "track",
+      "title": "Distesa estate - Remastered 2022",
+      "artists": [
+        "Piero Piccioni"
+      ],
+      "artist_ids": [
+        "2WPn0emjr8XPmMOT0bBcPe"
+      ],
+      "album": "Travolti da un insolito destino nell'azzurro mare d'Agosto (Swept Away) [Original Soundtrack / Remastered 2022]",
+      "album_id": "3kgqRrcMRhS2fymI6Pfvi8",
+      "album_release_date": "2024-07-25",
+      "duration_ms": 144800,
+      "isrc": "ITBR32200071",
+      "spotify_url": "https://open.spotify.com/track/3LZjb7ih6Ln4fNPqu4x6T4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731c89b47102670ae06824fa1d",
+        "https://i.scdn.co/image/ab67616d00001e021c89b47102670ae06824fa1d",
+        "https://i.scdn.co/image/ab67616d000048511c89b47102670ae06824fa1d"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6DMhDhBkFMQswwdg7V4IPV",
+      "type": "track",
+      "title": "Indian Summer",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "artist_ids": [
+        "4F7Q5NV6h5TSwCainz8S5A"
+      ],
+      "album": "Duke Ellington Presents… (Remastered 2014)",
+      "album_id": "34DQxAMcO3dqyzIRGQtPHE",
+      "album_release_date": "2014-07-29",
+      "duration_ms": 183077,
+      "isrc": "QMSGD1470258",
+      "spotify_url": "https://open.spotify.com/track/6DMhDhBkFMQswwdg7V4IPV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e6725ff02bfa4abf104c1b2",
+        "https://i.scdn.co/image/ab67616d00001e028e6725ff02bfa4abf104c1b2",
+        "https://i.scdn.co/image/ab67616d000048518e6725ff02bfa4abf104c1b2"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "6zwvB879PJSpTyFcg2wwnL",
+      "type": "track",
+      "title": "The Theme from \"A Summer Place\"",
+      "artists": [
+        "Percy Faith & His Orchestra"
+      ],
+      "artist_ids": [
+        "24DQLSng7bKZD4GXLIaQbv"
+      ],
+      "album": "16 Most Requested Songs",
+      "album_id": "0XLV6vIukKpejiSTAaSPPi",
+      "album_release_date": "1989-06-13",
+      "duration_ms": 142693,
+      "isrc": "USSM19915945",
+      "spotify_url": "https://open.spotify.com/track/6zwvB879PJSpTyFcg2wwnL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae5534556d63b3935e7532e0",
+        "https://i.scdn.co/image/ab67616d00001e02ae5534556d63b3935e7532e0",
+        "https://i.scdn.co/image/ab67616d00004851ae5534556d63b3935e7532e0"
+      ],
+      "local": false
+    }
+  ]
+}

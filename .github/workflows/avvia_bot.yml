@@ -1,0 +1,196 @@
+name: Avvia Musicabbona Playlist Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      modalita:
+        description: "Quale script avviare"
+        required: true
+        default: "orchestratore_sync.py"
+        type: choice
+        options:
+          - orchestratore_sync.py
+          - "orchestratore_sync.py --solo tidal"
+          - "orchestratore_sync.py --solo qobuz"
+          - musicabbona_playlist_youtube.py
+          - "musicabbona_bot.py controlla"
+          - "musicabbona_bot.py arricchisci"
+          - aggiorna_archivio_web.py
+          - Moduli/Tidal/tidal_transfer_spotify.py
+          - Moduli/Qobuz/qobuz_transfer_spotify.py
+          - Moduli/Amazon/amazon_transfer_spotify_aggiornato.py
+      nome_playlist:
+        description: "Nome esatto playlist Spotify (per YouTube, Tidal, Qobuz, Amazon)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  esegui-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica codice del bot
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Scarica repository del sito web
+        uses: actions/checkout@v4
+        with:
+          repository: ilfungo78-glitch/Musicabbona_Web
+          token: ${{ secrets.WEB_REPO_TOKEN }}
+          path: sito-web
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Ripristina cache dati dal branch cache-dati
+        run: |
+          if git ls-remote --exit-code --heads origin cache-dati >/dev/null 2>&1; then
+            echo "Branch cache-dati trovato: ripristino i file..."
+            git fetch origin cache-dati
+            mkdir -p /tmp/cache-dati
+            git --work-tree=/tmp/cache-dati checkout origin/cache-dati -- . 2>/dev/null || true
+            cp -rn /tmp/cache-dati/* . 2>/dev/null || true
+            rm -rf /tmp/cache-dati
+            echo "Ripristino completato."
+          else
+            echo "Branch cache-dati non ancora esistente: partenza pulita (verrà creato a fine run)."
+          fi
+
+      - name: Installa dipendenze
+        run: |
+          pip install requests spotipy google-api-python-client google-auth-oauthlib tidalapi playwright
+          playwright install chromium
+
+      - name: Ricrea file di configurazione, token e percorsi compatibili
+        env:
+          CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
+          SPOTIFY_TOKEN_JSON: ${{ secrets.SPOTIFY_TOKEN_JSON }}
+          TIDAL_CONFIG_JSON: ${{ secrets.TIDAL_CONFIG_JSON }}
+          TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
+          QOBUZ_CONFIG_JSON: ${{ secrets.QOBUZ_CONFIG_JSON }}
+          QOBUZ_SESSION_JSON: ${{ secrets.QOBUZ_SESSION_JSON }}
+          AMAZON_CHECKPOINT_JSON: ${{ secrets.AMAZON_CHECKPOINT_JSON }}
+          AMAZON_PLAYLISTS_MAP_JSON: ${{ secrets.AMAZON_PLAYLISTS_MAP_JSON }}
+          AMAZON_STORAGE_STATE_JSON: ${{ secrets.AMAZON_STORAGE_STATE_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_TOKEN_SCRITTURA_JSON: ${{ secrets.YOUTUBE_TOKEN_SCRITTURA_JSON }}
+          GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
+          YOUTUBE_CANALE_JSON: ${{ secrets.YOUTUBE_CANALE_JSON }}
+          YOUTUBE_CANALE_SCRITTURA_JSON: ${{ secrets.YOUTUBE_CANALE_SCRITTURA_JSON }}
+          MUSICABBONA_DATA_DIR: dati
+        run: |
+          printf '%s' "$CONFIG_JSON" > config.json
+          mkdir -p dati
+          printf '%s' "$SPOTIFY_TOKEN_JSON" > dati/spotify_token.json
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > youtube_token.json
+          printf '%s' "$YOUTUBE_TOKEN_SCRITTURA_JSON" > youtube_token_scrittura.json
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > dati/youtube_token.json
+          printf '%s' "$YOUTUBE_TOKEN_SCRITTURA_JSON" > dati/youtube_token_scrittura.json
+          printf '%s' "$GOOGLE_OAUTH_CLIENT_JSON" > google_oauth_client.json
+          printf '%s' "$YOUTUBE_CANALE_JSON" > dati/youtube_canale.json
+          printf '%s' "$YOUTUBE_CANALE_SCRITTURA_JSON" > dati/youtube_canale_scrittura.json
+
+          mkdir -p Moduli/Tidal/Dati
+          [ -n "$TIDAL_CONFIG_JSON" ] && printf '%s' "$TIDAL_CONFIG_JSON" > Moduli/Tidal/config.json
+          printf '%s' "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
+          echo "Byte scritti in tokens.json: $(wc -c < Moduli/Tidal/Dati/tokens.json)"
+          python -c "import json; d=json.load(open('Moduli/Tidal/Dati/tokens.json', encoding='utf-8')); print('TIDAL JSON OK - chiavi:', sorted(d.keys()))"
+          mkdir -p Moduli/Tidal/.venv/Scripts
+          ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
+
+          mkdir -p Moduli/Qobuz/Dati
+          [ -n "$QOBUZ_CONFIG_JSON" ] && printf '%s' "$QOBUZ_CONFIG_JSON" > Moduli/Qobuz/config.json
+          [ -n "$QOBUZ_SESSION_JSON" ] && printf '%s' "$QOBUZ_SESSION_JSON" > Moduli/Qobuz/Dati/qobuz_session.json
+          echo "Byte scritti in qobuz_session.json: $(wc -c < Moduli/Qobuz/Dati/qobuz_session.json 2>/dev/null || echo 0)"
+
+          mkdir -p Moduli/Amazon
+          [ -n "$AMAZON_CHECKPOINT_JSON" ] && [ ! -e Moduli/Amazon/amazon_checkpoint.json ] && printf '%s' "$AMAZON_CHECKPOINT_JSON" > Moduli/Amazon/amazon_checkpoint.json
+          [ -n "$AMAZON_PLAYLISTS_MAP_JSON" ] && [ ! -e Moduli/Amazon/amazon_playlists_map.json ] && printf '%s' "$AMAZON_PLAYLISTS_MAP_JSON" > Moduli/Amazon/amazon_playlists_map.json
+          [ -n "$AMAZON_STORAGE_STATE_JSON" ] && printf '%s' "$AMAZON_STORAGE_STATE_JSON" > Moduli/Amazon/amazon_storage_state.json
+          echo "Byte scritti in amazon_storage_state.json: $(wc -c < Moduli/Amazon/amazon_storage_state.json 2>/dev/null || echo 0)"
+
+      - name: Esegui script scelto
+        timeout-minutes: 240
+        env:
+          PYTHONUNBUFFERED: "1"
+          MUSICABBONA_DATA_DIR: dati
+          ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
+          PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
+          NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
+        run: |
+          if [ -n "$NOME_PLAYLIST" ]; then
+            echo "Avvio automatico con playlist: $NOME_PLAYLIST"
+            if [ "${{ github.event.inputs.modalita }}" = "Moduli/Amazon/amazon_transfer_spotify_aggiornato.py" ]; then
+              { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "s"; done; printf 'N\n'; } | xvfb-run -a python -u ${{ github.event.inputs.modalita }} --auto-close
+            else
+              { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; printf 'N\n'; } | xvfb-run -a python -u ${{ github.event.inputs.modalita }}
+            fi
+          else
+            xvfb-run -a python -u ${{ github.event.inputs.modalita }}
+          fi
+
+      - name: Pubblica archivio.json aggiornato sul repo web
+        if: success() && github.event.inputs.modalita == 'aggiorna_archivio_web.py'
+        run: |
+          rm -f sito-web/src/data/archivio.json.bak
+          cd sito-web
+          if git diff --quiet -- src/data/archivio.json; then
+            echo "Nessuna modifica in src/data/archivio.json, nessun commit necessario."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/archivio.json
+            git commit -m "Aggiorna archivio.json da Musicabbona Playlist Bot"
+            git push
+          fi
+
+      - name: Salva cache dati sul branch cache-dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf /tmp/save-cache
+          mkdir -p /tmp/save-cache
+
+          for path in \
+            dati/artisti_cache.json \
+            dati/playlist_bot.sqlite3 \
+            dati/stato_orchestratore.json \
+            dati/playlist \
+            dati/youtube_playlist_*.json \
+            dati/youtube_canale.json \
+            dati/youtube_canale_scrittura.json \
+            Moduli/Tidal/Dati/playlist_trasferimenti.json \
+            Moduli/Tidal/Dati/tidal_playlist_*.json \
+            Moduli/Qobuz/Dati/qobuz_playlist_*.json \
+            Moduli/YouTube/youtube_playlist_*.json \
+            Moduli/YouTube/dati/youtube_playlist_*.json \
+            Moduli/YouTube/Dati/youtube_playlist_*.json \
+            Moduli/Amazon/amazon_checkpoint.json \
+            Moduli/Amazon/amazon_playlists_map.json; do
+            if [ -e "$path" ]; then
+              mkdir -p "/tmp/save-cache/$(dirname "$path")"
+              cp -r "$path" "/tmp/save-cache/$path"
+            fi
+          done
+
+          if [ -n "$(find /tmp/save-cache -type f 2>/dev/null)" ]; then
+            git checkout --orphan cache-dati-tmp
+            git rm -rf . >/dev/null 2>&1 || true
+            cp -r /tmp/save-cache/* .
+            rm -rf /tmp/save-cache
+            git add -A
+            git commit -m "Aggiorna cache dati ($(date -u '+%Y-%m-%d %H:%M UTC'))" || true
+            git push --force origin HEAD:cache-dati
+            echo "Cache salvata in modo permanente sul branch cache-dati!"
+          else
+            echo "Nessun file di cache da salvare in questo run."
+          fi

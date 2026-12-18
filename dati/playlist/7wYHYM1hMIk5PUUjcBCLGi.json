@@ -1,0 +1,213 @@
+{
+  "spotify_id": "7wYHYM1hMIk5PUUjcBCLGi",
+  "name": "Musicabbona - 7 x 7 - 2025/10/31",
+  "description": "A cura di Salvo Maio aka Miscela Sonica ",
+  "spotify_url": "https://open.spotify.com/playlist/7wYHYM1hMIk5PUUjcBCLGi",
+  "snapshot_id": "AAAACawBumylOkZkD8sLKf3ItzYrnYJk",
+  "detected_at": "2026-12-18T01:22:49+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "rap",
+    "experimental hip hop",
+    "hardcore hip hop",
+    "alternative hip hop",
+    "conscious hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5tz7hOlCqP7hYeLfLaT9pk",
+      "type": "track",
+      "title": "Poeti estinti",
+      "artists": [
+        "DJ Fastcut",
+        "Danno",
+        "Rancore",
+        "The Rockness Monstah",
+        "Mic Handz"
+      ],
+      "artist_ids": [
+        "5wlZkgwhLD0Zbsj1sH99Dw",
+        "1p3PtfvP25EJoUawmfPvUQ",
+        "5DkmrXKeWgDS86KKEw45o6",
+        "7mXBMpEz4S7jAnBgdYq5mI",
+        "2g8mUNOx44gUxvJ2TzqtbD"
+      ],
+      "album": "Dead poets",
+      "album_id": "2u4ck3pMmH9uvBTk98e6XO",
+      "album_release_date": "2016-12-20",
+      "duration_ms": 291757,
+      "isrc": "ITRSE1600478",
+      "spotify_url": "https://open.spotify.com/track/5tz7hOlCqP7hYeLfLaT9pk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d48dfdf670b450cefac5b13",
+        "https://i.scdn.co/image/ab67616d00001e025d48dfdf670b450cefac5b13",
+        "https://i.scdn.co/image/ab67616d000048515d48dfdf670b450cefac5b13"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5nnXRsMNUQ4HYs1rKDQ28M",
+      "type": "track",
+      "title": "out of sight (feat. 2 Chainz)",
+      "artists": [
+        "Run The Jewels",
+        "El-P",
+        "Killer Mike",
+        "2 Chainz"
+      ],
+      "artist_ids": [
+        "4RnBFZRiMLRyZy0AzzTg2C",
+        "57UnSUpae3SbRekxNa5Kgl",
+        "2N4EYkIlG1kv25g6Wv8LGI",
+        "17lzZA2AlOHwCwFALHttmp"
+      ],
+      "album": "RTJ4",
+      "album_id": "74LenWKjMdGa2qJiI1sxwT",
+      "album_release_date": "2020-06-03",
+      "duration_ms": 201133,
+      "isrc": "QMRSZ2001020",
+      "spotify_url": "https://open.spotify.com/track/5nnXRsMNUQ4HYs1rKDQ28M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342898aa855aa284ad4b2c1ff",
+        "https://i.scdn.co/image/ab67616d00001e0242898aa855aa284ad4b2c1ff",
+        "https://i.scdn.co/image/ab67616d0000485142898aa855aa284ad4b2c1ff"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6CmpZfKUQ2KerzBFZ3QKFr",
+      "type": "track",
+      "title": "Mr. Morale",
+      "artists": [
+        "Kendrick Lamar",
+        "Tanna Leone"
+      ],
+      "artist_ids": [
+        "2YZyLoL8N0Wb9xBt1NhZWg",
+        "1bPYCoigTRLOQwNfjpwmff"
+      ],
+      "album": "Mr. Morale & The Big Steppers",
+      "album_id": "79ONNoS4M9tfIA1mYLBYVX",
+      "album_release_date": "2022-05-13",
+      "duration_ms": 210841,
+      "isrc": "USUM72208990",
+      "spotify_url": "https://open.spotify.com/track/6CmpZfKUQ2KerzBFZ3QKFr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732e02117d76426a08ac7c174f",
+        "https://i.scdn.co/image/ab67616d00001e022e02117d76426a08ac7c174f",
+        "https://i.scdn.co/image/ab67616d000048512e02117d76426a08ac7c174f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3ZyfKvS2z4so0qtoudfyI0",
+      "type": "track",
+      "title": "Keep Pushing",
+      "artists": [
+        "clipping.",
+        "Daveed Diggs",
+        "Jonathan Snipes",
+        "William Hutson"
+      ],
+      "artist_ids": [
+        "5HJ2kX5UTwN4Ns8fB5Rn1I",
+        "3twuAojvYNrlWZpMkxLm3P",
+        "5v69lcKunkvGk1SimYwL0M",
+        "709RUroHgigfxfOrPwVDAm"
+      ],
+      "album": "Dead Channel Sky",
+      "album_id": "2AkszlufP2t2ZHfC8NKKvN",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 226777,
+      "isrc": "USSUB2457511",
+      "spotify_url": "https://open.spotify.com/track/3ZyfKvS2z4so0qtoudfyI0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273740a60916212b75a624f15e6",
+        "https://i.scdn.co/image/ab67616d00001e02740a60916212b75a624f15e6",
+        "https://i.scdn.co/image/ab67616d00004851740a60916212b75a624f15e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6OkDb9fyi22Pr6QJIrUNdJ",
+      "type": "track",
+      "title": "Rhymes Like Dimes",
+      "artists": [
+        "MF DOOM",
+        "DJ Cucumber Slice"
+      ],
+      "artist_ids": [
+        "2pAWfrd7WFF3XhVt9GooDL",
+        "6wwBv5Rq6Ev2USsDsIZO1o"
+      ],
+      "album": "Operation: Doomsday (Complete)",
+      "album_id": "5bjUbZPVTEQcb6W3LquX1E",
+      "album_release_date": "1999-10-19",
+      "duration_ms": 258613,
+      "isrc": "US2S71104003",
+      "spotify_url": "https://open.spotify.com/track/6OkDb9fyi22Pr6QJIrUNdJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f",
+        "https://i.scdn.co/image/ab67616d00001e026ce90ec627a0198a8efd127f",
+        "https://i.scdn.co/image/ab67616d000048516ce90ec627a0198a8efd127f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0FoVmWBwMGEJZWmHvvBtCT",
+      "type": "track",
+      "title": "Burning Down The House",
+      "artists": [
+        "Flying Lotus",
+        "George Clinton"
+      ],
+      "artist_ids": [
+        "29XOeO6KIWxGthejQqn793",
+        "2GVBp7QyHckoOg7rYkLvrA"
+      ],
+      "album": "Flamagra",
+      "album_id": "5WfDyog8yO7ZF8JdJxeZfl",
+      "album_release_date": "2019-05-24",
+      "duration_ms": 183272,
+      "isrc": "GBBPW1900056",
+      "spotify_url": "https://open.spotify.com/track/0FoVmWBwMGEJZWmHvvBtCT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d79875c5339df68a02975881",
+        "https://i.scdn.co/image/ab67616d00001e02d79875c5339df68a02975881",
+        "https://i.scdn.co/image/ab67616d00004851d79875c5339df68a02975881"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7gQzzsppcAezKh0HFjrG3q",
+      "type": "track",
+      "title": "The Charade",
+      "artists": [
+        "D'Angelo"
+      ],
+      "artist_ids": [
+        "336vr2M3Va0FjyvB55lJEd"
+      ],
+      "album": "Black Messiah",
+      "album_id": "5Hfbag0SsHxafx1SySFSX6",
+      "album_release_date": "2014-12-15",
+      "duration_ms": 200840,
+      "isrc": "USRC11403097",
+      "spotify_url": "https://open.spotify.com/track/7gQzzsppcAezKh0HFjrG3q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f3dcd9c800f6a4c110339ee2",
+        "https://i.scdn.co/image/ab67616d00001e02f3dcd9c800f6a4c110339ee2",
+        "https://i.scdn.co/image/ab67616d00004851f3dcd9c800f6a4c110339ee2"
+      ],
+      "local": false
+    }
+  ]
+}

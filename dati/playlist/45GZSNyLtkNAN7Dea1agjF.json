@@ -1,0 +1,213 @@
+{
+  "spotify_id": "45GZSNyLtkNAN7Dea1agjF",
+  "name": "Musicabbona - 7 x 7 - 2025/09/12",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/45GZSNyLtkNAN7Dea1agjF",
+  "snapshot_id": "AAAAIAwNvv568VZlK+Jz1jRr0pJ6wl1B",
+  "detected_at": "2026-12-18T01:20:19+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "afrobeat",
+    "funk",
+    "afro",
+    "alternative rock",
+    "ambient"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2V02gpdNh5WsAKJEAUKntc",
+      "type": "track",
+      "title": "To The Bone",
+      "artists": [
+        "Wild Iris Brass Band",
+        "Bernardo Aguiar",
+        "Jeff Coffin",
+        "Ray Mason",
+        "Emmanuel Echem",
+        "Jovan Quallo",
+        "Neil Konouchi",
+        "Justin Amaral",
+        "Ryoko Suzuki"
+      ],
+      "artist_ids": [
+        "0pqfUcO405XMirOOSPyDJK",
+        "0P45996PTHobExOktF6P6k",
+        "0nQtFR0hKvnxrmBydLJt5D",
+        "05K4OOKH3M1AqX2OqmdKT1",
+        "3zhBgqw959NDgsgkdC7Fqg",
+        "5uvXUKcBbqwzV3mpsvJz2c",
+        "2Sq3tnhoqRjkd6IEvvSMHt",
+        "4LedDLZlsj0tmNXJcT5ssA",
+        "4jPQAutNORHeRbb5YSp3nv"
+      ],
+      "album": "Way Up",
+      "album_id": "6eyofED84kJ99ajegRXyse",
+      "album_release_date": "2025-07-25",
+      "duration_ms": 347556,
+      "isrc": "QMEU32506083",
+      "spotify_url": "https://open.spotify.com/track/2V02gpdNh5WsAKJEAUKntc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e5dfc09bd46910974a05e3be",
+        "https://i.scdn.co/image/ab67616d00001e02e5dfc09bd46910974a05e3be",
+        "https://i.scdn.co/image/ab67616d00004851e5dfc09bd46910974a05e3be"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4Y5Mts3K2U3oYTt8Y9Ijtt",
+      "type": "track",
+      "title": "Haraka",
+      "artists": [
+        "Kutiman"
+      ],
+      "artist_ids": [
+        "0sDJfnuudhMaEmFPvALK2e"
+      ],
+      "album": "Haraka",
+      "album_id": "2cqcvKNHVFJ9fYjH7xyUbV",
+      "album_release_date": "2025-09-02",
+      "duration_ms": 183141,
+      "isrc": "GBZG92500078",
+      "spotify_url": "https://open.spotify.com/track/4Y5Mts3K2U3oYTt8Y9Ijtt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ca4130f69096888e06451ae1",
+        "https://i.scdn.co/image/ab67616d00001e02ca4130f69096888e06451ae1",
+        "https://i.scdn.co/image/ab67616d00004851ca4130f69096888e06451ae1"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0kAsDlt1fCux6Bl8RJrtx3",
+      "type": "track",
+      "title": "Mama Gloria",
+      "artists": [
+        "Luigi Gori",
+        "go-Dratta",
+        "the Garifuna Collective"
+      ],
+      "artist_ids": [
+        "5k0EuZdsEwcYtf9e7IOTV9",
+        "300SkftaPxG5kOreUIeQG1",
+        "24OmLPZEq6dYiGJbPCAFVm"
+      ],
+      "album": "Ciati EP",
+      "album_id": "6jmX5R3mh2TP0pkZWdljHy",
+      "album_release_date": "2025-07-17",
+      "duration_ms": 405717,
+      "isrc": "ITFGO2500061",
+      "spotify_url": "https://open.spotify.com/track/0kAsDlt1fCux6Bl8RJrtx3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307fea0b9ca1dcb3caed74d48",
+        "https://i.scdn.co/image/ab67616d00001e0207fea0b9ca1dcb3caed74d48",
+        "https://i.scdn.co/image/ab67616d0000485107fea0b9ca1dcb3caed74d48"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3iJG54CTdQvId6Y9HLyA8O",
+      "type": "track",
+      "title": "I remember I forget بنسى وبتذكر",
+      "artists": [
+        "Yasmine Hamdan"
+      ],
+      "artist_ids": [
+        "5VElAWe58JiEzEl4vtjw7J"
+      ],
+      "album": "I remember I forget بنسى وبتذكر",
+      "album_id": "0Jr4pmOFumGeMd4bT6alq2",
+      "album_release_date": "2025-09-03",
+      "duration_ms": 248440,
+      "isrc": "FR13Z2400019",
+      "spotify_url": "https://open.spotify.com/track/3iJG54CTdQvId6Y9HLyA8O",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27301c872a2861dd6696880d0df",
+        "https://i.scdn.co/image/ab67616d00001e0201c872a2861dd6696880d0df",
+        "https://i.scdn.co/image/ab67616d0000485101c872a2861dd6696880d0df"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1NStUbov9tibND1ekG5DqY",
+      "type": "track",
+      "title": "Paradise 23",
+      "artists": [
+        "Auntie Flo"
+      ],
+      "artist_ids": [
+        "6XYOjW5wxf5V9hwAR58o4d"
+      ],
+      "album": "Paradise 23",
+      "album_id": "3gXIHdc2tnk1jzRAdVcqwS",
+      "album_release_date": "2025-08-28",
+      "duration_ms": 275078,
+      "isrc": "QMDA72547236",
+      "spotify_url": "https://open.spotify.com/track/1NStUbov9tibND1ekG5DqY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bf53c56783945ce43f59888c",
+        "https://i.scdn.co/image/ab67616d00001e02bf53c56783945ce43f59888c",
+        "https://i.scdn.co/image/ab67616d00004851bf53c56783945ce43f59888c"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4pO39Q50dbp6NTzWSXRBuk",
+      "type": "track",
+      "title": "Vuvuzela Dourada",
+      "artists": [
+        "Sunbörn",
+        "Clap! Clap!",
+        "Carolina Lelis"
+      ],
+      "artist_ids": [
+        "7293VovtiQo4DOspfUDgXt",
+        "4o6gglPeg2GgT0FYDtzFeF",
+        "3WoqFuge5wuyvM8veqZa23"
+      ],
+      "album": "Vuvuzela Dourada",
+      "album_id": "2oHcGVEUmhF84miGQq7FsM",
+      "album_release_date": "2025-08-01",
+      "duration_ms": 231750,
+      "isrc": "GBLQT2500035",
+      "spotify_url": "https://open.spotify.com/track/4pO39Q50dbp6NTzWSXRBuk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c1174b94fec0107eec110f39",
+        "https://i.scdn.co/image/ab67616d00001e02c1174b94fec0107eec110f39",
+        "https://i.scdn.co/image/ab67616d00004851c1174b94fec0107eec110f39"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4WV4OPBN5YP6KItoxVnOS6",
+      "type": "track",
+      "title": "Tony's House",
+      "artists": [
+        "Captain Planet",
+        "Tony Allen"
+      ],
+      "artist_ids": [
+        "1WfWKF1hFimJLzz6ix6aRi",
+        "6JpZEemWmunccsrHXFUOgi"
+      ],
+      "album": "Tony's House",
+      "album_id": "6rLFDdZZnFkhaALrqcUjSq",
+      "album_release_date": "2025-07-25",
+      "duration_ms": 311822,
+      "isrc": "USGC62001317",
+      "spotify_url": "https://open.spotify.com/track/4WV4OPBN5YP6KItoxVnOS6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737100bb3af8b35ea4d8e70b45",
+        "https://i.scdn.co/image/ab67616d00001e027100bb3af8b35ea4d8e70b45",
+        "https://i.scdn.co/image/ab67616d000048517100bb3af8b35ea4d8e70b45"
+      ],
+      "local": false
+    }
+  ]
+}

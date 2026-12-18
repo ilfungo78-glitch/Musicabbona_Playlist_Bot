@@ -1,0 +1,193 @@
+{
+  "spotify_id": "6lhlCL77rjedExx6ktdPYM",
+  "name": "Musicabbona - 7 x 7 - 2026 - 39*",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/6lhlCL77rjedExx6ktdPYM",
+  "snapshot_id": "AAAACrXAX1cvIKhDbtX5CrU2Pk76iWsi",
+  "detected_at": "2026-12-18T00:05:18+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "soul",
+    "funk",
+    "neo soul",
+    "r&b",
+    "rock",
+    "alternative rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "56sxpXFgha5NcJexZUPGXS",
+      "type": "track",
+      "title": "Sound & Color",
+      "artists": [
+        "Alabama Shakes"
+      ],
+      "artist_ids": [
+        "16GcWuvvybAoaHr0NqT8Eh"
+      ],
+      "album": "Sound & Color (Deluxe Edition)",
+      "album_id": "3q6QbjJGKQpDXT6XDZij6Y",
+      "album_release_date": "2015",
+      "duration_ms": 182466,
+      "isrc": "USATO1400850",
+      "spotify_url": "https://open.spotify.com/track/56sxpXFgha5NcJexZUPGXS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d5abe87cecc0f78512973a57",
+        "https://i.scdn.co/image/ab67616d00001e02d5abe87cecc0f78512973a57",
+        "https://i.scdn.co/image/ab67616d00004851d5abe87cecc0f78512973a57"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0BQMym4vrghWvHFDQybmRa",
+      "type": "track",
+      "title": "Easy",
+      "artists": [
+        "Son Lux",
+        "Rafiq Bhatia"
+      ],
+      "artist_ids": [
+        "3kZdsaTYgaaolNxpnJ4iDe",
+        "29uBPqNiTiQxmLadKstqWP"
+      ],
+      "album": "Lanterns",
+      "album_id": "6vIi2q78LUq93PhpO6VY1J",
+      "album_release_date": "2013-10-29",
+      "duration_ms": 240760,
+      "isrc": "USJZA1312604",
+      "spotify_url": "https://open.spotify.com/track/0BQMym4vrghWvHFDQybmRa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cda07d4539f745cd768931f4",
+        "https://i.scdn.co/image/ab67616d00001e02cda07d4539f745cd768931f4",
+        "https://i.scdn.co/image/ab67616d00004851cda07d4539f745cd768931f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3dsKwCBFczXMnE4EuhVsvn",
+      "type": "track",
+      "title": "Coming up Easy",
+      "artists": [
+        "Paolo Nutini"
+      ],
+      "artist_ids": [
+        "7x5rK9BClDQ8wmCkYAGsQp"
+      ],
+      "album": "Sunny Side Up",
+      "album_id": "6l70T5SN4Aj6NahLKauc6b",
+      "album_release_date": "2009-05-29",
+      "duration_ms": 258519,
+      "isrc": "GBAHS0900106",
+      "spotify_url": "https://open.spotify.com/track/3dsKwCBFczXMnE4EuhVsvn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d31b4093f40713023c9bb2a2",
+        "https://i.scdn.co/image/ab67616d00001e02d31b4093f40713023c9bb2a2",
+        "https://i.scdn.co/image/ab67616d00004851d31b4093f40713023c9bb2a2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6Ih6oRU2qBMwAlGxnY9na1",
+      "type": "track",
+      "title": "Didn't I",
+      "artists": [
+        "Darondo"
+      ],
+      "artist_ids": [
+        "4JfFdF9Row7UXtdsKtT6tc"
+      ],
+      "album": "Let My People Go",
+      "album_id": "1HzX6oEd8UTP1QE6VTURNU",
+      "album_release_date": "2005-01-23",
+      "duration_ms": 209160,
+      "isrc": "QZDA52601825",
+      "spotify_url": "https://open.spotify.com/track/6Ih6oRU2qBMwAlGxnY9na1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d64d497b8a1130e5d3ecf0b",
+        "https://i.scdn.co/image/ab67616d00001e023d64d497b8a1130e5d3ecf0b",
+        "https://i.scdn.co/image/ab67616d000048513d64d497b8a1130e5d3ecf0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2C5G7y3CVchaQZDmCluKpG",
+      "type": "track",
+      "title": "Let's Take Our Time",
+      "artists": [
+        "Durand Jones & The Indications",
+        "Aaron Frazer"
+      ],
+      "artist_ids": [
+        "6TVVIyd0fsRDGg6WzHKyTP",
+        "4dwDVC6lrMINxVBxETE1AB"
+      ],
+      "album": "Let's Take Our Time b/w Flower Moon",
+      "album_id": "5KnpVDm7VyjMt5b8z5Krvh",
+      "album_release_date": "2026-01-20",
+      "duration_ms": 223981,
+      "isrc": "USJ5G2536729",
+      "spotify_url": "https://open.spotify.com/track/2C5G7y3CVchaQZDmCluKpG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cc9822577880f4d67293e173",
+        "https://i.scdn.co/image/ab67616d00001e02cc9822577880f4d67293e173",
+        "https://i.scdn.co/image/ab67616d00004851cc9822577880f4d67293e173"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "36X97rcBwZSa79eNfM1kKN",
+      "type": "track",
+      "title": "Heart of Gold",
+      "artists": [
+        "Charles Bradley",
+        "Menahan Street Band"
+      ],
+      "artist_ids": [
+        "462T0buQ5ScBUQCRpodDRf",
+        "1PryMSya1JnSAlcwYawCxp"
+      ],
+      "album": "No Time For Dreaming",
+      "album_id": "6j1xh7WBOIVNekKFKFKbAp",
+      "album_release_date": "2011-01-25",
+      "duration_ms": 183440,
+      "isrc": "US4GZ1002213",
+      "spotify_url": "https://open.spotify.com/track/36X97rcBwZSa79eNfM1kKN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e529fde7d61924b18e26ef5",
+        "https://i.scdn.co/image/ab67616d00001e024e529fde7d61924b18e26ef5",
+        "https://i.scdn.co/image/ab67616d000048514e529fde7d61924b18e26ef5"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2LT411lEiNGDJyOZLHL5Ak",
+      "type": "track",
+      "title": "Lisa Sawyer",
+      "artists": [
+        "Leon Bridges"
+      ],
+      "artist_ids": [
+        "3qnGvpP8Yth1AqSBMqON5x"
+      ],
+      "album": "Coming Home (Deluxe)",
+      "album_id": "21KIagsx1ZvYcv0sVkEAWv",
+      "album_release_date": "2015-06-23",
+      "duration_ms": 245306,
+      "isrc": "USQX91500268",
+      "spotify_url": "https://open.spotify.com/track/2LT411lEiNGDJyOZLHL5Ak",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733921e3e980d81e65f259cc78",
+        "https://i.scdn.co/image/ab67616d00001e023921e3e980d81e65f259cc78",
+        "https://i.scdn.co/image/ab67616d000048513921e3e980d81e65f259cc78"
+      ],
+      "local": false
+    }
+  ]
+}

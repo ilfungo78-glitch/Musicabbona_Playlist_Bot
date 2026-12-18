@@ -1,0 +1,189 @@
+{
+  "spotify_id": "1tU0or6WUGLfEvKUcHs9kT",
+  "name": "Musicabbona - 7 x 7 - 2026 - 08",
+  "description": "A cura di Oratio",
+  "spotify_url": "https://open.spotify.com/playlist/1tU0or6WUGLfEvKUcHs9kT",
+  "snapshot_id": "AAAABMCgzupJgIiCfzdqo/uM4p8LaIxZ",
+  "detected_at": "2026-12-18T00:43:19+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "folk",
+    "indie pop",
+    "singer-songwriter",
+    "alternative rock",
+    "art pop",
+    "brazil"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7Fw7VPZTX461fLYo72UkV1",
+      "type": "track",
+      "title": "You Don't Know Me",
+      "artists": [
+        "Caetano Veloso"
+      ],
+      "artist_ids": [
+        "7HGNYPmbDrMkylWqeFCOIQ"
+      ],
+      "album": "Transa",
+      "album_id": "4NIGwEvudtT3KZrYPymOmz",
+      "album_release_date": "1972-01-01",
+      "duration_ms": 229133,
+      "isrc": "BRMCA7200152",
+      "spotify_url": "https://open.spotify.com/track/7Fw7VPZTX461fLYo72UkV1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364c729c9de6ebccf252edbe9",
+        "https://i.scdn.co/image/ab67616d00001e0264c729c9de6ebccf252edbe9",
+        "https://i.scdn.co/image/ab67616d0000485164c729c9de6ebccf252edbe9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5GGsAvXwezK2HI86j9AEDB",
+      "type": "track",
+      "title": "Everyone's Wrong",
+      "artists": [
+        "Ariel Pink"
+      ],
+      "artist_ids": [
+        "5H0YoDsPDi9fObFmJtTjfN"
+      ],
+      "album": "With You Every Night",
+      "album_id": "069AxSZEVgb4QEXaDWsohv",
+      "album_release_date": "2025-09-12",
+      "duration_ms": 288100,
+      "isrc": "QZTBF2576253",
+      "spotify_url": "https://open.spotify.com/track/5GGsAvXwezK2HI86j9AEDB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f83e72d3baedc109c6898a8",
+        "https://i.scdn.co/image/ab67616d00001e029f83e72d3baedc109c6898a8",
+        "https://i.scdn.co/image/ab67616d000048519f83e72d3baedc109c6898a8"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1wDwcxpFjSm8kiDYaDyK5F",
+      "type": "track",
+      "title": "Vale a Pena",
+      "artists": [
+        "Sessa"
+      ],
+      "artist_ids": [
+        "6ijeN3MhwnbRfo86gH5McZ"
+      ],
+      "album": "Pequena Vertigem de Amor",
+      "album_id": "5qFaIDKHV9uYPootkCGV8J",
+      "album_release_date": "2025-11-07",
+      "duration_ms": 247439,
+      "isrc": "QMV8L2436906",
+      "spotify_url": "https://open.spotify.com/track/1wDwcxpFjSm8kiDYaDyK5F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e86337fe9a473622e3ae3e6e",
+        "https://i.scdn.co/image/ab67616d00001e02e86337fe9a473622e3ae3e6e",
+        "https://i.scdn.co/image/ab67616d00004851e86337fe9a473622e3ae3e6e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0vOHWx4itwA0pQeWromAAx",
+      "type": "track",
+      "title": "My God Has A Telephone",
+      "artists": [
+        "The Flying Stars Of Brooklyn NY",
+        "Aaron Frazer"
+      ],
+      "artist_ids": [
+        "1Q33Sd9px79c7lWMbQXwxm",
+        "4dwDVC6lrMINxVBxETE1AB"
+      ],
+      "album": "My God Has a Telephone",
+      "album_id": "6A6ktPfg9TWvgNmk87FUmk",
+      "album_release_date": "2017-10-20",
+      "duration_ms": 175492,
+      "isrc": "QM6P41757895",
+      "spotify_url": "https://open.spotify.com/track/0vOHWx4itwA0pQeWromAAx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273922687b91900440fd1803d39",
+        "https://i.scdn.co/image/ab67616d00001e02922687b91900440fd1803d39",
+        "https://i.scdn.co/image/ab67616d00004851922687b91900440fd1803d39"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4YDl2Oxc1mVRnZsZAbNzI0",
+      "type": "track",
+      "title": "You got time and I got money",
+      "artists": [
+        "Smerz"
+      ],
+      "artist_ids": [
+        "1f8PlfSHEW6fHnILSzm8dI"
+      ],
+      "album": "You got time and I got money",
+      "album_id": "1GpEABGAAl6jY2Io86FQvn",
+      "album_release_date": "2025-03-19",
+      "duration_ms": 271583,
+      "isrc": "FR59R2505163",
+      "spotify_url": "https://open.spotify.com/track/4YDl2Oxc1mVRnZsZAbNzI0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733642c8a4afaee4d856a41792",
+        "https://i.scdn.co/image/ab67616d00001e023642c8a4afaee4d856a41792",
+        "https://i.scdn.co/image/ab67616d000048513642c8a4afaee4d856a41792"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0DPDLv364qNKdKY8XZORsW",
+      "type": "track",
+      "title": "Lonely Road",
+      "artists": [
+        "Natalie Bergman"
+      ],
+      "artist_ids": [
+        "6YP6iGwynI5kEyNYxfxVeC"
+      ],
+      "album": "My Home Is Not In This World",
+      "album_id": "1JTg8PaBqbrOd1gdUadXpp",
+      "album_release_date": "2025-07-18",
+      "duration_ms": 268066,
+      "isrc": "US3JJ2501192",
+      "spotify_url": "https://open.spotify.com/track/0DPDLv364qNKdKY8XZORsW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eff6a0c15cdefac1492b07e0",
+        "https://i.scdn.co/image/ab67616d00001e02eff6a0c15cdefac1492b07e0",
+        "https://i.scdn.co/image/ab67616d00004851eff6a0c15cdefac1492b07e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "78OTfqF9NB66o8oKHAEyc3",
+      "type": "track",
+      "title": "Defense",
+      "artists": [
+        "Panda Bear"
+      ],
+      "artist_ids": [
+        "1R84VlXnFFULOsWWV8IrCQ"
+      ],
+      "album": "Sinister Grift",
+      "album_id": "7dQ09jOwQBuBcm6qRBQcP9",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 275120,
+      "isrc": "GBCEL2400268",
+      "spotify_url": "https://open.spotify.com/track/78OTfqF9NB66o8oKHAEyc3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319757748948360872bd77a95",
+        "https://i.scdn.co/image/ab67616d00001e0219757748948360872bd77a95",
+        "https://i.scdn.co/image/ab67616d0000485119757748948360872bd77a95"
+      ],
+      "local": false
+    }
+  ]
+}

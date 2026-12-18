@@ -1,0 +1,193 @@
+{
+  "spotify_id": "20qOqa6xdJDk3HTAAyKU6n",
+  "name": "Musicabbona - 7 x 7 - 2025/09/05",
+  "description": "A cura di Nico Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/20qOqa6xdJDk3HTAAyKU6n",
+  "snapshot_id": "AAAACQhUIjJraTeAF9MmsJzgxQlSp9R7",
+  "detected_at": "2026-12-18T01:27:18+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "singer-songwriter",
+    "alternative rock",
+    "cantautorato",
+    "chamber pop",
+    "chillout"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4buUt30HWJ8Jxn1rmupsig",
+      "type": "track",
+      "title": "STIMOLI",
+      "artists": [
+        "TonyPitony"
+      ],
+      "artist_ids": [
+        "07yfI2D37Ir0pGQ8huDd4j"
+      ],
+      "album": "TONYPITONY",
+      "album_id": "7xoBLlmtuxGtehFOVi1nrh",
+      "album_release_date": "2025-04-25",
+      "duration_ms": 212637,
+      "isrc": "QZHN82573981",
+      "spotify_url": "https://open.spotify.com/track/4buUt30HWJ8Jxn1rmupsig",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732a64ebd96553453a516892ba",
+        "https://i.scdn.co/image/ab67616d00001e022a64ebd96553453a516892ba",
+        "https://i.scdn.co/image/ab67616d000048512a64ebd96553453a516892ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5YiO7auFh7Bqc6Dfwm45ZY",
+      "type": "track",
+      "title": "Give You Up (with Bonobo)",
+      "artists": [
+        "Poté",
+        "Bonobo"
+      ],
+      "artist_ids": [
+        "4mHvZlo1KyW4kW3F1FE1q5",
+        "0cmWgDlu9CwTgxPhf403hb"
+      ],
+      "album": "Baby, Hold Me",
+      "album_id": "0sURyPJQKjQKeWqWZ8i5AH",
+      "album_release_date": "2025-06-23",
+      "duration_ms": 211200,
+      "isrc": "GBMA22554669",
+      "spotify_url": "https://open.spotify.com/track/5YiO7auFh7Bqc6Dfwm45ZY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2d02de8a3ff5c026f26993a",
+        "https://i.scdn.co/image/ab67616d00001e02d2d02de8a3ff5c026f26993a",
+        "https://i.scdn.co/image/ab67616d00004851d2d02de8a3ff5c026f26993a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4Htqzteal7xtt5Y0XeDmRa",
+      "type": "track",
+      "title": "Felini (feat. Marco Castello)",
+      "artists": [
+        "Venerus",
+        "Marco Castello"
+      ],
+      "artist_ids": [
+        "49faW2w8eguUIAG5c85KcD",
+        "0ErDKYNv448COBCNdnqYIm"
+      ],
+      "album": "Felini",
+      "album_id": "1bUJl8yT2VeX5IqjIeCETq",
+      "album_release_date": "2025-07-04",
+      "duration_ms": 227221,
+      "isrc": "ITFR82500126",
+      "spotify_url": "https://open.spotify.com/track/4Htqzteal7xtt5Y0XeDmRa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273606ed6461af9dbd1b943179f",
+        "https://i.scdn.co/image/ab67616d00001e02606ed6461af9dbd1b943179f",
+        "https://i.scdn.co/image/ab67616d00004851606ed6461af9dbd1b943179f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0oucyVmfZtpU608vpYA1rs",
+      "type": "track",
+      "title": "Guajira Sicodélica",
+      "artists": [
+        "Los Destellos"
+      ],
+      "artist_ids": [
+        "2xfdrsA1TWrKlaEfQQbbmf"
+      ],
+      "album": "Sicodélicos",
+      "album_id": "5UBnoa7wdR6WVRXh4Boj12",
+      "album_release_date": "2016-08-01",
+      "duration_ms": 212466,
+      "isrc": "FR96X1617486",
+      "spotify_url": "https://open.spotify.com/track/0oucyVmfZtpU608vpYA1rs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a033fd2693cadeac02fe928e",
+        "https://i.scdn.co/image/ab67616d00001e02a033fd2693cadeac02fe928e",
+        "https://i.scdn.co/image/ab67616d00004851a033fd2693cadeac02fe928e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6hv7BNBgKYdBslWup3n13x",
+      "type": "track",
+      "title": "Studio 6",
+      "artists": [
+        "Matt Maltese"
+      ],
+      "artist_ids": [
+        "12j6dJrPXanCBwY599pZxf"
+      ],
+      "album": "In a New Bed",
+      "album_id": "40S41vjbXLchy3pNycD1jr",
+      "album_release_date": "2016-04-22",
+      "duration_ms": 193706,
+      "isrc": "GBKPL1664478",
+      "spotify_url": "https://open.spotify.com/track/6hv7BNBgKYdBslWup3n13x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736665518a5241046ed8d5a8e2",
+        "https://i.scdn.co/image/ab67616d00001e026665518a5241046ed8d5a8e2",
+        "https://i.scdn.co/image/ab67616d000048516665518a5241046ed8d5a8e2"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0QAUgW2vTmlUWhbiNeSkWm",
+      "type": "track",
+      "title": "Vaitimbora",
+      "artists": [
+        "Mari Froes",
+        "Trinix"
+      ],
+      "artist_ids": [
+        "60oAQJsBmykZP3GwjbSL6S",
+        "3HqP3nd8WI0VfHRhApPlan"
+      ],
+      "album": "Vaitimbora",
+      "album_id": "0cIKxynxh628Q7qOyamXLe",
+      "album_release_date": "2025-05-02",
+      "duration_ms": 135131,
+      "isrc": "DEE862500652",
+      "spotify_url": "https://open.spotify.com/track/0QAUgW2vTmlUWhbiNeSkWm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735bb6be51ba332d991878200e",
+        "https://i.scdn.co/image/ab67616d00001e025bb6be51ba332d991878200e",
+        "https://i.scdn.co/image/ab67616d000048515bb6be51ba332d991878200e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3M3AwHDTD84Rj83YEyzOCa",
+      "type": "track",
+      "title": "Vacation",
+      "artists": [
+        "Nicholas Cangiano"
+      ],
+      "artist_ids": [
+        "7dwVih1QdpLWuZ0OeslLcg"
+      ],
+      "album": "Vacation",
+      "album_id": "4GtbNp3AcBRuctQ43xWt1Y",
+      "album_release_date": "2024-07-19",
+      "duration_ms": 168891,
+      "isrc": "QM6P42446904",
+      "spotify_url": "https://open.spotify.com/track/3M3AwHDTD84Rj83YEyzOCa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d644190cb8a52be6436f57a",
+        "https://i.scdn.co/image/ab67616d00001e021d644190cb8a52be6436f57a",
+        "https://i.scdn.co/image/ab67616d000048511d644190cb8a52be6436f57a"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "spotify_id": "3MZeR2Gi24S2PupLJd9REj",
+  "name": "Deriva 008",
+  "description": "A cura di Enzo Bilardo ",
+  "spotify_url": "https://open.spotify.com/playlist/3MZeR2Gi24S2PupLJd9REj",
+  "snapshot_id": "AAAACFyMoFHxrT9e2FXilW7xerc/WKK7",
+  "detected_at": "2026-12-18T01:50:52+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hardcore",
+    "melodic hardcore",
+    "emo",
+    "post-hardcore",
+    "easycore",
+    "emotional hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "08gwfoTwptmxNIaf2PTHe5",
+      "type": "track",
+      "title": "Unlovable",
+      "artists": [
+        "Worthwhile"
+      ],
+      "artist_ids": [
+        "1rMXvZT2GN2jcixxObWc52"
+      ],
+      "album": "Carry on Kid",
+      "album_id": "6C5ED5twSt8dEbiffbFNe2",
+      "album_release_date": "2013-07-16",
+      "duration_ms": 250624,
+      "isrc": "QMUYR1300086",
+      "spotify_url": "https://open.spotify.com/track/08gwfoTwptmxNIaf2PTHe5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273843cdc0191cff69e87fcbb00",
+        "https://i.scdn.co/image/ab67616d00001e02843cdc0191cff69e87fcbb00",
+        "https://i.scdn.co/image/ab67616d00004851843cdc0191cff69e87fcbb00"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2P0q4XQjHwMPrgrZX8aVUe",
+      "type": "track",
+      "title": "The Inefficiency Of Emotion",
+      "artists": [
+        "Grade"
+      ],
+      "artist_ids": [
+        "3KTZIs6TVyj51HZ4O7WEGY"
+      ],
+      "album": "Under The Radar",
+      "album_id": "0pJbdQSntzHRfABsCD1kgB",
+      "album_release_date": "1999-10-12",
+      "duration_ms": 235213,
+      "isrc": "USVIC9910901",
+      "spotify_url": "https://open.spotify.com/track/2P0q4XQjHwMPrgrZX8aVUe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739043b71b0d5aa0a73530a45c",
+        "https://i.scdn.co/image/ab67616d00001e029043b71b0d5aa0a73530a45c",
+        "https://i.scdn.co/image/ab67616d000048519043b71b0d5aa0a73530a45c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2nDIHCr0pU6lOMpPAio5fF",
+      "type": "track",
+      "title": "Disconnector",
+      "artists": [
+        "Hell Is For Heroes"
+      ],
+      "artist_ids": [
+        "1vrwXqSGdLsWtvIev4H0WH"
+      ],
+      "album": "The Neon Handshake",
+      "album_id": "13emeERNt6pPdmBwodNztx",
+      "album_release_date": "2003-02-03",
+      "duration_ms": 206453,
+      "isrc": "GBAYE0200929",
+      "spotify_url": "https://open.spotify.com/track/2nDIHCr0pU6lOMpPAio5fF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273feaf661d8eaa3d80a73ad85a",
+        "https://i.scdn.co/image/ab67616d00001e02feaf661d8eaa3d80a73ad85a",
+        "https://i.scdn.co/image/ab67616d00004851feaf661d8eaa3d80a73ad85a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6Wkyr1UEYskw9xbuGu3I4j",
+      "type": "track",
+      "title": "Solipsist Letter To The World",
+      "artists": [
+        "Lack"
+      ],
+      "artist_ids": [
+        "0108ADbQUMIqdERAMQgzxQ"
+      ],
+      "album": "Blues Moderne: Danois Explosifs",
+      "album_id": "781QMbTaSWeRNCI6VKuIt1",
+      "album_release_date": "2001-05-29",
+      "duration_ms": 269253,
+      "isrc": "USDHM1111399",
+      "spotify_url": "https://open.spotify.com/track/6Wkyr1UEYskw9xbuGu3I4j",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730872401b93a2c1baf723a8f1",
+        "https://i.scdn.co/image/ab67616d00001e020872401b93a2c1baf723a8f1",
+        "https://i.scdn.co/image/ab67616d000048510872401b93a2c1baf723a8f1"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7t227mN0XfVKmFJ5rl3sfm",
+      "type": "track",
+      "title": "More Than Just Music, It's A Hairstyle",
+      "artists": [
+        "As Friends Rust"
+      ],
+      "artist_ids": [
+        "2Wpkd3RYly7jJd96AEKJ4C"
+      ],
+      "album": "A Young Trophy",
+      "album_id": "2y5Z6lymK71B9mkfnY3vXh",
+      "album_release_date": "2002",
+      "duration_ms": 191093,
+      "isrc": "US3X50407101",
+      "spotify_url": "https://open.spotify.com/track/7t227mN0XfVKmFJ5rl3sfm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734b58c65a627e3c3af85768f8",
+        "https://i.scdn.co/image/ab67616d00001e024b58c65a627e3c3af85768f8",
+        "https://i.scdn.co/image/ab67616d000048514b58c65a627e3c3af85768f8"
+      ],
+      "local": false
+    }
+  ]
+}

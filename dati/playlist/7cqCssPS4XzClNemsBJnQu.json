@@ -1,0 +1,219 @@
+{
+  "spotify_id": "7cqCssPS4XzClNemsBJnQu",
+  "name": "Musicabbona - 7 x 7 - 2025/07/25",
+  "description": "A cura di Francesco Midolo",
+  "spotify_url": "https://open.spotify.com/playlist/7cqCssPS4XzClNemsBJnQu",
+  "snapshot_id": "AAAAFg0BH/mY5y/C+BTg+EMVXom8l6hN",
+  "detected_at": "2026-12-18T01:29:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz rock",
+    "progressive rock",
+    "ambient",
+    "composer",
+    "jazz fusion",
+    "austrian"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4QmaPQhJOBJ486u2JpZpY0",
+      "type": "track",
+      "title": "'A gente 'e bucciano - A",
+      "artists": [
+        "Napoli Centrale"
+      ],
+      "artist_ids": [
+        "4kNBFzbIZQn9Id0P9RWc5t"
+      ],
+      "album": "Napoli Centrale",
+      "album_id": "0Y8S719ucex5x5JHj7ivQW",
+      "album_release_date": "1975-07-20",
+      "duration_ms": 100946,
+      "isrc": "ITB007570618",
+      "spotify_url": "https://open.spotify.com/track/4QmaPQhJOBJ486u2JpZpY0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00001e02ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00004851ed434627bbf6e0d27fdd97a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0NTXZKCMjGzJHzebrFRzGa",
+      "type": "track",
+      "title": "'A gente 'e bucciano - B",
+      "artists": [
+        "Napoli Centrale"
+      ],
+      "artist_ids": [
+        "4kNBFzbIZQn9Id0P9RWc5t"
+      ],
+      "album": "Napoli Centrale",
+      "album_id": "0Y8S719ucex5x5JHj7ivQW",
+      "album_release_date": "1975-07-20",
+      "duration_ms": 422346,
+      "isrc": "ITB007570619",
+      "spotify_url": "https://open.spotify.com/track/0NTXZKCMjGzJHzebrFRzGa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00001e02ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00004851ed434627bbf6e0d27fdd97a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1rUebGN6zPABOo8XGzDEUv",
+      "type": "track",
+      "title": "Do Ya?",
+      "artists": [
+        "Nick Mason"
+      ],
+      "artist_ids": [
+        "4XARewdsOxt5tw3uROBGHj"
+      ],
+      "album": "Nick Mason's Fictitious Sports",
+      "album_id": "186h8hclIvxHoMR8q1x8Qq",
+      "album_release_date": "1981-05-03",
+      "duration_ms": 277093,
+      "isrc": "GBAYE1800280",
+      "spotify_url": "https://open.spotify.com/track/1rUebGN6zPABOo8XGzDEUv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732bd26d826be188dc611feb3e",
+        "https://i.scdn.co/image/ab67616d00001e022bd26d826be188dc611feb3e",
+        "https://i.scdn.co/image/ab67616d000048512bd26d826be188dc611feb3e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4FsUTO3VyjORPxOtcuuDRQ",
+      "type": "track",
+      "title": "Tabla Solo In Ektal - Live",
+      "artists": [
+        "Traditional",
+        "Ravi Shankar"
+      ],
+      "artist_ids": [
+        "1U5zgr455OGyIkLNXvDdrf",
+        "4uE9TgBW0AaPDHL1qYbtd0"
+      ],
+      "album": "The Ravi Shankar Collection: Live: Ravi Shankar At The Monterey International Pop Festival",
+      "album_id": "3sXkygk2kpWlNAA2neCvW0",
+      "album_release_date": "1967",
+      "duration_ms": 379626,
+      "isrc": "USAR26700277",
+      "spotify_url": "https://open.spotify.com/track/4FsUTO3VyjORPxOtcuuDRQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273338d181410a985c47b245da3",
+        "https://i.scdn.co/image/ab67616d00001e02338d181410a985c47b245da3",
+        "https://i.scdn.co/image/ab67616d00004851338d181410a985c47b245da3"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7vCecbu6OfctAIblkpQ9WN",
+      "type": "track",
+      "title": "Bänkel Rap",
+      "artists": [
+        "Holger Czukay"
+      ],
+      "artist_ids": [
+        "58nPlJ5CNYu0nGLOuE1Uuk"
+      ],
+      "album": "Der Osten ist Rot",
+      "album_id": "3ZNyxsV5Vf3ARSD1Wofjpi",
+      "album_release_date": "1984-05-28",
+      "duration_ms": 331546,
+      "isrc": "GBLAZ1801163",
+      "spotify_url": "https://open.spotify.com/track/7vCecbu6OfctAIblkpQ9WN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273380017ff4185020761cba02f",
+        "https://i.scdn.co/image/ab67616d00001e02380017ff4185020761cba02f",
+        "https://i.scdn.co/image/ab67616d00004851380017ff4185020761cba02f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "773a3CB8BCDYp1ETzbwQqf",
+      "type": "track",
+      "title": "Schubert: Die Forelle, Op. 32, D. 550",
+      "artists": [
+        "Franz Schubert",
+        "Dietrich Fischer-Dieskau",
+        "Gerald Moore"
+      ],
+      "artist_ids": [
+        "2p0UyoPfYfI76PCStuXfOP",
+        "10CN8N2O3FlGlPVJWBiu5D",
+        "0QjqcG7aDPrqJrEogqZu3w"
+      ],
+      "album": "Die Forelle: Die schönsten Schubert-Lieder",
+      "album_id": "7sZKuEhj9H8npZQObyu5Bc",
+      "album_release_date": "2012-07-16",
+      "duration_ms": 123240,
+      "isrc": "GBAYC9003809",
+      "spotify_url": "https://open.spotify.com/track/773a3CB8BCDYp1ETzbwQqf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273142bb0fa1b44f8ee6d5f5068",
+        "https://i.scdn.co/image/ab67616d00001e02142bb0fa1b44f8ee6d5f5068",
+        "https://i.scdn.co/image/ab67616d00004851142bb0fa1b44f8ee6d5f5068"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0NjKtrE1FkUrV1WAnXmSS1",
+      "type": "track",
+      "title": "Trioon II",
+      "artists": [
+        "Alva Noto",
+        "Ryuichi Sakamoto"
+      ],
+      "artist_ids": [
+        "1zrqDVuh55auIRthalFdXp",
+        "1tcgfoMTT1szjUeaikxRjA"
+      ],
+      "album": "Vrioon",
+      "album_id": "2myKuYcGPleSWTa5VKgRVl",
+      "album_release_date": "2002-12-01",
+      "duration_ms": 597680,
+      "isrc": "DEAS90200035",
+      "spotify_url": "https://open.spotify.com/track/0NjKtrE1FkUrV1WAnXmSS1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737376ec0a18703a3d7e5897a3",
+        "https://i.scdn.co/image/ab67616d00001e027376ec0a18703a3d7e5897a3",
+        "https://i.scdn.co/image/ab67616d000048517376ec0a18703a3d7e5897a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "4d3Uc4ioSMjXo9De2ELSdy",
+      "type": "track",
+      "title": "La donna è blu",
+      "artists": [
+        "Bud Spencer Blues Explosion"
+      ],
+      "artist_ids": [
+        "1bfWecjdxJOuN7f42oIH5S"
+      ],
+      "album": "Vivi muori blues ripeti",
+      "album_id": "1SyFlcclwIT5PLdzxyh0Yl",
+      "album_release_date": "2018-03-23",
+      "duration_ms": 354266,
+      "isrc": "ITP841800067",
+      "spotify_url": "https://open.spotify.com/track/4d3Uc4ioSMjXo9De2ELSdy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27350287507344715697408cbf1",
+        "https://i.scdn.co/image/ab67616d00001e0250287507344715697408cbf1",
+        "https://i.scdn.co/image/ab67616d0000485150287507344715697408cbf1"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "spotify_id": "4b0dEHbzZ19jRZx4zvb6sg",
+  "name": "Musicabbona - 7 x 7 - 2026 - 71*",
+  "description": "A cura di Piero Lamancusa ",
+  "spotify_url": "https://open.spotify.com/playlist/4b0dEHbzZ19jRZx4zvb6sg",
+  "snapshot_id": "AAAABuqTDh8SQe98hvyOTtQuAfsf6P/4",
+  "detected_at": "2026-12-17T23:27:25+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "art punk",
+    "electronic",
+    "post-punk",
+    "alternative dance",
+    "art rock",
+    "dance-punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "54z1Xva3BMhHY3SgFeLfxQ",
+      "type": "track",
+      "title": "Sanantonio",
+      "artists": [
+        "Toni Bruna"
+      ],
+      "artist_ids": [
+        "7zMXGJp8wteYxcHRgjbIpa"
+      ],
+      "album": "Formigole",
+      "album_id": "7gH8csc5UTWFBIkGG7YwiP",
+      "album_release_date": "2013-04-03",
+      "duration_ms": 250917,
+      "isrc": "ITR141300907",
+      "spotify_url": "https://open.spotify.com/track/54z1Xva3BMhHY3SgFeLfxQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b04a521dade8fe30e6290ae",
+        "https://i.scdn.co/image/ab67616d00001e021b04a521dade8fe30e6290ae",
+        "https://i.scdn.co/image/ab67616d000048511b04a521dade8fe30e6290ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4iJLXztR9XQtPwmSYcXFvo",
+      "type": "track",
+      "title": "Maria Callas",
+      "artists": [
+        "Santo Niente"
+      ],
+      "artist_ids": [
+        "1Y28YrT5FsS6oWYR6fYkla"
+      ],
+      "album": "Mare Tranquillitatis",
+      "album_id": "54ltMwmiC4OSY8T3BjvY77",
+      "album_release_date": "2013-09-22",
+      "duration_ms": 405573,
+      "isrc": "ITOA11200041",
+      "spotify_url": "https://open.spotify.com/track/4iJLXztR9XQtPwmSYcXFvo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737e1a5f02784bdc7039ef012e",
+        "https://i.scdn.co/image/ab67616d00001e027e1a5f02784bdc7039ef012e",
+        "https://i.scdn.co/image/ab67616d000048517e1a5f02784bdc7039ef012e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3w2rJ0FtlOepydFbK1zw0r",
+      "type": "track",
+      "title": "Elvira",
+      "artists": [
+        "Umberto Palazzo",
+        "Santo Niente"
+      ],
+      "artist_ids": [
+        "67thY7T34vW7BTFJqxaTtt",
+        "0Uj5JOEGqPbDLgiWzdPzMy"
+      ],
+      "album": "La vita è facile",
+      "album_id": "65ecHDNWQbWtzo3ZvdHQ3r",
+      "album_release_date": "1993-04-25",
+      "duration_ms": 194626,
+      "isrc": "QZNWW2365498",
+      "spotify_url": "https://open.spotify.com/track/3w2rJ0FtlOepydFbK1zw0r",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27353a761002fa134293e2eb06a",
+        "https://i.scdn.co/image/ab67616d00001e0253a761002fa134293e2eb06a",
+        "https://i.scdn.co/image/ab67616d0000485153a761002fa134293e2eb06a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0t0WWWHYPt2wD6OAHy4Vvo",
+      "type": "track",
+      "title": "The Good Life",
+      "artists": [
+        "Sleaford Mods",
+        "Gwendoline Christie",
+        "BIG SPECIAL"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh",
+        "5IVTpZihpMnl50YeAvZ9RS",
+        "3hmNB1OCsGQVf8ttZy01e2"
+      ],
+      "album": "The Good Life",
+      "album_id": "7qFDSLH4Pa8nb8wc4LJIdn",
+      "album_release_date": "2025-10-21",
+      "duration_ms": 180553,
+      "isrc": "GBCVZ2500195",
+      "spotify_url": "https://open.spotify.com/track/0t0WWWHYPt2wD6OAHy4Vvo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27326ee2fdaa413c29a8a5c1122",
+        "https://i.scdn.co/image/ab67616d00001e0226ee2fdaa413c29a8a5c1122",
+        "https://i.scdn.co/image/ab67616d0000485126ee2fdaa413c29a8a5c1122"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "15uzP4I5pMX4dfQ9Lx72h1",
+      "type": "track",
+      "title": "Dancer",
+      "artists": [
+        "IDLES",
+        "LCD Soundsystem"
+      ],
+      "artist_ids": [
+        "75mafsNqNE1WSEVxIKuY5C",
+        "066X20Nz7iquqkkCW6Jxy6"
+      ],
+      "album": "TANGK",
+      "album_id": "13fXtIpIyvz4D5Ny3TSHym",
+      "album_release_date": "2024-02-16",
+      "duration_ms": 189493,
+      "isrc": "USBQU2300133",
+      "spotify_url": "https://open.spotify.com/track/15uzP4I5pMX4dfQ9Lx72h1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396732b262617773d930edc69",
+        "https://i.scdn.co/image/ab67616d00001e0296732b262617773d930edc69",
+        "https://i.scdn.co/image/ab67616d0000485196732b262617773d930edc69"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1Ujdl1j68Ciktwton34NAJ",
+      "type": "track",
+      "title": "Wkra",
+      "artists": [
+        "Dłonie"
+      ],
+      "artist_ids": [
+        "3Ya6VPgR8fqYmPsvA4Icpo"
+      ],
+      "album": "Goniłem Za Słońcem, Bo Myślałem, Że to Dojrzałe Mango",
+      "album_id": "4pI2ZUHX6OciCfKmjzwpVl",
+      "album_release_date": "2022-12-02",
+      "duration_ms": 186000,
+      "isrc": "BGA472237721",
+      "spotify_url": "https://open.spotify.com/track/1Ujdl1j68Ciktwton34NAJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b4ec1983007e6d234580f36b",
+        "https://i.scdn.co/image/ab67616d00001e02b4ec1983007e6d234580f36b",
+        "https://i.scdn.co/image/ab67616d00004851b4ec1983007e6d234580f36b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2UZ7IVPJzUX7TIcZSDqj41",
+      "type": "track",
+      "title": "Piedi in acqua",
+      "artists": [
+        "Carmelo Pipitone"
+      ],
+      "artist_ids": [
+        "4tOxudp3pHwqHdbmyBNxKF"
+      ],
+      "album": "Piedi in acqua",
+      "album_id": "6ssRQq0oeqa0gbvV8cydKu",
+      "album_release_date": "2024-01-26",
+      "duration_ms": 270504,
+      "isrc": "ITL992300097",
+      "spotify_url": "https://open.spotify.com/track/2UZ7IVPJzUX7TIcZSDqj41",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27302057a94b5e570afe280e2d6",
+        "https://i.scdn.co/image/ab67616d00001e0202057a94b5e570afe280e2d6",
+        "https://i.scdn.co/image/ab67616d0000485102057a94b5e570afe280e2d6"
+      ],
+      "local": false
+    }
+  ]
+}

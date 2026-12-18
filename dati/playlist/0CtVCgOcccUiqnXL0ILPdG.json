@@ -1,0 +1,163 @@
+{
+  "spotify_id": "0CtVCgOcccUiqnXL0ILPdG",
+  "name": "Deriva 043 - Anime alla Deriva",
+  "description": "Selezione dedicata agli Anime a cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/0CtVCgOcccUiqnXL0ILPdG",
+  "snapshot_id": "AAAACN56DmVABoects4RCX9xvVk2KPQB",
+  "detected_at": "2026-12-18T01:53:00+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "art rock",
+    "electropop",
+    "hip hop",
+    "hololive",
+    "j-pop",
+    "j-rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "757k6nYNGpGs8FO135Gms7",
+      "type": "track",
+      "title": "Shufu no michi",
+      "artists": [
+        "GOKUMON(UchikubiGokumonDoukoukai)"
+      ],
+      "artist_ids": [
+        "3EJLTLWBKED6IQdsGgOscG"
+      ],
+      "album": "Shufu No Michi",
+      "album_id": "0pVcOMFCRyVafBEgcA41oa",
+      "album_release_date": "2021-04-08",
+      "duration_ms": 184852,
+      "isrc": "JPA962000114",
+      "spotify_url": "https://open.spotify.com/track/757k6nYNGpGs8FO135Gms7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737bfb7374c8f547258c1ffd87",
+        "https://i.scdn.co/image/ab67616d00001e027bfb7374c8f547258c1ffd87",
+        "https://i.scdn.co/image/ab67616d000048517bfb7374c8f547258c1ffd87"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "27iksNpaur1CcH0w8703by",
+      "type": "track",
+      "title": "Shinzo wo Sasageyo! - TV Size",
+      "artists": [
+        "Linked Horizon"
+      ],
+      "artist_ids": [
+        "3eNYrVLcWfjJ9JdH9kiPJO"
+      ],
+      "album": "Shinzo wo Sasageyo! (TV Size)",
+      "album_id": "1Xi5uKogVQQe4ftctMc8YI",
+      "album_release_date": "2017-04-02",
+      "duration_ms": 90000,
+      "isrc": "JPPC01700322",
+      "spotify_url": "https://open.spotify.com/track/27iksNpaur1CcH0w8703by",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a6ba4e11adddb086d73d4474",
+        "https://i.scdn.co/image/ab67616d00001e02a6ba4e11adddb086d73d4474",
+        "https://i.scdn.co/image/ab67616d00004851a6ba4e11adddb086d73d4474"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "759ghsR0JU5ykaiCDbB6li",
+      "type": "track",
+      "title": "LET'S JUST CRASH",
+      "artists": [
+        "Mori Calliope"
+      ],
+      "artist_ids": [
+        "1PhE6rv0146ZTQosoPDjk8"
+      ],
+      "album": "LET'S JUST CRASH",
+      "album_id": "0WWJ7uJzQaaPjFaDXBKKUD",
+      "album_release_date": "2025-11-02",
+      "duration_ms": 195035,
+      "isrc": "JPPO02503867",
+      "spotify_url": "https://open.spotify.com/track/759ghsR0JU5ykaiCDbB6li",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb9caa525ec1aa274db1ea75",
+        "https://i.scdn.co/image/ab67616d00001e02bb9caa525ec1aa274db1ea75",
+        "https://i.scdn.co/image/ab67616d00004851bb9caa525ec1aa274db1ea75"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4NPIkDt08kLz70gHOrO5uU",
+      "type": "track",
+      "title": "What's up, people?!",
+      "artists": [
+        "MAXIMUM THE HORMONE"
+      ],
+      "artist_ids": [
+        "3AMut7lAb1JjINkn8Fmkhu"
+      ],
+      "album": "Bu-ikikaesu",
+      "album_id": "43KD7ooLIEkXriTaZA4drI",
+      "album_release_date": "2007-03-14",
+      "duration_ms": 250226,
+      "isrc": "JPVP00510201",
+      "spotify_url": "https://open.spotify.com/track/4NPIkDt08kLz70gHOrO5uU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce7b647fbb4e137ba39ad271",
+        "https://i.scdn.co/image/ab67616d00001e02ce7b647fbb4e137ba39ad271",
+        "https://i.scdn.co/image/ab67616d00004851ce7b647fbb4e137ba39ad271"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1lySGuhlcZUJxLA5W5Bo7k",
+      "type": "track",
+      "title": "HAWATARI NIOKU CENTI [2-hundred-million-centimeter-long blades] - TV edit",
+      "artists": [
+        "MAXIMUM THE HORMONE"
+      ],
+      "artist_ids": [
+        "3AMut7lAb1JjINkn8Fmkhu"
+      ],
+      "album": "HAWATARI NIOKU CENTI [2-hundred-million-centimeter-long blades] (TV edit)",
+      "album_id": "22bkV1gcP9weQRmRktdCM4",
+      "album_release_date": "2022-10-26",
+      "duration_ms": 89563,
+      "isrc": "JPWP02201874",
+      "spotify_url": "https://open.spotify.com/track/1lySGuhlcZUJxLA5W5Bo7k",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3c9954a5297f5bc1bf90c3b",
+        "https://i.scdn.co/image/ab67616d00001e02b3c9954a5297f5bc1bf90c3b",
+        "https://i.scdn.co/image/ab67616d00004851b3c9954a5297f5bc1bf90c3b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7GWk9rKg4jCDxnWgf8Tu1e",
+      "type": "track",
+      "title": "Ken Il guerriero",
+      "artists": [
+        "Spectra"
+      ],
+      "artist_ids": [
+        "0It0Jb8PXHskdgJInVISu2"
+      ],
+      "album": "Cartoons 80 - Le sigle dei Cartoni Animati anni '80 (Versioni Originali - 2023 Remastered)",
+      "album_id": "1T7CzfRf4QKlE2hDWAeFqS",
+      "album_release_date": "2023-04-21",
+      "duration_ms": 206812,
+      "isrc": "ITF732300056",
+      "spotify_url": "https://open.spotify.com/track/7GWk9rKg4jCDxnWgf8Tu1e",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc326d7bdb6db09adaa3afde",
+        "https://i.scdn.co/image/ab67616d00001e02fc326d7bdb6db09adaa3afde",
+        "https://i.scdn.co/image/ab67616d00004851fc326d7bdb6db09adaa3afde"
+      ],
+      "local": false
+    }
+  ]
+}

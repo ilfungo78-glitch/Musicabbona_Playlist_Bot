@@ -1,0 +1,139 @@
+{
+  "spotify_id": "30EzX1hscngRuWmPS7lCKQ",
+  "name": "Deriva 026",
+  "description": "&quot;Non mi interessa&quot; a cura di Sebastiano &quot;lo Squalo&quot; Cicero",
+  "spotify_url": "https://open.spotify.com/playlist/30EzX1hscngRuWmPS7lCKQ",
+  "snapshot_id": "AAAAB0kyeyog1PRDGcpdl5jyxzt9pKte",
+  "detected_at": "2026-12-18T01:46:07+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "death metal",
+    "metal",
+    "grindcore",
+    "crust punk",
+    "death 'n' roll",
+    "deathgrind"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6jc2BFnAuZHfj9YkADqqpI",
+      "type": "track",
+      "title": "Silence Is Deafening",
+      "artists": [
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "The Code Is Red - Long Live the Code",
+      "album_id": "5NLk0WvI2s2WgQGlMftVFt",
+      "album_release_date": "2005-07-13",
+      "duration_ms": 228213,
+      "isrc": "US4E40528701",
+      "spotify_url": "https://open.spotify.com/track/6jc2BFnAuZHfj9YkADqqpI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27317135255587cc767a15ab994",
+        "https://i.scdn.co/image/ab67616d00001e0217135255587cc767a15ab994",
+        "https://i.scdn.co/image/ab67616d0000485117135255587cc767a15ab994"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5mYlI12Gf0egAuUc8RRryZ",
+      "type": "track",
+      "title": "Homage For Satan",
+      "artists": [
+        "Deicide"
+      ],
+      "artist_ids": [
+        "2K3GorTixXKAiwe2t9lO89"
+      ],
+      "album": "The Stench Of Redemption",
+      "album_id": "4upuFjlQaEYaWyTWWaNBuq",
+      "album_release_date": "2006",
+      "duration_ms": 239346,
+      "isrc": "GBBPB0600127",
+      "spotify_url": "https://open.spotify.com/track/5mYlI12Gf0egAuUc8RRryZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c8d1529ddbc26dba117e9a5c",
+        "https://i.scdn.co/image/ab67616d00001e02c8d1529ddbc26dba117e9a5c",
+        "https://i.scdn.co/image/ab67616d00004851c8d1529ddbc26dba117e9a5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2BcWjgafmbdaq39KPsaBKc",
+      "type": "track",
+      "title": "Heartwork",
+      "artists": [
+        "Carcass"
+      ],
+      "artist_ids": [
+        "5lhaM01nwvsMZpmPY2HVER"
+      ],
+      "album": "Heartwork (Ultimate Edition)",
+      "album_id": "3WUGsnZVtQyc2miaUQdLpI",
+      "album_release_date": "1993",
+      "duration_ms": 273160,
+      "isrc": "GBBPB2102671",
+      "spotify_url": "https://open.spotify.com/track/2BcWjgafmbdaq39KPsaBKc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ede3e2f1dcec5db5da42ae78",
+        "https://i.scdn.co/image/ab67616d00001e02ede3e2f1dcec5db5da42ae78",
+        "https://i.scdn.co/image/ab67616d00004851ede3e2f1dcec5db5da42ae78"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4K3qzy3AR3Lo02ybxs90gW",
+      "type": "track",
+      "title": "Zombie Ritual",
+      "artists": [
+        "Death"
+      ],
+      "artist_ids": [
+        "4f5V3PQ66nIrBCqugJtaGn"
+      ],
+      "album": "Scream Bloody Gore",
+      "album_id": "0PvGbpxBh7faAVbeZM4sIm",
+      "album_release_date": "1987",
+      "duration_ms": 273413,
+      "isrc": "US2641020002",
+      "spotify_url": "https://open.spotify.com/track/4K3qzy3AR3Lo02ybxs90gW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731a777d64261a574192311760",
+        "https://i.scdn.co/image/ab67616d00001e021a777d64261a574192311760",
+        "https://i.scdn.co/image/ab67616d000048511a777d64261a574192311760"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0nwfEi6j0tAjYZFINVNDXM",
+      "type": "track",
+      "title": "Shima Koto - 2020 Ed Wynne Remaster",
+      "artists": [
+        "Ozric Tentacles"
+      ],
+      "artist_ids": [
+        "0Iv00ucAIqr5KVS7bXGFa9"
+      ],
+      "album": "Arborescence (2020 Ed Wynne Remaster)",
+      "album_id": "4gGJZ0BxtNolSXa8qVqfHQ",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 384040,
+      "isrc": "GBCQV2000611",
+      "spotify_url": "https://open.spotify.com/track/0nwfEi6j0tAjYZFINVNDXM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273269edb9c2668256e23bb7e3a",
+        "https://i.scdn.co/image/ab67616d00001e02269edb9c2668256e23bb7e3a",
+        "https://i.scdn.co/image/ab67616d00004851269edb9c2668256e23bb7e3a"
+      ],
+      "local": false
+    }
+  ]
+}

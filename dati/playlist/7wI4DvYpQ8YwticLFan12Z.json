@@ -1,0 +1,197 @@
+{
+  "spotify_id": "7wI4DvYpQ8YwticLFan12Z",
+  "name": "Musicabbona - 7 x 7 - 2026 - 64 \"Hyperpop\"",
+  "description": "A cura di Roberto Sbergio",
+  "spotify_url": "https://open.spotify.com/playlist/7wI4DvYpQ8YwticLFan12Z",
+  "snapshot_id": "AAAACwrD1dYza49j2Jbyg95Ab9RldQKw",
+  "detected_at": "2026-12-17T23:44:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "experimental electronic",
+    "hip hop",
+    "avant-garde",
+    "deconstructed club",
+    "electronica"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3SrkobmkbqHaQzKFyZgmZA",
+      "type": "track",
+      "title": "Bubble Drip (feat. Kassandra Ebony, WARREN B., Princess Precious)",
+      "artists": [
+        "Byrell The Great",
+        "Kassandra Ebony",
+        "Warren B.",
+        "Princess Precious"
+      ],
+      "artist_ids": [
+        "2xNGjguhmBjjP3ViK07IJO",
+        "4kQduOE8yd4ugCFanu3dUX",
+        "01dZpQXrsBQyTI3TC3tYAO",
+        "3NntTHZ9Cryd8A3KNFH6JI"
+      ],
+      "album": "Bubble Drip (feat. Kassandra Ebony, WARREN B., Princess Precious)",
+      "album_id": "6y7XQ3sLvFlr4fE6XFuhPQ",
+      "album_release_date": "2016-07-04",
+      "duration_ms": 222482,
+      "isrc": "USYBL1600679",
+      "spotify_url": "https://open.spotify.com/track/3SrkobmkbqHaQzKFyZgmZA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e151e3b44c2ab084c17a170e",
+        "https://i.scdn.co/image/ab67616d00001e02e151e3b44c2ab084c17a170e",
+        "https://i.scdn.co/image/ab67616d00004851e151e3b44c2ab084c17a170e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2bVMo5478evu0jBKb1oTq7",
+      "type": "track",
+      "title": "CC",
+      "artists": [
+        "Sega Bodega",
+        "Shygirl"
+      ],
+      "artist_ids": [
+        "1ZvF4Sgnre3Rk2CpiNy077",
+        "3M3wTTCDwicRubwMyHyEDy"
+      ],
+      "album": "CC",
+      "album_id": "7E6GZoFtsSf6qYiSSVsGt1",
+      "album_release_date": "2017-02-08",
+      "duration_ms": 211862,
+      "isrc": "GBNK71700003",
+      "spotify_url": "https://open.spotify.com/track/2bVMo5478evu0jBKb1oTq7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d8e7e23801734eb72148bcf",
+        "https://i.scdn.co/image/ab67616d00001e023d8e7e23801734eb72148bcf",
+        "https://i.scdn.co/image/ab67616d000048513d8e7e23801734eb72148bcf"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1Ox0ccpwKOEiGeK9jdomqO",
+      "type": "track",
+      "title": "Heterocetera",
+      "artists": [
+        "Lotic"
+      ],
+      "artist_ids": [
+        "7o2Y6TQr9B0ynZGhUDAkyj"
+      ],
+      "album": "Heterocetera",
+      "album_id": "70YDICnQjpZpIWTHlgyCxO",
+      "album_release_date": "2015-03-03",
+      "duration_ms": 217286,
+      "isrc": "GBCW31500163",
+      "spotify_url": "https://open.spotify.com/track/1Ox0ccpwKOEiGeK9jdomqO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dea96feea077c2428862287a",
+        "https://i.scdn.co/image/ab67616d00001e02dea96feea077c2428862287a",
+        "https://i.scdn.co/image/ab67616d00004851dea96feea077c2428862287a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "53fxjTvQ5QUQCawuUSiRIA",
+      "type": "track",
+      "title": "AS Crust",
+      "artists": [
+        "Amnesia Scanner"
+      ],
+      "artist_ids": [
+        "2J3LwjEkmryU6BSAubwbMF"
+      ],
+      "album": "AS",
+      "album_id": "0XCHEjjnAmDzf7U4RDrK0q",
+      "album_release_date": "2016-03-25",
+      "duration_ms": 195297,
+      "isrc": "UK7MC1500246",
+      "spotify_url": "https://open.spotify.com/track/53fxjTvQ5QUQCawuUSiRIA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eab7facd47787432caad1fe9",
+        "https://i.scdn.co/image/ab67616d00001e02eab7facd47787432caad1fe9",
+        "https://i.scdn.co/image/ab67616d00004851eab7facd47787432caad1fe9"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "63o2beCIPXUOPja0EtGPD6",
+      "type": "track",
+      "title": "Brujas",
+      "artists": [
+        "Princess Nokia"
+      ],
+      "artist_ids": [
+        "6lay1nwbE6hTx1jivysUAL"
+      ],
+      "album": "1992 Deluxe",
+      "album_id": "1esJd1JGPa7jDRAKrYs6ls",
+      "album_release_date": "2017-09-08",
+      "duration_ms": 178916,
+      "isrc": "GBCVZ1700121",
+      "spotify_url": "https://open.spotify.com/track/63o2beCIPXUOPja0EtGPD6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27345f7e6e65e4d748690c6cf1b",
+        "https://i.scdn.co/image/ab67616d00001e0245f7e6e65e4d748690c6cf1b",
+        "https://i.scdn.co/image/ab67616d0000485145f7e6e65e4d748690c6cf1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0Zo3dEV1BOVGF1DaW5aGq9",
+      "type": "track",
+      "title": "WIZZ",
+      "artists": [
+        "COUCOU CHLOE"
+      ],
+      "artist_ids": [
+        "5xmw3tD4MbvhA1ay1U0HEC"
+      ],
+      "album": "WIZZ",
+      "album_id": "0RJGbSxAVBM1DAI320Ba8e",
+      "album_release_date": "2021-11-11",
+      "duration_ms": 174915,
+      "isrc": "CA5KR0013971",
+      "spotify_url": "https://open.spotify.com/track/0Zo3dEV1BOVGF1DaW5aGq9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c6ae57987eb57b303117b063",
+        "https://i.scdn.co/image/ab67616d00001e02c6ae57987eb57b303117b063",
+        "https://i.scdn.co/image/ab67616d00004851c6ae57987eb57b303117b063"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "654OXvLXFlEjiYhqG93OzZ",
+      "type": "track",
+      "title": "puxa saco",
+      "artists": [
+        "Safety Trance",
+        "Lua de Santana"
+      ],
+      "artist_ids": [
+        "1tUbyAgdYNOjxXrNSfgquF",
+        "1SCoi5U37R1KbEQHuKKgam"
+      ],
+      "album": "sacrificio",
+      "album_id": "4YxkFeWq5LNXZiWgsDDaKX",
+      "album_release_date": "2026-04-30",
+      "duration_ms": 128450,
+      "isrc": "USZ4V2600084",
+      "spotify_url": "https://open.spotify.com/track/654OXvLXFlEjiYhqG93OzZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e80773d5545ae826f0853ce5",
+        "https://i.scdn.co/image/ab67616d00001e02e80773d5545ae826f0853ce5",
+        "https://i.scdn.co/image/ab67616d00004851e80773d5545ae826f0853ce5"
+      ],
+      "local": false
+    }
+  ]
+}

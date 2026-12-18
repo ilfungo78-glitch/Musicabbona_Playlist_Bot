@@ -1,0 +1,187 @@
+{
+  "spotify_id": "0pAwvJH5U3GIdWIFv7cMXe",
+  "name": "Musicabbona - 7 x 7 - 2026 - 53*",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/0pAwvJH5U3GIdWIFv7cMXe",
+  "snapshot_id": "AAAACta+4x6En+eHXjiM+3GunhiBnoAv",
+  "detected_at": "2026-12-18T00:02:32+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "emo",
+    "indie rock",
+    "post-hardcore",
+    "acoustic",
+    "alternative rock",
+    "folk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3aOPE6CMuxsBSbl88mQUmM",
+      "type": "track",
+      "title": "Head in the Ceiling Fan",
+      "artists": [
+        "Title Fight"
+      ],
+      "artist_ids": [
+        "2CnhqfjUG0qzsru0SMuhrk"
+      ],
+      "album": "Floral Green",
+      "album_id": "1sZsY3CrPE6z1xlOKzQs2X",
+      "album_release_date": "2012-09-18",
+      "duration_ms": 239546,
+      "isrc": "USA6G1250905",
+      "spotify_url": "https://open.spotify.com/track/3aOPE6CMuxsBSbl88mQUmM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730b269b6186be2a9904080a2f",
+        "https://i.scdn.co/image/ab67616d00001e020b269b6186be2a9904080a2f",
+        "https://i.scdn.co/image/ab67616d000048510b269b6186be2a9904080a2f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "14N3tALR3Mhf7UHpJRKk4L",
+      "type": "track",
+      "title": "Twin Size Mattress",
+      "artists": [
+        "The Front Bottoms"
+      ],
+      "artist_ids": [
+        "5ictveRyhWRs8Gt8Dvt1hS"
+      ],
+      "album": "Talon Of The Hawk",
+      "album_id": "1Xz5zrDqXetBm5HwNGSqPs",
+      "album_release_date": "2013-05-21",
+      "duration_ms": 264676,
+      "isrc": "US37V1322204",
+      "spotify_url": "https://open.spotify.com/track/14N3tALR3Mhf7UHpJRKk4L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730fe53595cc92bccf89fe3637",
+        "https://i.scdn.co/image/ab67616d00001e020fe53595cc92bccf89fe3637",
+        "https://i.scdn.co/image/ab67616d000048510fe53595cc92bccf89fe3637"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3Wd95wB0jjkQ58NftcNUSV",
+      "type": "track",
+      "title": "Marc David Chapman",
+      "artists": [
+        "...And You Will Know Us by the Trail of Dead"
+      ],
+      "artist_ids": [
+        "6wBUn8gMP85n8dPu6LoUcF"
+      ],
+      "album": "Madonna",
+      "album_id": "21LZrcSJWAQRbD7xJi37fH",
+      "album_release_date": "1999-10-19",
+      "duration_ms": 250040,
+      "isrc": "USMRG0335008",
+      "spotify_url": "https://open.spotify.com/track/3Wd95wB0jjkQ58NftcNUSV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318fa98d9958c0c48e608523c",
+        "https://i.scdn.co/image/ab67616d00001e0218fa98d9958c0c48e608523c",
+        "https://i.scdn.co/image/ab67616d0000485118fa98d9958c0c48e608523c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3EREpXVxdUpgHJZLuqSlFF",
+      "type": "track",
+      "title": "The Reasons",
+      "artists": [
+        "The Weakerthans"
+      ],
+      "artist_ids": [
+        "1US3cA3tVZ50O7n4xE1o0K"
+      ],
+      "album": "Reconstruction Site",
+      "album_id": "14gpuI6JNy9gekaT0p6m9N",
+      "album_release_date": "2003-08-26",
+      "duration_ms": 170733,
+      "isrc": "USEP40378102",
+      "spotify_url": "https://open.spotify.com/track/3EREpXVxdUpgHJZLuqSlFF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734769c91060c04fee0ee3a511",
+        "https://i.scdn.co/image/ab67616d00001e024769c91060c04fee0ee3a511",
+        "https://i.scdn.co/image/ab67616d000048514769c91060c04fee0ee3a511"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "29EPImPtRiMHXONTJGMhip",
+      "type": "track",
+      "title": "Whole",
+      "artists": [
+        "Basement"
+      ],
+      "artist_ids": [
+        "4DUQBYAyOTZotSEdKhaf6c"
+      ],
+      "album": "Colourmeinkindness",
+      "album_id": "5uRI7KHcBALPpwhAB9RKnb",
+      "album_release_date": "2012-10-23",
+      "duration_ms": 190641,
+      "isrc": "USQU71206101",
+      "spotify_url": "https://open.spotify.com/track/29EPImPtRiMHXONTJGMhip",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb5759dc6a1d9eb96dadde10",
+        "https://i.scdn.co/image/ab67616d00001e02fb5759dc6a1d9eb96dadde10",
+        "https://i.scdn.co/image/ab67616d00004851fb5759dc6a1d9eb96dadde10"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1iP5nJRIag9Kem1RuqCVXt",
+      "type": "track",
+      "title": "Silver",
+      "artists": [
+        "Hundred Reasons"
+      ],
+      "artist_ids": [
+        "5jcIIICg01zIq8InYieJ5w"
+      ],
+      "album": "Ideas Above Our Station",
+      "album_id": "0njHxwzfjbX5MS7YPXBwMM",
+      "album_release_date": "2002-05-20",
+      "duration_ms": 197800,
+      "isrc": "GBBBN0102683",
+      "spotify_url": "https://open.spotify.com/track/1iP5nJRIag9Kem1RuqCVXt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d9d8a39778f3e85b514c4b6",
+        "https://i.scdn.co/image/ab67616d00001e027d9d8a39778f3e85b514c4b6",
+        "https://i.scdn.co/image/ab67616d000048517d9d8a39778f3e85b514c4b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7f3tPmsyBQc0sua0SAINlZ",
+      "type": "track",
+      "title": "Back And To The Left",
+      "artists": [
+        "Texas Is The Reason"
+      ],
+      "artist_ids": [
+        "7rXo5QTwwFBYZ5Z3veUVg8"
+      ],
+      "album": "Do You Know Who You Are?: The Complete Collection",
+      "album_id": "3NXykL2XzIRmMEiMKjTkN7",
+      "album_release_date": "2013-02-12",
+      "duration_ms": 235466,
+      "isrc": "USB4U1315107",
+      "spotify_url": "https://open.spotify.com/track/7f3tPmsyBQc0sua0SAINlZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273198d3379f0eb1599fc6a5da1",
+        "https://i.scdn.co/image/ab67616d00001e02198d3379f0eb1599fc6a5da1",
+        "https://i.scdn.co/image/ab67616d00004851198d3379f0eb1599fc6a5da1"
+      ],
+      "local": false
+    }
+  ]
+}

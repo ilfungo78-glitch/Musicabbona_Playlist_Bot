@@ -1,0 +1,595 @@
+{
+  "spotify_id": "3y9ULpksAQOS8No0zsEjEr",
+  "name": "Musicabbona 23 - Indiependenti",
+  "description": "La musica indie come piace a noi",
+  "spotify_url": "https://open.spotify.com/playlist/3y9ULpksAQOS8No0zsEjEr",
+  "snapshot_id": "AAAAHUGkYjKQmuJDoAa6Z9a4I1PuZKH+",
+  "detected_at": "2026-12-18T01:11:14+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "alternative rock",
+    "rock",
+    "indie folk",
+    "electronic",
+    "experimental"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0zLvCp3RtSX6pvGzOxBjzg",
+      "type": "track",
+      "title": "America!",
+      "artists": [
+        "Bill Callahan"
+      ],
+      "artist_ids": [
+        "7gqsi6aBSkRMJoL9psKqMr"
+      ],
+      "album": "Apocalypse",
+      "album_id": "13VVtuvboNAaPFcKsQsjLP",
+      "album_release_date": "2011-04-19",
+      "duration_ms": 333093,
+      "isrc": "US58L1145003",
+      "spotify_url": "https://open.spotify.com/track/0zLvCp3RtSX6pvGzOxBjzg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b6cb852f5cdb1443295484fe",
+        "https://i.scdn.co/image/ab67616d00001e02b6cb852f5cdb1443295484fe",
+        "https://i.scdn.co/image/ab67616d00004851b6cb852f5cdb1443295484fe"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1HkOPLwAJH3kE8UnqgxF4s",
+      "type": "track",
+      "title": "Skinny Love",
+      "artists": [
+        "Bon Iver"
+      ],
+      "artist_ids": [
+        "4LEiUm1SRbFMgfqnQTwUbQ"
+      ],
+      "album": "For Emma, Forever Ago",
+      "album_id": "1r5JEclOv0s5S8GhFet0Wx",
+      "album_release_date": "2008-05-12",
+      "duration_ms": 238532,
+      "isrc": "US38Y0811503",
+      "spotify_url": "https://open.spotify.com/track/1HkOPLwAJH3kE8UnqgxF4s",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739626ee117a93c158d17aee17",
+        "https://i.scdn.co/image/ab67616d00001e029626ee117a93c158d17aee17",
+        "https://i.scdn.co/image/ab67616d000048519626ee117a93c158d17aee17"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3QVtDnXU5zqGWxWDFBMiDj",
+      "type": "track",
+      "title": "Gold Soundz",
+      "artists": [
+        "Pavement"
+      ],
+      "artist_ids": [
+        "3inCNiUr4R6XQ3W43s9Aqi"
+      ],
+      "album": "Crooked Rain, Crooked Rain",
+      "album_id": "1XFNz6KIvLyIsLFOiLRKqP",
+      "album_release_date": "1994-02-14",
+      "duration_ms": 159706,
+      "isrc": "USMTD9407907",
+      "spotify_url": "https://open.spotify.com/track/3QVtDnXU5zqGWxWDFBMiDj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b893831d1a12d3d4024a5867",
+        "https://i.scdn.co/image/ab67616d00001e02b893831d1a12d3d4024a5867",
+        "https://i.scdn.co/image/ab67616d00004851b893831d1a12d3d4024a5867"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6Dr9gPGGAZnGdUmP7WiVsU",
+      "type": "track",
+      "title": "Spare Ribs",
+      "artists": [
+        "Sleaford Mods"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh"
+      ],
+      "album": "Spare Ribs",
+      "album_id": "1w857brUeHQfcPpjCd3wHQ",
+      "album_release_date": "2021-01-15",
+      "duration_ms": 232493,
+      "isrc": "GBCVZ2000180",
+      "spotify_url": "https://open.spotify.com/track/6Dr9gPGGAZnGdUmP7WiVsU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db2886371572fd951c241649",
+        "https://i.scdn.co/image/ab67616d00001e02db2886371572fd951c241649",
+        "https://i.scdn.co/image/ab67616d00004851db2886371572fd951c241649"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5UYv0ZvMtnuCN37jznGtdA",
+      "type": "track",
+      "title": "The Wheel",
+      "artists": [
+        "Motorpsycho"
+      ],
+      "artist_ids": [
+        "2bNIAjyL3hFCuQBQqhPN4T"
+      ],
+      "album": "Timothy's Monster",
+      "album_id": "4MGfwRy1skGGZIg7WTh6QF",
+      "album_release_date": "1994-08-08",
+      "duration_ms": 1017333,
+      "isrc": "NOAFW9401120",
+      "spotify_url": "https://open.spotify.com/track/5UYv0ZvMtnuCN37jznGtdA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730007a493f8340ffbf83049d2",
+        "https://i.scdn.co/image/ab67616d00001e020007a493f8340ffbf83049d2",
+        "https://i.scdn.co/image/ab67616d000048510007a493f8340ffbf83049d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6j2gPZW5ZAQ1XkqJA0FJLm",
+      "type": "track",
+      "title": "Business Casual",
+      "artists": [
+        "Tomahawk"
+      ],
+      "artist_ids": [
+        "6yyZgcrQ10gThrJxzqogiP"
+      ],
+      "album": "Tonic Immobility",
+      "album_id": "1qWayYIbPI0xSTYjJxvnmO",
+      "album_release_date": "2021-03-26",
+      "duration_ms": 209426,
+      "isrc": "QM5WW1500887",
+      "spotify_url": "https://open.spotify.com/track/6j2gPZW5ZAQ1XkqJA0FJLm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8710c1e9697e696fcd8eb78",
+        "https://i.scdn.co/image/ab67616d00001e02a8710c1e9697e696fcd8eb78",
+        "https://i.scdn.co/image/ab67616d00004851a8710c1e9697e696fcd8eb78"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2mlIzqDE7RaMaMx1UPdsXL",
+      "type": "track",
+      "title": "The Yeah Yeah Yeah Song",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "artist_ids": [
+        "16eRpMNXSQ15wuJoeqguaB"
+      ],
+      "album": "At War With the Mystics",
+      "album_id": "4HAqJpa6YWefRXdLVpk5S6",
+      "album_release_date": "2006-03-31",
+      "duration_ms": 232520,
+      "isrc": "USWB10600454",
+      "spotify_url": "https://open.spotify.com/track/2mlIzqDE7RaMaMx1UPdsXL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27363c440679eeb0975f217e1c7",
+        "https://i.scdn.co/image/ab67616d00001e0263c440679eeb0975f217e1c7",
+        "https://i.scdn.co/image/ab67616d0000485163c440679eeb0975f217e1c7"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "2yDa8Zk58gOgFqDafHjjFg",
+      "type": "track",
+      "title": "Little Arithmetics",
+      "artists": [
+        "dEUS"
+      ],
+      "artist_ids": [
+        "3zMir00BoCKhwNTjlT61KN"
+      ],
+      "album": "In A Bar, Under The Sea",
+      "album_id": "0lxXFHrXtfdUz1poZoIrF1",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 269800,
+      "isrc": "GBAAN9600070",
+      "spotify_url": "https://open.spotify.com/track/2yDa8Zk58gOgFqDafHjjFg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273773a1c32a9fc96b3c49936a4",
+        "https://i.scdn.co/image/ab67616d00001e02773a1c32a9fc96b3c49936a4",
+        "https://i.scdn.co/image/ab67616d00004851773a1c32a9fc96b3c49936a4"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7jIAttgQTpLDoNtykIQXjH",
+      "type": "track",
+      "title": "Blister In The Sun",
+      "artists": [
+        "Violent Femmes"
+      ],
+      "artist_ids": [
+        "0rpMdBzQXf7aYRnu5fDBJy"
+      ],
+      "album": "Violent Femmes",
+      "album_id": "0Ojio25IPzIrw1rUmgrhrG",
+      "album_release_date": "1983-01-01",
+      "duration_ms": 145706,
+      "isrc": "GBAAP0000838",
+      "spotify_url": "https://open.spotify.com/track/7jIAttgQTpLDoNtykIQXjH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27354096a7f898de0233d76f626",
+        "https://i.scdn.co/image/ab67616d00001e0254096a7f898de0233d76f626",
+        "https://i.scdn.co/image/ab67616d0000485154096a7f898de0233d76f626"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0YydEayh3crkMEovsELWbQ",
+      "type": "track",
+      "title": "King's Crossing",
+      "artists": [
+        "Elliott Smith"
+      ],
+      "artist_ids": [
+        "2ApaG60P4r0yhBoDCGD8YG"
+      ],
+      "album": "From A Basement On The Hill",
+      "album_id": "66UbcdMK6oC2XFPLeESamq",
+      "album_release_date": "2004-10-18",
+      "duration_ms": 297973,
+      "isrc": "USKRS1052407",
+      "spotify_url": "https://open.spotify.com/track/0YydEayh3crkMEovsELWbQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e6cf503b2d0ff129803a3be7",
+        "https://i.scdn.co/image/ab67616d00001e02e6cf503b2d0ff129803a3be7",
+        "https://i.scdn.co/image/ab67616d00004851e6cf503b2d0ff129803a3be7"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "6ULXR7Y3NSKyMmBrOI42nb",
+      "type": "track",
+      "title": "We're Lucky",
+      "artists": [
+        "Modest Mouse"
+      ],
+      "artist_ids": [
+        "1yAwtBaoHLEDWAnWR87hBT"
+      ],
+      "album": "The Golden Casket",
+      "album_id": "0hnwu9WUcXrL23w5WPrbOX",
+      "album_release_date": "2021-06-25",
+      "duration_ms": 164626,
+      "isrc": "USSM12101864",
+      "spotify_url": "https://open.spotify.com/track/6ULXR7Y3NSKyMmBrOI42nb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370614dfe18e32bbbb1eb4353",
+        "https://i.scdn.co/image/ab67616d00001e0270614dfe18e32bbbb1eb4353",
+        "https://i.scdn.co/image/ab67616d0000485170614dfe18e32bbbb1eb4353"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1aNRxKhtEbDXW3O8iUcnfn",
+      "type": "track",
+      "title": "Object",
+      "artists": [
+        "Ween"
+      ],
+      "artist_ids": [
+        "3u1ulLq00Y3bfmq9FfjsPu"
+      ],
+      "album": "La Cucaracha",
+      "album_id": "21MnjcDP7ERbyVfAXCLOqW",
+      "album_release_date": "2007-10-23",
+      "duration_ms": 156773,
+      "isrc": "USBA60700009",
+      "spotify_url": "https://open.spotify.com/track/1aNRxKhtEbDXW3O8iUcnfn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a86735a38119b049dd8dbab",
+        "https://i.scdn.co/image/ab67616d00001e028a86735a38119b049dd8dbab",
+        "https://i.scdn.co/image/ab67616d000048518a86735a38119b049dd8dbab"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "7IAwS1iyielsLyVNBeXQDb",
+      "type": "track",
+      "title": "Rapture",
+      "artists": [
+        "Laura Veirs"
+      ],
+      "artist_ids": [
+        "0jkK3K1ATFFHofEWjd2i00"
+      ],
+      "album": "Carbon Glacier",
+      "album_id": "1DA0KE4mUqVOwoEVbtt4M0",
+      "album_release_date": "2004",
+      "duration_ms": 186826,
+      "isrc": "USA2B1700155",
+      "spotify_url": "https://open.spotify.com/track/7IAwS1iyielsLyVNBeXQDb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735986e611f0f4cda94a85a341",
+        "https://i.scdn.co/image/ab67616d00001e025986e611f0f4cda94a85a341",
+        "https://i.scdn.co/image/ab67616d000048515986e611f0f4cda94a85a341"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "6JZfK4Z75nZm3VcZOVrpy0",
+      "type": "track",
+      "title": "Drone Bomb Me",
+      "artists": [
+        "ANOHNI"
+      ],
+      "artist_ids": [
+        "6VJZYivuYJGCrPuOAnI7Qo"
+      ],
+      "album": "HOPELESSNESS",
+      "album_id": "6zrFK6ltxpZZ0HmMgfOwbw",
+      "album_release_date": "2016-05-06",
+      "duration_ms": 250977,
+      "isrc": "US38W1633311",
+      "spotify_url": "https://open.spotify.com/track/6JZfK4Z75nZm3VcZOVrpy0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320ef666d9a3a33c9fbc08756",
+        "https://i.scdn.co/image/ab67616d00001e0220ef666d9a3a33c9fbc08756",
+        "https://i.scdn.co/image/ab67616d0000485120ef666d9a3a33c9fbc08756"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3HMOMdRPywfouYx5B4PvaH",
+      "type": "track",
+      "title": "Carry the Zero",
+      "artists": [
+        "Built To Spill"
+      ],
+      "artist_ids": [
+        "3kbBWco9PZ5eSQsNScwG6U"
+      ],
+      "album": "Keep It like a Secret",
+      "album_id": "2PKZhfPrgMmK5zug2pqdHA",
+      "album_release_date": "1999-01-22",
+      "duration_ms": 343893,
+      "isrc": "USWB19801008",
+      "spotify_url": "https://open.spotify.com/track/3HMOMdRPywfouYx5B4PvaH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c8cece24badfb7bfce2f38d",
+        "https://i.scdn.co/image/ab67616d00001e020c8cece24badfb7bfce2f38d",
+        "https://i.scdn.co/image/ab67616d000048510c8cece24badfb7bfce2f38d"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "2x5FYXo5rL4Phmn3UPdkK3",
+      "type": "track",
+      "title": "Touch Me I'm Sick",
+      "artists": [
+        "Mudhoney"
+      ],
+      "artist_ids": [
+        "7LuYiSXiWs86rwWJjEEgB9"
+      ],
+      "album": "Superfuzz Bigmuff (Deluxe Edition)",
+      "album_id": "318b6Is2MnqkuL079NnPko",
+      "album_release_date": "1988-10-01",
+      "duration_ms": 152706,
+      "isrc": "USSUB0877301",
+      "spotify_url": "https://open.spotify.com/track/2x5FYXo5rL4Phmn3UPdkK3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ee12dbf5c60f5da6ff45636b",
+        "https://i.scdn.co/image/ab67616d00001e02ee12dbf5c60f5da6ff45636b",
+        "https://i.scdn.co/image/ab67616d00004851ee12dbf5c60f5da6ff45636b"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "1FmYlNdkxAY7PRvEGG5ND5",
+      "type": "track",
+      "title": "Buffalo Valley Rest Area Smith County Welcome Center",
+      "artists": [
+        "Mark Kozelek"
+      ],
+      "artist_ids": [
+        "0qt6QSruHshcWT9QOzyfZp"
+      ],
+      "album": "All the Best, Isaac Hayes",
+      "album_id": "6fS8h2nlPhRbglRmpAjuq2",
+      "album_release_date": "2020-04-24",
+      "duration_ms": 645333,
+      "isrc": "TCAER2087674",
+      "spotify_url": "https://open.spotify.com/track/1FmYlNdkxAY7PRvEGG5ND5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27395be8db8f1694d1756863744",
+        "https://i.scdn.co/image/ab67616d00001e0295be8db8f1694d1756863744",
+        "https://i.scdn.co/image/ab67616d0000485195be8db8f1694d1756863744"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "5QuHhr0hMeBqkC6LPm1trB",
+      "type": "track",
+      "title": "Ugly Face",
+      "artists": [
+        "Nina Nastasia"
+      ],
+      "artist_ids": [
+        "1llUGXhBESnmaCxpBV4zwe"
+      ],
+      "album": "The Blackened Air",
+      "album_id": "1VBypteiIIH2ULQW9cupQR",
+      "album_release_date": "2002-04-09",
+      "duration_ms": 250133,
+      "isrc": "USTG30223108",
+      "spotify_url": "https://open.spotify.com/track/5QuHhr0hMeBqkC6LPm1trB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db4947da649a140fd1da29bd",
+        "https://i.scdn.co/image/ab67616d00001e02db4947da649a140fd1da29bd",
+        "https://i.scdn.co/image/ab67616d00004851db4947da649a140fd1da29bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "29uy7yMllTUgmIHNBiyuUv",
+      "type": "track",
+      "title": "Rose and Licorice",
+      "artists": [
+        "Oneida"
+      ],
+      "artist_ids": [
+        "6If4kQp0rhfVgAZDNudjjS"
+      ],
+      "album": "Anthem of the Moon",
+      "album_id": "42V18DJtTkpd9KOwdGZsTQ",
+      "album_release_date": "2001-09-17",
+      "duration_ms": 185213,
+      "isrc": "US38Y0110048",
+      "spotify_url": "https://open.spotify.com/track/29uy7yMllTUgmIHNBiyuUv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac3fcd5dcd4a91ca5efe41b2",
+        "https://i.scdn.co/image/ab67616d00001e02ac3fcd5dcd4a91ca5efe41b2",
+        "https://i.scdn.co/image/ab67616d00004851ac3fcd5dcd4a91ca5efe41b2"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "2fXyhBKWxMX9cB4E9CGtRp",
+      "type": "track",
+      "title": "Asleep In The Back",
+      "artists": [
+        "Elbow"
+      ],
+      "artist_ids": [
+        "0TJB3EE2efClsYIDQ8V2Jk"
+      ],
+      "album": "Asleep In The Back",
+      "album_id": "3T49xNB5QF2hZOCCGQ3Mra",
+      "album_release_date": "2001",
+      "duration_ms": 227040,
+      "isrc": "GBBLK0100193",
+      "spotify_url": "https://open.spotify.com/track/2fXyhBKWxMX9cB4E9CGtRp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337ed16c86a3cabca72fba77c",
+        "https://i.scdn.co/image/ab67616d00001e0237ed16c86a3cabca72fba77c",
+        "https://i.scdn.co/image/ab67616d0000485137ed16c86a3cabca72fba77c"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "28AqV1PeXGqBfOLQdXIeBK",
+      "type": "track",
+      "title": "Into Love / Stars",
+      "artists": [
+        "The Notwist"
+      ],
+      "artist_ids": [
+        "1o4xLcugkCtDDOw7POAMha"
+      ],
+      "album": "Vertigo Days",
+      "album_id": "5Kba7KaiVxd5n7JIPFVfmY",
+      "album_release_date": "2021-01-29",
+      "duration_ms": 344266,
+      "isrc": "DEX262018002",
+      "spotify_url": "https://open.spotify.com/track/28AqV1PeXGqBfOLQdXIeBK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273480f7857211f9d898081cef8",
+        "https://i.scdn.co/image/ab67616d00001e02480f7857211f9d898081cef8",
+        "https://i.scdn.co/image/ab67616d00004851480f7857211f9d898081cef8"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "4JeMpERu0LS3QhNoNG0cvZ",
+      "type": "track",
+      "title": "Metal Heart",
+      "artists": [
+        "Cat Power"
+      ],
+      "artist_ids": [
+        "6G7OerKc3eBO9sVkRNopFC"
+      ],
+      "album": "Moon Pix",
+      "album_id": "6AoSTHrd6oEaeUYBEGdLTb",
+      "album_release_date": "1998-09-22",
+      "duration_ms": 242400,
+      "isrc": "USMTD9828605",
+      "spotify_url": "https://open.spotify.com/track/4JeMpERu0LS3QhNoNG0cvZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273927a167c74fa973998a8cf7d",
+        "https://i.scdn.co/image/ab67616d00001e02927a167c74fa973998a8cf7d",
+        "https://i.scdn.co/image/ab67616d00004851927a167c74fa973998a8cf7d"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "7qaAyPnujbLPxvk3xkZeVM",
+      "type": "track",
+      "title": "Revelation IX",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "artist_ids": [
+        "4MXUO7sVCaFgFjoTI5ox5c"
+      ],
+      "album": "Convocations",
+      "album_id": "1VSVlgMLuUyNGf6WFRwC12",
+      "album_release_date": "2021-05-06",
+      "duration_ms": 278692,
+      "isrc": "US64G2114529",
+      "spotify_url": "https://open.spotify.com/track/7qaAyPnujbLPxvk3xkZeVM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cd894227cda568f71fec8f1b",
+        "https://i.scdn.co/image/ab67616d00001e02cd894227cda568f71fec8f1b",
+        "https://i.scdn.co/image/ab67616d00004851cd894227cda568f71fec8f1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "6WfYbTpYPTn4Vlzrzyr2vv",
+      "type": "track",
+      "title": "Dry Fantasy",
+      "artists": [
+        "Mogwai"
+      ],
+      "artist_ids": [
+        "34UhPkLbtFKRq3nmfFgejG"
+      ],
+      "album": "As The Love Continues",
+      "album_id": "7a6DbfLdir3tz1U8xmCzaM",
+      "album_release_date": "2021-02-19",
+      "duration_ms": 310120,
+      "isrc": "GBGDZ2000119",
+      "spotify_url": "https://open.spotify.com/track/6WfYbTpYPTn4Vlzrzyr2vv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e00f2be753c660d00ef47bf",
+        "https://i.scdn.co/image/ab67616d00001e028e00f2be753c660d00ef47bf",
+        "https://i.scdn.co/image/ab67616d000048518e00f2be753c660d00ef47bf"
+      ],
+      "local": false
+    }
+  ]
+}

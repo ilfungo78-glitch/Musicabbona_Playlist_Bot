@@ -1,0 +1,453 @@
+{
+  "spotify_id": "5rmYNfTYTIvu8Df6R3OPRn",
+  "name": "Musicabbona - La Playlist!",
+  "description": "Playlist collettive e a tema. Doveroso omaggio ad Ice One, produttore fondamentale nel creare il linguaggio dell&#x27;hip-hop italiano, al tempo stesso visionario e rivoluzionario della scena musicale.",
+  "spotify_url": "https://open.spotify.com/playlist/5rmYNfTYTIvu8Df6R3OPRn",
+  "snapshot_id": "AAAB5nDslei8vwgKRQ0tDjvFBigQajDf",
+  "detected_at": "2026-12-18T00:35:35+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "pop-rap",
+    "alternative pop",
+    "beautiful music",
+    "bebop",
+    "composer"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0I0BaWFU6pA2LlbVaWadyB",
+      "type": "track",
+      "title": "Funkadelico (feat. Piotta) - Remastered",
+      "artists": [
+        "Ice One",
+        "Piotta"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o",
+        "1BOlQSV8XJgH0adrCt1wUx"
+      ],
+      "album": "B-boy maniaco (Remastered)",
+      "album_id": "6GDwC5wSQqd09Z9O9jMSAN",
+      "album_release_date": "2013-03-19",
+      "duration_ms": 299413,
+      "isrc": "ITI029600172",
+      "spotify_url": "https://open.spotify.com/track/0I0BaWFU6pA2LlbVaWadyB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00001e02020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00004851020fe176132c11cc958741ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6GM4NfQs7uEPUnP9kQqLrC",
+      "type": "track",
+      "title": "Giorno dopo giorno - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "B-boy maniaco (Remastered)",
+      "album_id": "6GDwC5wSQqd09Z9O9jMSAN",
+      "album_release_date": "2013-03-19",
+      "duration_ms": 268173,
+      "isrc": "ITI029600147",
+      "spotify_url": "https://open.spotify.com/track/6GM4NfQs7uEPUnP9kQqLrC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00001e02020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00004851020fe176132c11cc958741ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0ekMehNXQgeMJXfCPrlTTf",
+      "type": "track",
+      "title": "Quelli che benpensano (feat. Riccardo Sinigallia)",
+      "artists": [
+        "Frankie hi-nrg mc",
+        "Riccardo Sinigallia"
+      ],
+      "artist_ids": [
+        "15tvxTXbemwnKQq1aRoPpI",
+        "43wEeBstQu4lBC5V6oRdNG"
+      ],
+      "album": "La Morte Dei Miracoli & Diff. Coupling",
+      "album_id": "1iMtC9ZMR2zqC74aNP510k",
+      "album_release_date": "1998-05-12",
+      "duration_ms": 249506,
+      "isrc": "ITB009700230",
+      "spotify_url": "https://open.spotify.com/track/0ekMehNXQgeMJXfCPrlTTf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739407e43722be1fb06baf1c5a",
+        "https://i.scdn.co/image/ab67616d00001e029407e43722be1fb06baf1c5a",
+        "https://i.scdn.co/image/ab67616d000048519407e43722be1fb06baf1c5a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "134Ntz0aFWx3ddGBNV09Ks",
+      "type": "track",
+      "title": "Solo Hardcore",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Odio Pieno",
+      "album_id": "4OzxfmcyUrMc5SXxbcaV65",
+      "album_release_date": "1997",
+      "duration_ms": 194786,
+      "isrc": "ITI029600197",
+      "spotify_url": "https://open.spotify.com/track/134Ntz0aFWx3ddGBNV09Ks",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d00001e021d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d000048511d6d6fda083d6f8628c801d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4Brnuh4tUX3Odk3rYAH3aC",
+      "type": "track",
+      "title": "Scienza Doppia H",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Scienza Doppia H",
+      "album_id": "3u4WgJNCy0yd3nToIOpCjo",
+      "album_release_date": "1998",
+      "duration_ms": 339959,
+      "isrc": "ITI029800027",
+      "spotify_url": "https://open.spotify.com/track/4Brnuh4tUX3Odk3rYAH3aC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00001e02dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00004851dd31adacb9dbc121b3b4fe33"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "67ji7LkdMAbEMMEg0Peh9B",
+      "type": "track",
+      "title": "Va tutto bene",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Banditi",
+      "album_id": "3lyAVOFkeeZJr9HfwT1heT",
+      "album_release_date": "2016-09-30",
+      "duration_ms": 202613,
+      "isrc": "ITB009900125",
+      "spotify_url": "https://open.spotify.com/track/67ji7LkdMAbEMMEg0Peh9B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dc5e9fa47d54020b62d02e1",
+        "https://i.scdn.co/image/ab67616d00001e020dc5e9fa47d54020b62d02e1",
+        "https://i.scdn.co/image/ab67616d000048510dc5e9fa47d54020b62d02e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "28b1fureP8KTnJi0fP0XaD",
+      "type": "track",
+      "title": "Tutto qua (feat. Francesco Paura, Danno & Dj Argento)",
+      "artists": [
+        "Ice One",
+        "Don Diegoh",
+        "Francesco Paura",
+        "Danno",
+        "DJ Argento"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o",
+        "4EUJtRvapSIJrhtLlsrcIh",
+        "7q612S2UTvOrzrXByoDeJE",
+        "6KlsX5XebNQOfcSSQ45lqN",
+        "0OEc9ieH76E5YKyWs3rS4w"
+      ],
+      "album": "Latte & Sangue",
+      "album_id": "7x51eyZeYNhFimi6nfoirn",
+      "album_release_date": "2015-10-09",
+      "duration_ms": 254855,
+      "isrc": "ITI021500412",
+      "spotify_url": "https://open.spotify.com/track/28b1fureP8KTnJi0fP0XaD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b964bc45d512ec984f95f8d2",
+        "https://i.scdn.co/image/ab67616d00001e02b964bc45d512ec984f95f8d2",
+        "https://i.scdn.co/image/ab67616d00004851b964bc45d512ec984f95f8d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5sQHBnkfUdm3z4dieHsqtD",
+      "type": "track",
+      "title": "TOM WAITS",
+      "artists": [
+        "Danno",
+        "Dj Craim",
+        "Ice One"
+      ],
+      "artist_ids": [
+        "1p3PtfvP25EJoUawmfPvUQ",
+        "0ermTOwdFG35lQiVjsWNEZ",
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "AKA DANNO",
+      "album_id": "5OTsBlCszJKIDpvQnNvCkb",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 231076,
+      "isrc": "US39N2559031",
+      "spotify_url": "https://open.spotify.com/track/5sQHBnkfUdm3z4dieHsqtD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c71fe0dc07f1b6ab1b0ef91",
+        "https://i.scdn.co/image/ab67616d00001e023c71fe0dc07f1b6ab1b0ef91",
+        "https://i.scdn.co/image/ab67616d000048513c71fe0dc07f1b6ab1b0ef91"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0kUIDbs13DhRat52hnZTgb",
+      "type": "track",
+      "title": "Se non sai chi sono",
+      "artists": [
+        "CAL-ICE",
+        "Cal",
+        "Ice One"
+      ],
+      "artist_ids": [
+        "1Owdb03tuSeFm0G4bi99dg",
+        "64XqzU2J271h55UDZLuvgC",
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "Iniezione musicale",
+      "album_id": "1Z6Twsu4IG5Oo3kEZad3hl",
+      "album_release_date": "2018-09-11",
+      "duration_ms": 153667,
+      "isrc": "ITI021800577",
+      "spotify_url": "https://open.spotify.com/track/0kUIDbs13DhRat52hnZTgb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d44f686813397c279e269187",
+        "https://i.scdn.co/image/ab67616d00001e02d44f686813397c279e269187",
+        "https://i.scdn.co/image/ab67616d00004851d44f686813397c279e269187"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "7eCmjvZdRkstCbUJnw6eLf",
+      "type": "track",
+      "title": "Minestrone alla segatura",
+      "artists": [
+        "Ice One"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "Instrumental Funky Grooves (IRMA Records presents)",
+      "album_id": "2E2R1rxaEOzjuZ4lGicAUI",
+      "album_release_date": "2022-07-12",
+      "duration_ms": 124893,
+      "isrc": "ITI021900476",
+      "spotify_url": "https://open.spotify.com/track/7eCmjvZdRkstCbUJnw6eLf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738f880827ab8c2573d120fe6a",
+        "https://i.scdn.co/image/ab67616d00001e028f880827ab8c2573d120fe6a",
+        "https://i.scdn.co/image/ab67616d000048518f880827ab8c2573d120fe6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "7E8kT1apmeZiQe8JmUysWa",
+      "type": "track",
+      "title": "B-boy maniaco - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "B-boy maniaco (Remastered)",
+      "album_id": "6GDwC5wSQqd09Z9O9jMSAN",
+      "album_release_date": "2013-03-19",
+      "duration_ms": 44586,
+      "isrc": "ITI029600163",
+      "spotify_url": "https://open.spotify.com/track/7E8kT1apmeZiQe8JmUysWa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00001e02020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00004851020fe176132c11cc958741ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3RoqLs6Yg8BZmPQY5V3RhQ",
+      "type": "track",
+      "title": "Il cielo su Roma",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Scienza Doppia H",
+      "album_id": "3u4WgJNCy0yd3nToIOpCjo",
+      "album_release_date": "1998",
+      "duration_ms": 288066,
+      "isrc": "ITI029800025",
+      "spotify_url": "https://open.spotify.com/track/3RoqLs6Yg8BZmPQY5V3RhQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00001e02dd31adacb9dbc121b3b4fe33",
+        "https://i.scdn.co/image/ab67616d00004851dd31adacb9dbc121b3b4fe33"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "184ofEQWPKBPyci7jEVycd",
+      "type": "track",
+      "title": "Shamballà",
+      "artists": [
+        "Ice One",
+        "Lo"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o",
+        "38TwHdomYGNd7B3HaTy6ky"
+      ],
+      "album": "Epicentro Romano, Vol.3",
+      "album_id": "2aLF4dWWkk3XQpp7T78O0g",
+      "album_release_date": "2006-12-14",
+      "duration_ms": 236546,
+      "isrc": "ITJ790600220",
+      "spotify_url": "https://open.spotify.com/track/184ofEQWPKBPyci7jEVycd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e3134fecd8c346cddb25499",
+        "https://i.scdn.co/image/ab67616d00001e028e3134fecd8c346cddb25499",
+        "https://i.scdn.co/image/ab67616d000048518e3134fecd8c346cddb25499"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "01mhmE87WUuWGKCDdCgjQk",
+      "type": "track",
+      "title": "Positive Vibes",
+      "artists": [
+        "DJ Sensei"
+      ],
+      "artist_ids": [
+        "0NtxURdVRMoM2Gl2c9bJvp"
+      ],
+      "album": "Crescendo: the Dark Side of Funk",
+      "album_id": "4f15iqgRzgy5PpZhcgAB8U",
+      "album_release_date": "2010-11-10",
+      "duration_ms": 146000,
+      "isrc": "ITI029800361",
+      "spotify_url": "https://open.spotify.com/track/01mhmE87WUuWGKCDdCgjQk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c17044f0d06f83775df8055d",
+        "https://i.scdn.co/image/ab67616d00001e02c17044f0d06f83775df8055d",
+        "https://i.scdn.co/image/ab67616d00004851c17044f0d06f83775df8055d"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "6qTKxKvjVRuKZZaJ2CJOtI",
+      "type": "track",
+      "title": "Power to the People",
+      "artists": [
+        "Power MC's"
+      ],
+      "artist_ids": [
+        "26fq7ZrlXtoG4IUDI8KEAC"
+      ],
+      "album": "Power to the People",
+      "album_id": "25PG7TR18mnIwnRIK1RgTv",
+      "album_release_date": "2018-02-02",
+      "duration_ms": 266008,
+      "isrc": "ITA899200047",
+      "spotify_url": "https://open.spotify.com/track/6qTKxKvjVRuKZZaJ2CJOtI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273459f6fff3e72b9ecb39415b1",
+        "https://i.scdn.co/image/ab67616d00001e02459f6fff3e72b9ecb39415b1",
+        "https://i.scdn.co/image/ab67616d00004851459f6fff3e72b9ecb39415b1"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1cD4Xo6h4SuDLt5SIFWKuQ",
+      "type": "track",
+      "title": "Io sono quello che suono - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "artist_ids": [
+        "6Fa7NNjFGrHEEsUdvln23o"
+      ],
+      "album": "B-boy maniaco (Remastered)",
+      "album_id": "6GDwC5wSQqd09Z9O9jMSAN",
+      "album_release_date": "2013-03-19",
+      "duration_ms": 305400,
+      "isrc": "ITI029600166",
+      "spotify_url": "https://open.spotify.com/track/1cD4Xo6h4SuDLt5SIFWKuQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00001e02020fe176132c11cc958741ef",
+        "https://i.scdn.co/image/ab67616d00004851020fe176132c11cc958741ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "4dTStKxAU1KLRhDfshXjyX",
+      "type": "track",
+      "title": "Ciao Ciao",
+      "artists": [
+        "Colle Der Fomento",
+        "Piotta",
+        "Kaos"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u",
+        "1BOlQSV8XJgH0adrCt1wUx",
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "Odio Pieno",
+      "album_id": "4OzxfmcyUrMc5SXxbcaV65",
+      "album_release_date": "1997",
+      "duration_ms": 355546,
+      "isrc": "ITI029600204",
+      "spotify_url": "https://open.spotify.com/track/4dTStKxAU1KLRhDfshXjyX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d00001e021d6d6fda083d6f8628c801d2",
+        "https://i.scdn.co/image/ab67616d000048511d6d6fda083d6f8628c801d2"
+      ],
+      "local": false
+    }
+  ]
+}

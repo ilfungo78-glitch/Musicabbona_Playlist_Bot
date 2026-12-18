@@ -1,0 +1,573 @@
+{
+  "spotify_id": "52rl0Z6sq7OgYZaoGdRzRj",
+  "name": "Musicabbona 34 - Estate 2025 - III parte",
+  "description": "",
+  "spotify_url": "https://open.spotify.com/playlist/52rl0Z6sq7OgYZaoGdRzRj",
+  "snapshot_id": "AAAAGMjxd6N7Mg1LvfAECN9LlAjWi7ue",
+  "detected_at": "2026-12-18T00:50:52+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "rock",
+    "italian",
+    "singer-songwriter",
+    "indie rock",
+    "psychedelic rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5t9KYe0Fhd5cW6UYT4qP8f",
+      "type": "track",
+      "title": "Good Vibrations - Remastered 2001",
+      "artists": [
+        "The Beach Boys"
+      ],
+      "artist_ids": [
+        "3oDbviiivRWhXwIE8hxkVV"
+      ],
+      "album": "Smiley Smile (Remastered)",
+      "album_id": "37rNuexqEXWeSIOiJtn3A9",
+      "album_release_date": "1967-09-18",
+      "duration_ms": 219026,
+      "isrc": "USCA20100360",
+      "spotify_url": "https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb9dac3244b8486758058a81",
+        "https://i.scdn.co/image/ab67616d00001e02fb9dac3244b8486758058a81",
+        "https://i.scdn.co/image/ab67616d00004851fb9dac3244b8486758058a81"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "39eFFeKv7QaTBIukk7TYVu",
+      "type": "track",
+      "title": "Summer In The City",
+      "artists": [
+        "Quincy Jones"
+      ],
+      "artist_ids": [
+        "3rxIQc9kWT6Ueg4BhnOwRK"
+      ],
+      "album": "You've Got It Bad Girl",
+      "album_id": "4fbKwL6dBzBF07dOkc2yRB",
+      "album_release_date": "1973-01-01",
+      "duration_ms": 244440,
+      "isrc": "USUM70608687",
+      "spotify_url": "https://open.spotify.com/track/39eFFeKv7QaTBIukk7TYVu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738eebdab9c507b776cfb0298b",
+        "https://i.scdn.co/image/ab67616d00001e028eebdab9c507b776cfb0298b",
+        "https://i.scdn.co/image/ab67616d000048518eebdab9c507b776cfb0298b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7p4vHnYXkxlzvfePJVpcTr",
+      "type": "track",
+      "title": "Feels Like Summer",
+      "artists": [
+        "Childish Gambino"
+      ],
+      "artist_ids": [
+        "73sIBHcqh3Z3NyqHKZ7FOL"
+      ],
+      "album": "Summer Pack",
+      "album_id": "15k99o4mZJ9mfpQGIOrZ45",
+      "album_release_date": "2018-07-11",
+      "duration_ms": 297404,
+      "isrc": "USRC11802773",
+      "spotify_url": "https://open.spotify.com/track/7p4vHnYXkxlzvfePJVpcTr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273602ca5b83fe44b68074a74b2",
+        "https://i.scdn.co/image/ab67616d00001e02602ca5b83fe44b68074a74b2",
+        "https://i.scdn.co/image/ab67616d00004851602ca5b83fe44b68074a74b2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4Ak0UaodK4JW3B8rHIEv3R",
+      "type": "track",
+      "title": "Tropicana",
+      "artists": [
+        "Gruppo Italiano"
+      ],
+      "artist_ids": [
+        "7sai3Jr74gYNxLfDnAW6ft"
+      ],
+      "album": "Gruppo Italiano",
+      "album_id": "4qGJn9ggCnF2YMh3q7pVfD",
+      "album_release_date": "2002-01-24",
+      "duration_ms": 210266,
+      "isrc": "ITB008570567",
+      "spotify_url": "https://open.spotify.com/track/4Ak0UaodK4JW3B8rHIEv3R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738f96395a52b11f0b11b2004a",
+        "https://i.scdn.co/image/ab67616d00001e028f96395a52b11f0b11b2004a",
+        "https://i.scdn.co/image/ab67616d000048518f96395a52b11f0b11b2004a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2MIavWMdvbYuRoA2Cw6VkN",
+      "type": "track",
+      "title": "August 10",
+      "artists": [
+        "Khruangbin"
+      ],
+      "artist_ids": [
+        "2mVVjNmdjXZZDvhgQWiakk"
+      ],
+      "album": "Con Todo El Mundo",
+      "album_id": "3lziDe2aT9qXSDxeYuNm2y",
+      "album_release_date": "2018-01-26",
+      "duration_ms": 265410,
+      "isrc": "GB5EM1701748",
+      "spotify_url": "https://open.spotify.com/track/2MIavWMdvbYuRoA2Cw6VkN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f8bfa2a86764fc18a80d382e",
+        "https://i.scdn.co/image/ab67616d00001e02f8bfa2a86764fc18a80d382e",
+        "https://i.scdn.co/image/ab67616d00004851f8bfa2a86764fc18a80d382e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6i18oi8cbvlv9Y2QVBSzkB",
+      "type": "track",
+      "title": "Frou-frou Foxes in Midsummer Fires",
+      "artists": [
+        "Cocteau Twins"
+      ],
+      "artist_ids": [
+        "5Wabl1lPdNOeIn0SQ5A1mp"
+      ],
+      "album": "Heaven or Las Vegas",
+      "album_id": "5lEphbceIgaK1XxWeSrC9E",
+      "album_release_date": "1990-09-17",
+      "duration_ms": 338053,
+      "isrc": "GBAFL9000068",
+      "spotify_url": "https://open.spotify.com/track/6i18oi8cbvlv9Y2QVBSzkB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fe6211303e796f3d5b7a0e02",
+        "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "https://i.scdn.co/image/ab67616d00004851fe6211303e796f3d5b7a0e02"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5cpMkdEubobpoK4tMFwmVu",
+      "type": "track",
+      "title": "Sole sole",
+      "artists": [
+        "Eugenio Bennato"
+      ],
+      "artist_ids": [
+        "5EQMO0g2Ley9i4VlOwYQt5"
+      ],
+      "album": "Eughenes",
+      "album_id": "2EeJ9WOwfEUUjQCRipbey3",
+      "album_release_date": "2010-03-10",
+      "duration_ms": 257773,
+      "isrc": "IT0371002255",
+      "spotify_url": "https://open.spotify.com/track/5cpMkdEubobpoK4tMFwmVu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731c258c3af8d97e47d415735d",
+        "https://i.scdn.co/image/ab67616d00001e021c258c3af8d97e47d415735d",
+        "https://i.scdn.co/image/ab67616d000048511c258c3af8d97e47d415735d"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3ck8NdMD5QDWy48bmL9cQI",
+      "type": "track",
+      "title": "August",
+      "artists": [
+        "Baxter Dury"
+      ],
+      "artist_ids": [
+        "0EgHhNmWcjusA7F2heSD0O"
+      ],
+      "album": "Prince of Tears",
+      "album_id": "0mJUW7xPxCitPPsyZnrbYD",
+      "album_release_date": "2017-10-27",
+      "duration_ms": 182960,
+      "isrc": "FRX851700868",
+      "spotify_url": "https://open.spotify.com/track/3ck8NdMD5QDWy48bmL9cQI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27305faa208b08bf7c3829cedc2",
+        "https://i.scdn.co/image/ab67616d00001e0205faa208b08bf7c3829cedc2",
+        "https://i.scdn.co/image/ab67616d0000485105faa208b08bf7c3829cedc2"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "15boojE8lD9VfJku7h4rpB",
+      "type": "track",
+      "title": "Welcome to Tijuana",
+      "artists": [
+        "Manu Chao"
+      ],
+      "artist_ids": [
+        "6wH6iStAh4KIaWfuhf0NYM"
+      ],
+      "album": "Clandestino",
+      "album_id": "3xoAUqjKs7Ps7wR26VAMbq",
+      "album_release_date": "1998-10-06",
+      "duration_ms": 244093,
+      "isrc": "FRZ189800020",
+      "spotify_url": "https://open.spotify.com/track/15boojE8lD9VfJku7h4rpB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27372c5875a8e4b49075978cd04",
+        "https://i.scdn.co/image/ab67616d00001e0272c5875a8e4b49075978cd04",
+        "https://i.scdn.co/image/ab67616d0000485172c5875a8e4b49075978cd04"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "78kgmqPaijEsfnlNN3YNwh",
+      "type": "track",
+      "title": "Ferragosto",
+      "artists": [
+        "Samuele Bersani"
+      ],
+      "artist_ids": [
+        "5Nydhpz1rcPbgM0fYvLxhz"
+      ],
+      "album": "Ferragosto",
+      "album_id": "5OC9izuyznfY7sznWTmPM9",
+      "album_release_date": "2009-07-27",
+      "duration_ms": 230653,
+      "isrc": "ITI700900001",
+      "spotify_url": "https://open.spotify.com/track/78kgmqPaijEsfnlNN3YNwh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273438117d7c1d0536f42dc6308",
+        "https://i.scdn.co/image/ab67616d00001e02438117d7c1d0536f42dc6308",
+        "https://i.scdn.co/image/ab67616d00004851438117d7c1d0536f42dc6308"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "5TodsdVRXUN5ubWNyVgquj",
+      "type": "track",
+      "title": "Grecale",
+      "artists": [
+        "Murubutu"
+      ],
+      "artist_ids": [
+        "1UAY1hWd5x69hPVXMXIeri"
+      ],
+      "album": "L'uomo che viaggiava nel vento (E altri racconti di brezze e correnti)",
+      "album_id": "2texOsAZmYM0f295HuUZ0z",
+      "album_release_date": "2016-10-14",
+      "duration_ms": 254016,
+      "isrc": "ITI021600511",
+      "spotify_url": "https://open.spotify.com/track/5TodsdVRXUN5ubWNyVgquj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27317b3ad16341b826bcbb51181",
+        "https://i.scdn.co/image/ab67616d00001e0217b3ad16341b826bcbb51181",
+        "https://i.scdn.co/image/ab67616d0000485117b3ad16341b826bcbb51181"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "0tPOlAEXHaXXIJGNR9Ljiy",
+      "type": "track",
+      "title": "The Surfer",
+      "artists": [
+        "Vampire Weekend"
+      ],
+      "artist_ids": [
+        "5BvJzeQpmsdsFp4HGUYUEx"
+      ],
+      "album": "Only God Was Above Us",
+      "album_id": "1W04wu2W4OIcuiNc5AMB3y",
+      "album_release_date": "2024-04-05",
+      "duration_ms": 347373,
+      "isrc": "USSM12400082",
+      "spotify_url": "https://open.spotify.com/track/0tPOlAEXHaXXIJGNR9Ljiy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734eb80469be3cfbbd3471081d",
+        "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
+        "https://i.scdn.co/image/ab67616d000048514eb80469be3cfbbd3471081d"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "6W8jz0SCALUWK4cSa5mwqE",
+      "type": "track",
+      "title": "Summer on a spiaggia affollata",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "La macarena su Roma",
+      "album_id": "19XSY15gstaBnMeWsciKpl",
+      "album_release_date": "2010-10-22",
+      "duration_ms": 272066,
+      "isrc": "USA371141882",
+      "spotify_url": "https://open.spotify.com/track/6W8jz0SCALUWK4cSa5mwqE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e85cb4f9468e6da84cfa943",
+        "https://i.scdn.co/image/ab67616d00001e024e85cb4f9468e6da84cfa943",
+        "https://i.scdn.co/image/ab67616d000048514e85cb4f9468e6da84cfa943"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "56sOrPe3wOf16PUXKzyjFR",
+      "type": "track",
+      "title": "Un'estate al mare",
+      "artists": [
+        "Giuni Russo"
+      ],
+      "artist_ids": [
+        "5Is5BvLZyxtBkp3VrXm5t3"
+      ],
+      "album": "I miei successi",
+      "album_id": "2lk41kNLvckpjgMpqOU2eF",
+      "album_release_date": "2011-01-01",
+      "duration_ms": 210782,
+      "isrc": "FR6V80433890",
+      "spotify_url": "https://open.spotify.com/track/56sOrPe3wOf16PUXKzyjFR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739b993ee1353c06e637d905df",
+        "https://i.scdn.co/image/ab67616d00001e029b993ee1353c06e637d905df",
+        "https://i.scdn.co/image/ab67616d000048519b993ee1353c06e637d905df"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "7JHFdL1Tt1JcCpt3pPY2Ok",
+      "type": "track",
+      "title": "Summer Sun",
+      "artists": [
+        "Common Saints"
+      ],
+      "artist_ids": [
+        "5UA8O7xDhZ74ebRYT0XOxB"
+      ],
+      "album": "Summer Sun",
+      "album_id": "7L5HcUY23jPDIIxbBK8Nlo",
+      "album_release_date": "2020-08-20",
+      "duration_ms": 289413,
+      "isrc": "US23A1512008",
+      "spotify_url": "https://open.spotify.com/track/7JHFdL1Tt1JcCpt3pPY2Ok",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a00a89b423be1bcabcc148d9",
+        "https://i.scdn.co/image/ab67616d00001e02a00a89b423be1bcabcc148d9",
+        "https://i.scdn.co/image/ab67616d00004851a00a89b423be1bcabcc148d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "0NwMnpzgCMQE0m1FEYpbct",
+      "type": "track",
+      "title": "Canzone per l'estate",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Volume 8",
+      "album_id": "2uZxplqGGcLCm9E7ykolyD",
+      "album_release_date": "1975-10-17",
+      "duration_ms": 319960,
+      "isrc": "ITB007570516",
+      "spotify_url": "https://open.spotify.com/track/0NwMnpzgCMQE0m1FEYpbct",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c0356b46c9993a9250d91f6",
+        "https://i.scdn.co/image/ab67616d00001e023c0356b46c9993a9250d91f6",
+        "https://i.scdn.co/image/ab67616d000048513c0356b46c9993a9250d91f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6l36LpMGdClpN9NCUpPe2y",
+      "type": "track",
+      "title": "Tourists",
+      "artists": [
+        "Nicolas Jaar"
+      ],
+      "artist_ids": [
+        "5a0etAzO5V26gvlbmHzT9W"
+      ],
+      "album": "Pomegranates",
+      "album_id": "2ANCzPOPBn0IdEn9b7Y1Hw",
+      "album_release_date": "2015-06-29",
+      "duration_ms": 246421,
+      "isrc": "FRX201561793",
+      "spotify_url": "https://open.spotify.com/track/6l36LpMGdClpN9NCUpPe2y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734d66ef9e43b73bae104bfc9b",
+        "https://i.scdn.co/image/ab67616d00001e024d66ef9e43b73bae104bfc9b",
+        "https://i.scdn.co/image/ab67616d000048514d66ef9e43b73bae104bfc9b"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3fDmodv1uclXZZu27E0jz8",
+      "type": "track",
+      "title": "Wedding",
+      "artists": [
+        "Mac Miller"
+      ],
+      "artist_ids": [
+        "4LLpKhyESsyAXpc4laK94U"
+      ],
+      "album": "Faces",
+      "album_id": "5SKnXCvB4fcGSZu32o3LRY",
+      "album_release_date": "2021-10-15",
+      "duration_ms": 229819,
+      "isrc": "USWB12103320",
+      "spotify_url": "https://open.spotify.com/track/3fDmodv1uclXZZu27E0jz8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273470bc019add62f15243bc644",
+        "https://i.scdn.co/image/ab67616d00001e02470bc019add62f15243bc644",
+        "https://i.scdn.co/image/ab67616d00004851470bc019add62f15243bc644"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "5OV9TwDDvaBJgUB3MVuLgf",
+      "type": "track",
+      "title": "Verano",
+      "artists": [
+        "Moltheni"
+      ],
+      "artist_ids": [
+        "0HGWx9YOM3K0EbEZkU7FR1"
+      ],
+      "album": "I segreti del corallo",
+      "album_id": "1jxbwC8KJUVrA4akKJkqe3",
+      "album_release_date": "2008-10-10",
+      "duration_ms": 201186,
+      "isrc": "ITK210800047",
+      "spotify_url": "https://open.spotify.com/track/5OV9TwDDvaBJgUB3MVuLgf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273984805a4b7c31d63c9705a09",
+        "https://i.scdn.co/image/ab67616d00001e02984805a4b7c31d63c9705a09",
+        "https://i.scdn.co/image/ab67616d00004851984805a4b7c31d63c9705a09"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6UbHK3ljVDjVmWyYwLBDVW",
+      "type": "track",
+      "title": "L'odore del mare",
+      "artists": [
+        "Cor Veleno"
+      ],
+      "artist_ids": [
+        "2OFhu1uXhK8gutkt7QcF2R"
+      ],
+      "album": "Buona Pace",
+      "album_id": "6f8qOyyGWBT5XCCrCU54i7",
+      "album_release_date": "2010-05-25",
+      "duration_ms": 232600,
+      "isrc": "ITB000900456",
+      "spotify_url": "https://open.spotify.com/track/6UbHK3ljVDjVmWyYwLBDVW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b8870d78fe0c29479049f5d5",
+        "https://i.scdn.co/image/ab67616d00001e02b8870d78fe0c29479049f5d5",
+        "https://i.scdn.co/image/ab67616d00004851b8870d78fe0c29479049f5d5"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "6K5Nzz3trER9mW5Q7A7qdM",
+      "type": "track",
+      "title": "Taranta",
+      "artists": [
+        "Canzoniere Grecanico Salentino",
+        "Ludovico Einaudi"
+      ],
+      "artist_ids": [
+        "2Y7721aybQmSotu1mPBJD1",
+        "2uFUBdaVGtyMqckSeCl0Qj"
+      ],
+      "album": "Quaranta",
+      "album_id": "2CoqbHBlBhi7EbADSRTiun",
+      "album_release_date": "2015-04-14",
+      "duration_ms": 187146,
+      "isrc": "ITC491500161",
+      "spotify_url": "https://open.spotify.com/track/6K5Nzz3trER9mW5Q7A7qdM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27341fab69b1257c09f9396480a",
+        "https://i.scdn.co/image/ab67616d00001e0241fab69b1257c09f9396480a",
+        "https://i.scdn.co/image/ab67616d0000485141fab69b1257c09f9396480a"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "5MZALWjwQRX0RsZt31HlNP",
+      "type": "track",
+      "title": "Summer '68",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "artist_ids": [
+        "0k17h0D3J5VfsdmQ1iZtE9"
+      ],
+      "album": "Atom Heart Mother",
+      "album_id": "2cUpAOlQjV5uSjkWj5bEQY",
+      "album_release_date": "1970-10-05",
+      "duration_ms": 328386,
+      "isrc": "GBN9Y1100055",
+      "spotify_url": "https://open.spotify.com/track/5MZALWjwQRX0RsZt31HlNP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273606fd1bee21c7863689e0487",
+        "https://i.scdn.co/image/ab67616d00001e02606fd1bee21c7863689e0487",
+        "https://i.scdn.co/image/ab67616d00004851606fd1bee21c7863689e0487"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "1deGaiuaHTt3mIlSL7fXoh",
+      "type": "track",
+      "title": "Nel blu dipinto di blu (Volare)",
+      "artists": [
+        "Domenico Modugno"
+      ],
+      "artist_ids": [
+        "4llklDtTTyMYMY2LfFOkTI"
+      ],
+      "album": "Italian Legend (Remastered Edition)",
+      "album_id": "4IMZ7EbgJGnUYQvuCdWxq3",
+      "album_release_date": "1962-12-31",
+      "duration_ms": 215263,
+      "isrc": "US38Y2428560",
+      "spotify_url": "https://open.spotify.com/track/1deGaiuaHTt3mIlSL7fXoh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27305dd075ffaf2b44e259fb1b9",
+        "https://i.scdn.co/image/ab67616d00001e0205dd075ffaf2b44e259fb1b9",
+        "https://i.scdn.co/image/ab67616d0000485105dd075ffaf2b44e259fb1b9"
+      ],
+      "local": false
+    }
+  ]
+}

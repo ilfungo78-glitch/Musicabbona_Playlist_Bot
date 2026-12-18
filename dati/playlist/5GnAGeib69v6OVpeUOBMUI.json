@@ -1,0 +1,197 @@
+{
+  "spotify_id": "5GnAGeib69v6OVpeUOBMUI",
+  "name": "Musicabbona - 7 x 7 - 2025/11/07",
+  "description": "a cura di Salvatore Parrocchiale",
+  "spotify_url": "https://open.spotify.com/playlist/5GnAGeib69v6OVpeUOBMUI",
+  "snapshot_id": "AAAADSk4HDcMaDGQ9R/ghRDnVxh+Egbe",
+  "detected_at": "2026-12-18T01:24:01+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "electronic",
+    "hip hop",
+    "rock",
+    "alternative",
+    "alternative hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0icFJI44Ub8pJ5Wi77OKFF",
+      "type": "track",
+      "title": "Belize (feat. MF DOOM)",
+      "artists": [
+        "Danger Mouse",
+        "Black Thought",
+        "MF DOOM"
+      ],
+      "artist_ids": [
+        "2dBj3prW7gP9bCCOIQeDUf",
+        "6DJEUXZm0e2rAohdoZ5Voo",
+        "2pAWfrd7WFF3XhVt9GooDL"
+      ],
+      "album": "Cheat Codes",
+      "album_id": "4TPi1tGDVXCdQOjn4NSRaB",
+      "album_release_date": "2022-08-12",
+      "duration_ms": 234333,
+      "isrc": "GB5KW2200503",
+      "spotify_url": "https://open.spotify.com/track/0icFJI44Ub8pJ5Wi77OKFF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ca0c528fd1b18e3f84431173",
+        "https://i.scdn.co/image/ab67616d00001e02ca0c528fd1b18e3f84431173",
+        "https://i.scdn.co/image/ab67616d00004851ca0c528fd1b18e3f84431173"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "50BLjPGDh9DjVp4qwwyG6d",
+      "type": "track",
+      "title": "The Happy Dictator (feat. Sparks)",
+      "artists": [
+        "Gorillaz",
+        "Sparks"
+      ],
+      "artist_ids": [
+        "3AA28KZvwAUcZuOKwyblJQ",
+        "7pwjGKaqnfkvS7eQbHaqyH"
+      ],
+      "album": "The Happy Dictator (feat. Sparks)",
+      "album_id": "28hPpJ5zrajpudLVXzvEZF",
+      "album_release_date": "2025-09-11",
+      "duration_ms": 284775,
+      "isrc": "QMDA72543804",
+      "spotify_url": "https://open.spotify.com/track/50BLjPGDh9DjVp4qwwyG6d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27394fb47698a5dd6f6f7509578",
+        "https://i.scdn.co/image/ab67616d00001e0294fb47698a5dd6f6f7509578",
+        "https://i.scdn.co/image/ab67616d0000485194fb47698a5dd6f6f7509578"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6KCxiF8VnIMwBJOaBJq65Y",
+      "type": "track",
+      "title": "Sangue feat. Luca Morino (Mau Mau), Bunna (Africa Unite), Nitto (Linea 77) e Marco Travaglio",
+      "artists": [
+        "Atpc",
+        "Luca Morino (Mau Mau), Bunna (Africa Unite), Nitto (Linea 77) e Marco Travaglio"
+      ],
+      "artist_ids": [
+        "7ngxqmrzRppBEh67DcDjgL",
+        "2hy5mNfPufvR9w9i8gcGFm"
+      ],
+      "album": "Veramente",
+      "album_id": "6UtcNisMZNhXjaf0JJjilu",
+      "album_release_date": "2013-02-18",
+      "duration_ms": 254009,
+      "isrc": "ITF391300300",
+      "spotify_url": "https://open.spotify.com/track/6KCxiF8VnIMwBJOaBJq65Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3ff37cd97cf8a633fceeecd",
+        "https://i.scdn.co/image/ab67616d00001e02c3ff37cd97cf8a633fceeecd",
+        "https://i.scdn.co/image/ab67616d00004851c3ff37cd97cf8a633fceeecd"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "61AY4Xtv1G9BGeE1LZyk29",
+      "type": "track",
+      "title": "Run Free",
+      "artists": [
+        "Soulwax"
+      ],
+      "artist_ids": [
+        "43mWhBXSflupNLuNjM5vff"
+      ],
+      "album": "All Systems Are Lying",
+      "album_id": "5YrUPQ9Xib98i41d6caVl8",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 280040,
+      "isrc": "UKS362500281",
+      "spotify_url": "https://open.spotify.com/track/61AY4Xtv1G9BGeE1LZyk29",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27351215283808d4cb5f3534f95",
+        "https://i.scdn.co/image/ab67616d00001e0251215283808d4cb5f3534f95",
+        "https://i.scdn.co/image/ab67616d0000485151215283808d4cb5f3534f95"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4JRqp3iEMJgpRgQDqLv8bf",
+      "type": "track",
+      "title": "Invalid Litter Dept.",
+      "artists": [
+        "At the Drive-In"
+      ],
+      "artist_ids": [
+        "5E2rtn57BM2WPjwak4kGd5"
+      ],
+      "album": "Relationship of Command",
+      "album_id": "0BPdEttNgcw9OMljXVAAJP",
+      "album_release_date": "2013-04-22",
+      "duration_ms": 365266,
+      "isrc": "US5260507005",
+      "spotify_url": "https://open.spotify.com/track/4JRqp3iEMJgpRgQDqLv8bf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb373de9f874e9e6d45349ad",
+        "https://i.scdn.co/image/ab67616d00001e02eb373de9f874e9e6d45349ad",
+        "https://i.scdn.co/image/ab67616d00004851eb373de9f874e9e6d45349ad"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7rL903PspMN1lJBeFI7OKF",
+      "type": "track",
+      "title": "Feeling Fine",
+      "artists": [
+        "Ocie Elliott"
+      ],
+      "artist_ids": [
+        "5jbk18C7YXRcEZxUWPJCyT"
+      ],
+      "album": "Feeling Fine",
+      "album_id": "5QVuQVJgf2ibf26Vc24lTx",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 168461,
+      "isrc": "CAN112501547",
+      "spotify_url": "https://open.spotify.com/track/7rL903PspMN1lJBeFI7OKF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb05e6c638e8f96c373dfdf6",
+        "https://i.scdn.co/image/ab67616d00001e02cb05e6c638e8f96c373dfdf6",
+        "https://i.scdn.co/image/ab67616d00004851cb05e6c638e8f96c373dfdf6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7olI7QYqmFdrHxLgtoLxtW",
+      "type": "track",
+      "title": "VAMOS A LA PLAYA",
+      "artists": [
+        "Danno",
+        "Dj Craim"
+      ],
+      "artist_ids": [
+        "1p3PtfvP25EJoUawmfPvUQ",
+        "0ermTOwdFG35lQiVjsWNEZ"
+      ],
+      "album": "VAMOS A LA PLAYA",
+      "album_id": "5fr1wcOii3TO5Uzpu7I8nZ",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 158437,
+      "isrc": "US39N2509295",
+      "spotify_url": "https://open.spotify.com/track/7olI7QYqmFdrHxLgtoLxtW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cebe9fa6925a1486399de5c8",
+        "https://i.scdn.co/image/ab67616d00001e02cebe9fa6925a1486399de5c8",
+        "https://i.scdn.co/image/ab67616d00004851cebe9fa6925a1486399de5c8"
+      ],
+      "local": false
+    }
+  ]
+}

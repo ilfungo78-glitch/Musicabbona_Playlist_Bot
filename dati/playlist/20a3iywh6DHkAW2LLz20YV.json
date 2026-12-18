@@ -1,0 +1,261 @@
+{
+  "spotify_id": "20a3iywh6DHkAW2LLz20YV",
+  "name": "Deriva 052 - Alternative Metal pt.1",
+  "description": "10 brani alternative metal di inizio anni 90",
+  "spotify_url": "https://open.spotify.com/playlist/20a3iywh6DHkAW2LLz20YV",
+  "snapshot_id": "AAAAFSV3SrItlS1osRatFbE6awpSBIcw",
+  "detected_at": "2026-12-18T01:38:10+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative metal",
+    "alternative rock",
+    "funk metal",
+    "funk rock",
+    "grunge",
+    "hard rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5Zdd3z9JsKy0DfONuj2hdG",
+      "type": "track",
+      "title": "Squeeze Me Macaroni",
+      "artists": [
+        "Mr. Bungle"
+      ],
+      "artist_ids": [
+        "2zq0uqN9Wq12tqrQQt1ozw"
+      ],
+      "album": "Mr. Bungle",
+      "album_id": "5TzQq2irJPHeHNnh11atPw",
+      "album_release_date": "1991-08-09",
+      "duration_ms": 338400,
+      "isrc": "USWB19903994",
+      "spotify_url": "https://open.spotify.com/track/5Zdd3z9JsKy0DfONuj2hdG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389f967ebf920ec2f6ac538fe",
+        "https://i.scdn.co/image/ab67616d00001e0289f967ebf920ec2f6ac538fe",
+        "https://i.scdn.co/image/ab67616d0000485189f967ebf920ec2f6ac538fe"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "21X4NAH2ZHLYMIyC0qYBwu",
+      "type": "track",
+      "title": "Therapy (feat. Ozzy Osbourne)",
+      "artists": [
+        "Infectious Grooves",
+        "Ozzy Osbourne"
+      ],
+      "artist_ids": [
+        "32R6YbLokiJpZpvFX9Ewo9",
+        "6ZLTlhejhndI4Rh53vYhrY"
+      ],
+      "album": "The Plague That Makes Your Booty Move... It's the Infectious Grooves",
+      "album_id": "5jhtqs995J5dSPcT22luDi",
+      "album_release_date": "1991-10-09",
+      "duration_ms": 205359,
+      "isrc": "USSM10412799",
+      "spotify_url": "https://open.spotify.com/track/21X4NAH2ZHLYMIyC0qYBwu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bef2a6b43d097dcd10e2f39e",
+        "https://i.scdn.co/image/ab67616d00001e02bef2a6b43d097dcd10e2f39e",
+        "https://i.scdn.co/image/ab67616d00004851bef2a6b43d097dcd10e2f39e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "78n6WlaPuUb3th6RNtVJLL",
+      "type": "track",
+      "title": "Jinx - Remastered",
+      "artists": [
+        "Tad"
+      ],
+      "artist_ids": [
+        "2mncWLPUUFpNvBLkHzTsDO"
+      ],
+      "album": "8-Way Santa (Deluxe Edition)",
+      "album_id": "453ha4HyeCoEcH0zCa6VV1",
+      "album_release_date": "1991-02-15",
+      "duration_ms": 181414,
+      "isrc": "USSUB1608901",
+      "spotify_url": "https://open.spotify.com/track/78n6WlaPuUb3th6RNtVJLL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396ade942f67d43a418b8ba3e",
+        "https://i.scdn.co/image/ab67616d00001e0296ade942f67d43a418b8ba3e",
+        "https://i.scdn.co/image/ab67616d0000485196ade942f67d43a418b8ba3e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2UoHjfejHhemj0KSWCOV2A",
+      "type": "track",
+      "title": "Jesus Christ Pose - Remastered 2016",
+      "artists": [
+        "Soundgarden"
+      ],
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "album": "Badmotorfinger (25th Anniversary Remaster)",
+      "album_id": "2W6MaUiInBkna5DfBES4E3",
+      "album_release_date": "1991-10-08",
+      "duration_ms": 351360,
+      "isrc": "USAM19100282",
+      "spotify_url": "https://open.spotify.com/track/2UoHjfejHhemj0KSWCOV2A",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27386ea45263405a29c7f433d3d",
+        "https://i.scdn.co/image/ab67616d00001e0286ea45263405a29c7f433d3d",
+        "https://i.scdn.co/image/ab67616d0000485186ea45263405a29c7f433d3d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0z25tUQgEI4cIyNZ1TgWig",
+      "type": "track",
+      "title": "Unsung",
+      "artists": [
+        "Helmet"
+      ],
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "album": "Meantime",
+      "album_id": "0U7asaf4jS8EORTjHEWNcJ",
+      "album_release_date": "1992-01-01",
+      "duration_ms": 236400,
+      "isrc": "USIR19200544",
+      "spotify_url": "https://open.spotify.com/track/0z25tUQgEI4cIyNZ1TgWig",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27393e84f299b0c963cc8d8acca",
+        "https://i.scdn.co/image/ab67616d00001e0293e84f299b0c963cc8d8acca",
+        "https://i.scdn.co/image/ab67616d0000485193e84f299b0c963cc8d8acca"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7keKQHKFNoolK0SGiyUgkl",
+      "type": "track",
+      "title": "Mothra",
+      "artists": [
+        "Godflesh"
+      ],
+      "artist_ids": [
+        "5A4ebXQf38xWIq0xSWLhsS"
+      ],
+      "album": "Pure",
+      "album_id": "2mgiCqyPZAuJOjpGkSU00k",
+      "album_release_date": "1992",
+      "duration_ms": 271200,
+      "isrc": "GBBPB0700228",
+      "spotify_url": "https://open.spotify.com/track/7keKQHKFNoolK0SGiyUgkl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d365fb7043ee9190488a58eb",
+        "https://i.scdn.co/image/ab67616d00001e02d365fb7043ee9190488a58eb",
+        "https://i.scdn.co/image/ab67616d00004851d365fb7043ee9190488a58eb"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5RMYVyXBdrEZGBlF2SjzsH",
+      "type": "track",
+      "title": "Low Self Opinion",
+      "artists": [
+        "Rollins Band"
+      ],
+      "artist_ids": [
+        "5tdgsNGbOvPQZjcco3yOMt"
+      ],
+      "album": "The End of Silence Demos",
+      "album_id": "5IC8TqOg78147elj3NP9Y1",
+      "album_release_date": "2013-01-15",
+      "duration_ms": 295200,
+      "isrc": "US4PQ0401601",
+      "spotify_url": "https://open.spotify.com/track/5RMYVyXBdrEZGBlF2SjzsH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27314fdba4920c6726ad01fba12",
+        "https://i.scdn.co/image/ab67616d00001e0214fdba4920c6726ad01fba12",
+        "https://i.scdn.co/image/ab67616d0000485114fdba4920c6726ad01fba12"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "0p18qiV1ce7yLmUouDko4H",
+      "type": "track",
+      "title": "Puss",
+      "artists": [
+        "The Jesus Lizard"
+      ],
+      "artist_ids": [
+        "6r26MaDr8bqNALjXgYPXMa"
+      ],
+      "album": "Liar",
+      "album_id": "3NB6ddIwEHykimIztj8kuK",
+      "album_release_date": "1992",
+      "duration_ms": 199120,
+      "isrc": "USTG30940005",
+      "spotify_url": "https://open.spotify.com/track/0p18qiV1ce7yLmUouDko4H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c20475be2d221ec93ba8a2b",
+        "https://i.scdn.co/image/ab67616d00001e024c20475be2d221ec93ba8a2b",
+        "https://i.scdn.co/image/ab67616d000048514c20475be2d221ec93ba8a2b"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "5c6gkexa2eWCCBmEb0zXCZ",
+      "type": "track",
+      "title": "My Name Is Mud",
+      "artists": [
+        "Primus"
+      ],
+      "artist_ids": [
+        "64mPnRMMeudAet0E62ypkx"
+      ],
+      "album": "Pork Soda",
+      "album_id": "33kPJ8JFTSNiOUvpFd24pG",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 286933,
+      "isrc": "USIR19300506",
+      "spotify_url": "https://open.spotify.com/track/5c6gkexa2eWCCBmEb0zXCZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f8da2bc76b7deb7f8ae352cf",
+        "https://i.scdn.co/image/ab67616d00001e02f8da2bc76b7deb7f8ae352cf",
+        "https://i.scdn.co/image/ab67616d00004851f8da2bc76b7deb7f8ae352cf"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "57Rn20APKtbULuLvWNUqGj",
+      "type": "track",
+      "title": "Sister Blue",
+      "artists": [
+        "Mind Funk"
+      ],
+      "artist_ids": [
+        "3c6xldffEaAaAbEXQuZjbR"
+      ],
+      "album": "Sister Blue",
+      "album_id": "7tqORCmlBQ07t1OUqjOgaw",
+      "album_release_date": "1991",
+      "duration_ms": 280021,
+      "isrc": "USSM20400638",
+      "spotify_url": "https://open.spotify.com/track/57Rn20APKtbULuLvWNUqGj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab6742d3000053b7e83938fdfb1629ad0b902baf",
+        "https://i.scdn.co/image/ab6742d3000053b7e83938fdfb1629ad0b902baf",
+        "https://i.scdn.co/image/ab6742d3000052b7e83938fdfb1629ad0b902baf"
+      ],
+      "local": false
+    }
+  ]
+}

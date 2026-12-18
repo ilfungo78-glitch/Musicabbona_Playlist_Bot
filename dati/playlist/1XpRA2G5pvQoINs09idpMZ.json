@@ -1,0 +1,139 @@
+{
+  "spotify_id": "1XpRA2G5pvQoINs09idpMZ",
+  "name": "Deriva 005",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/1XpRA2G5pvQoINs09idpMZ",
+  "snapshot_id": "AAAACTs32fobmon7r9xz/l333phf5KO5",
+  "detected_at": "2026-12-18T01:51:17+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "industrial metal",
+    "industrial",
+    "industrial rock",
+    "alternative metal",
+    "alternative rock",
+    "groove metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "19cLnBDZBbhKKOAL2Ht1C5",
+      "type": "track",
+      "title": "Implant",
+      "artists": [
+        "Killing Joke"
+      ],
+      "artist_ids": [
+        "0Zy4ncr8h1jd7Nzr9946fD"
+      ],
+      "album": "Killing Joke",
+      "album_id": "0QdWqJmpfrgIepHxGNU4Rs",
+      "album_release_date": "2003-07-15",
+      "duration_ms": 318733,
+      "isrc": "GBEQV0300007",
+      "spotify_url": "https://open.spotify.com/track/19cLnBDZBbhKKOAL2Ht1C5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27346f915235c260ff1729afae3",
+        "https://i.scdn.co/image/ab67616d00001e0246f915235c260ff1729afae3",
+        "https://i.scdn.co/image/ab67616d0000485146f915235c260ff1729afae3"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0FQjfJB4cdkVfxZHz8RV4M",
+      "type": "track",
+      "title": "Angel With The Scabbed Wings",
+      "artists": [
+        "Marilyn Manson"
+      ],
+      "artist_ids": [
+        "2VYQTNDsvvKN9wmU5W7xpj"
+      ],
+      "album": "Antichrist Superstar",
+      "album_id": "7APnZJwayR3lH9aUDPDYQB",
+      "album_release_date": "1996",
+      "duration_ms": 231920,
+      "isrc": "USIR19601016",
+      "spotify_url": "https://open.spotify.com/track/0FQjfJB4cdkVfxZHz8RV4M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c61d3a663bd18fe8cd97c947",
+        "https://i.scdn.co/image/ab67616d00001e02c61d3a663bd18fe8cd97c947",
+        "https://i.scdn.co/image/ab67616d00004851c61d3a663bd18fe8cd97c947"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "05D32GKHw2tVwzjXyOPd3E",
+      "type": "track",
+      "title": "Rude Awakening",
+      "artists": [
+        "Prong"
+      ],
+      "artist_ids": [
+        "6SER9tY2pDIDVWVf5Ql97B"
+      ],
+      "album": "Rude Awakening",
+      "album_id": "4TvnjTDuOuzamS0dQ3C3Y9",
+      "album_release_date": "1996-05-02",
+      "duration_ms": 256306,
+      "isrc": "USSM19502245",
+      "spotify_url": "https://open.spotify.com/track/05D32GKHw2tVwzjXyOPd3E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e4ae0fd1c861decdab84d61",
+        "https://i.scdn.co/image/ab67616d00001e025e4ae0fd1c861decdab84d61",
+        "https://i.scdn.co/image/ab67616d000048515e4ae0fd1c861decdab84d61"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5cR8WKFXgaJPgSX1SDxLMz",
+      "type": "track",
+      "title": "Zero Signal",
+      "artists": [
+        "Fear Factory"
+      ],
+      "artist_ids": [
+        "74Hj7BmnUXyx2udrIEIKwX"
+      ],
+      "album": "Demanufacture (Special Edition)",
+      "album_id": "6GPHWrMQG5Ns8O3aQKMro2",
+      "album_release_date": "1995",
+      "duration_ms": 358280,
+      "isrc": "NLA329506350",
+      "spotify_url": "https://open.spotify.com/track/5cR8WKFXgaJPgSX1SDxLMz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc88cd1edfc86e68cdfa5ea8",
+        "https://i.scdn.co/image/ab67616d00001e02fc88cd1edfc86e68cdfa5ea8",
+        "https://i.scdn.co/image/ab67616d00004851fc88cd1edfc86e68cdfa5ea8"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "11sSvwrDX5BBUhbBZRKUxy",
+      "type": "track",
+      "title": "Every Day Is Exactly The Same",
+      "artists": [
+        "Nine Inch Nails"
+      ],
+      "artist_ids": [
+        "0X380XXQSNBYuleKzav5UO"
+      ],
+      "album": "With Teeth (Bonus Tracks)",
+      "album_id": "1PuCoaLQNyCeaLBgGtNyW3",
+      "album_release_date": "2005-05-03",
+      "duration_ms": 294893,
+      "isrc": "USIR10500485",
+      "spotify_url": "https://open.spotify.com/track/11sSvwrDX5BBUhbBZRKUxy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c6fb913ce65ee5844f3ece58",
+        "https://i.scdn.co/image/ab67616d00001e02c6fb913ce65ee5844f3ece58",
+        "https://i.scdn.co/image/ab67616d00004851c6fb913ce65ee5844f3ece58"
+      ],
+      "local": false
+    }
+  ]
+}

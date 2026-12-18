@@ -1,0 +1,201 @@
+{
+  "spotify_id": "5lIBoix7y45aTrJGmjpIgV",
+  "name": "Musicabbona - 7 x 7 - 2025/12/12",
+  "description": "a cura di Radiorahim",
+  "spotify_url": "https://open.spotify.com/playlist/5lIBoix7y45aTrJGmjpIgV",
+  "snapshot_id": "AAAACnjFF9yS/fPOvAKe6HioslDSuppp",
+  "detected_at": "2026-12-18T01:17:56+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "art pop",
+    "jazz",
+    "rock",
+    "alternative pop",
+    "american",
+    "art punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5He0wVBXtsEnzJQOgL7002",
+      "type": "track",
+      "title": "Io e il mio amore",
+      "artists": [
+        "Paolo Benvegnù"
+      ],
+      "artist_ids": [
+        "0CR0OfX747W6bUsIoRNdPg"
+      ],
+      "album": "Dissolution",
+      "album_id": "3Xra1kTpYxMUZcsKW5etRo",
+      "album_release_date": "2010-06-22",
+      "duration_ms": 271053,
+      "isrc": "ITB071000001",
+      "spotify_url": "https://open.spotify.com/track/5He0wVBXtsEnzJQOgL7002",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733e7cf51fe5144b661507aa0b",
+        "https://i.scdn.co/image/ab67616d00001e023e7cf51fe5144b661507aa0b",
+        "https://i.scdn.co/image/ab67616d000048513e7cf51fe5144b661507aa0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5YkkeIiErNf2ckvMxmT5RT",
+      "type": "track",
+      "title": "Food For Thought",
+      "artists": [
+        "UB40"
+      ],
+      "artist_ids": [
+        "69MEO1AADKg1IZrq2XLzo5"
+      ],
+      "album": "Signing Off",
+      "album_id": "0rfNBDAG7tzO4Sw5mO3xJE",
+      "album_release_date": "1980-01-01",
+      "duration_ms": 250106,
+      "isrc": "GBAAA8000336",
+      "spotify_url": "https://open.spotify.com/track/5YkkeIiErNf2ckvMxmT5RT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d32be116ce022ea732eb247f",
+        "https://i.scdn.co/image/ab67616d00001e02d32be116ce022ea732eb247f",
+        "https://i.scdn.co/image/ab67616d00004851d32be116ce022ea732eb247f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1UmmSKPdCtBuJsmbZG9G3u",
+      "type": "track",
+      "title": "Fast As You Can",
+      "artists": [
+        "Fiona Apple"
+      ],
+      "artist_ids": [
+        "3g2kUQ6tHLLbmkV7T4GPtL"
+      ],
+      "album": "When The Pawn...",
+      "album_id": "3o5EnVZNJXtfPV8tCoagjI",
+      "album_release_date": "1999-11-09",
+      "duration_ms": 278266,
+      "isrc": "USSM19910359",
+      "spotify_url": "https://open.spotify.com/track/1UmmSKPdCtBuJsmbZG9G3u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370622da427271b0203d7ce79",
+        "https://i.scdn.co/image/ab67616d00001e0270622da427271b0203d7ce79",
+        "https://i.scdn.co/image/ab67616d0000485170622da427271b0203d7ce79"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5jDOsxidjIuYmZiKLq0U7M",
+      "type": "track",
+      "title": "Stella 'e mare",
+      "artists": [
+        "Daniele Sepe"
+      ],
+      "artist_ids": [
+        "3HDTwp8PjQxiENE3YZ6i2H"
+      ],
+      "album": "Capitan Capitone e i Parenti della Sposa",
+      "album_id": "3UBmD5Ag7gw6sz2MXw2DOT",
+      "album_release_date": "2017-05-24",
+      "duration_ms": 216173,
+      "isrc": "CH6541716346",
+      "spotify_url": "https://open.spotify.com/track/5jDOsxidjIuYmZiKLq0U7M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739dd078477e8b1f85adc1f53f",
+        "https://i.scdn.co/image/ab67616d00001e029dd078477e8b1f85adc1f53f",
+        "https://i.scdn.co/image/ab67616d000048519dd078477e8b1f85adc1f53f"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2BChPrI3XFqPuElg3c5PlX",
+      "type": "track",
+      "title": "Ciciri Francisi",
+      "artists": [
+        "Terrae compagnia di musiche popolari"
+      ],
+      "artist_ids": [
+        "0MQXEoh2zL2t5JBzrQAOVk"
+      ],
+      "album": "Ciciri Francisi",
+      "album_id": "5taw9giBoUVKLXn0Gt41vU",
+      "album_release_date": "2020-06-20",
+      "duration_ms": 366733,
+      "isrc": "GBSMU8254933",
+      "spotify_url": "https://open.spotify.com/track/2BChPrI3XFqPuElg3c5PlX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273803c60fec276fc8a9702c49b",
+        "https://i.scdn.co/image/ab67616d00001e02803c60fec276fc8a9702c49b",
+        "https://i.scdn.co/image/ab67616d00004851803c60fec276fc8a9702c49b"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7p2AcgfakS47Augp9NDdaS",
+      "type": "track",
+      "title": "Blind - 2003 Remaster",
+      "artists": [
+        "Talking Heads"
+      ],
+      "artist_ids": [
+        "2x9SpqnPi8rlE9pjHBwmSC"
+      ],
+      "album": "The Best of Talking Heads",
+      "album_id": "1UIoS9WbxcNNmvUGkWlfzU",
+      "album_release_date": "2004-08-17",
+      "duration_ms": 298960,
+      "isrc": "USWB10302458",
+      "spotify_url": "https://open.spotify.com/track/7p2AcgfakS47Augp9NDdaS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27369c06dccfdf203e5b519d1ba",
+        "https://i.scdn.co/image/ab67616d00001e0269c06dccfdf203e5b519d1ba",
+        "https://i.scdn.co/image/ab67616d0000485169c06dccfdf203e5b519d1ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "15tLhnzO4o8fMOEjdZGfII",
+      "type": "track",
+      "title": "Bitches Brew (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey Brooks)",
+      "artists": [
+        "Miles Davis",
+        "Wayne Shorter",
+        "Bennie Maupin",
+        "John McLaughlin",
+        "Chick Corea",
+        "Joe Zawinul",
+        "Dave Holland",
+        "Harvey Brooks"
+      ],
+      "artist_ids": [
+        "0kbYTNQb4Pb1rPbbaF0pT4",
+        "0ZqhrTXYPA9DZR527ZnFdO",
+        "2mv4xHxofvyWTp2ViBqgZb",
+        "4v0R1feRiuCDch7aAheVhY",
+        "5olDKSsFhhmwh8UCWwKtpq",
+        "3DkK9XA1CI1i7U7ovpAo1G",
+        "1bqaQBqbqbEXPxLF0v6AAH",
+        "6gAEBctgtvDuvkXInMa0Zu"
+      ],
+      "album": "Bitches Brew",
+      "album_id": "3Q0zkOZEOC855ErOOJ1AdO",
+      "album_release_date": "1970-04",
+      "duration_ms": 1619373,
+      "isrc": "USSM16900316",
+      "spotify_url": "https://open.spotify.com/track/15tLhnzO4o8fMOEjdZGfII",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f29c5269be5a4e9c4611d7a",
+        "https://i.scdn.co/image/ab67616d00001e023f29c5269be5a4e9c4611d7a",
+        "https://i.scdn.co/image/ab67616d000048513f29c5269be5a4e9c4611d7a"
+      ],
+      "local": false
+    }
+  ]
+}

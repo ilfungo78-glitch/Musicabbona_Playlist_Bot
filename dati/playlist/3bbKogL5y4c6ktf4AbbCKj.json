@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3bbKogL5y4c6ktf4AbbCKj",
+  "name": "Musicabbona - 7 x 7 - 2026 - 21",
+  "description": "Il potere della D",
+  "spotify_url": "https://open.spotify.com/playlist/3bbKogL5y4c6ktf4AbbCKj",
+  "snapshot_id": "AAAAC9GboCXFNUJ2us7yWI9KKHUW47fu",
+  "detected_at": "2026-12-18T00:39:13+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "acoustic rock",
+    "alternative pop",
+    "alternative rock",
+    "cowpunk",
+    "emo rap",
+    "folk punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3ty4jnVIJ9My8ZnXFMc0Fg",
+      "type": "track",
+      "title": "愛して 愛して 愛して",
+      "artists": [
+        "Kikuo"
+      ],
+      "artist_ids": [
+        "5FhcqamaRFfpZb4VHV47fu"
+      ],
+      "album": "きくおミク3",
+      "album_id": "5eSuy3Rr40DI0qcPOMFgX0",
+      "album_release_date": "2013-09-11",
+      "duration_ms": 252000,
+      "isrc": "JPE561302154",
+      "spotify_url": "https://open.spotify.com/track/3ty4jnVIJ9My8ZnXFMc0Fg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1bd3a0ccc3fe60f8d6941ca",
+        "https://i.scdn.co/image/ab67616d00001e02d1bd3a0ccc3fe60f8d6941ca",
+        "https://i.scdn.co/image/ab67616d00004851d1bd3a0ccc3fe60f8d6941ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "69raF4MVKLvUiRGwJHdJi7",
+      "type": "track",
+      "title": "Sanguina",
+      "artists": [
+        "Secoli Morti"
+      ],
+      "artist_ids": [
+        "6KxF7HvsvnnKuhqeLmCIQa"
+      ],
+      "album": "Sanguina",
+      "album_id": "6Ys1wRuooT3uegaa3Wznnv",
+      "album_release_date": "2023-04-07",
+      "duration_ms": 110747,
+      "isrc": "uscgj2329442",
+      "spotify_url": "https://open.spotify.com/track/69raF4MVKLvUiRGwJHdJi7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273630ddf8873da9cdf0d11ea92",
+        "https://i.scdn.co/image/ab67616d00001e02630ddf8873da9cdf0d11ea92",
+        "https://i.scdn.co/image/ab67616d00004851630ddf8873da9cdf0d11ea92"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3nBX9Z0kQwUrtnbLFnw0xk",
+      "type": "track",
+      "title": "Worms",
+      "artists": [
+        "Ashnikko"
+      ],
+      "artist_ids": [
+        "3PyJHH2wyfQK3WZrk9rpmP"
+      ],
+      "album": "WEEDKILLER",
+      "album_id": "4xZP0Vuf4DNK7wsp3ZKbQ0",
+      "album_release_date": "2023-08-25",
+      "duration_ms": 148690,
+      "isrc": "GBAYE2300004",
+      "spotify_url": "https://open.spotify.com/track/3nBX9Z0kQwUrtnbLFnw0xk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736300a838731906e260443e12",
+        "https://i.scdn.co/image/ab67616d00001e026300a838731906e260443e12",
+        "https://i.scdn.co/image/ab67616d000048516300a838731906e260443e12"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "61QW3AcU1jm5ttPOn8eZhn",
+      "type": "track",
+      "title": "Add It Up",
+      "artists": [
+        "Violent Femmes"
+      ],
+      "artist_ids": [
+        "0rpMdBzQXf7aYRnu5fDBJy"
+      ],
+      "album": "Violent Femmes",
+      "album_id": "0Ojio25IPzIrw1rUmgrhrG",
+      "album_release_date": "1983-01-01",
+      "duration_ms": 284333,
+      "isrc": "GBAAP0000829",
+      "spotify_url": "https://open.spotify.com/track/61QW3AcU1jm5ttPOn8eZhn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27354096a7f898de0233d76f626",
+        "https://i.scdn.co/image/ab67616d00001e0254096a7f898de0233d76f626",
+        "https://i.scdn.co/image/ab67616d0000485154096a7f898de0233d76f626"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3CRDbSIZ4r5MsZ0YwxuEkn",
+      "type": "track",
+      "title": "Stressed Out",
+      "artists": [
+        "Twenty One Pilots"
+      ],
+      "artist_ids": [
+        "3YQKmKGau1PzlVlkL1iodx"
+      ],
+      "album": "Blurryface",
+      "album_id": "3cQO7jp5S9qLBoIVtbkSM1",
+      "album_release_date": "2015-05-15",
+      "duration_ms": 202333,
+      "isrc": "USAT21500597",
+      "spotify_url": "https://open.spotify.com/track/3CRDbSIZ4r5MsZ0YwxuEkn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732df0d98a423025032d0db1f7",
+        "https://i.scdn.co/image/ab67616d00001e022df0d98a423025032d0db1f7",
+        "https://i.scdn.co/image/ab67616d000048512df0d98a423025032d0db1f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4BuXztBXFIK4T6jPxUC2zc",
+      "type": "track",
+      "title": "Troppo",
+      "artists": [
+        "DiscoMostro"
+      ],
+      "artist_ids": [
+        "5WEp3iJwuFtsSQKqqYWbpO"
+      ],
+      "album": "Troppo",
+      "album_id": "1Xo146NneOrvHKKNSRKmxA",
+      "album_release_date": "2021-12-17",
+      "duration_ms": 160293,
+      "isrc": "usl4q2198528",
+      "spotify_url": "https://open.spotify.com/track/4BuXztBXFIK4T6jPxUC2zc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273082730a9380063b8dbde0ea7",
+        "https://i.scdn.co/image/ab67616d00001e02082730a9380063b8dbde0ea7",
+        "https://i.scdn.co/image/ab67616d00004851082730a9380063b8dbde0ea7"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0I2BCIvlzrb6Iix9hAbQFF",
+      "type": "track",
+      "title": "Problematic",
+      "artists": [
+        "BoyWithUke"
+      ],
+      "artist_ids": [
+        "1Cd373x8qzC7SNUg5IToqp"
+      ],
+      "album": "Lucid Dreams",
+      "album_id": "4KAtLRVIfB0bKnRY01dveY",
+      "album_release_date": "2023-10-06",
+      "duration_ms": 164986,
+      "isrc": "USUG12306561",
+      "spotify_url": "https://open.spotify.com/track/0I2BCIvlzrb6Iix9hAbQFF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735cb0258c29ecc129e5446eae",
+        "https://i.scdn.co/image/ab67616d00001e025cb0258c29ecc129e5446eae",
+        "https://i.scdn.co/image/ab67616d000048515cb0258c29ecc129e5446eae"
+      ],
+      "local": false
+    }
+  ]
+}

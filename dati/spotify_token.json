@@ -1,0 +1,8 @@
+{
+  "access_token": "BQAL15gozTduv_cOnU7ejhZ72veq6n8xbKrc3VApmVg1090XDRMSym2nSeVq8Qq6Ps4SaH0VDsv2v2hmZGE2BGHnATmGp3RQ_QCFCN-AjWz49S-23RK8lOfn-px0dplx-Kl8Sx8vuvc4E7GM_d92O5EgQMNmLnxhJEm67BJcw1TlFjvktqLNuNsJ-HDe2ESvd5GddY6pnM2FxIbxGA1__gPRZMpcY5uqYK8knJi3G2nykRL-o0xKkBar5Q",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "refresh_token": "AQA_QzMblDeOuyZAMMmlX2rW1Pe6-77WuzcQDJQ9ydVTGYFwYjX04--Xl6OYJCbkxUZEfdo-SnNB6251rf0pSa2N-NG3Jld0CYdWYyEsKCx6jKDDTku83A-IfTwt32X3sn4",
+  "scope": "playlist-read-private playlist-read-collaborative",
+  "expires_at": 1797444849
+}

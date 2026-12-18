@@ -1,0 +1,369 @@
+{
+  "spotify_id": "0h8iXnv1FUV9Du5MEFbP5c",
+  "name": "Musicabbona 44 - il meglio di maggio",
+  "description": "Playlist collettiva con le nostre scelte per le uscite del mese di maggio ",
+  "spotify_url": "https://open.spotify.com/playlist/0h8iXnv1FUV9Du5MEFbP5c",
+  "snapshot_id": "AAAAHnD4gTD071MXL72SfDcN59zquPjp",
+  "detected_at": "2026-12-18T00:00:47+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "hip hop",
+    "indie rock",
+    "alternative rock",
+    "experimental",
+    "funk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "54YsGBzKuJBkVcfdAEpGfK",
+      "type": "track",
+      "title": "Meat Machines",
+      "artists": [
+        "The Claypool Lennon Delirium",
+        "Les Claypool",
+        "Sean Ono Lennon"
+      ],
+      "artist_ids": [
+        "2yUsje7CszKGu4g1f4ih3b",
+        "1oM1vgebNTCZmVYwC3YYl8",
+        "5JUYSPkis2Mk6HUbmMqk1m"
+      ],
+      "album": "Meat Machines",
+      "album_id": "1sxatK7zwbabQNxUIsQCAs",
+      "album_release_date": "2026-03-25",
+      "duration_ms": 332280,
+      "isrc": "USATO2500488",
+      "spotify_url": "https://open.spotify.com/track/54YsGBzKuJBkVcfdAEpGfK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c396f31c6139ac2be122a0cc",
+        "https://i.scdn.co/image/ab67616d00001e02c396f31c6139ac2be122a0cc",
+        "https://i.scdn.co/image/ab67616d00004851c396f31c6139ac2be122a0cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6MaH1vQUg1rlW9QrjO8tEl",
+      "type": "track",
+      "title": "Aquí Te Cuido - Chancha Via Circuito Edit",
+      "artists": [
+        "Reyna Tropical",
+        "Chancha Via Circuito"
+      ],
+      "artist_ids": [
+        "7i6bx5ASeX99tjQYqahDXL",
+        "6E8vZ5lkpXbXlkgHhbVJSl"
+      ],
+      "album": "Malegría en la Oscuridad",
+      "album_id": "2vY6E4oQ0PBKTdRFK97CBw",
+      "album_release_date": "2025-05-23",
+      "duration_ms": 178810,
+      "isrc": "QZPKV2505902",
+      "spotify_url": "https://open.spotify.com/track/6MaH1vQUg1rlW9QrjO8tEl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273390c9636de3b642cda375243",
+        "https://i.scdn.co/image/ab67616d00001e02390c9636de3b642cda375243",
+        "https://i.scdn.co/image/ab67616d00004851390c9636de3b642cda375243"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4zlkdbLg0EqvmXdMwdZFbV",
+      "type": "track",
+      "title": "Palestine (feat. Fawzi)",
+      "artists": [
+        "KNEECAP",
+        "Fawzi"
+      ],
+      "artist_ids": [
+        "1ZVACPeq7ccGCoUXwtafUU",
+        "1K2PzDA6BpNkXGlJDj8YFm"
+      ],
+      "album": "FENIAN",
+      "album_id": "0z5uyAUrflFAnjBR2EhW9J",
+      "album_release_date": "2026-05-01",
+      "duration_ms": 156813,
+      "isrc": "GBPVV2500140",
+      "spotify_url": "https://open.spotify.com/track/4zlkdbLg0EqvmXdMwdZFbV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273041959df72c5e828894be6f2",
+        "https://i.scdn.co/image/ab67616d00001e02041959df72c5e828894be6f2",
+        "https://i.scdn.co/image/ab67616d00004851041959df72c5e828894be6f2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4SfCEnSSM0fa6CfIfZo46L",
+      "type": "track",
+      "title": "Figures of Light",
+      "artists": [
+        "Crash Of Rhinos"
+      ],
+      "artist_ids": [
+        "183vQCgpuNJHxdDCYIpkA4"
+      ],
+      "album": "Logbook",
+      "album_id": "50MAcCKr4n9eOA2jPgPZm2",
+      "album_release_date": "2026-05-22",
+      "duration_ms": 336520,
+      "isrc": "GBLE82510001",
+      "spotify_url": "https://open.spotify.com/track/4SfCEnSSM0fa6CfIfZo46L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730b9806ab09ee77fa7db119c6",
+        "https://i.scdn.co/image/ab67616d00001e020b9806ab09ee77fa7db119c6",
+        "https://i.scdn.co/image/ab67616d000048510b9806ab09ee77fa7db119c6"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3UQnZ6dRu5AJxTf29rYfcv",
+      "type": "track",
+      "title": "Reel",
+      "artists": [
+        "Aldolà Chivalà"
+      ],
+      "artist_ids": [
+        "6y2QGZK67fYnvUeDPR3ofx"
+      ],
+      "album": "Reel",
+      "album_id": "0JrcxcHj4hTps03H55rBD2",
+      "album_release_date": "2026-05-22",
+      "duration_ms": 199830,
+      "isrc": "FR96X2648063",
+      "spotify_url": "https://open.spotify.com/track/3UQnZ6dRu5AJxTf29rYfcv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730aa02853a3eddcbeea4a6d68",
+        "https://i.scdn.co/image/ab67616d00001e020aa02853a3eddcbeea4a6d68",
+        "https://i.scdn.co/image/ab67616d000048510aa02853a3eddcbeea4a6d68"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1IOOCfFBlytlqFlx8hW6YF",
+      "type": "track",
+      "title": "Per un'Idea",
+      "artists": [
+        "Asianoia"
+      ],
+      "artist_ids": [
+        "4eXBpcFoSaIDWJ11cgvEXt"
+      ],
+      "album": "Carneplastica",
+      "album_id": "08DlItA7mMQUSXmWEbVeQN",
+      "album_release_date": "2026-05-22",
+      "duration_ms": 202218,
+      "isrc": "ITFJK2500167",
+      "spotify_url": "https://open.spotify.com/track/1IOOCfFBlytlqFlx8hW6YF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273178436b817021815d7ae46ae",
+        "https://i.scdn.co/image/ab67616d00001e02178436b817021815d7ae46ae",
+        "https://i.scdn.co/image/ab67616d00004851178436b817021815d7ae46ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "34DBr8CO4BDpoigLzKYlrg",
+      "type": "track",
+      "title": "99 BPM",
+      "artists": [
+        "Kurt Vile"
+      ],
+      "artist_ids": [
+        "5gspAQIAH8nJUrMYgXjCJ2"
+      ],
+      "album": "Philadelphia's been good to me",
+      "album_id": "5AfELtBFbN1hM75hgqc7FI",
+      "album_release_date": "2026-05-29",
+      "duration_ms": 285149,
+      "isrc": "USUG12601212",
+      "spotify_url": "https://open.spotify.com/track/34DBr8CO4BDpoigLzKYlrg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736fc26b002a2cf7d25f90cd72",
+        "https://i.scdn.co/image/ab67616d00001e026fc26b002a2cf7d25f90cd72",
+        "https://i.scdn.co/image/ab67616d000048516fc26b002a2cf7d25f90cd72"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "7lmHIA90xOCRJqGoG7czHy",
+      "type": "track",
+      "title": "Love Cry",
+      "artists": [
+        "Four Tet"
+      ],
+      "artist_ids": [
+        "7Eu1txygG6nJttLHbZdQOh"
+      ],
+      "album": "Baby Love Cry",
+      "album_id": "2zhHhFgcRNEJxjsshGNj4k",
+      "album_release_date": "2026-05-01",
+      "duration_ms": 553499,
+      "isrc": "GBCEL0900700",
+      "spotify_url": "https://open.spotify.com/track/7lmHIA90xOCRJqGoG7czHy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27336700b0e9029a928f51e0b3a",
+        "https://i.scdn.co/image/ab67616d00001e0236700b0e9029a928f51e0b3a",
+        "https://i.scdn.co/image/ab67616d0000485136700b0e9029a928f51e0b3a"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0DvVy1XSbcRatqCTxs4yWK",
+      "type": "track",
+      "title": "Wake Her Up",
+      "artists": [
+        "American Football",
+        "Wisp"
+      ],
+      "artist_ids": [
+        "5FwydyGVcsQllnM4xM6jw4",
+        "3TJZG17pjOKXwx1ELKJPfm"
+      ],
+      "album": "American Football (LP4)",
+      "album_id": "3fhKJU3nUfduKj9YhEAoGf",
+      "album_release_date": "2026-05-01",
+      "duration_ms": 320573,
+      "isrc": "US3R42651507",
+      "spotify_url": "https://open.spotify.com/track/0DvVy1XSbcRatqCTxs4yWK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27359654022fe74df87ff7cf866",
+        "https://i.scdn.co/image/ab67616d00001e0259654022fe74df87ff7cf866",
+        "https://i.scdn.co/image/ab67616d0000485159654022fe74df87ff7cf866"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5Mjkrb43pfWNSt3dmztKjZ",
+      "type": "track",
+      "title": "I Ate the Most",
+      "artists": [
+        "Aldous Harding"
+      ],
+      "artist_ids": [
+        "3lmR0qMiGuoIF9UC54egcG"
+      ],
+      "album": "Train on the Island",
+      "album_id": "0AePRMHymMl4oHBb5EuGiV",
+      "album_release_date": "2026-05-08",
+      "duration_ms": 246573,
+      "isrc": "GBAFL2500549",
+      "spotify_url": "https://open.spotify.com/track/5Mjkrb43pfWNSt3dmztKjZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27373870381d130b608e2deb080",
+        "https://i.scdn.co/image/ab67616d00001e0273870381d130b608e2deb080",
+        "https://i.scdn.co/image/ab67616d0000485173870381d130b608e2deb080"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "4O3VGFZ9H4NWYNlFDEc6PP",
+      "type": "track",
+      "title": "THE WORLDWIDE SCOURGE",
+      "artists": [
+        "Genesis Owusu"
+      ],
+      "artist_ids": [
+        "1HvH97rzvCH6lfnLlgyfke"
+      ],
+      "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
+      "album_id": "0nhxoQOhijxQPzPBv6OK9V",
+      "album_release_date": "2026-05-15",
+      "duration_ms": 290088,
+      "isrc": "FR2X42654847",
+      "spotify_url": "https://open.spotify.com/track/4O3VGFZ9H4NWYNlFDEc6PP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370202a53753de37a79b85d4a",
+        "https://i.scdn.co/image/ab67616d00001e0270202a53753de37a79b85d4a",
+        "https://i.scdn.co/image/ab67616d0000485170202a53753de37a79b85d4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5FEzmtjTcab3m3PpAsXxcl",
+      "type": "track",
+      "title": "Balam =^..^= Says IPv09082024 Strawberry Head",
+      "artists": [
+        "Fire-Toolz"
+      ],
+      "artist_ids": [
+        "7nJawFIm90c4jAQFLabc1o"
+      ],
+      "album": "Lavender Networks",
+      "album_id": "5XI42zcVeFYvwpdfoQ0JIY",
+      "album_release_date": "2026-05-08",
+      "duration_ms": 200579,
+      "isrc": "GBBPW2602494",
+      "spotify_url": "https://open.spotify.com/track/5FEzmtjTcab3m3PpAsXxcl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736a78d8381753fc0b066db328",
+        "https://i.scdn.co/image/ab67616d00001e026a78d8381753fc0b066db328",
+        "https://i.scdn.co/image/ab67616d000048516a78d8381753fc0b066db328"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1yeZKNDMwSPmrh0XxfT8aY",
+      "type": "track",
+      "title": "Alive On Tuesday",
+      "artists": [
+        "Guttersnipe"
+      ],
+      "artist_ids": [
+        "2sFypDou1548BarC2nsR5r"
+      ],
+      "album": "Extinction Burst!",
+      "album_id": "01A6jmWrs6cN7vbhOgjEWF",
+      "album_release_date": "2026-05-08",
+      "duration_ms": 579121,
+      "isrc": "GBCK42610301",
+      "spotify_url": "https://open.spotify.com/track/1yeZKNDMwSPmrh0XxfT8aY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b524ea7ac5fcefcaa9488f7",
+        "https://i.scdn.co/image/ab67616d00001e025b524ea7ac5fcefcaa9488f7",
+        "https://i.scdn.co/image/ab67616d000048515b524ea7ac5fcefcaa9488f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "0t85WK0VEXag0NPVzwzbaJ",
+      "type": "track",
+      "title": "Paura",
+      "artists": [
+        "Fabri Fibra",
+        "Neffa",
+        "Zarathustra"
+      ],
+      "artist_ids": [
+        "7u710e44HW3K7A5eTnRqHC",
+        "54dqxLAclwu0QSaTwCyCaF",
+        "2Lt78oywHcF8WcFySOm42M"
+      ],
+      "album": "Zarathustra Style",
+      "album_id": "3KN1gTsh77BFtZpihwmff8",
+      "album_release_date": "2026-10-09",
+      "duration_ms": 171937,
+      "isrc": "ITB002600945",
+      "spotify_url": "https://open.spotify.com/track/0t85WK0VEXag0NPVzwzbaJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d2bda1dbcf2d1c725fa3a32",
+        "https://i.scdn.co/image/ab67616d00001e027d2bda1dbcf2d1c725fa3a32",
+        "https://i.scdn.co/image/ab67616d000048517d2bda1dbcf2d1c725fa3a32"
+      ],
+      "local": false
+    }
+  ]
+}

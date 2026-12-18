@@ -1,0 +1,523 @@
+{
+  "spotify_id": "5BsFXFGehwliegFqSkUu9E",
+  "name": "Deriva Extra 01 - Shane Embury",
+  "description": "La prima di una nuova serie di Deriva. Le Extra, di lunghezza variabile, sono playlist realizzate da artisti della scena estrema. Questa la trovate tra le playlist realizzate su Spotify da Shane Embury, storico cantante dei Napalm Death. ",
+  "spotify_url": "https://open.spotify.com/playlist/5BsFXFGehwliegFqSkUu9E",
+  "snapshot_id": "AAAABJaeHtIEArEAVEk2UCS/Mua9OhLv",
+  "detected_at": "2026-12-17T23:56:05+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "death metal",
+    "metal",
+    "grindcore",
+    "deathgrind",
+    "industrial metal",
+    "crust punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5faD0zZ9fMa3J5ZN3lIWtp",
+      "type": "track",
+      "title": "Left Hand Path",
+      "artists": [
+        "Entombed"
+      ],
+      "artist_ids": [
+        "2pnezMcaiTHfGmgmGQjLsB"
+      ],
+      "album": "Left Hand Path",
+      "album_id": "5nrZejD99ZmAXrmrouIJcU",
+      "album_release_date": "1990",
+      "duration_ms": 399093,
+      "isrc": "GBBPB0703066",
+      "spotify_url": "https://open.spotify.com/track/5faD0zZ9fMa3J5ZN3lIWtp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273731794970611e9e768f5ae86",
+        "https://i.scdn.co/image/ab67616d00001e02731794970611e9e768f5ae86",
+        "https://i.scdn.co/image/ab67616d00004851731794970611e9e768f5ae86"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5hmek3mrSYvfSElBsPNbxo",
+      "type": "track",
+      "title": "Immortal Rites",
+      "artists": [
+        "Morbid Angel"
+      ],
+      "artist_ids": [
+        "35jmO5o3AhUV70kiR7u4Nw"
+      ],
+      "album": "Altars of Madness",
+      "album_id": "2vWHACnDiSnFM52octEvY0",
+      "album_release_date": "1989",
+      "duration_ms": 243520,
+      "isrc": "GBBPB0401548",
+      "spotify_url": "https://open.spotify.com/track/5hmek3mrSYvfSElBsPNbxo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733e5b915ca435eb4e2b0d743e",
+        "https://i.scdn.co/image/ab67616d00001e023e5b915ca435eb4e2b0d743e",
+        "https://i.scdn.co/image/ab67616d000048513e5b915ca435eb4e2b0d743e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5oIHVkR1P4y277ftTPLpWj",
+      "type": "track",
+      "title": "Suffer The Children",
+      "artists": [
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "Harmony Corruption",
+      "album_id": "1UfXjeHkdogWNQNFE1d8Mz",
+      "album_release_date": "1990",
+      "duration_ms": 260933,
+      "isrc": "GBBPB0700157",
+      "spotify_url": "https://open.spotify.com/track/5oIHVkR1P4y277ftTPLpWj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c7568f52927c6f7f872854ef",
+        "https://i.scdn.co/image/ab67616d00001e02c7568f52927c6f7f872854ef",
+        "https://i.scdn.co/image/ab67616d00004851c7568f52927c6f7f872854ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6SjRA2uuTOwXxErnp3SfDZ",
+      "type": "track",
+      "title": "Zombie Ritual",
+      "artists": [
+        "Death"
+      ],
+      "artist_ids": [
+        "4f5V3PQ66nIrBCqugJtaGn"
+      ],
+      "album": "Scream Bloody Gore (Deluxe Reissue)",
+      "album_id": "7wMSLuSxN0v1jjDD7N06v7",
+      "album_release_date": "2016-05-20",
+      "duration_ms": 272687,
+      "isrc": "US2641632402",
+      "spotify_url": "https://open.spotify.com/track/6SjRA2uuTOwXxErnp3SfDZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5a6e5d1333c7515b1d64ec0",
+        "https://i.scdn.co/image/ab67616d00001e02b5a6e5d1333c7515b1d64ec0",
+        "https://i.scdn.co/image/ab67616d00004851b5a6e5d1333c7515b1d64ec0"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5jwKysfgH1qnyXt48olZfr",
+      "type": "track",
+      "title": "Find the Arise - Demo Version",
+      "artists": [
+        "Obituary"
+      ],
+      "artist_ids": [
+        "0SbGI4sb8dAKFZnK7RFyhz"
+      ],
+      "album": "Slowly We Rot (Reissue)",
+      "album_id": "7H5MWoD8M6dEQoSj3SMHP7",
+      "album_release_date": "1989",
+      "duration_ms": 158506,
+      "isrc": "NLA329780584",
+      "spotify_url": "https://open.spotify.com/track/5jwKysfgH1qnyXt48olZfr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399e61598a6199d86aa0b8eac",
+        "https://i.scdn.co/image/ab67616d00001e0299e61598a6199d86aa0b8eac",
+        "https://i.scdn.co/image/ab67616d0000485199e61598a6199d86aa0b8eac"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0LRs0qshzmjM8ZUBrS8NXu",
+      "type": "track",
+      "title": "Terminal Spirit Disease",
+      "artists": [
+        "At The Gates"
+      ],
+      "artist_ids": [
+        "6YXarbjg36ODFPez0PnOlD"
+      ],
+      "album": "Terminal Spirit Disease",
+      "album_id": "5mdpREYes7hYmC0BpOizDO",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 218533,
+      "isrc": "GBCQV9400007",
+      "spotify_url": "https://open.spotify.com/track/0LRs0qshzmjM8ZUBrS8NXu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730a9cf07293a2935f3443928e",
+        "https://i.scdn.co/image/ab67616d00001e020a9cf07293a2935f3443928e",
+        "https://i.scdn.co/image/ab67616d000048510a9cf07293a2935f3443928e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6MaUvf5bKxvq4W8AIykDOr",
+      "type": "track",
+      "title": "Acid Bath",
+      "artists": [
+        "Repulsion"
+      ],
+      "artist_ids": [
+        "1RTDcE5i7TUMhY4NsmqM4W"
+      ],
+      "album": "Horrified",
+      "album_id": "2nknlmZyMtKyHDstDWVQVV",
+      "album_release_date": "2003-02-04",
+      "duration_ms": 90133,
+      "isrc": "US2640356303",
+      "spotify_url": "https://open.spotify.com/track/6MaUvf5bKxvq4W8AIykDOr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273505deb74491880b010891985",
+        "https://i.scdn.co/image/ab67616d00001e02505deb74491880b010891985",
+        "https://i.scdn.co/image/ab67616d00004851505deb74491880b010891985"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3dfO5e6kvudYYQwWiLbBoo",
+      "type": "track",
+      "title": "Fear Of Napalm",
+      "artists": [
+        "Terrorizer"
+      ],
+      "artist_ids": [
+        "09eXH2A1Zi3E7MZJXGg5oG"
+      ],
+      "album": "World Downfall",
+      "album_id": "1OAUXcUtKiPdDtftxbjGV2",
+      "album_release_date": "1989",
+      "duration_ms": 181400,
+      "isrc": "GBBPB0400808",
+      "spotify_url": "https://open.spotify.com/track/3dfO5e6kvudYYQwWiLbBoo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733016bdf067e898a1050f9702",
+        "https://i.scdn.co/image/ab67616d00001e023016bdf067e898a1050f9702",
+        "https://i.scdn.co/image/ab67616d000048513016bdf067e898a1050f9702"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3KPcU0zeYb32SFrWnu93Uc",
+      "type": "track",
+      "title": "Reek of Putrefaction",
+      "artists": [
+        "Carcass"
+      ],
+      "artist_ids": [
+        "5lhaM01nwvsMZpmPY2HVER"
+      ],
+      "album": "Symphonies of Sickness",
+      "album_id": "0hZQj8vgT0AEU4DYKBo9Ir",
+      "album_release_date": "1989",
+      "duration_ms": 249933,
+      "isrc": "GBBPB0401298",
+      "spotify_url": "https://open.spotify.com/track/3KPcU0zeYb32SFrWnu93Uc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a52ff9e33f1552de0734c76",
+        "https://i.scdn.co/image/ab67616d00001e029a52ff9e33f1552de0734c76",
+        "https://i.scdn.co/image/ab67616d000048519a52ff9e33f1552de0734c76"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "51bldDSed9m6Raj2BtRePR",
+      "type": "track",
+      "title": "Charred Remains",
+      "artists": [
+        "Autopsy"
+      ],
+      "artist_ids": [
+        "6hR8mUd2yyHFazoCuweiIJ"
+      ],
+      "album": "Shitfun",
+      "album_id": "0XQgv0BaqYOVNEzf2Y6TPv",
+      "album_release_date": "1991",
+      "duration_ms": 220333,
+      "isrc": "GBCQV9000001",
+      "spotify_url": "https://open.spotify.com/track/51bldDSed9m6Raj2BtRePR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bef9c1bc8200f20e239a7be2",
+        "https://i.scdn.co/image/ab67616d00001e02bef9c1bc8200f20e239a7be2",
+        "https://i.scdn.co/image/ab67616d00004851bef9c1bc8200f20e239a7be2"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2huCjy1Q0qzIf6tlZ5dqVy",
+      "type": "track",
+      "title": "Ascend the Spine",
+      "artists": [
+        "Blood From The Soul"
+      ],
+      "artist_ids": [
+        "6nDgICbtlqsOj1OrHuRkDg"
+      ],
+      "album": "DSM-5",
+      "album_id": "6R4OYWPgyjErHpoCtocIJ3",
+      "album_release_date": "2020-11-13",
+      "duration_ms": 315775,
+      "isrc": "QZ22D2000013",
+      "spotify_url": "https://open.spotify.com/track/2huCjy1Q0qzIf6tlZ5dqVy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af548c6734dadf7bb54512e3",
+        "https://i.scdn.co/image/ab67616d00001e02af548c6734dadf7bb54512e3",
+        "https://i.scdn.co/image/ab67616d00004851af548c6734dadf7bb54512e3"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "07eRb0vgHqlNizcPPviZJa",
+      "type": "track",
+      "title": "The Shreds Of Sanity",
+      "artists": [
+        "Bolt Thrower"
+      ],
+      "artist_ids": [
+        "3EbMlZ7ZKmFWPTHrLzpzvs"
+      ],
+      "album": "War Master",
+      "album_id": "0kKysrWW9kAUyYlM1Q8Zu9",
+      "album_release_date": "1991",
+      "duration_ms": 206573,
+      "isrc": "GBBPB0700219",
+      "spotify_url": "https://open.spotify.com/track/07eRb0vgHqlNizcPPviZJa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd2a11ce01f078e67ec57306",
+        "https://i.scdn.co/image/ab67616d00001e02fd2a11ce01f078e67ec57306",
+        "https://i.scdn.co/image/ab67616d00004851fd2a11ce01f078e67ec57306"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "5PzKZTzLF7JAkr3hVkucbz",
+      "type": "track",
+      "title": "Hell Will Plague the Ruins",
+      "artists": [
+        "Lock Up"
+      ],
+      "artist_ids": [
+        "0AKZrsOYW77C7QW1jzdhNX"
+      ],
+      "album": "The Dregs of Hades",
+      "album_id": "0xqZLOpYQPDgZ3oF8qzEpm",
+      "album_release_date": "2021-11-26",
+      "duration_ms": 137656,
+      "isrc": "FR1PP2101140",
+      "spotify_url": "https://open.spotify.com/track/5PzKZTzLF7JAkr3hVkucbz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d448dfbe968f04fc1c03e5f8",
+        "https://i.scdn.co/image/ab67616d00001e02d448dfbe968f04fc1c03e5f8",
+        "https://i.scdn.co/image/ab67616d00004851d448dfbe968f04fc1c03e5f8"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5swTG5VU41Q7Bh4uriGjaM",
+      "type": "track",
+      "title": "Pentagram",
+      "artists": [
+        "Possessed"
+      ],
+      "artist_ids": [
+        "0ZEpcKtaM4ItvzHJCg5udc"
+      ],
+      "album": "Seven Churches",
+      "album_id": "3Odnpp1zUsv6Ab2R8iOqnd",
+      "album_release_date": "1985",
+      "duration_ms": 212933,
+      "isrc": "USSM11501493",
+      "spotify_url": "https://open.spotify.com/track/5swTG5VU41Q7Bh4uriGjaM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27344bb51ac96f2a7bafab65577",
+        "https://i.scdn.co/image/ab67616d00001e0244bb51ac96f2a7bafab65577",
+        "https://i.scdn.co/image/ab67616d0000485144bb51ac96f2a7bafab65577"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "4r7wKbbQPN4hzNWjLM5554",
+      "type": "track",
+      "title": "Piece By Piece",
+      "artists": [
+        "Slayer"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk"
+      ],
+      "album": "Reign In Blood (Expanded)",
+      "album_id": "5v5BfkxWDAKTkzrXl3H0mU",
+      "album_release_date": "1986-10-07",
+      "duration_ms": 122560,
+      "isrc": "USSM18600234",
+      "spotify_url": "https://open.spotify.com/track/4r7wKbbQPN4hzNWjLM5554",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731530f31c8d4197777b70ee5d",
+        "https://i.scdn.co/image/ab67616d00001e021530f31c8d4197777b70ee5d",
+        "https://i.scdn.co/image/ab67616d000048511530f31c8d4197777b70ee5d"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "67TLcedNMzqt7hXF5Z4t4K",
+      "type": "track",
+      "title": "Narcissus",
+      "artists": [
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "Narcissus",
+      "album_id": "3RSvBqR7JagDbfsNtJP40p",
+      "album_release_date": "2021-12-10",
+      "duration_ms": 188972,
+      "isrc": "GBDHC2226201",
+      "spotify_url": "https://open.spotify.com/track/67TLcedNMzqt7hXF5Z4t4K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730500539ec632196fbde2fa38",
+        "https://i.scdn.co/image/ab67616d00001e020500539ec632196fbde2fa38",
+        "https://i.scdn.co/image/ab67616d000048510500539ec632196fbde2fa38"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "0Z7vzeA4iARryELXvgLrpw",
+      "type": "track",
+      "title": "Planet Eaters",
+      "artists": [
+        "Voivod"
+      ],
+      "artist_ids": [
+        "0lFiKrJUofJpnrAJnMsnQ3"
+      ],
+      "album": "Planet Eaters",
+      "album_id": "1ShyesD8tBxk8NWmdIXjF3",
+      "album_release_date": "2021-12-10",
+      "duration_ms": 332520,
+      "isrc": "CA4OB2200003",
+      "spotify_url": "https://open.spotify.com/track/0Z7vzeA4iARryELXvgLrpw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273377e7734c280997b0f981366",
+        "https://i.scdn.co/image/ab67616d00001e02377e7734c280997b0f981366",
+        "https://i.scdn.co/image/ab67616d00004851377e7734c280997b0f981366"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "7EqQT7pzLZ7SPfZpLcb1Wr",
+      "type": "track",
+      "title": "On Wings of Carnage",
+      "artists": [
+        "Corpsegrinder"
+      ],
+      "artist_ids": [
+        "2W2H6mzoE0HqDLM7ux6FbO"
+      ],
+      "album": "On Wings of Carnage",
+      "album_id": "5niBQpquiMHRxrrjrNtgNB",
+      "album_release_date": "2022-01-20",
+      "duration_ms": 225440,
+      "isrc": "TCAFZ2128543",
+      "spotify_url": "https://open.spotify.com/track/7EqQT7pzLZ7SPfZpLcb1Wr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae8ed7a8f24f2bf8a9d03650",
+        "https://i.scdn.co/image/ab67616d00001e02ae8ed7a8f24f2bf8a9d03650",
+        "https://i.scdn.co/image/ab67616d00004851ae8ed7a8f24f2bf8a9d03650"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "1lDusYqix25i6mR2eY6ltG",
+      "type": "track",
+      "title": "The Scythe's Remorseless Swing",
+      "artists": [
+        "Carcass"
+      ],
+      "artist_ids": [
+        "5lhaM01nwvsMZpmPY2HVER"
+      ],
+      "album": "Torn Arteries",
+      "album_id": "7gLYRl6OVQjgsceV95XuUR",
+      "album_release_date": "2021-09-17",
+      "duration_ms": 320680,
+      "isrc": "DED831901491",
+      "spotify_url": "https://open.spotify.com/track/1lDusYqix25i6mR2eY6ltG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c2ca49432c66467d86fa36ef",
+        "https://i.scdn.co/image/ab67616d00001e02c2ca49432c66467d86fa36ef",
+        "https://i.scdn.co/image/ab67616d00004851c2ca49432c66467d86fa36ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "5yLTUgG1qcFYiVVY9aC9zH",
+      "type": "track",
+      "title": "The Dregs of Hades",
+      "artists": [
+        "Lock Up"
+      ],
+      "artist_ids": [
+        "0AKZrsOYW77C7QW1jzdhNX"
+      ],
+      "album": "The Dregs of Hades",
+      "album_id": "0xqZLOpYQPDgZ3oF8qzEpm",
+      "album_release_date": "2021-11-26",
+      "duration_ms": 120437,
+      "isrc": "FR1PP2101150",
+      "spotify_url": "https://open.spotify.com/track/5yLTUgG1qcFYiVVY9aC9zH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d448dfbe968f04fc1c03e5f8",
+        "https://i.scdn.co/image/ab67616d00001e02d448dfbe968f04fc1c03e5f8",
+        "https://i.scdn.co/image/ab67616d00004851d448dfbe968f04fc1c03e5f8"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "6Y9hbtN9uwTH8YCfaEKoNz",
+      "type": "track",
+      "title": "The Wolf I Feed",
+      "artists": [
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "Utilitarian",
+      "album_id": "7ElBlDZjXzoeYOSbYL9Gpn",
+      "album_release_date": "2012-02-27",
+      "duration_ms": 170890,
+      "isrc": "US4E41286505",
+      "spotify_url": "https://open.spotify.com/track/6Y9hbtN9uwTH8YCfaEKoNz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e9e142cf047408a7e82e5461",
+        "https://i.scdn.co/image/ab67616d00001e02e9e142cf047408a7e82e5461",
+        "https://i.scdn.co/image/ab67616d00004851e9e142cf047408a7e82e5461"
+      ],
+      "local": false
+    }
+  ]
+}

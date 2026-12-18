@@ -1,0 +1,259 @@
+{
+  "spotify_id": "1DE1qvHMb6GjFyRO1tF1Re",
+  "name": "Deriva Extra 02 - Matt Heafy",
+  "description": "Liquid Metal, cosi ha chiamato questa playlist  Matt Heafy (voce e chitarra dei Trivium): 50 minuti attraverso la tragica glacialità black metal e le sue molteplici sfaccettature. ",
+  "spotify_url": "https://open.spotify.com/playlist/1DE1qvHMb6GjFyRO1tF1Re",
+  "snapshot_id": "AAAABRHv886YEmL1WBmA8ABA6+cGeNRJ",
+  "detected_at": "2026-12-17T23:52:46+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "black metal",
+    "metal",
+    "melodic black metal",
+    "blackened death metal",
+    "melodic death metal",
+    "avant-garde"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0d0GGqspmqz8zcA5qMUlYq",
+      "type": "track",
+      "title": "South Winds",
+      "artists": [
+        "Ihsahn"
+      ],
+      "artist_ids": [
+        "2E1jLcUfqd9w2XtybNB2Za"
+      ],
+      "album": "Arktis.",
+      "album_id": "58Kyna6rwEssbvRxh7c9de",
+      "album_release_date": "2016-04-08",
+      "duration_ms": 334791,
+      "isrc": "GBADD1650804",
+      "spotify_url": "https://open.spotify.com/track/0d0GGqspmqz8zcA5qMUlYq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733f808b1529c3a3368f403c6c",
+        "https://i.scdn.co/image/ab67616d00001e023f808b1529c3a3368f403c6c",
+        "https://i.scdn.co/image/ab67616d000048513f808b1529c3a3368f403c6c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4So1J5U1L4OXZfluLRbjnH",
+      "type": "track",
+      "title": "Image of Time",
+      "artists": [
+        "In Vain"
+      ],
+      "artist_ids": [
+        "5IL4ovt4wBAp3EBbm3zqlI"
+      ],
+      "album": "Ænigma",
+      "album_id": "06hiyofEVeB4h4frCZH4Lw",
+      "album_release_date": "2013-03-11",
+      "duration_ms": 340093,
+      "isrc": "NOCVC1302020",
+      "spotify_url": "https://open.spotify.com/track/4So1J5U1L4OXZfluLRbjnH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d26a4f62b2b1c3f80ca2803",
+        "https://i.scdn.co/image/ab67616d00001e022d26a4f62b2b1c3f80ca2803",
+        "https://i.scdn.co/image/ab67616d000048512d26a4f62b2b1c3f80ca2803"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4Gc2XKO9iqAGSaQqeG8TUk",
+      "type": "track",
+      "title": "Mother Anorexia",
+      "artists": [
+        "Anorexia Nervosa"
+      ],
+      "artist_ids": [
+        "1hLFppCfgvSTH9C6ftWOoU"
+      ],
+      "album": "New Obscurantis Order",
+      "album_id": "5Dr1drb9Qj7ayMa6Vt0A55",
+      "album_release_date": "2001",
+      "duration_ms": 283000,
+      "isrc": "FR6V80100425",
+      "spotify_url": "https://open.spotify.com/track/4Gc2XKO9iqAGSaQqeG8TUk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e20eba4c969352fff6ceb17",
+        "https://i.scdn.co/image/ab67616d00001e029e20eba4c969352fff6ceb17",
+        "https://i.scdn.co/image/ab67616d000048519e20eba4c969352fff6ceb17"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2sMHPw4KtFUjhp9FIGUmSq",
+      "type": "track",
+      "title": "Frozen",
+      "artists": [
+        "Dissection"
+      ],
+      "artist_ids": [
+        "6qpmcQfxhmNxNMCJUrpHwe"
+      ],
+      "album": "The Somberlain",
+      "album_id": "1vsKcbVNY9A63YfbGI1mbp",
+      "album_release_date": "1993",
+      "duration_ms": 225760,
+      "isrc": "US2420607206",
+      "spotify_url": "https://open.spotify.com/track/2sMHPw4KtFUjhp9FIGUmSq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358ca736d78598bbb08eaaf1e",
+        "https://i.scdn.co/image/ab67616d00001e0258ca736d78598bbb08eaaf1e",
+        "https://i.scdn.co/image/ab67616d0000485158ca736d78598bbb08eaaf1e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1cVQrTEtWwE89BiYfBUQP8",
+      "type": "track",
+      "title": "King of the Distant Forest",
+      "artists": [
+        "Mithotyn"
+      ],
+      "artist_ids": [
+        "7gFfRPckqHxOZEpgRVfA2t"
+      ],
+      "album": "King of the Distant Forest",
+      "album_id": "6J6Rhn4QPJrhTdM5jOE7bs",
+      "album_release_date": "1998",
+      "duration_ms": 317893,
+      "isrc": "NLKRM0907101",
+      "spotify_url": "https://open.spotify.com/track/1cVQrTEtWwE89BiYfBUQP8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273efcf10100291757cd2af39d3",
+        "https://i.scdn.co/image/ab67616d00001e02efcf10100291757cd2af39d3",
+        "https://i.scdn.co/image/ab67616d00004851efcf10100291757cd2af39d3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4tOCxPskDyaVGLpatuy7E6",
+      "type": "track",
+      "title": "Abscission",
+      "artists": [
+        "Deathspell Omega"
+      ],
+      "artist_ids": [
+        "4pP3Gtdmwp2cHtz736pyGI"
+      ],
+      "album": "Paracletus",
+      "album_id": "7pUKQz7v0gwTS77c5Bnl0y",
+      "album_release_date": "2010",
+      "duration_ms": 362960,
+      "isrc": "FR33T1080903",
+      "spotify_url": "https://open.spotify.com/track/4tOCxPskDyaVGLpatuy7E6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8a62832b068af1013761930",
+        "https://i.scdn.co/image/ab67616d00001e02a8a62832b068af1013761930",
+        "https://i.scdn.co/image/ab67616d00004851a8a62832b068af1013761930"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3r6FpWwZDGyeA9uP4XEra3",
+      "type": "track",
+      "title": "Last Day",
+      "artists": [
+        "Shining"
+      ],
+      "artist_ids": [
+        "370lLcSfFuzXFatC0DFLel"
+      ],
+      "album": "International Blackjazz Society",
+      "album_id": "3nkE9EASE0NsbkELaGi5DW",
+      "album_release_date": "2015-10-23",
+      "duration_ms": 249693,
+      "isrc": "NOPO21501040",
+      "spotify_url": "https://open.spotify.com/track/3r6FpWwZDGyeA9uP4XEra3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3124b815fa5f6467434d9e1",
+        "https://i.scdn.co/image/ab67616d00001e02d3124b815fa5f6467434d9e1",
+        "https://i.scdn.co/image/ab67616d00004851d3124b815fa5f6467434d9e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5KzMpwYY3TPyZKQk9pgJ1k",
+      "type": "track",
+      "title": "O Father O Satan O Sun!",
+      "artists": [
+        "Behemoth"
+      ],
+      "artist_ids": [
+        "1MK0sGeyTNkbefYGj673e9"
+      ],
+      "album": "The Satanist",
+      "album_id": "7l0L2YHlQwAyI4QyZTIWGS",
+      "album_release_date": "2014-02-04",
+      "duration_ms": 433440,
+      "isrc": "USMBR1410430",
+      "spotify_url": "https://open.spotify.com/track/5KzMpwYY3TPyZKQk9pgJ1k",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e8faaaa9beaa1ceb9d85138e",
+        "https://i.scdn.co/image/ab67616d00001e02e8faaaa9beaa1ceb9d85138e",
+        "https://i.scdn.co/image/ab67616d00004851e8faaaa9beaa1ceb9d85138e"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3SBSPEHgNULDERsoUPYQEh",
+      "type": "track",
+      "title": "Hail Murder",
+      "artists": [
+        "Dark Funeral"
+      ],
+      "artist_ids": [
+        "21ojeH5LNADIGzJKc3hIlE"
+      ],
+      "album": "Diabolis Interium",
+      "album_id": "1fHFQ6fP7z2TnaDzjsUDkR",
+      "album_release_date": "2001-09-24",
+      "duration_ms": 301933,
+      "isrc": "US4E41306902",
+      "spotify_url": "https://open.spotify.com/track/3SBSPEHgNULDERsoUPYQEh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379541aebdd08d9931abc99fa",
+        "https://i.scdn.co/image/ab67616d00001e0279541aebdd08d9931abc99fa",
+        "https://i.scdn.co/image/ab67616d0000485179541aebdd08d9931abc99fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6EcrXaWCvfthuOxVTioC3I",
+      "type": "track",
+      "title": "My Demonic Figures",
+      "artists": [
+        "Old Man's Child"
+      ],
+      "artist_ids": [
+        "4LT73i2bqTazQQkmODMaYf"
+      ],
+      "album": "The Pagan Prosperity",
+      "album_id": "5sjN4nlIXM8k8ilUb23Pj2",
+      "album_release_date": "1997-07-13",
+      "duration_ms": 239360,
+      "isrc": "US4E40588304",
+      "spotify_url": "https://open.spotify.com/track/6EcrXaWCvfthuOxVTioC3I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b0646dcbff8d4eef515ef00",
+        "https://i.scdn.co/image/ab67616d00001e025b0646dcbff8d4eef515ef00",
+        "https://i.scdn.co/image/ab67616d000048515b0646dcbff8d4eef515ef00"
+      ],
+      "local": false
+    }
+  ]
+}

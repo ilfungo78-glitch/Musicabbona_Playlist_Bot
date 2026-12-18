@@ -1,0 +1,139 @@
+{
+  "spotify_id": "5t9YBJYJUPmJtECrXik1tl",
+  "name": "Deriva 017",
+  "description": "A cura de Il Rimanente",
+  "spotify_url": "https://open.spotify.com/playlist/5t9YBJYJUPmJtECrXik1tl",
+  "snapshot_id": "AAAABBfzDkuX1UvE3JLPbRNi/3IL+ois",
+  "detected_at": "2026-12-18T01:49:22+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "punk",
+    "screamo",
+    "ambient",
+    "atmospheric black metal",
+    "black metal",
+    "blackgaze"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5G2oTOSvwydvvw6ilpcsJm",
+      "type": "track",
+      "title": "my veins are burning",
+      "artists": [
+        "letterstoyou"
+      ],
+      "artist_ids": [
+        "0hjM4qXm9yV5qd4FGWzMfY"
+      ],
+      "album": "letterstoyou",
+      "album_id": "5y8xuNK7B4jR7cDWBLciuu",
+      "album_release_date": "2025-11-11",
+      "duration_ms": 130867,
+      "isrc": "GXHZG2506631",
+      "spotify_url": "https://open.spotify.com/track/5G2oTOSvwydvvw6ilpcsJm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f3260b1340e6560e80ef88f2",
+        "https://i.scdn.co/image/ab67616d00001e02f3260b1340e6560e80ef88f2",
+        "https://i.scdn.co/image/ab67616d00004851f3260b1340e6560e80ef88f2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7MlEAe7ihgCAuJvnznBDTh",
+      "type": "track",
+      "title": "bicho",
+      "artists": [
+        "i practice saying sorry to you so i can do it in front of the mirror one day"
+      ],
+      "artist_ids": [
+        "7KRYn7qQ92awbCh3G8HYk6"
+      ],
+      "album": "thank you for so little, sorry for so much",
+      "album_id": "2ik0ohVsXwdwlEYLzlt9FW",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 169399,
+      "isrc": "USCGJ2571515",
+      "spotify_url": "https://open.spotify.com/track/7MlEAe7ihgCAuJvnznBDTh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a3edc8df61f738acae54823f",
+        "https://i.scdn.co/image/ab67616d00001e02a3edc8df61f738acae54823f",
+        "https://i.scdn.co/image/ab67616d00004851a3edc8df61f738acae54823f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4JADJb9XrSG4ovLP5BSYlx",
+      "type": "track",
+      "title": "War Manifesto",
+      "artists": [
+        "Youth Avoiders"
+      ],
+      "artist_ids": [
+        "5Sz7bq7jRVhcwYRY1VRbEw"
+      ],
+      "album": "Defiance",
+      "album_id": "7tBrrpQh8bRgYoa2p1ad5B",
+      "album_release_date": "2026-01-08",
+      "duration_ms": 115200,
+      "isrc": "CH6542609279",
+      "spotify_url": "https://open.spotify.com/track/4JADJb9XrSG4ovLP5BSYlx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a34ebf310663d4f496aab26e",
+        "https://i.scdn.co/image/ab67616d00001e02a34ebf310663d4f496aab26e",
+        "https://i.scdn.co/image/ab67616d00004851a34ebf310663d4f496aab26e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3bOstjkD8WGryDBeWFxFiN",
+      "type": "track",
+      "title": "Snow Dunes",
+      "artists": [
+        "Feels Like Heaven"
+      ],
+      "artist_ids": [
+        "7a6QX0IDmM5mXo3bMB1oeO"
+      ],
+      "album": "Within Dreams",
+      "album_id": "4IzQFnaEIseFzvMYgdQvWB",
+      "album_release_date": "2026-01-01",
+      "duration_ms": 176733,
+      "isrc": "QT6EA2554935",
+      "spotify_url": "https://open.spotify.com/track/3bOstjkD8WGryDBeWFxFiN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27343800266e904c0b019a143b4",
+        "https://i.scdn.co/image/ab67616d00001e0243800266e904c0b019a143b4",
+        "https://i.scdn.co/image/ab67616d0000485143800266e904c0b019a143b4"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1mHTIgm0P5cQBicty1Xhsp",
+      "type": "track",
+      "title": "Vessels",
+      "artists": [
+        "Ashbringer"
+      ],
+      "artist_ids": [
+        "697R3cOlkWzOAkXztLzeg2"
+      ],
+      "album": "Vessels",
+      "album_id": "589UF9gnNyXz5QENS5JvRw",
+      "album_release_date": "2025-12-12",
+      "duration_ms": 283063,
+      "isrc": "USDHM2506081",
+      "spotify_url": "https://open.spotify.com/track/1mHTIgm0P5cQBicty1Xhsp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cf659a73d9a9d137313c00fe",
+        "https://i.scdn.co/image/ab67616d00001e02cf659a73d9a9d137313c00fe",
+        "https://i.scdn.co/image/ab67616d00004851cf659a73d9a9d137313c00fe"
+      ],
+      "local": false
+    }
+  ]
+}

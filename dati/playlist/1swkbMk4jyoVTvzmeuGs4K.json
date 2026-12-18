@@ -1,0 +1,741 @@
+{
+  "spotify_id": "1swkbMk4jyoVTvzmeuGs4K",
+  "name": "Musicabbona 19 - perdite (ancora)",
+  "description": "Musica triste per persone allegre",
+  "spotify_url": "https://open.spotify.com/playlist/1swkbMk4jyoVTvzmeuGs4K",
+  "snapshot_id": "AAAAIqC6dPtL86PiqtmVHBeTDXPAJH5A",
+  "detected_at": "2026-12-18T01:54:58+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "folk",
+    "rock",
+    "indie rock",
+    "pop",
+    "singer-songwriter"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2KNtqh8v8IMWhcif8fDjtB",
+      "type": "track",
+      "title": "Memphis Skyline",
+      "artists": [
+        "Rufus Wainwright"
+      ],
+      "artist_ids": [
+        "2PfBzriIMRsCXPDtSy9vg8"
+      ],
+      "album": "Want Two",
+      "album_id": "1ljqYrQ1kKw40mrQmYOa1m",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 291600,
+      "isrc": "USDW10400985",
+      "spotify_url": "https://open.spotify.com/track/2KNtqh8v8IMWhcif8fDjtB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a686fdb4555cf1ab88a6fb98",
+        "https://i.scdn.co/image/ab67616d00001e02a686fdb4555cf1ab88a6fb98",
+        "https://i.scdn.co/image/ab67616d00004851a686fdb4555cf1ab88a6fb98"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2DFRFqWNahKtFD112H2iEZ",
+      "type": "track",
+      "title": "Do You Realize??",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "artist_ids": [
+        "16eRpMNXSQ15wuJoeqguaB"
+      ],
+      "album": "Yoshimi Battles the Pink Robots",
+      "album_id": "49LA20VMk65fQyEaIzYdvf",
+      "album_release_date": "2002-05-13",
+      "duration_ms": 213173,
+      "isrc": "USWB10200893",
+      "spotify_url": "https://open.spotify.com/track/2DFRFqWNahKtFD112H2iEZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735f7ad2cd5d29f7d52a5f0779",
+        "https://i.scdn.co/image/ab67616d00001e025f7ad2cd5d29f7d52a5f0779",
+        "https://i.scdn.co/image/ab67616d000048515f7ad2cd5d29f7d52a5f0779"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2ONYhXqj5UmRKSkPF6ZCqw",
+      "type": "track",
+      "title": "I Grieve",
+      "artists": [
+        "Peter Gabriel"
+      ],
+      "artist_ids": [
+        "7C4sUpWGlTy7IANjruj02I"
+      ],
+      "album": "Up",
+      "album_id": "2Ym02oLUz43ZQQXaVEidQb",
+      "album_release_date": "2002-09-23",
+      "duration_ms": 444613,
+      "isrc": "GBCPB0200172",
+      "spotify_url": "https://open.spotify.com/track/2ONYhXqj5UmRKSkPF6ZCqw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732a9a96b6c7b49a32df5e2cc4",
+        "https://i.scdn.co/image/ab67616d00001e022a9a96b6c7b49a32df5e2cc4",
+        "https://i.scdn.co/image/ab67616d000048512a9a96b6c7b49a32df5e2cc4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "78iMIaSjeVlUoNa7rehPOU",
+      "type": "track",
+      "title": "Black Gives Way To Blue",
+      "artists": [
+        "Alice In Chains"
+      ],
+      "artist_ids": [
+        "64tNsm6TnZe2zpcMVMOoHL"
+      ],
+      "album": "Black Gives Way To Blue",
+      "album_id": "2vkLky2qG0rziUk0eOsIZ9",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 183560,
+      "isrc": "USVI20900300",
+      "spotify_url": "https://open.spotify.com/track/78iMIaSjeVlUoNa7rehPOU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273777f349834457f80787871d2",
+        "https://i.scdn.co/image/ab67616d00001e02777f349834457f80787871d2",
+        "https://i.scdn.co/image/ab67616d00004851777f349834457f80787871d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2pAho4WqtK5hQtgImHzT74",
+      "type": "track",
+      "title": "Brendan's Death Song",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ],
+      "artist_ids": [
+        "0L8ExT028jH3ddEcZwqJJ5"
+      ],
+      "album": "I'm with You",
+      "album_id": "5wZtSIvijWCMc1vlPFqAyB",
+      "album_release_date": "2011-08-29",
+      "duration_ms": 338333,
+      "isrc": "USWB11101948",
+      "spotify_url": "https://open.spotify.com/track/2pAho4WqtK5hQtgImHzT74",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27396136a2ab5696812e9b26723",
+        "https://i.scdn.co/image/ab67616d00001e0296136a2ab5696812e9b26723",
+        "https://i.scdn.co/image/ab67616d0000485196136a2ab5696812e9b26723"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5BnFZLH99sYav2cxJFGO2n",
+      "type": "track",
+      "title": "Gone Away - 1997",
+      "artists": [
+        "The Offspring"
+      ],
+      "artist_ids": [
+        "5LfGQac0EIXyAN8aUwmNAQ"
+      ],
+      "album": "Ixnay On The Hombre",
+      "album_id": "2PSgMApk089eV6e5LPbQeS",
+      "album_release_date": "1997-02-04",
+      "duration_ms": 268826,
+      "isrc": "USSM19603682",
+      "spotify_url": "https://open.spotify.com/track/5BnFZLH99sYav2cxJFGO2n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba12c467b8cc7eb3be9e7d8b",
+        "https://i.scdn.co/image/ab67616d00001e02ba12c467b8cc7eb3be9e7d8b",
+        "https://i.scdn.co/image/ab67616d00004851ba12c467b8cc7eb3be9e7d8b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1ybhXkz4S8k9fdBZNBan7L",
+      "type": "track",
+      "title": "Bro Hymn - 2005 Remaster",
+      "artists": [
+        "Pennywise"
+      ],
+      "artist_ids": [
+        "6i0KVTOvm96T55mbp742ks"
+      ],
+      "album": "Pennywise (2005 Remaster)",
+      "album_id": "5NHEi9LvFF2IEOct2BTUMt",
+      "album_release_date": "1991-10-22",
+      "duration_ms": 180893,
+      "isrc": "USEP40419114",
+      "spotify_url": "https://open.spotify.com/track/1ybhXkz4S8k9fdBZNBan7L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a9435f8b2d7bf5ea2ff8a9ab",
+        "https://i.scdn.co/image/ab67616d00001e02a9435f8b2d7bf5ea2ff8a9ab",
+        "https://i.scdn.co/image/ab67616d00004851a9435f8b2d7bf5ea2ff8a9ab"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "55BnUofUqupastRt9118pO",
+      "type": "track",
+      "title": "The Last Carnival",
+      "artists": [
+        "Bruce Springsteen"
+      ],
+      "artist_ids": [
+        "3eqjTLE0HfPfh78zjh6TqT"
+      ],
+      "album": "Working On A Dream",
+      "album_id": "5xJSVog0izeuIURO34C7Qa",
+      "album_release_date": "2009-01-27",
+      "duration_ms": 194723,
+      "isrc": "USSM10805132",
+      "spotify_url": "https://open.spotify.com/track/55BnUofUqupastRt9118pO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324c10f2f0990b919176ffae0",
+        "https://i.scdn.co/image/ab67616d00001e0224c10f2f0990b919176ffae0",
+        "https://i.scdn.co/image/ab67616d0000485124c10f2f0990b919176ffae0"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7HFgnF1oPMzkCqEMBOA2yI",
+      "type": "track",
+      "title": "Beloved",
+      "artists": [
+        "Mumford & Sons"
+      ],
+      "artist_ids": [
+        "3gd8FJtBJtkRxdfbTu19U2"
+      ],
+      "album": "Delta",
+      "album_id": "0Wmnkh4lzGy5rgkUPOjYbg",
+      "album_release_date": "2018-11-16",
+      "duration_ms": 265096,
+      "isrc": "GBUM71805627",
+      "spotify_url": "https://open.spotify.com/track/7HFgnF1oPMzkCqEMBOA2yI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273848f9921a4abfd0da1618b3a",
+        "https://i.scdn.co/image/ab67616d00001e02848f9921a4abfd0da1618b3a",
+        "https://i.scdn.co/image/ab67616d00004851848f9921a4abfd0da1618b3a"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0qQcQIj6htaCX7KFrsciNU",
+      "type": "track",
+      "title": "King of Sorrow",
+      "artists": [
+        "Sade"
+      ],
+      "artist_ids": [
+        "47zz7sob9NUcODy0BTDvKx"
+      ],
+      "album": "Lovers Rock",
+      "album_id": "0NxA1D1taWpPdIc6uIlAi9",
+      "album_release_date": "2000-11-13",
+      "duration_ms": 293000,
+      "isrc": "GBBBM0002173",
+      "spotify_url": "https://open.spotify.com/track/0qQcQIj6htaCX7KFrsciNU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320fc6951e4d293707de2434c",
+        "https://i.scdn.co/image/ab67616d00001e0220fc6951e4d293707de2434c",
+        "https://i.scdn.co/image/ab67616d0000485120fc6951e4d293707de2434c"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0ZuQqcAPNEYyUxs614BzMr",
+      "type": "track",
+      "title": "Altrove",
+      "artists": [
+        "Morgan"
+      ],
+      "artist_ids": [
+        "6RUY9TXdPIoeOExtd9twr0"
+      ],
+      "album": "Canzoni Dell'Appartamento",
+      "album_id": "4XbtTCgviO0ez2bVeQAOV3",
+      "album_release_date": "2003-05-06",
+      "duration_ms": 343320,
+      "isrc": "ITM000300159",
+      "spotify_url": "https://open.spotify.com/track/0ZuQqcAPNEYyUxs614BzMr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00001e02c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00004851c9f7fc97fc2794c5d15e22a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5zb7npjQqoJ7Kcpq4yD9qn",
+      "type": "track",
+      "title": "You Want It Darker",
+      "artists": [
+        "Leonard Cohen"
+      ],
+      "artist_ids": [
+        "5l8VQNuIg0turYE1VtM9zV"
+      ],
+      "album": "You Want It Darker",
+      "album_id": "3jeTB3j3QmUs8SPIVleHtU",
+      "album_release_date": "2016-10-21",
+      "duration_ms": 284363,
+      "isrc": "CAC221600005",
+      "spotify_url": "https://open.spotify.com/track/5zb7npjQqoJ7Kcpq4yD9qn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2372944b7227d7a3f76da6a",
+        "https://i.scdn.co/image/ab67616d00001e02e2372944b7227d7a3f76da6a",
+        "https://i.scdn.co/image/ab67616d00004851e2372944b7227d7a3f76da6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "73SpzrcaHk0RQPFP73vqVR",
+      "type": "track",
+      "title": "No Time To Die",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "No Time To Die",
+      "album_id": "5sXSHscDjBez8VF20cSyad",
+      "album_release_date": "2020-02-13",
+      "duration_ms": 242265,
+      "isrc": "USUM72002771",
+      "spotify_url": "https://open.spotify.com/track/73SpzrcaHk0RQPFP73vqVR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f7b7174bef6f3fbfda3a0bb7",
+        "https://i.scdn.co/image/ab67616d00001e02f7b7174bef6f3fbfda3a0bb7",
+        "https://i.scdn.co/image/ab67616d00004851f7b7174bef6f3fbfda3a0bb7"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1BaZxZRTHV6NnkE2Lyu0fn",
+      "type": "track",
+      "title": "Quello Che Non C'è",
+      "artists": [
+        "Afterhours"
+      ],
+      "artist_ids": [
+        "4LAGemASxODFta2tWSAucy"
+      ],
+      "album": "Quello Che Non C'è",
+      "album_id": "6Du7hmDmUT6h4KG7PPUSuX",
+      "album_release_date": "2002-01-01",
+      "duration_ms": 367348,
+      "isrc": "ITC530200018",
+      "spotify_url": "https://open.spotify.com/track/1BaZxZRTHV6NnkE2Lyu0fn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e40d00a8c02b5b81693141f0",
+        "https://i.scdn.co/image/ab67616d00001e02e40d00a8c02b5b81693141f0",
+        "https://i.scdn.co/image/ab67616d00004851e40d00a8c02b5b81693141f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "5b4JHFGm3ihNrYsp6aW41p",
+      "type": "track",
+      "title": "La morte (Non esiste più)",
+      "artists": [
+        "Baustelle"
+      ],
+      "artist_ids": [
+        "02G0wSA5mAINnHX3nTCaHi"
+      ],
+      "album": "Fantasma",
+      "album_id": "2lgxx4hXyva0qG2Q5FbcWV",
+      "album_release_date": "2013-01-29",
+      "duration_ms": 264133,
+      "isrc": "ITR001200078",
+      "spotify_url": "https://open.spotify.com/track/5b4JHFGm3ihNrYsp6aW41p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d982ed2da0e20179bbf3c23f",
+        "https://i.scdn.co/image/ab67616d00001e02d982ed2da0e20179bbf3c23f",
+        "https://i.scdn.co/image/ab67616d00004851d982ed2da0e20179bbf3c23f"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "355yqlEU7XqZsPLdXNOVVF",
+      "type": "track",
+      "title": "So' morto pe' sbajo",
+      "artists": [
+        "Il Muro Del Canto"
+      ],
+      "artist_ids": [
+        "2kzl0mbOzpulBhj9KE6zMc"
+      ],
+      "album": "L'ammazzasette",
+      "album_id": "6LsjxSbACRlTslq9bpbpP7",
+      "album_release_date": "2012-01-17",
+      "duration_ms": 151161,
+      "isrc": "FR6V80375420",
+      "spotify_url": "https://open.spotify.com/track/355yqlEU7XqZsPLdXNOVVF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27316fe2e43d9a88b772a6c85e9",
+        "https://i.scdn.co/image/ab67616d00001e0216fe2e43d9a88b772a6c85e9",
+        "https://i.scdn.co/image/ab67616d0000485116fe2e43d9a88b772a6c85e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6oA3aj2u4sVn3MTYGQaxEm",
+      "type": "track",
+      "title": "Lilly",
+      "artists": [
+        "Antonello Venditti"
+      ],
+      "artist_ids": [
+        "3hYLJPJuDyblFKersEaFd6"
+      ],
+      "album": "Lilly",
+      "album_id": "1AsmDDlppH6SZdpwddw4WL",
+      "album_release_date": "1975",
+      "duration_ms": 372000,
+      "isrc": "ITB007500797",
+      "spotify_url": "https://open.spotify.com/track/6oA3aj2u4sVn3MTYGQaxEm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c9b106e18b0902444073a13",
+        "https://i.scdn.co/image/ab67616d00001e020c9b106e18b0902444073a13",
+        "https://i.scdn.co/image/ab67616d000048510c9b106e18b0902444073a13"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "4Guu7YpYO4cwvyqVRboD4P",
+      "type": "track",
+      "title": "I marinai tornano tardi",
+      "artists": [
+        "Murubutu"
+      ],
+      "artist_ids": [
+        "1UAY1hWd5x69hPVXMXIeri"
+      ],
+      "album": "Gli ammutinati del bouncin' (Ovvero mirabolanti avventure di uomini e mari)",
+      "album_id": "48cH0TvjhJ2LMMUYdoTYFl",
+      "album_release_date": "2014-05-13",
+      "duration_ms": 288120,
+      "isrc": "ITI021400108",
+      "spotify_url": "https://open.spotify.com/track/4Guu7YpYO4cwvyqVRboD4P",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27382dd650ebdda9f46a8bfcc8b",
+        "https://i.scdn.co/image/ab67616d00001e0282dd650ebdda9f46a8bfcc8b",
+        "https://i.scdn.co/image/ab67616d0000485182dd650ebdda9f46a8bfcc8b"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "612lE4c57zWDOqeWca1Pmf",
+      "type": "track",
+      "title": "Miss U - 2014 Remaster",
+      "artists": [
+        "The Notorious B.I.G."
+      ],
+      "artist_ids": [
+        "5me0Irg2ANcsgc93uaYrpb"
+      ],
+      "album": "Life After Death (2014 Remastered Edition)",
+      "album_id": "7dRdaGSxgcBdJnrOviQRuB",
+      "album_release_date": "1997-03-04",
+      "duration_ms": 299333,
+      "isrc": "USAT21402736",
+      "spotify_url": "https://open.spotify.com/track/612lE4c57zWDOqeWca1Pmf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fde79b88e2a659c394c5ae30",
+        "https://i.scdn.co/image/ab67616d00001e02fde79b88e2a659c394c5ae30",
+        "https://i.scdn.co/image/ab67616d00004851fde79b88e2a659c394c5ae30"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "7ljJeLjDLeDcOTBfcVYhWP",
+      "type": "track",
+      "title": "Maledetto treno",
+      "artists": [
+        "Nino D'Angelo"
+      ],
+      "artist_ids": [
+        "4xhEhRE75hHgXMeNeeTTsx"
+      ],
+      "album": "Superstar - Vol. 2",
+      "album_id": "2UfcR9FmxkJyVprjerqqnF",
+      "album_release_date": "2013-07-10",
+      "duration_ms": 193226,
+      "isrc": "USA370681956",
+      "spotify_url": "https://open.spotify.com/track/7ljJeLjDLeDcOTBfcVYhWP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27369fc28e2b321d64e989e0639",
+        "https://i.scdn.co/image/ab67616d00001e0269fc28e2b321d64e989e0639",
+        "https://i.scdn.co/image/ab67616d0000485169fc28e2b321d64e989e0639"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "1kjmVXRlIDk4fUQBnwMVxI",
+      "type": "track",
+      "title": "Oggi non ho niente da dire",
+      "artists": [
+        "Bisca"
+      ],
+      "artist_ids": [
+        "5YSpR4joFhoyDEuV7mGjWN"
+      ],
+      "album": "Lo sperma del diavolo",
+      "album_id": "2ii8tUZvdKeCl7vExXTxTJ",
+      "album_release_date": "1996",
+      "duration_ms": 367173,
+      "isrc": "ITBX31800083",
+      "spotify_url": "https://open.spotify.com/track/1kjmVXRlIDk4fUQBnwMVxI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732a703038b5351fc98f101b51",
+        "https://i.scdn.co/image/ab67616d00001e022a703038b5351fc98f101b51",
+        "https://i.scdn.co/image/ab67616d000048512a703038b5351fc98f101b51"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "7DymdkJxjqsegefUnJlFQx",
+      "type": "track",
+      "title": "Lost",
+      "artists": [
+        "Noir Désir"
+      ],
+      "artist_ids": [
+        "4ksCwAPgMi8rkQwwR3nMos"
+      ],
+      "album": "Des visages des figures",
+      "album_id": "2GbW5WBU1BFSChvxtt6BBH",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 203333,
+      "isrc": "FRZ010101310",
+      "spotify_url": "https://open.spotify.com/track/7DymdkJxjqsegefUnJlFQx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2475feb685a598ed1218f94",
+        "https://i.scdn.co/image/ab67616d00001e02d2475feb685a598ed1218f94",
+        "https://i.scdn.co/image/ab67616d00004851d2475feb685a598ed1218f94"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "3yXzqMoUUzA4FJdJC7KDH7",
+      "type": "track",
+      "title": "Quello della foto",
+      "artists": [
+        "Giorgio Canali",
+        "Rossofuoco"
+      ],
+      "artist_ids": [
+        "5Q1J5NzWPdZcj26K5DqIDQ",
+        "1KZdpVFl5PG1xZ213r7aFO"
+      ],
+      "album": "Nostra signora della dinamite",
+      "album_id": "18L8HASoIssZRwOOuyTXUa",
+      "album_release_date": "2009-06-18",
+      "duration_ms": 293466,
+      "isrc": "FR6V80649541",
+      "spotify_url": "https://open.spotify.com/track/3yXzqMoUUzA4FJdJC7KDH7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273962a85d0b085bcdef43ca72e",
+        "https://i.scdn.co/image/ab67616d00001e02962a85d0b085bcdef43ca72e",
+        "https://i.scdn.co/image/ab67616d00004851962a85d0b085bcdef43ca72e"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "1YqlZB90ZUGVzOlHK1726l",
+      "type": "track",
+      "title": "Morte Di Un Poeta",
+      "artists": [
+        "Modena City Ramblers"
+      ],
+      "artist_ids": [
+        "7H0A1BVbpyDdSmYWRulh4I"
+      ],
+      "album": "Riportando Tutto A Casa",
+      "album_id": "4CkCu3T8K9Ty1k5Zi6zTfc",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 225000,
+      "isrc": "IT7009405350",
+      "spotify_url": "https://open.spotify.com/track/1YqlZB90ZUGVzOlHK1726l",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd6bb8652e18f6d03d13e966",
+        "https://i.scdn.co/image/ab67616d00001e02bd6bb8652e18f6d03d13e966",
+        "https://i.scdn.co/image/ab67616d00004851bd6bb8652e18f6d03d13e966"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "2hnuDgn9udvpDIbW2h3oJE",
+      "type": "track",
+      "title": "The Irish Rover",
+      "artists": [
+        "The Dubliners"
+      ],
+      "artist_ids": [
+        "72RvmgEg2omdlMV9aExO6a"
+      ],
+      "album": "40 Years",
+      "album_id": "2Tuo3kdSBjECGxu5Wowftu",
+      "album_release_date": "2008-07-01",
+      "duration_ms": 250413,
+      "isrc": "IEAOF0700077",
+      "spotify_url": "https://open.spotify.com/track/2hnuDgn9udvpDIbW2h3oJE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736dd2d751622e2756104754f9",
+        "https://i.scdn.co/image/ab67616d00001e026dd2d751622e2756104754f9",
+        "https://i.scdn.co/image/ab67616d000048516dd2d751622e2756104754f9"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "2Tbym0L4Xlox9nol0YzPct",
+      "type": "track",
+      "title": "Funeral",
+      "artists": [
+        "Phoebe Bridgers"
+      ],
+      "artist_ids": [
+        "1r1uxoy19fzMxunt3ONAkG"
+      ],
+      "album": "Stranger in the Alps",
+      "album_id": "0AkAmg94XyiHODJaiGHh9O",
+      "album_release_date": "2017-09-22",
+      "duration_ms": 232373,
+      "isrc": "USJ5G1714203",
+      "spotify_url": "https://open.spotify.com/track/2Tbym0L4Xlox9nol0YzPct",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bbc87dd5388d9a98e80650a4",
+        "https://i.scdn.co/image/ab67616d00001e02bbc87dd5388d9a98e80650a4",
+        "https://i.scdn.co/image/ab67616d00004851bbc87dd5388d9a98e80650a4"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "61ARSKFMwoVnIwXAVnfNNh",
+      "type": "track",
+      "title": "Neighborhood #2 (Laika)",
+      "artists": [
+        "Arcade Fire"
+      ],
+      "artist_ids": [
+        "3kjuyTCjPG1WMFCiyc5IuB"
+      ],
+      "album": "Funeral",
+      "album_id": "6ZB8qaR9JNuS0Q0bG1nbcH",
+      "album_release_date": "2004-06-16",
+      "duration_ms": 212000,
+      "isrc": "USMRG0467003",
+      "spotify_url": "https://open.spotify.com/track/61ARSKFMwoVnIwXAVnfNNh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737870762a58313ad6f981d664",
+        "https://i.scdn.co/image/ab67616d00001e027870762a58313ad6f981d664",
+        "https://i.scdn.co/image/ab67616d000048517870762a58313ad6f981d664"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "6uunyBNvRyzQl5imkPYdEb",
+      "type": "track",
+      "title": "Dead and Lovely - Remastered",
+      "artists": [
+        "Tom Waits"
+      ],
+      "artist_ids": [
+        "7x83XhcMbOTl1UdYsPTuZM"
+      ],
+      "album": "Real Gone (Remastered)",
+      "album_id": "6F17MbloTeRoXs7JI3lTHy",
+      "album_release_date": "2004-10-05",
+      "duration_ms": 341253,
+      "isrc": "USEP41718008",
+      "spotify_url": "https://open.spotify.com/track/6uunyBNvRyzQl5imkPYdEb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c11e9584279b388fa9db4633",
+        "https://i.scdn.co/image/ab67616d00001e02c11e9584279b388fa9db4633",
+        "https://i.scdn.co/image/ab67616d00004851c11e9584279b388fa9db4633"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "1GF49zgKu1lIXrH5ZI1lBL",
+      "type": "track",
+      "title": "I'll Be Seeing You",
+      "artists": [
+        "Cat Power"
+      ],
+      "artist_ids": [
+        "6G7OerKc3eBO9sVkRNopFC"
+      ],
+      "album": "Covers",
+      "album_id": "58z5GjZRjt6XIz5GOS0PJh",
+      "album_release_date": "2022-01-14",
+      "duration_ms": 202463,
+      "isrc": "GBCEL2000042",
+      "spotify_url": "https://open.spotify.com/track/1GF49zgKu1lIXrH5ZI1lBL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27347c5b920c5b7c6ebef4e577f",
+        "https://i.scdn.co/image/ab67616d00001e0247c5b920c5b7c6ebef4e577f",
+        "https://i.scdn.co/image/ab67616d0000485147c5b920c5b7c6ebef4e577f"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "6Phlvy4vI8cIrM0puZLgSt",
+      "type": "track",
+      "title": "A Rainy Night in Soho",
+      "artists": [
+        "The Pogues"
+      ],
+      "artist_ids": [
+        "2wzMOQwNT6ZvVB4amvhFAH"
+      ],
+      "album": "Rum Sodomy & The Lash (Expanded Edition)",
+      "album_id": "2wRH4pcI8TIQFCK1MeByWO",
+      "album_release_date": "1985",
+      "duration_ms": 283826,
+      "isrc": "GBAHT0105487",
+      "spotify_url": "https://open.spotify.com/track/6Phlvy4vI8cIrM0puZLgSt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738dcbee93733dd5393e629653",
+        "https://i.scdn.co/image/ab67616d00001e028dcbee93733dd5393e629653",
+        "https://i.scdn.co/image/ab67616d000048518dcbee93733dd5393e629653"
+      ],
+      "local": false
+    }
+  ]
+}

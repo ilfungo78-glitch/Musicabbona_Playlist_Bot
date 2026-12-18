@@ -1,0 +1,717 @@
+{
+  "spotify_id": "7eUkAJlxhHD2fQ62eEmvKL",
+  "name": "Musicabbona 42 - il lavoro debilita l'uomo",
+  "description": "Playlist collettiva dedicata al lavoro. Buon 1° maggio! ",
+  "spotify_url": "https://open.spotify.com/playlist/7eUkAJlxhHD2fQ62eEmvKL",
+  "snapshot_id": "AAAALVZq5Ze1E/ks6QwhOqlVjh5d5uWK",
+  "detected_at": "2026-12-18T00:11:18+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "italian",
+    "singer-songwriter",
+    "folk",
+    "folk rock",
+    "hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7eG14zW8Vlevb4oOQnu5eU",
+      "type": "track",
+      "title": "Working Class Hero",
+      "artists": [
+        "Marianne Faithfull"
+      ],
+      "artist_ids": [
+        "7mlge4peaoNgzTsY6M32RB"
+      ],
+      "album": "Broken English",
+      "album_id": "3H0cWLh4X4x5TB8TTkE3LE",
+      "album_release_date": "1979-11-02",
+      "duration_ms": 281253,
+      "isrc": "GBAAN7900010",
+      "spotify_url": "https://open.spotify.com/track/7eG14zW8Vlevb4oOQnu5eU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c252389bd832c823935d550",
+        "https://i.scdn.co/image/ab67616d00001e023c252389bd832c823935d550",
+        "https://i.scdn.co/image/ab67616d000048513c252389bd832c823935d550"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5KC3RczQiXOMwvTTbLBSAV",
+      "type": "track",
+      "title": "Vincenzina e la Fabbrica",
+      "artists": [
+        "Enzo Jannacci"
+      ],
+      "artist_ids": [
+        "02tKmsUnu6UIYpTx5Wyle8"
+      ],
+      "album": "Quelli che...",
+      "album_id": "1nWiKsWnaIZyg5PojH8Za4",
+      "album_release_date": "2011-10-25",
+      "duration_ms": 245520,
+      "isrc": "ITOOJ1100166",
+      "spotify_url": "https://open.spotify.com/track/5KC3RczQiXOMwvTTbLBSAV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732175400775ec5403651ab435",
+        "https://i.scdn.co/image/ab67616d00001e022175400775ec5403651ab435",
+        "https://i.scdn.co/image/ab67616d000048512175400775ec5403651ab435"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7CslJCoNNvYsNpNNHh4ae9",
+      "type": "track",
+      "title": "L'Auto targata \"To\"",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Il Giorno Aveva Cinque Teste",
+      "album_id": "2oLnG4dn4kMQRFn0QR2Plv",
+      "album_release_date": "1973",
+      "duration_ms": 268586,
+      "isrc": "ITB007301044",
+      "spotify_url": "https://open.spotify.com/track/7CslJCoNNvYsNpNNHh4ae9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735617fb04ceac2c62e0c707e6",
+        "https://i.scdn.co/image/ab67616d00001e025617fb04ceac2c62e0c707e6",
+        "https://i.scdn.co/image/ab67616d000048515617fb04ceac2c62e0c707e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2y7floWntCkTwroIqGawmL",
+      "type": "track",
+      "title": "Il tuo schiavo sta arrivando",
+      "artists": [
+        "CIGNO"
+      ],
+      "artist_ids": [
+        "70Fvv8XwCCBE4PM0JaTsKI"
+      ],
+      "album": "Buonanotte Berlinguer",
+      "album_id": "1tx16k5nRquLGYFqydm6Jb",
+      "album_release_date": "2024-10-11",
+      "duration_ms": 191542,
+      "isrc": "USHM92487330",
+      "spotify_url": "https://open.spotify.com/track/2y7floWntCkTwroIqGawmL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d9b791221a11f31f4eb8d495",
+        "https://i.scdn.co/image/ab67616d00001e02d9b791221a11f31f4eb8d495",
+        "https://i.scdn.co/image/ab67616d00004851d9b791221a11f31f4eb8d495"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1XLMuDfpkCDXUNDzD3rP7t",
+      "type": "track",
+      "title": "Pausa mensa",
+      "artists": [
+        "Giuliano Sorgini"
+      ],
+      "artist_ids": [
+        "7Kmplk6Rgd6m2JgwUoESRX"
+      ],
+      "album": "Lavoro e tempo libero",
+      "album_id": "5VWALGguSmp9l3FN2BWcNP",
+      "album_release_date": "1980-10-24",
+      "duration_ms": 205933,
+      "isrc": "FR10S1974472",
+      "spotify_url": "https://open.spotify.com/track/1XLMuDfpkCDXUNDzD3rP7t",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b3e1c1f82087978bdf3775f",
+        "https://i.scdn.co/image/ab67616d00001e021b3e1c1f82087978bdf3775f",
+        "https://i.scdn.co/image/ab67616d000048511b3e1c1f82087978bdf3775f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7e6W5inuKkpkAhGlLxu3q3",
+      "type": "track",
+      "title": "Campagna - B",
+      "artists": [
+        "Napoli Centrale"
+      ],
+      "artist_ids": [
+        "4kNBFzbIZQn9Id0P9RWc5t"
+      ],
+      "album": "Napoli Centrale",
+      "album_id": "0Y8S719ucex5x5JHj7ivQW",
+      "album_release_date": "1975-07-20",
+      "duration_ms": 380613,
+      "isrc": "ITB007570617",
+      "spotify_url": "https://open.spotify.com/track/7e6W5inuKkpkAhGlLxu3q3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00001e02ed434627bbf6e0d27fdd97a6",
+        "https://i.scdn.co/image/ab67616d00004851ed434627bbf6e0d27fdd97a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3rGX2jDP3bTMrrQAVihhEb",
+      "type": "track",
+      "title": "Eroe (Storia Di Luigi Delle Bicocche)",
+      "artists": [
+        "Caparezza"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB"
+      ],
+      "album": "Le Dimensioni Del Mio Caos",
+      "album_id": "5OZ8PKJMSSWmmYz2YsHBMB",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 247493,
+      "isrc": "ITD000800214",
+      "spotify_url": "https://open.spotify.com/track/3rGX2jDP3bTMrrQAVihhEb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364dce8596ce227e6bd6c2e80",
+        "https://i.scdn.co/image/ab67616d00001e0264dce8596ce227e6bd6c2e80",
+        "https://i.scdn.co/image/ab67616d0000485164dce8596ce227e6bd6c2e80"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "1Ja6HNUiklCxbm2Q5V8cN7",
+      "type": "track",
+      "title": "Lavorare stanca",
+      "artists": [
+        "Il Teatro Degli Orrori"
+      ],
+      "artist_ids": [
+        "0yytxwS39QiLpI9GM7cOuL"
+      ],
+      "album": "Il Teatro Degli Orrori",
+      "album_id": "00DmeFADEd39cJfNRioBxV",
+      "album_release_date": "2015-10-02",
+      "duration_ms": 247253,
+      "isrc": "ITP841500145",
+      "spotify_url": "https://open.spotify.com/track/1Ja6HNUiklCxbm2Q5V8cN7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27375523a1893a4b86f3649d714",
+        "https://i.scdn.co/image/ab67616d00001e0275523a1893a4b86f3649d714",
+        "https://i.scdn.co/image/ab67616d0000485175523a1893a4b86f3649d714"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "29Xb4wk31WYSZBiVW4qf0d",
+      "type": "track",
+      "title": "Andare camminare lavorare",
+      "artists": [
+        "Piero Ciampi"
+      ],
+      "artist_ids": [
+        "1TCxiJqttWjWeHXtO10Scu"
+      ],
+      "album": "Andare Camminare Lavorare",
+      "album_id": "61d8ZmBc0QwFjIjyUQ9e82",
+      "album_release_date": "2001-07-17",
+      "duration_ms": 235533,
+      "isrc": "ITB007401318",
+      "spotify_url": "https://open.spotify.com/track/29Xb4wk31WYSZBiVW4qf0d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273524512bb67a6c148d0e2f3d9",
+        "https://i.scdn.co/image/ab67616d00001e02524512bb67a6c148d0e2f3d9",
+        "https://i.scdn.co/image/ab67616d00004851524512bb67a6c148d0e2f3d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5I7A3WqkEtOASfreY267wF",
+      "type": "track",
+      "title": "Il Fannullone",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Prima di Faber",
+      "album_id": "2ONV72Sgt81Xqsi6dv8xMD",
+      "album_release_date": "2020-08-14",
+      "duration_ms": 212033,
+      "isrc": "QM6MZ1761813",
+      "spotify_url": "https://open.spotify.com/track/5I7A3WqkEtOASfreY267wF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273719b3f8678f720d52188f565",
+        "https://i.scdn.co/image/ab67616d00001e02719b3f8678f720d52188f565",
+        "https://i.scdn.co/image/ab67616d00004851719b3f8678f720d52188f565"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "42awcZMQC3z6EJOOv1Wrzx",
+      "type": "track",
+      "title": "Le otto ore",
+      "artists": [
+        "Canzoniere delle Lame"
+      ],
+      "artist_ids": [
+        "3RGGIzGlZwtjzuwoZz8EjG"
+      ],
+      "album": "Canti rivoluzionari italiani",
+      "album_id": "2dhsbmNfyZlJzjeaS4XjsU",
+      "album_release_date": "1972-10-15",
+      "duration_ms": 134253,
+      "isrc": "ITC470901901",
+      "spotify_url": "https://open.spotify.com/track/42awcZMQC3z6EJOOv1Wrzx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739995c3d3d7645ee25225385f",
+        "https://i.scdn.co/image/ab67616d00001e029995c3d3d7645ee25225385f",
+        "https://i.scdn.co/image/ab67616d000048519995c3d3d7645ee25225385f"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "2zDaRcIKXLIUQRt6CwrdDu",
+      "type": "track",
+      "title": "Pugni In Tasca (feat. Paola Cortellesi)",
+      "artists": [
+        "Frankie hi-nrg mc",
+        "Paola Cortellesi"
+      ],
+      "artist_ids": [
+        "15tvxTXbemwnKQq1aRoPpI",
+        "5qdxxXvK6yi8ul05RmZC5Y"
+      ],
+      "album": "Deprimomaggio Deluxe Edition",
+      "album_id": "6sp7p07lsv1cwisAWTWuso",
+      "album_release_date": "2008-02-29",
+      "duration_ms": 216200,
+      "isrc": "ITB000800001",
+      "spotify_url": "https://open.spotify.com/track/2zDaRcIKXLIUQRt6CwrdDu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273de592bd1cf6e7462c692580a",
+        "https://i.scdn.co/image/ab67616d00001e02de592bd1cf6e7462c692580a",
+        "https://i.scdn.co/image/ab67616d00004851de592bd1cf6e7462c692580a"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "30gth7cLBWcyZsVb6a4iiF",
+      "type": "track",
+      "title": "Povera vita mia",
+      "artists": [
+        "99 Posse"
+      ],
+      "artist_ids": [
+        "0C47YN6zg3vCNA2gIScdgW"
+      ],
+      "album": "La vida que vendrà",
+      "album_id": "4w6w4y9W4vEZEl66Ru3HrM",
+      "album_release_date": "2000-06-12",
+      "duration_ms": 318866,
+      "isrc": "ITB000000045",
+      "spotify_url": "https://open.spotify.com/track/30gth7cLBWcyZsVb6a4iiF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d00001e023a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d000048513a3260f6988dbf33c4b92981"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4RaxnzmTN4bojbbEYtvXjk",
+      "type": "track",
+      "title": "The Ghost of Tom Joad",
+      "artists": [
+        "Bruce Springsteen"
+      ],
+      "artist_ids": [
+        "3eqjTLE0HfPfh78zjh6TqT"
+      ],
+      "album": "The Ghost Of Tom Joad",
+      "album_id": "5TmwoxCapHJLw5cdnQupAl",
+      "album_release_date": "1995-11-21",
+      "duration_ms": 266705,
+      "isrc": "USSM19501784",
+      "spotify_url": "https://open.spotify.com/track/4RaxnzmTN4bojbbEYtvXjk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733e0118318f00dd1dcedb3f4d",
+        "https://i.scdn.co/image/ab67616d00001e023e0118318f00dd1dcedb3f4d",
+        "https://i.scdn.co/image/ab67616d000048513e0118318f00dd1dcedb3f4d"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "6GHfiU4OrRvOVuC9yn8Txl",
+      "type": "track",
+      "title": "Worker's Song",
+      "artists": [
+        "Dropkick Murphys"
+      ],
+      "artist_ids": [
+        "7w9jdhcgHNdiPeNPUoFSlx"
+      ],
+      "album": "Blackout",
+      "album_id": "5F8xhxWHGJDPiVQBuhKZza",
+      "album_release_date": "2003",
+      "duration_ms": 212373,
+      "isrc": "USHEL0322102",
+      "spotify_url": "https://open.spotify.com/track/6GHfiU4OrRvOVuC9yn8Txl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27321fe7a86d0e0803b99b893ba",
+        "https://i.scdn.co/image/ab67616d00001e0221fe7a86d0e0803b99b893ba",
+        "https://i.scdn.co/image/ab67616d0000485121fe7a86d0e0803b99b893ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "4aKMvmxQgX7J766G4pFlyh",
+      "type": "track",
+      "title": "Career Opportunities - Remastered",
+      "artists": [
+        "The Clash"
+      ],
+      "artist_ids": [
+        "3RGLhK1IP9jnYFH4BRFJBS"
+      ],
+      "album": "The Clash (Remastered)",
+      "album_id": "49kzgMsxHU5CTeb2XmFHjo",
+      "album_release_date": "1977",
+      "duration_ms": 114349,
+      "isrc": "GBARL1200707",
+      "spotify_url": "https://open.spotify.com/track/4aKMvmxQgX7J766G4pFlyh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dbd7d610e18d9abfc9ea602c",
+        "https://i.scdn.co/image/ab67616d00001e02dbd7d610e18d9abfc9ea602c",
+        "https://i.scdn.co/image/ab67616d00004851dbd7d610e18d9abfc9ea602c"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "5Y3fw1JuOFm2oBAYUTp2hZ",
+      "type": "track",
+      "title": "The Working Man",
+      "artists": [
+        "Cain Walker"
+      ],
+      "artist_ids": [
+        "7BKNTwZykUrvFUK5QbeHhg"
+      ],
+      "album": "The Working Man",
+      "album_id": "3L17KVeVfBPKtQnuD97Wxj",
+      "album_release_date": "2025-11-02",
+      "duration_ms": 172117,
+      "isrc": "QT6ED2506801",
+      "spotify_url": "https://open.spotify.com/track/5Y3fw1JuOFm2oBAYUTp2hZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e1c505ceac407a0c656f1212",
+        "https://i.scdn.co/image/ab67616d00001e02e1c505ceac407a0c656f1212",
+        "https://i.scdn.co/image/ab67616d00004851e1c505ceac407a0c656f1212"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3AqYk4WkUfTx6dcyGulMAc",
+      "type": "track",
+      "title": "Primo Maggio Di Festa - 2006 Digital Remastered",
+      "artists": [
+        "Claudio Lolli"
+      ],
+      "artist_ids": [
+        "6x919AU6p0wfsUAdWV6M5K"
+      ],
+      "album": "Ho Visto Anche Degli Zingari Felici",
+      "album_id": "4dMUtgiuiDgFMVHnb6iYfW",
+      "album_release_date": "1976-04-07",
+      "duration_ms": 370560,
+      "isrc": "ITD000600426",
+      "spotify_url": "https://open.spotify.com/track/3AqYk4WkUfTx6dcyGulMAc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273526665eedbea644cc6f596f4",
+        "https://i.scdn.co/image/ab67616d00001e02526665eedbea644cc6f596f4",
+        "https://i.scdn.co/image/ab67616d00004851526665eedbea644cc6f596f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "2q7iZ0QptAxa5fNq9vdhtK",
+      "type": "track",
+      "title": "O cara moglie",
+      "artists": [
+        "Ivan Della Mea"
+      ],
+      "artist_ids": [
+        "6o1w9CVrVTgMPh6lGSFyek"
+      ],
+      "album": "La piccola ragione di allegria",
+      "album_id": "5KS7bm5EcJjs8ikerbM3bh",
+      "album_release_date": "1978",
+      "duration_ms": 222360,
+      "isrc": "ITOOJ0900071",
+      "spotify_url": "https://open.spotify.com/track/2q7iZ0QptAxa5fNq9vdhtK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f3d9a9aeaf83136e8b8be083",
+        "https://i.scdn.co/image/ab67616d00001e02f3d9a9aeaf83136e8b8be083",
+        "https://i.scdn.co/image/ab67616d00004851f3d9a9aeaf83136e8b8be083"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "42tb0e5pPICQHImYH165kA",
+      "type": "track",
+      "title": "Cola si fici focu",
+      "artists": [
+        "Cesare Basile"
+      ],
+      "artist_ids": [
+        "7xpCcqbco7QJYDnI4qumgr"
+      ],
+      "album": "U fujutu su nesci chi fa?",
+      "album_id": "4NF0cmHO1Y7R4N8sLGlsHc",
+      "album_release_date": "2017-02-24",
+      "duration_ms": 245813,
+      "isrc": "ITC251700005",
+      "spotify_url": "https://open.spotify.com/track/42tb0e5pPICQHImYH165kA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b90547c6d5bd16a2ccac7a2d",
+        "https://i.scdn.co/image/ab67616d00001e02b90547c6d5bd16a2ccac7a2d",
+        "https://i.scdn.co/image/ab67616d00004851b90547c6d5bd16a2ccac7a2d"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "7b7Jmf79RDIQWdlcO8N0it",
+      "type": "track",
+      "title": "Cando del Primo Maggio",
+      "artists": [
+        "CIGNO"
+      ],
+      "artist_ids": [
+        "70Fvv8XwCCBE4PM0JaTsKI"
+      ],
+      "album": "Buonanotte Berlinguer",
+      "album_id": "1tx16k5nRquLGYFqydm6Jb",
+      "album_release_date": "2024-10-11",
+      "duration_ms": 133520,
+      "isrc": "USL4Q2468378",
+      "spotify_url": "https://open.spotify.com/track/7b7Jmf79RDIQWdlcO8N0it",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d9b791221a11f31f4eb8d495",
+        "https://i.scdn.co/image/ab67616d00001e02d9b791221a11f31f4eb8d495",
+        "https://i.scdn.co/image/ab67616d00004851d9b791221a11f31f4eb8d495"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "73aFeCIhnWJOEQx1xIKRBz",
+      "type": "track",
+      "title": "L'operaio della fiat \"la 1100\"",
+      "artists": [
+        "Rino Gaetano"
+      ],
+      "artist_ids": [
+        "5RRPSRJpISAWEPOeSfYuhV"
+      ],
+      "album": "Ingresso Libero",
+      "album_id": "5YMuoXtH6tuEMgcroiuqf9",
+      "album_release_date": "1974",
+      "duration_ms": 172322,
+      "isrc": "ITB008700411",
+      "spotify_url": "https://open.spotify.com/track/73aFeCIhnWJOEQx1xIKRBz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f39f3b96c9a132a3714e157b",
+        "https://i.scdn.co/image/ab67616d00001e02f39f3b96c9a132a3714e157b",
+        "https://i.scdn.co/image/ab67616d00004851f39f3b96c9a132a3714e157b"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "52ZTsNDrsKZz0aoGSchC9S",
+      "type": "track",
+      "title": "Autobiografia industriale",
+      "artists": [
+        "Claudio Lolli"
+      ],
+      "artist_ids": [
+        "6x919AU6p0wfsUAdWV6M5K"
+      ],
+      "album": "Disoccupate le strade dai sogni",
+      "album_id": "4Xln4s3PVvH7uoX4C0KgPU",
+      "album_release_date": "1977-09-01",
+      "duration_ms": 430906,
+      "isrc": "ITB007700260",
+      "spotify_url": "https://open.spotify.com/track/52ZTsNDrsKZz0aoGSchC9S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa112012b1d5062eb9f0955f",
+        "https://i.scdn.co/image/ab67616d00001e02fa112012b1d5062eb9f0955f",
+        "https://i.scdn.co/image/ab67616d00004851fa112012b1d5062eb9f0955f"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "765XwJez54Pte6G9Um6tZP",
+      "type": "track",
+      "title": "Torino pausa pranzo",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "La macarena su Roma",
+      "album_id": "19XSY15gstaBnMeWsciKpl",
+      "album_release_date": "2010-10-22",
+      "duration_ms": 239120,
+      "isrc": "USA371141886",
+      "spotify_url": "https://open.spotify.com/track/765XwJez54Pte6G9Um6tZP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e85cb4f9468e6da84cfa943",
+        "https://i.scdn.co/image/ab67616d00001e024e85cb4f9468e6da84cfa943",
+        "https://i.scdn.co/image/ab67616d000048514e85cb4f9468e6da84cfa943"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "6OVi1l2dA7aOeLPHgC6ZRA",
+      "type": "track",
+      "title": "Lavorare con lentezza (Enzo Del Re)",
+      "artists": [
+        "Acquasumarte"
+      ],
+      "artist_ids": [
+        "51a7AjIgX4J4cLAa8158oH"
+      ],
+      "album": "Lavorare con lentezza (Enzo Del Re)",
+      "album_id": "38MaKARUi4RVgXf2uhBfkE",
+      "album_release_date": "2026-01-24",
+      "duration_ms": 246500,
+      "isrc": "ITLM62600009",
+      "spotify_url": "https://open.spotify.com/track/6OVi1l2dA7aOeLPHgC6ZRA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312afed26951c9ddb2e0e466e",
+        "https://i.scdn.co/image/ab67616d00001e0212afed26951c9ddb2e0e466e",
+        "https://i.scdn.co/image/ab67616d0000485112afed26951c9ddb2e0e466e"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "2nGCwKpxA1K5JvvRUfsdkG",
+      "type": "track",
+      "title": "Patri Di Famigghia",
+      "artists": [
+        "Jaka"
+      ],
+      "artist_ids": [
+        "7zTMSutE3BSje4ubDi7TJY"
+      ],
+      "album": "Mettiamo A Fuoco",
+      "album_id": "09fGURn6PoyPLhOaUIZgYg",
+      "album_release_date": "2007-05-30",
+      "duration_ms": 221786,
+      "isrc": "FR6V80709779",
+      "spotify_url": "https://open.spotify.com/track/2nGCwKpxA1K5JvvRUfsdkG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e48d6267d856ee3fe5d5640a",
+        "https://i.scdn.co/image/ab67616d00001e02e48d6267d856ee3fe5d5640a",
+        "https://i.scdn.co/image/ab67616d00004851e48d6267d856ee3fe5d5640a"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "1pM4KQjxlzuV7e9MXbcfmb",
+      "type": "track",
+      "title": "Soul train",
+      "artists": [
+        "Sud Sound System"
+      ],
+      "artist_ids": [
+        "2cHDJffbeaHlDlCFloJ4K2"
+      ],
+      "album": "Comu na petra",
+      "album_id": "1JFPzby7Kej0C3q3KZHvW3",
+      "album_release_date": "1996",
+      "duration_ms": 299266,
+      "isrc": "ITB209685304",
+      "spotify_url": "https://open.spotify.com/track/1pM4KQjxlzuV7e9MXbcfmb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba372157ddf3157e8bf6f964",
+        "https://i.scdn.co/image/ab67616d00001e02ba372157ddf3157e8bf6f964",
+        "https://i.scdn.co/image/ab67616d00004851ba372157ddf3157e8bf6f964"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "3DjAZL9m6nbX2sooFBxukG",
+      "type": "track",
+      "title": "Per mio fratello",
+      "artists": [
+        "Cosmo"
+      ],
+      "artist_ids": [
+        "09LxneoTmRpuN3Jp8Ut4EX"
+      ],
+      "album": "La fonte",
+      "album_id": "4yREqR8bJsUiO0hLC3ypGA",
+      "album_release_date": "2026-04-17",
+      "duration_ms": 175844,
+      "isrc": "ITB002600189",
+      "spotify_url": "https://open.spotify.com/track/3DjAZL9m6nbX2sooFBxukG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737f92980622469d0f37ca9938",
+        "https://i.scdn.co/image/ab67616d00001e027f92980622469d0f37ca9938",
+        "https://i.scdn.co/image/ab67616d000048517f92980622469d0f37ca9938"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "1gkn90ExKRNAOlhDs4RoW0",
+      "type": "track",
+      "title": "Working Man",
+      "artists": [
+        "Rush"
+      ],
+      "artist_ids": [
+        "2Hkut4rAAyrQxRdof7FVJq"
+      ],
+      "album": "Rush",
+      "album_id": "57ystaP7WpAOxvCxKFxByS",
+      "album_release_date": "1974-01-01",
+      "duration_ms": 429973,
+      "isrc": "USMR17407513",
+      "spotify_url": "https://open.spotify.com/track/1gkn90ExKRNAOlhDs4RoW0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5ad3ae448fd8e160c341b7a",
+        "https://i.scdn.co/image/ab67616d00001e02b5ad3ae448fd8e160c341b7a",
+        "https://i.scdn.co/image/ab67616d00004851b5ad3ae448fd8e160c341b7a"
+      ],
+      "local": false
+    }
+  ]
+}

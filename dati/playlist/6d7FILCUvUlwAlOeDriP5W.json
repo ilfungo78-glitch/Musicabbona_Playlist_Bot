@@ -1,0 +1,193 @@
+{
+  "spotify_id": "6d7FILCUvUlwAlOeDriP5W",
+  "name": "Musicabbona - 7 x 7 - 2025/10/17",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/6d7FILCUvUlwAlOeDriP5W",
+  "snapshot_id": "AAAACee7pdE60di4YpBxd6EBsyOyzBRv",
+  "detected_at": "2026-12-18T01:21:13+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "chillwave",
+    "electronic",
+    "handmade",
+    "hang",
+    "jazz",
+    "manudelago com"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3OeMUOwBgBzCYU0Maf9dHP",
+      "type": "track",
+      "title": "CATATONIA",
+      "artists": [
+        "Tony Njoku",
+        "James Massiah"
+      ],
+      "artist_ids": [
+        "1vkVP0FhEbUzaU1ztl7YmK",
+        "6xRjR59QNFtWqg9tUKvFc9"
+      ],
+      "album": "CATATONIA",
+      "album_id": "2y5IIPIviuoOyBwnQe4MBR",
+      "album_release_date": "2025-05-14",
+      "duration_ms": 224750,
+      "isrc": "GBRKQ2577837",
+      "spotify_url": "https://open.spotify.com/track/3OeMUOwBgBzCYU0Maf9dHP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732823189359a0d1cb79f7b64f",
+        "https://i.scdn.co/image/ab67616d00001e022823189359a0d1cb79f7b64f",
+        "https://i.scdn.co/image/ab67616d000048512823189359a0d1cb79f7b64f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3FluAyR5JMb8Mhe3OOyyzT",
+      "type": "track",
+      "title": "Bubbles In The Gasoline",
+      "artists": [
+        "BC Camplight"
+      ],
+      "artist_ids": [
+        "3cePP77CX6XY9b0aigzrqh"
+      ],
+      "album": "A Sober Conversation",
+      "album_id": "3IPaYrV4tLXEXylm1ZhpxY",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 224186,
+      "isrc": "GBBRP2501411",
+      "spotify_url": "https://open.spotify.com/track/3FluAyR5JMb8Mhe3OOyyzT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27395dc24d14a54f46da5f6f278",
+        "https://i.scdn.co/image/ab67616d00001e0295dc24d14a54f46da5f6f278",
+        "https://i.scdn.co/image/ab67616d0000485195dc24d14a54f46da5f6f278"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0fX6OfWKqyWx21ADoVKqWl",
+      "type": "track",
+      "title": "One Thing",
+      "artists": [
+        "Douglas Dare",
+        "Manu Delago"
+      ],
+      "artist_ids": [
+        "0a2wpJgit9EwBAjKbHCpVX",
+        "08LrhaMKwKuGbB9XHBEjXF"
+      ],
+      "album": "One Thing",
+      "album_id": "7fnIwQDVnwvdFFNsyEZZE3",
+      "album_release_date": "2025-04-03",
+      "duration_ms": 249551,
+      "isrc": "GBWZD2516515",
+      "spotify_url": "https://open.spotify.com/track/0fX6OfWKqyWx21ADoVKqWl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27340250ae35e25817197b5f490",
+        "https://i.scdn.co/image/ab67616d00001e0240250ae35e25817197b5f490",
+        "https://i.scdn.co/image/ab67616d0000485140250ae35e25817197b5f490"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "329J9HAKX1HXzg7qiUtE6f",
+      "type": "track",
+      "title": "Imaginary Magnitude",
+      "artists": [
+        "Greg Foat",
+        "Forest Law"
+      ],
+      "artist_ids": [
+        "20HVrU8f5rcNg2aZkMiSP0",
+        "5Mf1H5qdqjBmqWad8RtY08"
+      ],
+      "album": "Midnight Wave",
+      "album_id": "2kbZB80jta9imn73yW7bts",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 303274,
+      "isrc": "GX5PL2500001",
+      "spotify_url": "https://open.spotify.com/track/329J9HAKX1HXzg7qiUtE6f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273407e79cdbfd2f93da262263a",
+        "https://i.scdn.co/image/ab67616d00001e02407e79cdbfd2f93da262263a",
+        "https://i.scdn.co/image/ab67616d00004851407e79cdbfd2f93da262263a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1nAe53PEa7OaGVjLUEty5f",
+      "type": "track",
+      "title": "As Soon As You Can",
+      "artists": [
+        "Twin Shadow"
+      ],
+      "artist_ids": [
+        "6fLrPFLWLSCrp7gcTZXcKb"
+      ],
+      "album": "Permanent Feeling",
+      "album_id": "3E05LEIErky3FLbRRuLWm5",
+      "album_release_date": "2025-02-14",
+      "duration_ms": 225384,
+      "isrc": "FRIDO2416655",
+      "spotify_url": "https://open.spotify.com/track/1nAe53PEa7OaGVjLUEty5f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273707133c668ea000b15c94eaa",
+        "https://i.scdn.co/image/ab67616d00001e02707133c668ea000b15c94eaa",
+        "https://i.scdn.co/image/ab67616d00004851707133c668ea000b15c94eaa"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2zsJfej5dvaXhyxhKyLNK5",
+      "type": "track",
+      "title": "Beyond and Deep Down",
+      "artists": [
+        "Raz Ohara"
+      ],
+      "artist_ids": [
+        "2FMUJIX6cW1Pby7my21xBO"
+      ],
+      "album": "Memories Of Tomorrow",
+      "album_id": "6Rx3vpWMuebKtSKb9fBp1M",
+      "album_release_date": "2025-07-11",
+      "duration_ms": 382817,
+      "isrc": "QM7282573656",
+      "spotify_url": "https://open.spotify.com/track/2zsJfej5dvaXhyxhKyLNK5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e7272ea9078e16871e2ab7db",
+        "https://i.scdn.co/image/ab67616d00001e02e7272ea9078e16871e2ab7db",
+        "https://i.scdn.co/image/ab67616d00004851e7272ea9078e16871e2ab7db"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3i1UET9tzwwWc16bbp8iDH",
+      "type": "track",
+      "title": "Balu",
+      "artists": [
+        "Elbow"
+      ],
+      "artist_ids": [
+        "0TJB3EE2efClsYIDQ8V2Jk"
+      ],
+      "album": "AUDIO VERTIGO (Extended Edition)",
+      "album_id": "42C2gEgfjdx4pq4XU4a7Ia",
+      "album_release_date": "2024-03-25",
+      "duration_ms": 232586,
+      "isrc": "GBUM72309222",
+      "spotify_url": "https://open.spotify.com/track/3i1UET9tzwwWc16bbp8iDH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738787b793e75072592aa4fd8a",
+        "https://i.scdn.co/image/ab67616d00001e028787b793e75072592aa4fd8a",
+        "https://i.scdn.co/image/ab67616d000048518787b793e75072592aa4fd8a"
+      ],
+      "local": false
+    }
+  ]
+}

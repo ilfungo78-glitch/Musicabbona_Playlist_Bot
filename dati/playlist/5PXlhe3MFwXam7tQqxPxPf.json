@@ -1,0 +1,139 @@
+{
+  "spotify_id": "5PXlhe3MFwXam7tQqxPxPf",
+  "name": "Deriva 012",
+  "description": "Avere 40 anni! 5 brani direttamente dal 1985",
+  "spotify_url": "https://open.spotify.com/playlist/5PXlhe3MFwXam7tQqxPxPf",
+  "snapshot_id": "AAAAB38VrTeNxCIzSQAycZofZf2Jo78i",
+  "detected_at": "2026-12-18T01:50:16+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "thrash metal",
+    "heavy metal",
+    "death metal",
+    "groove metal",
+    "metal",
+    "speed metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3cqFredbCGLKCm8q0gWBvY",
+      "type": "track",
+      "title": "Madhouse",
+      "artists": [
+        "Anthrax"
+      ],
+      "artist_ids": [
+        "3JysSUOyfVs1UQ0UaESheP"
+      ],
+      "album": "Spreading The Disease (Deluxe)",
+      "album_id": "78gER5snrDyhWhFZw4CWfd",
+      "album_release_date": "1985-10",
+      "duration_ms": 257253,
+      "isrc": "USIR20000364",
+      "spotify_url": "https://open.spotify.com/track/3cqFredbCGLKCm8q0gWBvY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273813eacc72249f4751ea8fd34",
+        "https://i.scdn.co/image/ab67616d00001e02813eacc72249f4751ea8fd34",
+        "https://i.scdn.co/image/ab67616d00004851813eacc72249f4751ea8fd34"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0KK5DBk9cAC1xV7q6K7G1z",
+      "type": "track",
+      "title": "Piranha",
+      "artists": [
+        "Exodus"
+      ],
+      "artist_ids": [
+        "76S65NHJHrNy4JTrXHP2BH"
+      ],
+      "album": "Bonded by Blood",
+      "album_id": "1IfG1UITBGxTIIVZ3qgUrD",
+      "album_release_date": "1985",
+      "duration_ms": 226080,
+      "isrc": "USSM11501841",
+      "spotify_url": "https://open.spotify.com/track/0KK5DBk9cAC1xV7q6K7G1z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d958268f9f9dcb4eb1fbcb1",
+        "https://i.scdn.co/image/ab67616d00001e025d958268f9f9dcb4eb1fbcb1",
+        "https://i.scdn.co/image/ab67616d000048515d958268f9f9dcb4eb1fbcb1"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4BIxY4hmAvaJJBqGGxfHdJ",
+      "type": "track",
+      "title": "Death Metal",
+      "artists": [
+        "Possessed"
+      ],
+      "artist_ids": [
+        "0ZEpcKtaM4ItvzHJCg5udc"
+      ],
+      "album": "Seven Churches",
+      "album_id": "3Odnpp1zUsv6Ab2R8iOqnd",
+      "album_release_date": "1985",
+      "duration_ms": 194666,
+      "isrc": "USSM11501501",
+      "spotify_url": "https://open.spotify.com/track/4BIxY4hmAvaJJBqGGxfHdJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27344bb51ac96f2a7bafab65577",
+        "https://i.scdn.co/image/ab67616d00001e0244bb51ac96f2a7bafab65577",
+        "https://i.scdn.co/image/ab67616d0000485144bb51ac96f2a7bafab65577"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6KB4wFWZ6QZ7WU741Wvboz",
+      "type": "track",
+      "title": "At Dawn They Sleep",
+      "artists": [
+        "Slayer"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk"
+      ],
+      "album": "Hell Awaits",
+      "album_id": "5g0QIKPHDAIVwiq03UeJpN",
+      "album_release_date": "1985-06-19",
+      "duration_ms": 377360,
+      "isrc": "USMBR1309924",
+      "spotify_url": "https://open.spotify.com/track/6KB4wFWZ6QZ7WU741Wvboz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735340c85cf8c382368ee63292",
+        "https://i.scdn.co/image/ab67616d00001e025340c85cf8c382368ee63292",
+        "https://i.scdn.co/image/ab67616d000048515340c85cf8c382368ee63292"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "32sQ2J49CEEoZVGoSHSmsd",
+      "type": "track",
+      "title": "Circle of the Tyrants",
+      "artists": [
+        "Celtic Frost"
+      ],
+      "artist_ids": [
+        "4ZISAmHmQUDCpv8xydqeKG"
+      ],
+      "album": "To Mega Therion",
+      "album_id": "0wJRO5fA0Xh47PBS6E7g9b",
+      "album_release_date": "1985-10-27",
+      "duration_ms": 276933,
+      "isrc": "DEA249918006",
+      "spotify_url": "https://open.spotify.com/track/32sQ2J49CEEoZVGoSHSmsd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27376029e0c6b09c23bad89c6c3",
+        "https://i.scdn.co/image/ab67616d00001e0276029e0c6b09c23bad89c6c3",
+        "https://i.scdn.co/image/ab67616d0000485176029e0c6b09c23bad89c6c3"
+      ],
+      "local": false
+    }
+  ]
+}

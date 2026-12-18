@@ -1,0 +1,139 @@
+{
+  "spotify_id": "0bXJ2IcJiAitDBYEGxtygl",
+  "name": "Deriva 033",
+  "description": "A cura de Il Rimanente ",
+  "spotify_url": "https://open.spotify.com/playlist/0bXJ2IcJiAitDBYEGxtygl",
+  "snapshot_id": "AAAAA2pqX4YbJBJ+55n2uDjkuga7tyWE",
+  "detected_at": "2026-12-18T01:43:53+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hardcore punk",
+    "avant-garde",
+    "crust punk",
+    "experimental",
+    "grindcore",
+    "mathcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4GizivkRCjX4cqZfFJmJfg",
+      "type": "track",
+      "title": "hopefully alone",
+      "artists": [
+        "septemberistheonlytimeidontthinkofyou"
+      ],
+      "artist_ids": [
+        "6Go3NbvoYrjs74biJvpPqd"
+      ],
+      "album": "hopefully alone",
+      "album_id": "4aYYSPC7hd2p87VsVoLINX",
+      "album_release_date": "2024-03-10",
+      "duration_ms": 163526,
+      "isrc": "QZHN42486046",
+      "spotify_url": "https://open.spotify.com/track/4GizivkRCjX4cqZfFJmJfg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aaacf85b2963c8b9a38889dd",
+        "https://i.scdn.co/image/ab67616d00001e02aaacf85b2963c8b9a38889dd",
+        "https://i.scdn.co/image/ab67616d00004851aaacf85b2963c8b9a38889dd"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4yic2Xl5XwwaVYprZjm47o",
+      "type": "track",
+      "title": "Mersmak",
+      "artists": [
+        "LÜT"
+      ],
+      "artist_ids": [
+        "0883sihqyDtxTAYgF0fVJb"
+      ],
+      "album": "Mersmak",
+      "album_id": "16OHKZrmSxWXkCuJXikxZ6",
+      "album_release_date": "2021-02-12",
+      "duration_ms": 204750,
+      "isrc": "NOCVC2072010",
+      "spotify_url": "https://open.spotify.com/track/4yic2Xl5XwwaVYprZjm47o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733348c8a1f07ff2b9f7a1e36e",
+        "https://i.scdn.co/image/ab67616d00001e023348c8a1f07ff2b9f7a1e36e",
+        "https://i.scdn.co/image/ab67616d000048513348c8a1f07ff2b9f7a1e36e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0o700FqVYCvzdCYXxfX92m",
+      "type": "track",
+      "title": "Friends & Traitors",
+      "artists": [
+        "Raised Fist"
+      ],
+      "artist_ids": [
+        "7ik758oYwkKmQtbZtAdOOm"
+      ],
+      "album": "Veil Of Ignorance",
+      "album_id": "484lz6QLeD1U3rICSF8P5H",
+      "album_release_date": "2009-09-08",
+      "duration_ms": 190960,
+      "isrc": "SEVHC0900016",
+      "spotify_url": "https://open.spotify.com/track/0o700FqVYCvzdCYXxfX92m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736d0047f5ac354e1572bc757e",
+        "https://i.scdn.co/image/ab67616d00001e026d0047f5ac354e1572bc757e",
+        "https://i.scdn.co/image/ab67616d000048516d0047f5ac354e1572bc757e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5thFRxAuZDghIjIT9urgwB",
+      "type": "track",
+      "title": "We Missed The Parade",
+      "artists": [
+        "Coilguns"
+      ],
+      "artist_ids": [
+        "02NSYcRNKSTchMm72ZigOH"
+      ],
+      "album": "Odd Love",
+      "album_id": "6Jz2cHNVR0LseJWSBcm7DR",
+      "album_release_date": "2024-11-22",
+      "duration_ms": 218082,
+      "isrc": "CHA012300173",
+      "spotify_url": "https://open.spotify.com/track/5thFRxAuZDghIjIT9urgwB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f516564a940e10e475b6b67",
+        "https://i.scdn.co/image/ab67616d00001e029f516564a940e10e475b6b67",
+        "https://i.scdn.co/image/ab67616d000048519f516564a940e10e475b6b67"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2OKZErYmIzKcwe2hBf7jYr",
+      "type": "track",
+      "title": "Wrong Hole",
+      "artists": [
+        "Child Abuse"
+      ],
+      "artist_ids": [
+        "5GOpQrxWCBgPNQsoAZnnDy"
+      ],
+      "album": "Child Abuse",
+      "album_id": "2Ylbf37vYN2uwPd52gdOr5",
+      "album_release_date": "2007-06-26",
+      "duration_ms": 212280,
+      "isrc": "US89R0730780",
+      "spotify_url": "https://open.spotify.com/track/2OKZErYmIzKcwe2hBf7jYr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a804ddaa93c9da0c2b48f5b5",
+        "https://i.scdn.co/image/ab67616d00001e02a804ddaa93c9da0c2b48f5b5",
+        "https://i.scdn.co/image/ab67616d00004851a804ddaa93c9da0c2b48f5b5"
+      ],
+      "local": false
+    }
+  ]
+}

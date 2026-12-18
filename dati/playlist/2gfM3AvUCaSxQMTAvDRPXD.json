@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2gfM3AvUCaSxQMTAvDRPXD",
+  "name": "Musicabbona - 7 x 7 - 2026 - 13",
+  "description": "A cura di Marco Salanitri",
+  "spotify_url": "https://open.spotify.com/playlist/2gfM3AvUCaSxQMTAvDRPXD",
+  "snapshot_id": "AAAADRWHVqEkeMcsBwAmHoyrw2Vrc+lG",
+  "detected_at": "2026-12-18T00:37:52+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative country",
+    "ambient",
+    "americana",
+    "british",
+    "classical",
+    "composer"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5wv7wOrDDSjJttWpiODH2E",
+      "type": "track",
+      "title": "Departure (Reflection)",
+      "artists": [
+        "Max Richter"
+      ],
+      "artist_ids": [
+        "2VZNmg4vCnew4Pavo8zDdW"
+      ],
+      "album": "The Leftovers: Season 1 (Music from the HBO Series)",
+      "album_id": "5GwkoBYQ4trQO34CZ6RQkg",
+      "album_release_date": "2014-12-02",
+      "duration_ms": 114184,
+      "isrc": "USNLR1400843",
+      "spotify_url": "https://open.spotify.com/track/5wv7wOrDDSjJttWpiODH2E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358ebfd9621b687d56309c8d0",
+        "https://i.scdn.co/image/ab67616d00001e0258ebfd9621b687d56309c8d0",
+        "https://i.scdn.co/image/ab67616d0000485158ebfd9621b687d56309c8d0"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0SEMoeZRhjSfBb7hicMMDS",
+      "type": "track",
+      "title": "Dying Breed",
+      "artists": [
+        "Marissa Nadler"
+      ],
+      "artist_ids": [
+        "5zjaF8JUdylMWrA7AVo3hJ"
+      ],
+      "album": "Songs III: Bird on the Water",
+      "album_id": "5Hij7PrKCR3aqxyhuYjFAI",
+      "album_release_date": "2007-03-12",
+      "duration_ms": 218866,
+      "isrc": "GBEWK0600042",
+      "spotify_url": "https://open.spotify.com/track/0SEMoeZRhjSfBb7hicMMDS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736a685dc01ca213812c153827",
+        "https://i.scdn.co/image/ab67616d00001e026a685dc01ca213812c153827",
+        "https://i.scdn.co/image/ab67616d000048516a685dc01ca213812c153827"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6lXTGkDn7tTNR38b7Spqgs",
+      "type": "track",
+      "title": "Ignore the Days",
+      "artists": [
+        "Micah P. Hinson"
+      ],
+      "artist_ids": [
+        "6M5FR3JkFFVDkgwtO6Vtz6"
+      ],
+      "album": "I Lie to You",
+      "album_id": "06RPPkSVWpY3n66N97WDI4",
+      "album_release_date": "2022-12-02",
+      "duration_ms": 209613,
+      "isrc": "ITC492200003",
+      "spotify_url": "https://open.spotify.com/track/6lXTGkDn7tTNR38b7Spqgs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3fce1051f8260750da4fd0c",
+        "https://i.scdn.co/image/ab67616d00001e02d3fce1051f8260750da4fd0c",
+        "https://i.scdn.co/image/ab67616d00004851d3fce1051f8260750da4fd0c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4PvSUAytT5lS5eRT6i2tDI",
+      "type": "track",
+      "title": "FAME",
+      "artists": [
+        "Simona Norato"
+      ],
+      "artist_ids": [
+        "53uNfhlPGXq7uNZG2RVHgB"
+      ],
+      "album": "ENIGMISTICA",
+      "album_id": "15JnoU2PQU9RoJrAJCAHXU",
+      "album_release_date": "2025-06-03",
+      "duration_ms": 343235,
+      "isrc": "ITSMR2500005",
+      "spotify_url": "https://open.spotify.com/track/4PvSUAytT5lS5eRT6i2tDI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273916019f32b9097bb891f0d71",
+        "https://i.scdn.co/image/ab67616d00001e02916019f32b9097bb891f0d71",
+        "https://i.scdn.co/image/ab67616d00004851916019f32b9097bb891f0d71"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1KO2CDSbDCICMBcSEw5esG",
+      "type": "track",
+      "title": "Easy",
+      "artists": [
+        "Prewn"
+      ],
+      "artist_ids": [
+        "1Sm5PqM25CcIBtKSvZz9iS"
+      ],
+      "album": "System",
+      "album_id": "4aweXXTsOD2Jx6XMGfLfru",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 236266,
+      "isrc": "USA2B2513859",
+      "spotify_url": "https://open.spotify.com/track/1KO2CDSbDCICMBcSEw5esG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd0a5f7ff3e6fb8e082cd92c",
+        "https://i.scdn.co/image/ab67616d00001e02bd0a5f7ff3e6fb8e082cd92c",
+        "https://i.scdn.co/image/ab67616d00004851bd0a5f7ff3e6fb8e082cd92c"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "02UcZYc9q7vacoYRRKTby7",
+      "type": "track",
+      "title": "Luci",
+      "artists": [
+        "Udde"
+      ],
+      "artist_ids": [
+        "358bzyyQbkRaYCtnPDaC8P"
+      ],
+      "album": "Diaspora",
+      "album_id": "1NvMA5jnvYCFXumTBEe8Ie",
+      "album_release_date": "2024-04-19",
+      "duration_ms": 215853,
+      "isrc": "ITVFP2300003",
+      "spotify_url": "https://open.spotify.com/track/02UcZYc9q7vacoYRRKTby7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738589888832ccae918d2b8f8b",
+        "https://i.scdn.co/image/ab67616d00001e028589888832ccae918d2b8f8b",
+        "https://i.scdn.co/image/ab67616d000048518589888832ccae918d2b8f8b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0d3nC49Qj013JBxeASEzv9",
+      "type": "track",
+      "title": "Inverno '96",
+      "artists": [
+        "AKA5HA"
+      ],
+      "artist_ids": [
+        "68OhnLZAssjyMJueiCX7jf"
+      ],
+      "album": "Rifiorirai",
+      "album_id": "0pqLGbB4xMIECxxQEMDpzQ",
+      "album_release_date": "2025-11-07",
+      "duration_ms": 206240,
+      "isrc": "ITFBO2500565",
+      "spotify_url": "https://open.spotify.com/track/0d3nC49Qj013JBxeASEzv9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273783c5b5e7b3a25f79b77619f",
+        "https://i.scdn.co/image/ab67616d00001e02783c5b5e7b3a25f79b77619f",
+        "https://i.scdn.co/image/ab67616d00004851783c5b5e7b3a25f79b77619f"
+      ],
+      "local": false
+    }
+  ]
+}

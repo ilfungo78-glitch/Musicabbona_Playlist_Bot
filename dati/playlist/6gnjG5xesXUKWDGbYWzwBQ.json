@@ -1,0 +1,211 @@
+{
+  "spotify_id": "6gnjG5xesXUKWDGbYWzwBQ",
+  "name": "Musicabbona - 7 x 7 - 2025/05/16",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/6gnjG5xesXUKWDGbYWzwBQ",
+  "snapshot_id": "AAAAFlC1KRr2nBfrjS+VFBU3OeRmOlAv",
+  "detected_at": "2026-12-18T01:26:39+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "afrobeat",
+    "drummer",
+    "electronic",
+    "funk",
+    "post-bop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5m3gRR1H92fBa5jOWkUFOe",
+      "type": "track",
+      "title": "Open the Gates",
+      "artists": [
+        "Irreversible Entanglements",
+        "Moor Mother"
+      ],
+      "artist_ids": [
+        "5XqyqoLZXA69lCNyBT3f89",
+        "4kANxfLenUobb7t5fHSrgA"
+      ],
+      "album": "Open the Gates",
+      "album_id": "04prhtrBuWTOWit3vnweII",
+      "album_release_date": "2021-11-12",
+      "duration_ms": 159093,
+      "isrc": "QM84B2149001",
+      "spotify_url": "https://open.spotify.com/track/5m3gRR1H92fBa5jOWkUFOe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac99d48a704c60e73e0b53cc",
+        "https://i.scdn.co/image/ab67616d00001e02ac99d48a704c60e73e0b53cc",
+        "https://i.scdn.co/image/ab67616d00004851ac99d48a704c60e73e0b53cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1mUpKQ4bAO6UfGYKDvAaNs",
+      "type": "track",
+      "title": "It Was All a Dream",
+      "artists": [
+        "Kofi Flexxx"
+      ],
+      "artist_ids": [
+        "1GTogjKZ0owFW5hEygpCiy"
+      ],
+      "album": "Flowers In The Dark",
+      "album_id": "2N6hNjqtXf9PimVTiKhMY8",
+      "album_release_date": "2023-09-01",
+      "duration_ms": 272640,
+      "isrc": "GX2432300072",
+      "spotify_url": "https://open.spotify.com/track/1mUpKQ4bAO6UfGYKDvAaNs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd541f0e1ce28159caabe39f",
+        "https://i.scdn.co/image/ab67616d00001e02bd541f0e1ce28159caabe39f",
+        "https://i.scdn.co/image/ab67616d00004851bd541f0e1ce28159caabe39f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3EkfsugYFJR5RVuPnC1aje",
+      "type": "track",
+      "title": "The land of lions",
+      "artists": [
+        "Cemento Atlantico"
+      ],
+      "artist_ids": [
+        "75mLxfyKPeBkmXEEAM3NlT"
+      ],
+      "album": "Dromomania",
+      "album_id": "0slf4uR5PXW7wWSfFOnOEx",
+      "album_release_date": "2024-06-21",
+      "duration_ms": 299640,
+      "isrc": "IT0SI2400004",
+      "spotify_url": "https://open.spotify.com/track/3EkfsugYFJR5RVuPnC1aje",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5fd084e30efc26d6490e765",
+        "https://i.scdn.co/image/ab67616d00001e02b5fd084e30efc26d6490e765",
+        "https://i.scdn.co/image/ab67616d00004851b5fd084e30efc26d6490e765"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2BK6cFk1utC4ZI3BnQC3eH",
+      "type": "track",
+      "title": "I Need A Modem",
+      "artists": [
+        "Khalab",
+        "Kasai Allstars"
+      ],
+      "artist_ids": [
+        "7y31SHFbPMfSy2pJbeYQI3",
+        "391GEzsFayFVG5aGEBkrtq"
+      ],
+      "album": "I Need A Modem",
+      "album_id": "3GmVK4P6rNCToh5Bg6rKEl",
+      "album_release_date": "2024-10-04",
+      "duration_ms": 229380,
+      "isrc": "ITTV52002197",
+      "spotify_url": "https://open.spotify.com/track/2BK6cFk1utC4ZI3BnQC3eH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273df465633391d9307130fc761",
+        "https://i.scdn.co/image/ab67616d00001e02df465633391d9307130fc761",
+        "https://i.scdn.co/image/ab67616d00004851df465633391d9307130fc761"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "76gCm37tYGt1d6z9iC4CHt",
+      "type": "track",
+      "title": "Shepherd Song",
+      "artists": [
+        "Keleketla!",
+        "Coldcut",
+        "Tony Allen",
+        "Nono Nkoane",
+        "Thabang Tabane",
+        "Gally Ngoveni",
+        "Sibusile Xaba",
+        "Afla Sackey",
+        "Antibalas"
+      ],
+      "artist_ids": [
+        "7jIuM7cuEe0bBfoNhISVXU",
+        "5wnhqlZzXIq8aO9awQO2ND",
+        "6JpZEemWmunccsrHXFUOgi",
+        "6U6mRi1Ggv5x8ZMMVkpyUm",
+        "2kJc29uqdxbvvH670LozXy",
+        "1E99VOe0iWh1CMVBJ17sf6",
+        "3UZ496XnQSGebDZ8jQqtIJ",
+        "6HbtkYhKlvY9R1m2PkW6YS",
+        "2KGF6IKZfVGCKfyqcNVGfh"
+      ],
+      "album": "Keleketla!",
+      "album_id": "0sqETr5mwDf494FaWzjnGD",
+      "album_release_date": "2020-07-03",
+      "duration_ms": 491920,
+      "isrc": "GBCFB2000141",
+      "spotify_url": "https://open.spotify.com/track/76gCm37tYGt1d6z9iC4CHt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c76412f82ca47a7c442d0be",
+        "https://i.scdn.co/image/ab67616d00001e029c76412f82ca47a7c442d0be",
+        "https://i.scdn.co/image/ab67616d000048519c76412f82ca47a7c442d0be"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2pKdE8YhzKRshWuQkolWlV",
+      "type": "track",
+      "title": "Hustle",
+      "artists": [
+        "Sons Of Kemet",
+        "Kojey Radical"
+      ],
+      "artist_ids": [
+        "3pvRbmrqOyFxB2Eext4Dki",
+        "1HMhQzj2QXxR40zGDdaK6y"
+      ],
+      "album": "Black To The Future",
+      "album_id": "6AfA0FZhzRTpjDDYHkCd5B",
+      "album_release_date": "2021-05-14",
+      "duration_ms": 318226,
+      "isrc": "USUM72023528",
+      "spotify_url": "https://open.spotify.com/track/2pKdE8YhzKRshWuQkolWlV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aef4108f0ee27c403c278970",
+        "https://i.scdn.co/image/ab67616d00001e02aef4108f0ee27c403c278970",
+        "https://i.scdn.co/image/ab67616d00004851aef4108f0ee27c403c278970"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1Y1Sy4TnKyBaWStIKDJ77r",
+      "type": "track",
+      "title": "Never (Lagos Never Gonna Be the Same)",
+      "artists": [
+        "Tony Allen",
+        "Hugh Masekela"
+      ],
+      "artist_ids": [
+        "6JpZEemWmunccsrHXFUOgi",
+        "1b3F5FI7TX4IWTNA4P1kWp"
+      ],
+      "album": "Rejoice",
+      "album_id": "2Boz0rJ8zfeoclEv7SHIFR",
+      "album_release_date": "2020-03-20",
+      "duration_ms": 233680,
+      "isrc": "GB5KW1903802",
+      "spotify_url": "https://open.spotify.com/track/1Y1Sy4TnKyBaWStIKDJ77r",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea92095599507f2b3959521f",
+        "https://i.scdn.co/image/ab67616d00001e02ea92095599507f2b3959521f",
+        "https://i.scdn.co/image/ab67616d00004851ea92095599507f2b3959521f"
+      ],
+      "local": false
+    }
+  ]
+}

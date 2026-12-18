@@ -1,0 +1,195 @@
+{
+  "spotify_id": "1GCAWPTlMiJ82LiQYYicAB",
+  "name": "Musicabbona - 7 x 7 - 2026 - 20*",
+  "description": "&quot;Tutto sbagliato&quot; a cura di Bartolo Mancuso",
+  "spotify_url": "https://open.spotify.com/playlist/1GCAWPTlMiJ82LiQYYicAB",
+  "snapshot_id": "AAAABUixeTLSsBNA0XQblPGBvO9svjIV",
+  "detected_at": "2026-12-18T00:20:11+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "political hip hop",
+    "rap",
+    "alternative rock",
+    "art pop",
+    "art rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1QEawl1rqliCYGdOnpI78v",
+      "type": "track",
+      "title": "Ho Fatto Un Sogno (intro)",
+      "artists": [
+        "Claver Gold"
+      ],
+      "artist_ids": [
+        "65U1A6j2pIHfZXLoitJFXz"
+      ],
+      "album": "La Migliore Stagione",
+      "album_id": "6Fn8UnTIOM12LpLniQA4wq",
+      "album_release_date": "2026-03-06",
+      "duration_ms": 157241,
+      "isrc": "IT2G32500103",
+      "spotify_url": "https://open.spotify.com/track/1QEawl1rqliCYGdOnpI78v",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eaa72857266589661265ed8b",
+        "https://i.scdn.co/image/ab67616d00001e02eaa72857266589661265ed8b",
+        "https://i.scdn.co/image/ab67616d00004851eaa72857266589661265ed8b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4JbyNMvp3BqVILVy4Bbevf",
+      "type": "track",
+      "title": "The Happy Dictator (feat. Sparks)",
+      "artists": [
+        "Gorillaz",
+        "Sparks"
+      ],
+      "artist_ids": [
+        "3AA28KZvwAUcZuOKwyblJQ",
+        "7pwjGKaqnfkvS7eQbHaqyH"
+      ],
+      "album": "The Mountain",
+      "album_id": "1RvJmGd47lKS4XMXs9j8hD",
+      "album_release_date": "2026-02-27",
+      "duration_ms": 284775,
+      "isrc": "QMDA72543804",
+      "spotify_url": "https://open.spotify.com/track/4JbyNMvp3BqVILVy4Bbevf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eeb01b41f48210d032d1b6a4",
+        "https://i.scdn.co/image/ab67616d00001e02eeb01b41f48210d032d1b6a4",
+        "https://i.scdn.co/image/ab67616d00004851eeb01b41f48210d032d1b6a4"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1r6oq0Rzg47EvcfOL3rD3d",
+      "type": "track",
+      "title": "H.O.O.D",
+      "artists": [
+        "KNEECAP"
+      ],
+      "artist_ids": [
+        "1ZVACPeq7ccGCoUXwtafUU"
+      ],
+      "album": "H.O.O.D",
+      "album_id": "1V9xR6bU6tOcfxPdWUzpZr",
+      "album_release_date": "2019-03-28",
+      "duration_ms": 181189,
+      "isrc": "QZES51993140",
+      "spotify_url": "https://open.spotify.com/track/1r6oq0Rzg47EvcfOL3rD3d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27313716121c78223005d67133a",
+        "https://i.scdn.co/image/ab67616d00001e0213716121c78223005d67133a",
+        "https://i.scdn.co/image/ab67616d0000485113716121c78223005d67133a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1q16Iq2inv82xQujN8QizL",
+      "type": "track",
+      "title": "Tutto sbagliato",
+      "artists": [
+        "Gente de Borgata",
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "5StCT44xlVkCFMf6K9iiBG",
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Manifesto",
+      "album_id": "5VxkFwhIs4FLmDcjOkdLzi",
+      "album_release_date": "2013-05-20",
+      "duration_ms": 325752,
+      "isrc": "ITAB21300102",
+      "spotify_url": "https://open.spotify.com/track/1q16Iq2inv82xQujN8QizL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a1c7e124718c7162a2dd3b5",
+        "https://i.scdn.co/image/ab67616d00001e028a1c7e124718c7162a2dd3b5",
+        "https://i.scdn.co/image/ab67616d000048518a1c7e124718c7162a2dd3b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7etLRNTfyR3zPZOch7qhgb",
+      "type": "track",
+      "title": "Tecnica e simbolica",
+      "artists": [
+        "Paolo Benvegnù"
+      ],
+      "artist_ids": [
+        "0CR0OfX747W6bUsIoRNdPg"
+      ],
+      "album": "È inutile parlare d'amore",
+      "album_id": "62lxxBIPdCmLU78MwZV5xq",
+      "album_release_date": "2024-01-12",
+      "duration_ms": 354066,
+      "isrc": "ITCV32310001",
+      "spotify_url": "https://open.spotify.com/track/7etLRNTfyR3zPZOch7qhgb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273556be1e2de2da87a7c4d8b5f",
+        "https://i.scdn.co/image/ab67616d00001e02556be1e2de2da87a7c4d8b5f",
+        "https://i.scdn.co/image/ab67616d00004851556be1e2de2da87a7c4d8b5f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6d9N7kFmqHwXtpLyjPNgfD",
+      "type": "track",
+      "title": "State Of The Union (STFU) [feat. DJ Premier]",
+      "artists": [
+        "Public Enemy",
+        "DJ Premier"
+      ],
+      "artist_ids": [
+        "6Mo9PoU6svvhgEum7wh2Nd",
+        "6GEykX11lQqp92UVOQQCC7"
+      ],
+      "album": "What You Gonna Do When The Grid Goes Down?",
+      "album_id": "5guHpNnWHHU1CyvpZCayee",
+      "album_release_date": "2020-09-25",
+      "duration_ms": 174893,
+      "isrc": "USUG12003237",
+      "spotify_url": "https://open.spotify.com/track/6d9N7kFmqHwXtpLyjPNgfD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e946b3b37b073afdc6abf1c9",
+        "https://i.scdn.co/image/ab67616d00001e02e946b3b37b073afdc6abf1c9",
+        "https://i.scdn.co/image/ab67616d00004851e946b3b37b073afdc6abf1c9"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7m6CU9IThsWtpmkgwvJ5qd",
+      "type": "track",
+      "title": "Non è un film (feat. Frankie hi-nrg mc)",
+      "artists": [
+        "Fiorella Mannoia",
+        "Frankie hi-nrg mc"
+      ],
+      "artist_ids": [
+        "5VxhGHbcuvqTLRUWzBUN8L",
+        "15tvxTXbemwnKQq1aRoPpI"
+      ],
+      "album": "Sud",
+      "album_id": "2knjFkhwohlRUP3vH21Nm4",
+      "album_release_date": "2012-01-24",
+      "duration_ms": 230893,
+      "isrc": "ITAK71200030",
+      "spotify_url": "https://open.spotify.com/track/7m6CU9IThsWtpmkgwvJ5qd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f473cfc00d981d03c07dfd15",
+        "https://i.scdn.co/image/ab67616d00001e02f473cfc00d981d03c07dfd15",
+        "https://i.scdn.co/image/ab67616d00004851f473cfc00d981d03c07dfd15"
+      ],
+      "local": false
+    }
+  ]
+}

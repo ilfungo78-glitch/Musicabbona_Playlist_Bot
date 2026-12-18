@@ -1,0 +1,139 @@
+{
+  "spotify_id": "1OjOA11EIkuUyZikezJtdv",
+  "name": "Deriva 009",
+  "description": "A cura di Tonino Mancuso aka Nessun Confine ",
+  "spotify_url": "https://open.spotify.com/playlist/1OjOA11EIkuUyZikezJtdv",
+  "snapshot_id": "AAAAB53Y4qEFq7WjXW3pW9gqqXuwc2ye",
+  "detected_at": "2026-12-18T01:50:23+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "thrash metal",
+    "metal",
+    "alternative metal",
+    "crossover thrash",
+    "hardcore punk",
+    "heavy metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1erRDf98WX0VllciGPYO1H",
+      "type": "track",
+      "title": "Arise",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Arise",
+      "album_id": "7hgWmH16eu70yqrg5Pc3SM",
+      "album_release_date": "1991-03-20",
+      "duration_ms": 198226,
+      "isrc": "NLA329780651",
+      "spotify_url": "https://open.spotify.com/track/1erRDf98WX0VllciGPYO1H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ee5427674e1b32a79f7567a",
+        "https://i.scdn.co/image/ab67616d00001e026ee5427674e1b32a79f7567a",
+        "https://i.scdn.co/image/ab67616d000048516ee5427674e1b32a79f7567a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3FZt8xX01DabrauZQ7Wsqu",
+      "type": "track",
+      "title": "Fascist Pig",
+      "artists": [
+        "Suicidal Tendencies"
+      ],
+      "artist_ids": [
+        "3WPKDlucMsXH6FC1XaclZC"
+      ],
+      "album": "Suicidal Tendencies",
+      "album_id": "4hLSbWJ8HL8MUfIwrTP2EO",
+      "album_release_date": "1983",
+      "duration_ms": 77933,
+      "isrc": "USA6P0800025",
+      "spotify_url": "https://open.spotify.com/track/3FZt8xX01DabrauZQ7Wsqu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff66248fdc73fb872acf7087",
+        "https://i.scdn.co/image/ab67616d00001e02ff66248fdc73fb872acf7087",
+        "https://i.scdn.co/image/ab67616d00004851ff66248fdc73fb872acf7087"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3qDb7O2ApcoVW6ZBgh34Nj",
+      "type": "track",
+      "title": "Sulla Mia Strada",
+      "artists": [
+        "IN.SI.DIA"
+      ],
+      "artist_ids": [
+        "4Qohz0v5seZHrgwDWABMPB"
+      ],
+      "album": "Istinto E Rabbia",
+      "album_id": "68eUZOCqFKoK104WvuscLs",
+      "album_release_date": "1993-04-15",
+      "duration_ms": 377266,
+      "isrc": "ITUM72100576",
+      "spotify_url": "https://open.spotify.com/track/3qDb7O2ApcoVW6ZBgh34Nj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731136f81d6e2980df39ccb088",
+        "https://i.scdn.co/image/ab67616d00001e021136f81d6e2980df39ccb088",
+        "https://i.scdn.co/image/ab67616d000048511136f81d6e2980df39ccb088"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2cFnFAmwpnEZ2OJRx5OGco",
+      "type": "track",
+      "title": "Divine Intervention",
+      "artists": [
+        "Slayer"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk"
+      ],
+      "album": "Divine Intervention",
+      "album_id": "31pVN7QZwfWFo388SICgnd",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 333333,
+      "isrc": "USSM19400807",
+      "spotify_url": "https://open.spotify.com/track/2cFnFAmwpnEZ2OJRx5OGco",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e016deb9bb67313c357f036a",
+        "https://i.scdn.co/image/ab67616d00001e02e016deb9bb67313c357f036a",
+        "https://i.scdn.co/image/ab67616d00004851e016deb9bb67313c357f036a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1j77uAMgEtFOcycOwQCiLh",
+      "type": "track",
+      "title": "No Fronts",
+      "artists": [
+        "Dog Eat Dog"
+      ],
+      "artist_ids": [
+        "3K6gIioKTRy1TWaoJlHMgx"
+      ],
+      "album": "All Boro Kings",
+      "album_id": "09PxIIpRMqn6aMINUM5ty0",
+      "album_release_date": "1994",
+      "duration_ms": 276066,
+      "isrc": "NLA321089756",
+      "spotify_url": "https://open.spotify.com/track/1j77uAMgEtFOcycOwQCiLh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733fe4bd396ae8525f11f59dd5",
+        "https://i.scdn.co/image/ab67616d00001e023fe4bd396ae8525f11f59dd5",
+        "https://i.scdn.co/image/ab67616d000048513fe4bd396ae8525f11f59dd5"
+      ],
+      "local": false
+    }
+  ]
+}

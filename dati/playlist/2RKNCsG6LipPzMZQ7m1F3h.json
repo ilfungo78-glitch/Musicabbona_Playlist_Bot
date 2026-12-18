@@ -1,0 +1,193 @@
+{
+  "spotify_id": "2RKNCsG6LipPzMZQ7m1F3h",
+  "name": "Musicabbona - 7 x 7 - 2025/05/23",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/2RKNCsG6LipPzMZQ7m1F3h",
+  "snapshot_id": "AAAACeBjzOZ33ZbvcIpI1grcD/4TB0aL",
+  "detected_at": "2026-12-18T01:25:18+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "experimental",
+    "hip hop",
+    "uk",
+    "ambient",
+    "art rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6AwnFyD3ipazsvlgasiIMd",
+      "type": "track",
+      "title": "Best For You and Me",
+      "artists": [
+        "Helado Negro"
+      ],
+      "artist_ids": [
+        "69qhRLDvsWJOhWGXXQ0lQQ"
+      ],
+      "album": "PHASOR",
+      "album_id": "0iIfsqcMuRwzmseYvSZw9S",
+      "album_release_date": "2024-02-09",
+      "duration_ms": 185263,
+      "isrc": "GBAFL2300118",
+      "spotify_url": "https://open.spotify.com/track/6AwnFyD3ipazsvlgasiIMd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cdae80a73429b6936e40499c",
+        "https://i.scdn.co/image/ab67616d00001e02cdae80a73429b6936e40499c",
+        "https://i.scdn.co/image/ab67616d00004851cdae80a73429b6936e40499c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2oeo8OtV6rt1mzUkSNQ1Kc",
+      "type": "track",
+      "title": "Take Your Time",
+      "artists": [
+        "Mom Tudie",
+        "SAHRA",
+        "Quinn Oulton"
+      ],
+      "artist_ids": [
+        "1wd0PsPr7L269FkA1bVnA8",
+        "0afdCvcgScPqyciaOKoAR6",
+        "2lqAPLmP9BsHPymfa6UFO7"
+      ],
+      "album": "Take Your Time",
+      "album_id": "53bqxSpmrytWkS41QElMrD",
+      "album_release_date": "2020-11-20",
+      "duration_ms": 205091,
+      "isrc": "GBLFP2046242",
+      "spotify_url": "https://open.spotify.com/track/2oeo8OtV6rt1mzUkSNQ1Kc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27345922f32975bcccb15a53298",
+        "https://i.scdn.co/image/ab67616d00001e0245922f32975bcccb15a53298",
+        "https://i.scdn.co/image/ab67616d0000485145922f32975bcccb15a53298"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4Sea02kGrgnkveTYyGcanB",
+      "type": "track",
+      "title": "High Roller",
+      "artists": [
+        "The Soul Surfers"
+      ],
+      "artist_ids": [
+        "1UST9Gt4W7PFIPrBuxTMP8"
+      ],
+      "album": "High Roller",
+      "album_id": "57rhHlXP05os0x2KV0RqL6",
+      "album_release_date": "2024-02-09",
+      "duration_ms": 299003,
+      "isrc": "FR9W12365466",
+      "spotify_url": "https://open.spotify.com/track/4Sea02kGrgnkveTYyGcanB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730fde27447ebedce00954cdc7",
+        "https://i.scdn.co/image/ab67616d00001e020fde27447ebedce00954cdc7",
+        "https://i.scdn.co/image/ab67616d000048510fde27447ebedce00954cdc7"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6TuoOxs7MO09g4YlterINn",
+      "type": "track",
+      "title": "There's Something Wrong with Me",
+      "artists": [
+        "Son Lux"
+      ],
+      "artist_ids": [
+        "3kZdsaTYgaaolNxpnJ4iDe"
+      ],
+      "album": "Thunderbolts* (Original Motion Picture Soundtrack)",
+      "album_id": "5JTAY7hOUdzJx2GslB4nwc",
+      "album_release_date": "2025-04-30",
+      "duration_ms": 92321,
+      "isrc": "USHR12550584",
+      "spotify_url": "https://open.spotify.com/track/6TuoOxs7MO09g4YlterINn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff1e91752a8e5e88ef9d179b",
+        "https://i.scdn.co/image/ab67616d00001e02ff1e91752a8e5e88ef9d179b",
+        "https://i.scdn.co/image/ab67616d00004851ff1e91752a8e5e88ef9d179b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0Bsxc8a2nIkIJ1pDG99AUF",
+      "type": "track",
+      "title": "Vanishing Point",
+      "artists": [
+        "SUUNS"
+      ],
+      "artist_ids": [
+        "3UkN1XeK2D4wD4uhtJx4vb"
+      ],
+      "album": "The Breaks",
+      "album_id": "0Mnv2aEY3GFzanoZd0dPIN",
+      "album_release_date": "2024-09-06",
+      "duration_ms": 416690,
+      "isrc": "USJZA2445601",
+      "spotify_url": "https://open.spotify.com/track/0Bsxc8a2nIkIJ1pDG99AUF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aeb84f186b1be3eba8028920",
+        "https://i.scdn.co/image/ab67616d00001e02aeb84f186b1be3eba8028920",
+        "https://i.scdn.co/image/ab67616d00004851aeb84f186b1be3eba8028920"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1ymWIBQohoEYatOEsc1ddd",
+      "type": "track",
+      "title": "cosa rara",
+      "artists": [
+        "Lucrecia Dalt",
+        "David Sylvian"
+      ],
+      "artist_ids": [
+        "4LC4vkseYrSEDd6MjZvOO9",
+        "2oyWkw7sq99yqj12hVUHtw"
+      ],
+      "album": "cosa rara",
+      "album_id": "1xy9i26nM0All2eXb40a6m",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 228905,
+      "isrc": "US6PQ2500017",
+      "spotify_url": "https://open.spotify.com/track/1ymWIBQohoEYatOEsc1ddd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27371c5a89e02f8cc17b529c1d7",
+        "https://i.scdn.co/image/ab67616d00001e0271c5a89e02f8cc17b529c1d7",
+        "https://i.scdn.co/image/ab67616d0000485171c5a89e02f8cc17b529c1d7"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4KDtQE1QqEtkTbiCKhP7HK",
+      "type": "track",
+      "title": "Statue In The Square",
+      "artists": [
+        "Kae Tempest"
+      ],
+      "artist_ids": [
+        "1YcprGtF13BYCZQK9jYPEw"
+      ],
+      "album": "Know Yourself",
+      "album_id": "7nlEUHiivhC4V9mbmLcDdX",
+      "album_release_date": "2025-04-30",
+      "duration_ms": 174233,
+      "isrc": "GBUM72501058",
+      "spotify_url": "https://open.spotify.com/track/4KDtQE1QqEtkTbiCKhP7HK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c4518e9d7dd413fb916935e",
+        "https://i.scdn.co/image/ab67616d00001e023c4518e9d7dd413fb916935e",
+        "https://i.scdn.co/image/ab67616d000048513c4518e9d7dd413fb916935e"
+      ],
+      "local": false
+    }
+  ]
+}
