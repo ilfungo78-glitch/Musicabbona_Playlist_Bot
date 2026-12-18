@@ -66,6 +66,7 @@ jobs:
       - name: Installa dipendenze
         run: |
           pip install requests spotipy google-api-python-client google-auth-oauthlib tidalapi playwright
+          playwright install chromium
 
       - name: Ricrea file di configurazione, token e percorsi compatibili
         env:
@@ -105,12 +106,12 @@ jobs:
 
           mkdir -p Moduli/Qobuz/Dati
           [ -n "$QOBUZ_CONFIG_JSON" ] && printf '%s' "$QOBUZ_CONFIG_JSON" > Moduli/Qobuz/config.json
-          [ -n "$QOBUZ_SESSION_JSON" ] && printf '%s' "$QOBUZ_SESSION_JSON" > Moduli/Qobuz/Dati/session.json
-          echo "Byte scritti in Qobuz session.json: $(wc -c < Moduli/Qobuz/Dati/session.json 2>/dev/null || echo 0)"
+          [ -n "$QOBUZ_SESSION_JSON" ] && printf '%s' "$QOBUZ_SESSION_JSON" > Moduli/Qobuz/Dati/qobuz_session.json
+          echo "Byte scritti in qobuz_session.json: $(wc -c < Moduli/Qobuz/Dati/qobuz_session.json 2>/dev/null || echo 0)"
 
           mkdir -p Moduli/Amazon
           [ -n "$AMAZON_CHECKPOINT_JSON" ] && [ ! -e Moduli/Amazon/amazon_checkpoint.json ] && printf '%s' "$AMAZON_CHECKPOINT_JSON" > Moduli/Amazon/amazon_checkpoint.json
-          [ -n "$AMAZON_PLAYLISTS_MAP_JSON" ] && [ ! -e Moduli/Amazon/playlists_map.json ] && printf '%s' "$AMAZON_PLAYLISTS_MAP_JSON" > Moduli/Amazon/playlists_map.json
+          [ -n "$AMAZON_PLAYLISTS_MAP_JSON" ] && [ ! -e Moduli/Amazon/amazon_playlists_map.json ] && printf '%s' "$AMAZON_PLAYLISTS_MAP_JSON" > Moduli/Amazon/amazon_playlists_map.json
 
       - name: Esegui script scelto
         timeout-minutes: 240
@@ -167,7 +168,7 @@ jobs:
             Moduli/YouTube/dati/youtube_playlist_*.json \
             Moduli/YouTube/Dati/youtube_playlist_*.json \
             Moduli/Amazon/amazon_checkpoint.json \
-            Moduli/Amazon/playlists_map.json; do
+            Moduli/Amazon/amazon_playlists_map.json; do
             if [ -e "$path" ]; then
               mkdir -p "/tmp/save-cache/$(dirname "$path")"
               cp -r "$path" "/tmp/save-cache/$path"
