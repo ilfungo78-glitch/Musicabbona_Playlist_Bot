@@ -1802,6 +1802,18 @@ def main():
             user_data_dir=str(PROFILO_AMAZON),
             headless=False
         )
+        storage_state_path = os.path.join(os.path.dirname(__file__), "amazon_storage_state.json")
+        if os.path.exists(storage_state_path):
+            try:
+                import json
+                with open(storage_state_path, "r", encoding="utf-8") as f:
+                    stato = json.load(f)
+                cookies = stato.get("cookies", [])
+                if cookies:
+                    context.add_cookies(cookies)
+                    print(f"Caricati {len(cookies)} cookie da amazon_storage_state.json")
+            except Exception as e:
+                print(f"Avviso: impossibile caricare amazon_storage_state.json: {e}")
         page = (
             context.pages[0]
             if context.pages
