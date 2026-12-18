@@ -71,8 +71,12 @@ jobs:
         env:
           CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
           SPOTIFY_TOKEN_JSON: ${{ secrets.SPOTIFY_TOKEN_JSON }}
-          TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
           TIDAL_CONFIG_JSON: ${{ secrets.TIDAL_CONFIG_JSON }}
+          TIDAL_TOKENS_JSON: ${{ secrets.TIDAL_TOKENS_JSON }}
+          QOBUZ_CONFIG_JSON: ${{ secrets.QOBUZ_CONFIG_JSON }}
+          QOBUZ_SESSION_JSON: ${{ secrets.QOBUZ_SESSION_JSON }}
+          AMAZON_CHECKPOINT_JSON: ${{ secrets.AMAZON_CHECKPOINT_JSON }}
+          AMAZON_PLAYLISTS_MAP_JSON: ${{ secrets.AMAZON_PLAYLISTS_MAP_JSON }}
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_TOKEN_SCRITTURA_JSON: ${{ secrets.YOUTUBE_TOKEN_SCRITTURA_JSON }}
           GOOGLE_OAUTH_CLIENT_JSON: ${{ secrets.GOOGLE_OAUTH_CLIENT_JSON }}
@@ -90,13 +94,23 @@ jobs:
           printf '%s' "$GOOGLE_OAUTH_CLIENT_JSON" > google_oauth_client.json
           printf '%s' "$YOUTUBE_CANALE_JSON" > dati/youtube_canale.json
           printf '%s' "$YOUTUBE_CANALE_SCRITTURA_JSON" > dati/youtube_canale_scrittura.json
+
           mkdir -p Moduli/Tidal/Dati
-          printf '%s' "$TIDAL_CONFIG_JSON" > Moduli/Tidal/config.json
+          [ -n "$TIDAL_CONFIG_JSON" ] && printf '%s' "$TIDAL_CONFIG_JSON" > Moduli/Tidal/config.json
           printf '%s' "$TIDAL_TOKENS_JSON" > Moduli/Tidal/Dati/tokens.json
           echo "Byte scritti in tokens.json: $(wc -c < Moduli/Tidal/Dati/tokens.json)"
           python -c "import json; d=json.load(open('Moduli/Tidal/Dati/tokens.json', encoding='utf-8')); print('TIDAL JSON OK - chiavi:', sorted(d.keys()))"
           mkdir -p Moduli/Tidal/.venv/Scripts
           ln -sf "$(which python)" Moduli/Tidal/.venv/Scripts/python.exe
+
+          mkdir -p Moduli/Qobuz/Dati
+          [ -n "$QOBUZ_CONFIG_JSON" ] && printf '%s' "$QOBUZ_CONFIG_JSON" > Moduli/Qobuz/config.json
+          [ -n "$QOBUZ_SESSION_JSON" ] && printf '%s' "$QOBUZ_SESSION_JSON" > Moduli/Qobuz/Dati/session.json
+          echo "Byte scritti in Qobuz session.json: $(wc -c < Moduli/Qobuz/Dati/session.json 2>/dev/null || echo 0)"
+
+          mkdir -p Moduli/Amazon
+          [ -n "$AMAZON_CHECKPOINT_JSON" ] && [ ! -e Moduli/Amazon/amazon_checkpoint.json ] && printf '%s' "$AMAZON_CHECKPOINT_JSON" > Moduli/Amazon/amazon_checkpoint.json
+          [ -n "$AMAZON_PLAYLISTS_MAP_JSON" ] && [ ! -e Moduli/Amazon/playlists_map.json ] && printf '%s' "$AMAZON_PLAYLISTS_MAP_JSON" > Moduli/Amazon/playlists_map.json
 
       - name: Esegui script scelto
         timeout-minutes: 240
@@ -152,7 +166,8 @@ jobs:
             Moduli/YouTube/youtube_playlist_*.json \
             Moduli/YouTube/dati/youtube_playlist_*.json \
             Moduli/YouTube/Dati/youtube_playlist_*.json \
-            Moduli/Amazon/amazon_checkpoint.json; do
+            Moduli/Amazon/amazon_checkpoint.json \
+            Moduli/Amazon/playlists_map.json; do
             if [ -e "$path" ]; then
               mkdir -p "/tmp/save-cache/$(dirname "$path")"
               cp -r "$path" "/tmp/save-cache/$path"
