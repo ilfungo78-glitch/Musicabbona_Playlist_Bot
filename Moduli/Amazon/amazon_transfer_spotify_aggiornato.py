@@ -699,55 +699,75 @@ def cerca_candidati(page, titolo, artisti):
     titolo_norm_atteso = normalizza(titolo)
     titolo_base_atteso = normalizza(titolo_senza_feat(titolo))
 
-    for i in range(risultati.count()):
-        risultato = risultati.nth(i)
-        righe = filtra_righe_utili(risultato.inner_text().splitlines())
+    def raccogli_risultati(locator_risultati):
+        trovati = []
+        for i in range(locator_risultati.count()):
+            risultato = locator_risultati.nth(i)
+            righe = filtra_righe_utili(risultato.inner_text().splitlines())
 
-        link_traccia = risultato.locator('a[href*="/tracks/"]').first
-        testo_link = link_traccia.inner_text().strip() if link_traccia.count() > 0 else ""
-        aria_card = (risultato.get_attribute("aria-label") or "").strip()
+            link_traccia = risultato.locator('a[href*="/tracks/"]').first
+            testo_link = link_traccia.inner_text().strip() if link_traccia.count() > 0 else ""
+            aria_card = (risultato.get_attribute("aria-label") or "").strip()
 
-        fonti_testo = list(righe)
-        for extra in (testo_link, aria_card):
-            if extra and extra.casefold() not in {"brano", "song", "e", "explicit"}:
-                fonti_testo.append(extra)
+            fonti_testo = list(righe)
+            for extra in (testo_link, aria_card):
+                if extra and extra.casefold() not in {"brano", "song", "e", "explicit"}:
+                    fonti_testo.append(extra)
 
-        if not fonti_testo:
-            continue
+            if not fonti_testo:
+                continue
 
-        titolo_amazon = None
-        for r in fonti_testo:
-            r_pulito = pulisci_titolo_amazon(r, artista_principale)
-            r_norm = normalizza(r)
-            rp_norm = normalizza(r_pulito)
-            if (
-                r_norm in (titolo_norm_atteso, titolo_base_atteso)
-                or rp_norm in (titolo_norm_atteso, titolo_base_atteso)
-            ):
-                titolo_amazon = r_pulito
-                break
+            titolo_amazon = None
+            for r in fonti_testo:
+                r_pulito = pulisci_titolo_amazon(r, artista_principale)
+                r_norm = normalizza(r)
+                rp_norm = normalizza(r_pulito)
+                if (
+                    r_norm in (titolo_norm_atteso, titolo_base_atteso)
+                    or rp_norm in (titolo_norm_atteso, titolo_base_atteso)
+                ):
+                    titolo_amazon = r_pulito
+                    break
 
-        if not titolo_amazon:
-            titolo_amazon = pulisci_titolo_amazon(fonti_testo[0], artista_principale)
+            if not titolo_amazon:
+                titolo_amazon = pulisci_titolo_amazon(fonti_testo[0], artista_principale)
 
-        artista_trovato = next(
-            (
-                r for r in fonti_testo
-                if frase_presente(r, artista_principale)
-            ),
-            righe[1] if len(righe) > 1 else ""
-        )
+            artista_trovato = next(
+                (
+                    r for r in fonti_testo
+                    if frase_presente(r, artista_principale)
+                ),
+                righe[1] if len(righe) > 1 else ""
+            )
 
-        amazon_id, url = estrai_link_traccia(risultato)
+            amazon_id, url = estrai_link_traccia(risultato)
 
-        candidati.append({
-            "indice": i,
-            "titolo": titolo_amazon,
-            "artista": artista_trovato,
-            "testo": "\n".join(fonti_testo),
-            "id": amazon_id,
-            "url": url
-        })
+            trovati.append({
+                "indice": i,
+                "titolo": titolo_amazon,
+                "artista": artista_trovato,
+                "testo": "\n".join(fonti_testo),
+                "id": amazon_id,
+                "url": url
+            })
+        return trovati
+
+    candidati = raccogli_risultati(risultati)
+
+    if not candidati:
+        titolo_corto = titolo_senza_sottotitolo(titolo)
+        if titolo_corto and normalizza(titolo_corto) != normalizza(titolo):
+            query_fallback = f"{titolo_corto} {artista_principale}".strip()
+            print("RICERCA AMAZON (FALLBACK SENZA PARENTESI):", query_fallback)
+            ricerca.fill(query_fallback)
+            ricerca.press("Enter")
+            pausa(page, 4500)
+            chiudi_eventuale_modale(page)
+
+            risultati = page.locator(
+                '[data-testid="HorizontalItem,SearchResultsWidget_TopResults_TrackItem"]'
+            )
+            candidati = raccogli_risultati(risultati)
 
     return candidati
 
@@ -956,7 +976,13 @@ def risolvi_matching(page, brano, indice, totale):
         print("S           Salta questo brano")
         print("Q           Interrompi e conserva il checkpoint")
 
-        scelta = input("\nLa tua scelta: ").strip().casefold()
+        try:
+            scelta = input("\nLa tua scelta: ").strip().casefold()
+        except EOFError:
+            raise RuntimeError(
+                "Operazione interrotta volontariamente (EOF stdin). "
+                "Checkpoint conservato."
+            )
 
         if scelta == "q":
             raise RuntimeError(
@@ -1876,8 +1902,11 @@ def main():
             )
             print("\nOPERAZIONE TERMINATA.")
         finally:
-            if not auto_close:
-                input("\nPremi INVIO per chiudere il browser...")
+            if not auto_close and sys.stdin.isatty():
+                try:
+                    input("\nPremi INVIO per chiudere il browser...")
+                except EOFError:
+                    pass
             context.close()
 
 
