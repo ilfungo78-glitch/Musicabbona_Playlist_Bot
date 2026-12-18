@@ -20,7 +20,7 @@ on:
           - Moduli/Qobuz/qobuz_transfer_spotify.py
           - Moduli/Amazon/amazon_transfer_spotify_aggiornato.py
       nome_playlist:
-        description: "Nome esatto playlist Spotify (solo per musicabbona_playlist_youtube.py)"
+        description: "Nome esatto playlist Spotify (per YouTube, Tidal, Qobuz, Amazon)"
         required: false
         default: ""
         type: string
@@ -103,8 +103,9 @@ jobs:
           PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
         run: |
-          if [ "${{ github.event.inputs.modalita }}" = "musicabbona_playlist_youtube.py" ]; then
-            { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; } | python -u musicabbona_playlist_youtube.py
+          if [ -n "$NOME_PLAYLIST" ]; then
+            echo "Avvio automatico con playlist: $NOME_PLAYLIST"
+            { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; } | python -u ${{ github.event.inputs.modalita }}
           else
             python -u ${{ github.event.inputs.modalita }}
           fi
