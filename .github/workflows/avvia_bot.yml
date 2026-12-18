@@ -124,7 +124,7 @@ jobs:
         run: |
           if [ -n "$NOME_PLAYLIST" ]; then
             echo "Avvio automatico con playlist: $NOME_PLAYLIST"
-            { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; printf 'N\n'; } | python -u ${{ github.event.inputs.modalita }}
+            { printf '%s\n' "$NOME_PLAYLIST"; for i in $(seq 1 100); do echo "0"; done; printf 'N\n'; } | xvfb-run -a python -u ${{ github.event.inputs.modalita }}
           else
             xvfb-run -a python -u ${{ github.event.inputs.modalita }}
           fi
