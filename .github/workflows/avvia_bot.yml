@@ -114,7 +114,7 @@ jobs:
           [ -n "$AMAZON_CHECKPOINT_JSON" ] && [ ! -e Moduli/Amazon/amazon_checkpoint.json ] && printf '%s' "$AMAZON_CHECKPOINT_JSON" > Moduli/Amazon/amazon_checkpoint.json
           [ -n "$AMAZON_PLAYLISTS_MAP_JSON" ] && [ ! -e Moduli/Amazon/amazon_playlists_map.json ] && printf '%s' "$AMAZON_PLAYLISTS_MAP_JSON" > Moduli/Amazon/amazon_playlists_map.json
           [ -n "$AMAZON_STORAGE_STATE_JSON" ] && printf '%s' "$AMAZON_STORAGE_STATE_JSON" > Moduli/Amazon/amazon_storage_state.json
-       echo "Byte scritti in amazon_storage_state.json: $(wc -c < Moduli/Amazon/amazon_storage_state.json 2>/dev/null || echo 0)"
+          echo "Byte scritti in amazon_storage_state.json: $(wc -c < Moduli/Amazon/amazon_storage_state.json 2>/dev/null || echo 0)"
 
       - name: Esegui script scelto
         timeout-minutes: 240
