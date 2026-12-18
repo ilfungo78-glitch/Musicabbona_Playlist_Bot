@@ -1554,6 +1554,7 @@ def rimuovi_brani_estranei(
     print("\nRIMOZIONI E VERIFICA COMPLETATE.")
     return rimossi
 
+
 # ============================================================
 # SINCRONIZZAZIONE
 # ============================================================
@@ -1802,18 +1803,17 @@ def main():
             user_data_dir=str(PROFILO_AMAZON),
             headless=False
         )
-        storage_state_path = os.path.join(os.path.dirname(__file__), "amazon_storage_state.json")
-        if os.path.exists(storage_state_path):
+        storage_state_path = CARTELLA / "amazon_storage_state.json"
+        if storage_state_path.exists():
             try:
-                import json
-                with open(storage_state_path, "r", encoding="utf-8") as f:
-                    stato = json.load(f)
+                stato = json.loads(storage_state_path.read_text(encoding="utf-8"))
                 cookies = stato.get("cookies", [])
                 if cookies:
                     context.add_cookies(cookies)
                     print(f"Caricati {len(cookies)} cookie da amazon_storage_state.json")
             except Exception as e:
                 print(f"Avviso: impossibile caricare amazon_storage_state.json: {e}")
+
         page = (
             context.pages[0]
             if context.pages
