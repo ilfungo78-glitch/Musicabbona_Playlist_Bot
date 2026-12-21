@@ -1,0 +1,139 @@
+{
+  "spotify_id": "4FMO9coYvjOBh7T6Zn1Awo",
+  "name": "Deriva 023",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/4FMO9coYvjOBh7T6Zn1Awo",
+  "snapshot_id": "AAAAD9zLKqLnS33sXU2+6+VC12k1aw7r",
+  "detected_at": "2026-12-18T01:47:03+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "atmospheric sludge metal",
+    "post-metal",
+    "sludge metal",
+    "dark",
+    "english",
+    "hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "32geGRhZ0nRWOrs51ZaNem",
+      "type": "track",
+      "title": "Der Golem",
+      "artists": [
+        "Fantomas"
+      ],
+      "artist_ids": [
+        "43ltIj8NRBsmOEjDr5Sk10"
+      ],
+      "album": "The Director's Cut",
+      "album_id": "7aGphbVJSSDfbdxjsQYwV9",
+      "album_release_date": "2001-07-09",
+      "duration_ms": 158533,
+      "isrc": "USA371371783",
+      "spotify_url": "https://open.spotify.com/track/32geGRhZ0nRWOrs51ZaNem",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737311243299e2bffd098417c0",
+        "https://i.scdn.co/image/ab67616d00001e027311243299e2bffd098417c0",
+        "https://i.scdn.co/image/ab67616d000048517311243299e2bffd098417c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "01hcTFSG5Sy2x4UESz8aWo",
+      "type": "track",
+      "title": "Coleotteri",
+      "artists": [
+        "Bachi Da Pietra"
+      ],
+      "artist_ids": [
+        "17E3eee30nez6YfwVxhHzH"
+      ],
+      "album": "Quintale",
+      "album_id": "2rWs38gmRLEsd506aLSJMe",
+      "album_release_date": "2013-01-08",
+      "duration_ms": 144413,
+      "isrc": "ITP841200121",
+      "spotify_url": "https://open.spotify.com/track/01hcTFSG5Sy2x4UESz8aWo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b4e1cb017ef514b0530e665",
+        "https://i.scdn.co/image/ab67616d00001e023b4e1cb017ef514b0530e665",
+        "https://i.scdn.co/image/ab67616d000048513b4e1cb017ef514b0530e665"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6n5v74agDES17FhlqZnvWg",
+      "type": "track",
+      "title": "Love Is Not Enough",
+      "artists": [
+        "Converge"
+      ],
+      "artist_ids": [
+        "7kHzfxMLtVHHb523s43rY1"
+      ],
+      "album": "Love Is Not Enough",
+      "album_id": "1ZiHuZUECf9saUhmv8vYxm",
+      "album_release_date": "2026-02-13",
+      "duration_ms": 142182,
+      "isrc": "USEP42542001",
+      "spotify_url": "https://open.spotify.com/track/6n5v74agDES17FhlqZnvWg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734576b3c0d15b1200011f1dea",
+        "https://i.scdn.co/image/ab67616d00001e024576b3c0d15b1200011f1dea",
+        "https://i.scdn.co/image/ab67616d000048514576b3c0d15b1200011f1dea"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0J1BHlOa4G9PVwjrgDOsLs",
+      "type": "track",
+      "title": "Mirror Deep",
+      "artists": [
+        "Neurosis"
+      ],
+      "artist_ids": [
+        "1KHydwFySZY3YcWyo2q2dF"
+      ],
+      "album": "An Undying Love for a Burning World",
+      "album_id": "0RgxfKNGhyiKlbkO4DO5rR",
+      "album_release_date": "2026-03-20",
+      "duration_ms": 339501,
+      "isrc": "US4JA2613802",
+      "spotify_url": "https://open.spotify.com/track/0J1BHlOa4G9PVwjrgDOsLs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd767c768b96b538e09be7af",
+        "https://i.scdn.co/image/ab67616d00001e02bd767c768b96b538e09be7af",
+        "https://i.scdn.co/image/ab67616d00004851bd767c768b96b538e09be7af"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5PicWccABB6u19lRuMgqid",
+      "type": "track",
+      "title": "Cold Burn",
+      "artists": [
+        "Cult Of Luna"
+      ],
+      "artist_ids": [
+        "7E7fJJpdVgr1F3pfAfRtHe"
+      ],
+      "album": "The Long Road North",
+      "album_id": "0mFOKK4EHSie3Hu1bhOiIB",
+      "album_release_date": "2022-02-11",
+      "duration_ms": 581089,
+      "isrc": "USMBR2215131",
+      "spotify_url": "https://open.spotify.com/track/5PicWccABB6u19lRuMgqid",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb5073d510b7ffd347a78e7d",
+        "https://i.scdn.co/image/ab67616d00001e02bb5073d510b7ffd347a78e7d",
+        "https://i.scdn.co/image/ab67616d00004851bb5073d510b7ffd347a78e7d"
+      ],
+      "local": false
+    }
+  ]
+}

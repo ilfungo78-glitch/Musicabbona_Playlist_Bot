@@ -1,0 +1,189 @@
+{
+  "spotify_id": "45x4u3hJVa2mqjSDWbzIUD",
+  "name": "Musicabbona - 7 x 7 - 2026 - 40",
+  "description": "A cura di Mata",
+  "spotify_url": "https://open.spotify.com/playlist/45x4u3hJVa2mqjSDWbzIUD",
+  "snapshot_id": "AAAACSntf3KdRAzmWxuk8F8Ict10svMr",
+  "detected_at": "2026-12-18T00:04:22+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "classic pop and rock",
+    "dark wave",
+    "gothic rock",
+    "new wave",
+    "post-industrial"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3iwYdyGM8Ib75ZV2pGEjZx",
+      "type": "track",
+      "title": "ashes",
+      "artists": [
+        "Iosonouncane"
+      ],
+      "artist_ids": [
+        "1njdH9zjRnlM561mWqEocW"
+      ],
+      "album": "Qui noi cadiamo verso il fondo gelido (Concerti 2021 - 22)",
+      "album_id": "3f873q5K45Y0RWe9qHKehY",
+      "album_release_date": "2023-11-10",
+      "duration_ms": 431000,
+      "isrc": "ITM382300267",
+      "spotify_url": "https://open.spotify.com/track/3iwYdyGM8Ib75ZV2pGEjZx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273420df428df6cc7e6c12d6104",
+        "https://i.scdn.co/image/ab67616d00001e02420df428df6cc7e6c12d6104",
+        "https://i.scdn.co/image/ab67616d00004851420df428df6cc7e6c12d6104"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6uCOKye1pevPHRfcHLgztr",
+      "type": "track",
+      "title": "Metropolitana ore 9 e 30",
+      "artists": [
+        "Diaframma"
+      ],
+      "artist_ids": [
+        "7Ij7JYPkWzIf5OOuLwD87L"
+      ],
+      "album": "Il ritorno dei desideri",
+      "album_id": "6OYom7PFUPO0XRyjEK5ygc",
+      "album_release_date": "2007-03-25",
+      "duration_ms": 106083,
+      "isrc": "IT0680700243",
+      "spotify_url": "https://open.spotify.com/track/6uCOKye1pevPHRfcHLgztr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bcfdfa3ce3500a3251c4548f",
+        "https://i.scdn.co/image/ab67616d00001e02bcfdfa3ce3500a3251c4548f",
+        "https://i.scdn.co/image/ab67616d00004851bcfdfa3ce3500a3251c4548f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7FLt6SkjRi9pQM0HrtJ9KH",
+      "type": "track",
+      "title": "Potevamo fare schifo insieme",
+      "artists": [
+        "SARAFINE"
+      ],
+      "artist_ids": [
+        "6uejEU9tKd16IvCqvf2n5E"
+      ],
+      "album": "Potevamo fare schifo insieme",
+      "album_id": "6UGIlKxUZ8B4Kywp2BrB0E",
+      "album_release_date": "2026-03-27",
+      "duration_ms": 205405,
+      "isrc": "ITM2O2600001",
+      "spotify_url": "https://open.spotify.com/track/7FLt6SkjRi9pQM0HrtJ9KH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c69b5462ee97a8ed57827c4a",
+        "https://i.scdn.co/image/ab67616d00001e02c69b5462ee97a8ed57827c4a",
+        "https://i.scdn.co/image/ab67616d00004851c69b5462ee97a8ed57827c4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2BQSf5RPIcnhH5hRcTjfwR",
+      "type": "track",
+      "title": "Vieni Un Po' Qui",
+      "artists": [
+        "WOW"
+      ],
+      "artist_ids": [
+        "5qyumCqWsZNeyFaGF47R4i"
+      ],
+      "album": "Come La Notte",
+      "album_id": "1USRl11TSztNRdPvnGqvQd",
+      "album_release_date": "2019-08-30",
+      "duration_ms": 217000,
+      "isrc": "GB9TP1900724",
+      "spotify_url": "https://open.spotify.com/track/2BQSf5RPIcnhH5hRcTjfwR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735c1eed75091d4f894cdf5abc",
+        "https://i.scdn.co/image/ab67616d00001e025c1eed75091d4f894cdf5abc",
+        "https://i.scdn.co/image/ab67616d000048515c1eed75091d4f894cdf5abc"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0JI9WKbgoyqJD4rl8rDZwd",
+      "type": "track",
+      "title": "Torna con me",
+      "artists": [
+        "Gianni Maroccolo",
+        "Claudio Rocchi"
+      ],
+      "artist_ids": [
+        "1ttr0riLWeHZ27NDV066ut",
+        "3GkQYqqevVe77z4LPLXNp7"
+      ],
+      "album": "VDB23 / Nulla è andato perso",
+      "album_id": "0rvZOffOX7JN9SGWaRwH31",
+      "album_release_date": "2015-01-13",
+      "duration_ms": 412066,
+      "isrc": "ITOOJ1400294",
+      "spotify_url": "https://open.spotify.com/track/0JI9WKbgoyqJD4rl8rDZwd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed20b462dbd6b99036160004",
+        "https://i.scdn.co/image/ab67616d00001e02ed20b462dbd6b99036160004",
+        "https://i.scdn.co/image/ab67616d00004851ed20b462dbd6b99036160004"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1jdYgNwQCvGxLBXtTGeX8d",
+      "type": "track",
+      "title": "SABATO",
+      "artists": [
+        "BLUEM"
+      ],
+      "artist_ids": [
+        "1eFOTBAGM0w0SH7jnTYSd1"
+      ],
+      "album": "NOTTE",
+      "album_id": "3P4R9wEDLRklb8orcmK8Fg",
+      "album_release_date": "2021-05-28",
+      "duration_ms": 100161,
+      "isrc": "ITA642100013",
+      "spotify_url": "https://open.spotify.com/track/1jdYgNwQCvGxLBXtTGeX8d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736bad8f1b9fc3007888c76806",
+        "https://i.scdn.co/image/ab67616d00001e026bad8f1b9fc3007888c76806",
+        "https://i.scdn.co/image/ab67616d000048516bad8f1b9fc3007888c76806"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4VfyhshOj7k8lou3zA0OK6",
+      "type": "track",
+      "title": "Valterchiari",
+      "artists": [
+        "Flavio Giurato"
+      ],
+      "artist_ids": [
+        "443KXEmYfRbNAvvxNDEEt6"
+      ],
+      "album": "Il tuffatore",
+      "album_id": "2YqXE02FGMovD6wagYvoyd",
+      "album_release_date": "1982",
+      "duration_ms": 219200,
+      "isrc": "ITR008200291",
+      "spotify_url": "https://open.spotify.com/track/4VfyhshOj7k8lou3zA0OK6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a37076c7a9fdca5dfbbb5090",
+        "https://i.scdn.co/image/ab67616d00001e02a37076c7a9fdca5dfbbb5090",
+        "https://i.scdn.co/image/ab67616d00004851a37076c7a9fdca5dfbbb5090"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "10lBgpw2kqtnqLQncYYEHI",
+  "name": "Musicabbona - 7 x 7 - 2025/11/28",
+  "description": "A cura di Antonio Carcione ",
+  "spotify_url": "https://open.spotify.com/playlist/10lBgpw2kqtnqLQncYYEHI",
+  "snapshot_id": "AAAACaV8M3qK+rtAGe2pUHR6xPKj8XHF",
+  "detected_at": "2026-12-18T01:18:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "art rock",
+    "rock",
+    "alternative rock",
+    "pop",
+    "post-punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1ZgMsA55GIY7ICkQh5MILA",
+      "type": "track",
+      "title": "Space Song",
+      "artists": [
+        "Beach House"
+      ],
+      "artist_ids": [
+        "56ZTgzPBDge0OvCGgMO3OY"
+      ],
+      "album": "Depression Cherry",
+      "album_id": "4SkZTSXdPpzTbf6C0m1UKv",
+      "album_release_date": "2015-08-28",
+      "duration_ms": 320466,
+      "isrc": "USSUB1512203",
+      "spotify_url": "https://open.spotify.com/track/1ZgMsA55GIY7ICkQh5MILA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1430224d631eaa5954f13c9",
+        "https://i.scdn.co/image/ab67616d00001e02d1430224d631eaa5954f13c9",
+        "https://i.scdn.co/image/ab67616d00004851d1430224d631eaa5954f13c9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6Ipvys1H997fXyAl4NbKBj",
+      "type": "track",
+      "title": "It’s a Crime I Never Told You About the Diamonds in Your Eyes",
+      "artists": [
+        "The Black Heart Procession"
+      ],
+      "artist_ids": [
+        "2lnVaJjmDvrFi3Pyf1sGxI"
+      ],
+      "album": "2",
+      "album_id": "0U9IJBT1sBaIU4DExzH76v",
+      "album_release_date": "1999-05-18",
+      "duration_ms": 209400,
+      "isrc": "USTG39919408",
+      "spotify_url": "https://open.spotify.com/track/6Ipvys1H997fXyAl4NbKBj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737e6d636761a0408ee03a3a5e",
+        "https://i.scdn.co/image/ab67616d00001e027e6d636761a0408ee03a3a5e",
+        "https://i.scdn.co/image/ab67616d000048517e6d636761a0408ee03a3a5e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6zc0b2JM2M9DKMuLQ1XCRK",
+      "type": "track",
+      "title": "Yet Again",
+      "artists": [
+        "Grizzly Bear"
+      ],
+      "artist_ids": [
+        "2Jv5eshHtLycR6R8KQCdc4"
+      ],
+      "album": "Shields",
+      "album_id": "4whHK0lCoTKit2dkPB2nPX",
+      "album_release_date": "2012-09-17",
+      "duration_ms": 318423,
+      "isrc": "GBBPW1200144",
+      "spotify_url": "https://open.spotify.com/track/6zc0b2JM2M9DKMuLQ1XCRK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319d2045999450f0d01bba0e0",
+        "https://i.scdn.co/image/ab67616d00001e0219d2045999450f0d01bba0e0",
+        "https://i.scdn.co/image/ab67616d0000485119d2045999450f0d01bba0e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2Cvfaw7L8sBwc0fsEZaQfb",
+      "type": "track",
+      "title": "Instant Street - Remastered",
+      "artists": [
+        "dEUS"
+      ],
+      "artist_ids": [
+        "3zMir00BoCKhwNTjlT61KN"
+      ],
+      "album": "The Ideal Crash (20th Anniversary Edition)",
+      "album_id": "79P1fME5LU1x12oAfp3eTp",
+      "album_release_date": "1999-05-03",
+      "duration_ms": 375346,
+      "isrc": "BEUM71900026",
+      "spotify_url": "https://open.spotify.com/track/2Cvfaw7L8sBwc0fsEZaQfb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ef80722e141b3430e476b1b",
+        "https://i.scdn.co/image/ab67616d00001e024ef80722e141b3430e476b1b",
+        "https://i.scdn.co/image/ab67616d000048514ef80722e141b3430e476b1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0HqSDUbwhv5h3XSsFHdSQF",
+      "type": "track",
+      "title": "All Being Fine",
+      "artists": [
+        "King Hannah"
+      ],
+      "artist_ids": [
+        "7t00AYOoiQrcgNlpTkNer6"
+      ],
+      "album": "I'm Not Sorry, I Was Just Being Me",
+      "album_id": "42anHsnzFORglZyMr9udzN",
+      "album_release_date": "2022-02-25",
+      "duration_ms": 209603,
+      "isrc": "DED622200022",
+      "spotify_url": "https://open.spotify.com/track/0HqSDUbwhv5h3XSsFHdSQF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db9271ae7f09dc44f078cf4e",
+        "https://i.scdn.co/image/ab67616d00001e02db9271ae7f09dc44f078cf4e",
+        "https://i.scdn.co/image/ab67616d00004851db9271ae7f09dc44f078cf4e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "15tCr1lkfX2dh6Tm8Yzvg2",
+      "type": "track",
+      "title": "Edie's Dream",
+      "artists": [
+        "SUUNS"
+      ],
+      "artist_ids": [
+        "3UkN1XeK2D4wD4uhtJx4vb"
+      ],
+      "album": "Images du Futur",
+      "album_id": "472prwxruJU9j0L7BVy7Fq",
+      "album_release_date": "2013-03-05",
+      "duration_ms": 261186,
+      "isrc": "US38W1326005",
+      "spotify_url": "https://open.spotify.com/track/15tCr1lkfX2dh6Tm8Yzvg2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b2725762d38e376d21e6146b",
+        "https://i.scdn.co/image/ab67616d00001e02b2725762d38e376d21e6146b",
+        "https://i.scdn.co/image/ab67616d00004851b2725762d38e376d21e6146b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1xQ5HGo6FWq2dvpGUlN91m",
+      "type": "track",
+      "title": "JC",
+      "artists": [
+        "Sonic Youth"
+      ],
+      "artist_ids": [
+        "5UqTO8smerMvxHYA5xsXb6"
+      ],
+      "album": "Dirty",
+      "album_id": "05Zo2yt4reflRVNXFOYxDD",
+      "album_release_date": "1992",
+      "duration_ms": 243200,
+      "isrc": "USGF19948513",
+      "spotify_url": "https://open.spotify.com/track/1xQ5HGo6FWq2dvpGUlN91m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357fa1aac612a130fd53f9973",
+        "https://i.scdn.co/image/ab67616d00001e0257fa1aac612a130fd53f9973",
+        "https://i.scdn.co/image/ab67616d0000485157fa1aac612a130fd53f9973"
+      ],
+      "local": false
+    }
+  ]
+}

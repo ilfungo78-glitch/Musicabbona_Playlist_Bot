@@ -1,0 +1,189 @@
+{
+  "spotify_id": "2PJvsmJM7dS4xqMYOsBbRK",
+  "name": "Musicabbona - 7 x 7 - 2026 - 59*",
+  "description": "A cura di Benny Recupero",
+  "spotify_url": "https://open.spotify.com/playlist/2PJvsmJM7dS4xqMYOsBbRK",
+  "snapshot_id": "AAAAC4WkEKst01UPR87UgAk/8PyYEqJG",
+  "detected_at": "2026-12-17T23:41:36+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "alternative rock",
+    "art punk",
+    "conscious hip hop",
+    "cowpunk",
+    "dance"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2hpeVRwoGB50ondgLmzVtj",
+      "type": "track",
+      "title": "Abandoned Space",
+      "artists": [
+        "TAKEO WATANABE"
+      ],
+      "artist_ids": [
+        "4pCPzZxGdh26yGG0Ezvmzl"
+      ],
+      "album": "Piece of My Scape",
+      "album_id": "6mC8qsTSCoC7HnIFjBnNTu",
+      "album_release_date": "2025-03-19",
+      "duration_ms": 277000,
+      "isrc": "QZZ7K2467233",
+      "spotify_url": "https://open.spotify.com/track/2hpeVRwoGB50ondgLmzVtj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27356696dc50270bd0c0c102f12",
+        "https://i.scdn.co/image/ab67616d00001e0256696dc50270bd0c0c102f12",
+        "https://i.scdn.co/image/ab67616d0000485156696dc50270bd0c0c102f12"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2eBS4bvmIIijFthRHbM1SX",
+      "type": "track",
+      "title": "PRODUCT",
+      "artists": [
+        "Denzel Curry",
+        "Kenny Beats"
+      ],
+      "artist_ids": [
+        "6fxyWrfmjcbj5d12gXeiNV",
+        "1rHOtdmGNr5vcYNw5v7QGC"
+      ],
+      "album": "ii",
+      "album_id": "4yO2uzc6AgadKUtGIBCZwK",
+      "album_release_date": "2026-08-21",
+      "duration_ms": 165156,
+      "isrc": "USC4R2667135",
+      "spotify_url": "https://open.spotify.com/track/2eBS4bvmIIijFthRHbM1SX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e33108f47dbaec59793f0932",
+        "https://i.scdn.co/image/ab67616d00001e02e33108f47dbaec59793f0932",
+        "https://i.scdn.co/image/ab67616d00004851e33108f47dbaec59793f0932"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6VliewH4TM7jVPXH3e1aVj",
+      "type": "track",
+      "title": "The Cognitive Trade-Off Hypothesis",
+      "artists": [
+        "Viagra Boys"
+      ],
+      "artist_ids": [
+        "2nAKP6etu8wXNnezKXgqgg"
+      ],
+      "album": "Cave World",
+      "album_id": "2IC2TP7bnwkfl56vjabLQt",
+      "album_release_date": "2022-07-08",
+      "duration_ms": 235657,
+      "isrc": "SE5AJ2201626",
+      "spotify_url": "https://open.spotify.com/track/6VliewH4TM7jVPXH3e1aVj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f77d64b0ee2dc42b32606faa",
+        "https://i.scdn.co/image/ab67616d00001e02f77d64b0ee2dc42b32606faa",
+        "https://i.scdn.co/image/ab67616d00004851f77d64b0ee2dc42b32606faa"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2ww4JXJolWV7DmC5PFfZyu",
+      "type": "track",
+      "title": "Wild International",
+      "artists": [
+        "One Day As A Lion"
+      ],
+      "artist_ids": [
+        "6cQ3KWVz7xm7TrML8XxgsW"
+      ],
+      "album": "One Day As A Lion EP",
+      "album_id": "7psU9a3jNf5P2aQSHS2RKD",
+      "album_release_date": "2008-07-22",
+      "duration_ms": 227760,
+      "isrc": "USEP40810101",
+      "spotify_url": "https://open.spotify.com/track/2ww4JXJolWV7DmC5PFfZyu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731f33b8fc39557868be810cce",
+        "https://i.scdn.co/image/ab67616d00001e021f33b8fc39557868be810cce",
+        "https://i.scdn.co/image/ab67616d000048511f33b8fc39557868be810cce"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4Z733kiVJo5a7wG82vFC2Z",
+      "type": "track",
+      "title": "DOPAMINE",
+      "artists": [
+        "Weval"
+      ],
+      "artist_ids": [
+        "12tZvy2xFpWSkuJ3FsfisZ"
+      ],
+      "album": "CHOROPHOBIA",
+      "album_id": "3Hqy5F2Bny4NmVvc40XN69",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 169721,
+      "isrc": "GBCFB2500104",
+      "spotify_url": "https://open.spotify.com/track/4Z733kiVJo5a7wG82vFC2Z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb41cdbe91bcba7d554472f7",
+        "https://i.scdn.co/image/ab67616d00001e02fb41cdbe91bcba7d554472f7",
+        "https://i.scdn.co/image/ab67616d00004851fb41cdbe91bcba7d554472f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "03dy9pZACdtqDUa2SVO4sp",
+      "type": "track",
+      "title": "Not Quite Dead",
+      "artists": [
+        "Submerse"
+      ],
+      "artist_ids": [
+        "6iNVICWoG8BfqoyejEQdpF"
+      ],
+      "album": "Sierra / Not Quite Dead",
+      "album_id": "6Y5mjFpbY3TJSEwOpXNSyK",
+      "album_release_date": "2026-08-28",
+      "duration_ms": 295272,
+      "isrc": "QT6HJ2665902",
+      "spotify_url": "https://open.spotify.com/track/03dy9pZACdtqDUa2SVO4sp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738b01e4cc3c0f816efac038ee",
+        "https://i.scdn.co/image/ab67616d00001e028b01e4cc3c0f816efac038ee",
+        "https://i.scdn.co/image/ab67616d000048518b01e4cc3c0f816efac038ee"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "36RoYnIrTMBV4H3DTDXFFW",
+      "type": "track",
+      "title": "Just Saw Johnny",
+      "artists": [
+        "4am Kru"
+      ],
+      "artist_ids": [
+        "7nrVhzPUJsigF7rt9BL9jQ"
+      ],
+      "album": "Incognito Rhythm",
+      "album_id": "7t8oxzwG13zdupLmm0Cwix",
+      "album_release_date": "2024-09-12",
+      "duration_ms": 223527,
+      "isrc": "NLCK42214288",
+      "spotify_url": "https://open.spotify.com/track/36RoYnIrTMBV4H3DTDXFFW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273670c62cadcad1bef84f4fa49",
+        "https://i.scdn.co/image/ab67616d00001e02670c62cadcad1bef84f4fa49",
+        "https://i.scdn.co/image/ab67616d00004851670c62cadcad1bef84f4fa49"
+      ],
+      "local": false
+    }
+  ]
+}

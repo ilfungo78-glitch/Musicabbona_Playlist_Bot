@@ -1,0 +1,211 @@
+{
+  "spotify_id": "2seEzDduvpUCOq3d2VxP23",
+  "name": "Musicabbona - 7 x 7 - 2026 - 72*",
+  "description": "A cura di Salvatore Parrocchiale",
+  "spotify_url": "https://open.spotify.com/playlist/2seEzDduvpUCOq3d2VxP23",
+  "snapshot_id": "AAAACipiujLL/xp0Ddr80QxT2gFIo73W",
+  "detected_at": "2026-12-17T23:26:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "rock",
+    "alternative rock",
+    "electro",
+    "garage rock",
+    "indie rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6Kztn0wQkut1bnvxzzPZgB",
+      "type": "track",
+      "title": "Now We Can't Be Friends - Stephen and Gillian The Other Two from New Order Extended Remix",
+      "artists": [
+        "Bloc Party",
+        "New Order"
+      ],
+      "artist_ids": [
+        "3MM8mtgFzaEJsqbjZBSsHJ",
+        "0yNLKJebCb8Aueb54LYya3"
+      ],
+      "album": "Now We Can't Be Friends Remixes",
+      "album_id": "4SQLOefNngBoIeXMLsO3eI",
+      "album_release_date": "2026-10-09",
+      "duration_ms": 368013,
+      "isrc": "USA2P2665225",
+      "spotify_url": "https://open.spotify.com/track/6Kztn0wQkut1bnvxzzPZgB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731491a397f4a9048081688921",
+        "https://i.scdn.co/image/ab67616d00001e021491a397f4a9048081688921",
+        "https://i.scdn.co/image/ab67616d000048511491a397f4a9048081688921"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7FlFVxnKwJl6E5B49Jn9S7",
+      "type": "track",
+      "title": "Underground",
+      "artists": [
+        "Mogwai",
+        "Iggy Pop"
+      ],
+      "artist_ids": [
+        "34UhPkLbtFKRq3nmfFgejG",
+        "33EUXrFKGjpUSGacqEHhU4"
+      ],
+      "album": "Underground",
+      "album_id": "3LiArYJoDOq9fiiVIBc893",
+      "album_release_date": "2026-09-30",
+      "duration_ms": 305552,
+      "isrc": "GBGDZ2600054",
+      "spotify_url": "https://open.spotify.com/track/7FlFVxnKwJl6E5B49Jn9S7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b29edc5691ee54c1ff60cc8e",
+        "https://i.scdn.co/image/ab67616d00001e02b29edc5691ee54c1ff60cc8e",
+        "https://i.scdn.co/image/ab67616d00004851b29edc5691ee54c1ff60cc8e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6UGcdgv4S4Z0FurScYWBGp",
+      "type": "track",
+      "title": "Beats of Eden",
+      "artists": [
+        "Cujo"
+      ],
+      "artist_ids": [
+        "0BHqS0g9U6bH8FaYNoaIxb"
+      ],
+      "album": "Paranova",
+      "album_id": "3zilwyGAcvu16iUTKY7TVZ",
+      "album_release_date": "2026-10-02",
+      "duration_ms": 237261,
+      "isrc": "QT6HU2641027",
+      "spotify_url": "https://open.spotify.com/track/6UGcdgv4S4Z0FurScYWBGp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5c3363cffe1a4daa1c248f4",
+        "https://i.scdn.co/image/ab67616d00001e02f5c3363cffe1a4daa1c248f4",
+        "https://i.scdn.co/image/ab67616d00004851f5c3363cffe1a4daa1c248f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0ETCwiSL7d6N9Wg4jJn5Gz",
+      "type": "track",
+      "title": "IWUDLYK",
+      "artists": [
+        "Modeselektor",
+        "KABEAUSHÉ"
+      ],
+      "artist_ids": [
+        "2jYMYP2SVifgmzNRQJx3SJ",
+        "0NNG4hBbXRp6HQ2EMEkYlj"
+      ],
+      "album": "IWUDLYK",
+      "album_id": "7rCM4KM596wnMhJzbHCqCg",
+      "album_release_date": "2026-10-16",
+      "duration_ms": 168966,
+      "isrc": "DEOE82700003",
+      "spotify_url": "https://open.spotify.com/track/0ETCwiSL7d6N9Wg4jJn5Gz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734cd7a74a44a01e091ebbad46",
+        "https://i.scdn.co/image/ab67616d00001e024cd7a74a44a01e091ebbad46",
+        "https://i.scdn.co/image/ab67616d000048514cd7a74a44a01e091ebbad46"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4HCOHRCSQelz2GPX8iTamO",
+      "type": "track",
+      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+      "artists": [
+        "Justice",
+        "Tame Impala",
+        "SZA",
+        "Grand Theft Auto VI",
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "artist_ids": [
+        "1gR0gsQYfi6joyO1dlp76N",
+        "5INjqkS1o8h1imAzPqGZBb",
+        "7tYKF4w9nC0nq9CsPZTHyP",
+        "15o7qdDTBzs6xWRUYUtZc1",
+        "6XYvaoDGE0VmRt83Jss9Sn"
+      ],
+      "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+      "album_id": "1V8Qu6CwkBfYucnCWxynq8",
+      "album_release_date": "2026-10-15",
+      "duration_ms": 224877,
+      "isrc": "FR6P12602660",
+      "spotify_url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+        "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
+        "https://i.scdn.co/image/ab67616d000048514c4af9f49f2c276dca687ced"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2U0Ib01dRj6WI6IRC3oUW8",
+      "type": "track",
+      "title": "Unconquered (feat. KNEECAP)",
+      "artists": [
+        "Tom Morello",
+        "KNEECAP"
+      ],
+      "artist_ids": [
+        "74NBPbyyftqJ4SpDZ4c1Ed",
+        "1ZVACPeq7ccGCoUXwtafUU"
+      ],
+      "album": "Everyone Gets Everything They Want",
+      "album_id": "6IKkPh0dAyMdbZfC6yg0Jr",
+      "album_release_date": "2026-09-25",
+      "duration_ms": 165000,
+      "isrc": "USQE92600179",
+      "spotify_url": "https://open.spotify.com/track/2U0Ib01dRj6WI6IRC3oUW8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef367ddbd61709ac9fa941e0",
+        "https://i.scdn.co/image/ab67616d00001e02ef367ddbd61709ac9fa941e0",
+        "https://i.scdn.co/image/ab67616d00004851ef367ddbd61709ac9fa941e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1CRgMeUhkwTk2DqbkM1Yxn",
+      "type": "track",
+      "title": "REDEMPTION",
+      "artists": [
+        "DJ Gruff",
+        "RayZa",
+        "Dope One",
+        "Speaker Cenzou",
+        "Combass"
+      ],
+      "artist_ids": [
+        "6CaMYv7NbgNHh8npP6rzdi",
+        "5emczFUqUpws5SnXTAyRoj",
+        "3hkuxweLT2NqX7opoaRyKB",
+        "4wee115Lsk48uYo28SGE4F",
+        "6oAOLSeDrGLA8WJqRUVHej"
+      ],
+      "album": "NILNY (Naples is like New York)",
+      "album_id": "0ji5c8yOmNgeNHRLGLeHyA",
+      "album_release_date": "2026-09-18",
+      "duration_ms": 352750,
+      "isrc": "ITQRX2600004",
+      "spotify_url": "https://open.spotify.com/track/1CRgMeUhkwTk2DqbkM1Yxn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273008ee8c632c5d74b9e93a8c1",
+        "https://i.scdn.co/image/ab67616d00001e02008ee8c632c5d74b9e93a8c1",
+        "https://i.scdn.co/image/ab67616d00004851008ee8c632c5d74b9e93a8c1"
+      ],
+      "local": false
+    }
+  ]
+}

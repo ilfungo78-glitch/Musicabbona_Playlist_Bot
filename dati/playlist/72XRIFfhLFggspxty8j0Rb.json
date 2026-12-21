@@ -1,0 +1,147 @@
+{
+  "spotify_id": "72XRIFfhLFggspxty8j0Rb",
+  "name": "Deriva 032",
+  "description": "A cura de Il Rimanente",
+  "spotify_url": "https://open.spotify.com/playlist/72XRIFfhLFggspxty8j0Rb",
+  "snapshot_id": "AAAAA0MChb0qaoUDwep/D5bIKElqnIw2",
+  "detected_at": "2026-12-18T01:44:25+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "dubstep",
+    "ambient",
+    "avant-garde",
+    "bass",
+    "dark ambient"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "256N5qzNTRlRGTXY0PqOy9",
+      "type": "track",
+      "title": "Exorcism",
+      "artists": [
+        "Rezz",
+        "KAVARI"
+      ],
+      "artist_ids": [
+        "4aKdmOXdUKX07HVd3sGgzw",
+        "2pvfGvbL4mouaDY9ZSwUmv"
+      ],
+      "album": "CAN YOU SEE ME?",
+      "album_id": "6tQ1vjB7ZXy8sKkGEtHs1X",
+      "album_release_date": "2024-03-14",
+      "duration_ms": 132000,
+      "isrc": "CAUG12400010",
+      "spotify_url": "https://open.spotify.com/track/256N5qzNTRlRGTXY0PqOy9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e6e86bf9f564c31dcb7e89c",
+        "https://i.scdn.co/image/ab67616d00001e024e6e86bf9f564c31dcb7e89c",
+        "https://i.scdn.co/image/ab67616d000048514e6e86bf9f564c31dcb7e89c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0UwHClH3yjm5OuO2OJdK1T",
+      "type": "track",
+      "title": "ASFT Tazzie",
+      "artists": [
+        "Amnesia Scanner",
+        "Freeka Tet"
+      ],
+      "artist_ids": [
+        "2J3LwjEkmryU6BSAubwbMF",
+        "1S7mHCJVmfSUre3mo1NZGa"
+      ],
+      "album": "HOAX",
+      "album_id": "7eu0aiWyE0iT0EWkD159r9",
+      "album_release_date": "2024-10-04",
+      "duration_ms": 64500,
+      "isrc": "QMB622414807",
+      "spotify_url": "https://open.spotify.com/track/0UwHClH3yjm5OuO2OJdK1T",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ade016efdb9d2bd6eb0c907d",
+        "https://i.scdn.co/image/ab67616d00001e02ade016efdb9d2bd6eb0c907d",
+        "https://i.scdn.co/image/ab67616d00004851ade016efdb9d2bd6eb0c907d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1gbUrCmsJchMppBeC6wL3r",
+      "type": "track",
+      "title": "The Cheeki Breeki Song",
+      "artists": [
+        "Midnight Tyrannosaurus",
+        "Nimda"
+      ],
+      "artist_ids": [
+        "6Z8O8PugLuKyLFVkZLQDRZ",
+        "3Au3D8Hsiy5B8z4C2uH02h"
+      ],
+      "album": "Planet Doom",
+      "album_id": "6wtibkqrl452P4guyD2Hlm",
+      "album_release_date": "2022-03-30",
+      "duration_ms": 212941,
+      "isrc": "CA5KR2221003",
+      "spotify_url": "https://open.spotify.com/track/1gbUrCmsJchMppBeC6wL3r",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735736b99a379326d43c3c81c8",
+        "https://i.scdn.co/image/ab67616d00001e025736b99a379326d43c3c81c8",
+        "https://i.scdn.co/image/ab67616d000048515736b99a379326d43c3c81c8"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1hHIiUsnOV6PNoNnGS4vWE",
+      "type": "track",
+      "title": "DEAD ROCKSTAR",
+      "artists": [
+        "MUERTE"
+      ],
+      "artist_ids": [
+        "6TWscSE05GH5UvJpVq8y7y"
+      ],
+      "album": "A Routine Slaying EP",
+      "album_id": "6BUcS3U8Q7az4zQ6eHga1f",
+      "album_release_date": "2022-07-29",
+      "duration_ms": 207428,
+      "isrc": "CA5KR2267322",
+      "spotify_url": "https://open.spotify.com/track/1hHIiUsnOV6PNoNnGS4vWE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739634da6306e6d2a6d16403b0",
+        "https://i.scdn.co/image/ab67616d00001e029634da6306e6d2a6d16403b0",
+        "https://i.scdn.co/image/ab67616d000048519634da6306e6d2a6d16403b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5x5wkfcFZUQsPh8vLs0WTy",
+      "type": "track",
+      "title": "DESPAIR",
+      "artists": [
+        "HOL!",
+        "Automhate"
+      ],
+      "artist_ids": [
+        "75YeSAKC6xPhgkjnltCmGB",
+        "6bWRCpJ69GQnmrL7gE4WHf"
+      ],
+      "album": "BRULURE",
+      "album_id": "1KMjCZrj4I7bi29Ujrs8rF",
+      "album_release_date": "2024-08-30",
+      "duration_ms": 247814,
+      "isrc": "CA5KR2487279",
+      "spotify_url": "https://open.spotify.com/track/5x5wkfcFZUQsPh8vLs0WTy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c8b1639bb9fe40cad627656",
+        "https://i.scdn.co/image/ab67616d00001e023c8b1639bb9fe40cad627656",
+        "https://i.scdn.co/image/ab67616d000048513c8b1639bb9fe40cad627656"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "spotify_id": "4Z0EX0JBvl523RFV8GoG1K",
+  "name": "Musicabbona 18 - Perdite",
+  "description": "Cosa sarebbe la vita senza le canzoni tristi?",
+  "spotify_url": "https://open.spotify.com/playlist/4Z0EX0JBvl523RFV8GoG1K",
+  "snapshot_id": "AAAAJmIRu+fZsqj4xDvchmVUEaMqmhGP",
+  "detected_at": "2026-12-18T01:55:59+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "singer-songwriter",
+    "italian",
+    "pop",
+    "alternative rock",
+    "art rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4DLX8rLfZqKC7Igw0kWfbA",
+      "type": "track",
+      "title": "Facciamo Finta",
+      "artists": [
+        "Niccolò Fabi"
+      ],
+      "artist_ids": [
+        "2pboyZFylWoAL86o6E1gDo"
+      ],
+      "album": "Una Somma Di Piccole Cose",
+      "album_id": "5ARCtjCmTuYiZl37JeaKy1",
+      "album_release_date": "2016-04-22",
+      "duration_ms": 231893,
+      "isrc": "ITUM71600159",
+      "spotify_url": "https://open.spotify.com/track/4DLX8rLfZqKC7Igw0kWfbA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273152af1d4c9812cc8c2451c2c",
+        "https://i.scdn.co/image/ab67616d00001e02152af1d4c9812cc8c2451c2c",
+        "https://i.scdn.co/image/ab67616d00004851152af1d4c9812cc8c2451c2c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1ZIUIDpnlVbCYYRYofE4lc",
+      "type": "track",
+      "title": "Canzone Per Un'Amica - Live From Italy/1984",
+      "artists": [
+        "Francesco Guccini"
+      ],
+      "artist_ids": [
+        "5Pa0BjjSDSiWuak0O1PbHL"
+      ],
+      "album": "Guccini Live Collection",
+      "album_id": "28Xj8owk5DfezZU78Gbo9e",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 252226,
+      "isrc": "ITD009800078",
+      "spotify_url": "https://open.spotify.com/track/1ZIUIDpnlVbCYYRYofE4lc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e5de62c81ff705bd91aa029a",
+        "https://i.scdn.co/image/ab67616d00001e02e5de62c81ff705bd91aa029a",
+        "https://i.scdn.co/image/ab67616d00004851e5de62c81ff705bd91aa029a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6gJ1vP1RaoFOlDr3IBp6Ze",
+      "type": "track",
+      "title": "La canzone di Tom",
+      "artists": [
+        "Il Teatro Degli Orrori"
+      ],
+      "artist_ids": [
+        "0yytxwS39QiLpI9GM7cOuL"
+      ],
+      "album": "Dell'impero delle tenebre",
+      "album_id": "5IBEyZ9B96cfpck2GjTyjB",
+      "album_release_date": "2007-04-30",
+      "duration_ms": 307333,
+      "isrc": "FR6V80709760",
+      "spotify_url": "https://open.spotify.com/track/6gJ1vP1RaoFOlDr3IBp6Ze",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273564c7096485b009323c2fc02",
+        "https://i.scdn.co/image/ab67616d00001e02564c7096485b009323c2fc02",
+        "https://i.scdn.co/image/ab67616d00004851564c7096485b009323c2fc02"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1Hd9I5eGPhOzc4M6C0pgME",
+      "type": "track",
+      "title": "Preghiera in Gennaio",
+      "artists": [
+        "Fabrizio De André"
+      ],
+      "artist_ids": [
+        "19HiWVd2g0XyJstBsbW2Qm"
+      ],
+      "album": "Volume 1",
+      "album_id": "7GmZv2K4fIf5uuqz4qIOth",
+      "album_release_date": "1967",
+      "duration_ms": 211266,
+      "isrc": "ITB007070531",
+      "spotify_url": "https://open.spotify.com/track/1Hd9I5eGPhOzc4M6C0pgME",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738eeb336aff3e753c3359df51",
+        "https://i.scdn.co/image/ab67616d00001e028eeb336aff3e753c3359df51",
+        "https://i.scdn.co/image/ab67616d000048518eeb336aff3e753c3359df51"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6TlS83g8IKwUeKbGhzUtZz",
+      "type": "track",
+      "title": "Digos",
+      "artists": [
+        "Flavio Giurato"
+      ],
+      "artist_ids": [
+        "443KXEmYfRbNAvvxNDEEt6"
+      ],
+      "album": "Le promesse del mondo",
+      "album_id": "1TvQKMJWg0fZBKhqE0JP6P",
+      "album_release_date": "2017-10-05",
+      "duration_ms": 420611,
+      "isrc": "GB-SMU-40-07484",
+      "spotify_url": "https://open.spotify.com/track/6TlS83g8IKwUeKbGhzUtZz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736bf69e165573ae010302eccf",
+        "https://i.scdn.co/image/ab67616d00001e026bf69e165573ae010302eccf",
+        "https://i.scdn.co/image/ab67616d000048516bf69e165573ae010302eccf"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5gEcx6D1b1sl0cnl8nv65j",
+      "type": "track",
+      "title": "Suicidio",
+      "artists": [
+        "Faust'o"
+      ],
+      "artist_ids": [
+        "4BgqktLeGqB17L9WEVoGjV"
+      ],
+      "album": "Suicidio",
+      "album_id": "0hL1QZ2GTU2EN9auyN4DcA",
+      "album_release_date": "1995-01-11",
+      "duration_ms": 222906,
+      "isrc": "ITR007800021",
+      "spotify_url": "https://open.spotify.com/track/5gEcx6D1b1sl0cnl8nv65j",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00001e02223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00004851223143ba5b668903fa7c76ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "62nQ8UZVqR2RMvkJHkcO2o",
+      "type": "track",
+      "title": "Jeremy",
+      "artists": [
+        "Pearl Jam"
+      ],
+      "artist_ids": [
+        "1w5Kfo2jwwIPruYS2UWh56"
+      ],
+      "album": "Ten",
+      "album_id": "5B4PYA7wNN4WdEXdIJu58a",
+      "album_release_date": "1991-08-27",
+      "duration_ms": 318226,
+      "isrc": "USSM19100674",
+      "spotify_url": "https://open.spotify.com/track/62nQ8UZVqR2RMvkJHkcO2o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+        "https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0",
+        "https://i.scdn.co/image/ab67616d000048512d0e5ab5bd2e234fbcffa3e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "4XUR6E13wAT6XKcyCpSa7f",
+      "type": "track",
+      "title": "Seems So Long Ago, Nancy",
+      "artists": [
+        "Leonard Cohen"
+      ],
+      "artist_ids": [
+        "5l8VQNuIg0turYE1VtM9zV"
+      ],
+      "album": "Songs From A Room",
+      "album_id": "2pTyJZOTqFYn2UPP30zZNl",
+      "album_release_date": "1969-03-24",
+      "duration_ms": 221406,
+      "isrc": "USSM19917385",
+      "spotify_url": "https://open.spotify.com/track/4XUR6E13wAT6XKcyCpSa7f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cac88c4622e68b54f4420d93",
+        "https://i.scdn.co/image/ab67616d00001e02cac88c4622e68b54f4420d93",
+        "https://i.scdn.co/image/ab67616d00004851cac88c4622e68b54f4420d93"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "04e1VQ69ll2TR5Jp8F2n5B",
+      "type": "track",
+      "title": "Henry Lee (feat. PJ Harvey) - 2011 Remastered Version",
+      "artists": [
+        "Nick Cave & The Bad Seeds",
+        "PJ Harvey"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q",
+        "12VaqyEhgwDRuFfEqbnrpz"
+      ],
+      "album": "Murder Ballads (2011 Remastered Version)",
+      "album_id": "0SJIg249cRWdGWEcqXsYyW",
+      "album_release_date": "1996",
+      "duration_ms": 238186,
+      "isrc": "GBAJH1000591",
+      "spotify_url": "https://open.spotify.com/track/04e1VQ69ll2TR5Jp8F2n5B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6d53991e9eced932ea15ef8",
+        "https://i.scdn.co/image/ab67616d00001e02f6d53991e9eced932ea15ef8",
+        "https://i.scdn.co/image/ab67616d00004851f6d53991e9eced932ea15ef8"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "3Vn9oCZbdI1EMO7jxdz2Rc",
+      "type": "track",
+      "title": "Lazarus",
+      "artists": [
+        "David Bowie"
+      ],
+      "artist_ids": [
+        "0oSGxfWSnnOXhD2fKuz2Gy"
+      ],
+      "album": "Blackstar",
+      "album_id": "2w1YJXWMIco6EBf0CovvVN",
+      "album_release_date": "2016-01-08",
+      "duration_ms": 382386,
+      "isrc": "USRF31500003",
+      "spotify_url": "https://open.spotify.com/track/3Vn9oCZbdI1EMO7jxdz2Rc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ff4ced89fcfe48079c11b37",
+        "https://i.scdn.co/image/ab67616d00001e024ff4ced89fcfe48079c11b37",
+        "https://i.scdn.co/image/ab67616d000048514ff4ced89fcfe48079c11b37"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "1aaUv9RdPa2zEKvaxbHHpc",
+      "type": "track",
+      "title": "Waiting for You",
+      "artists": [
+        "Nick Cave & The Bad Seeds"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q"
+      ],
+      "album": "Ghosteen",
+      "album_id": "6UOvMBrdfOWGqSvtQohiso",
+      "album_release_date": "2019-10-03",
+      "duration_ms": 234394,
+      "isrc": "GBSG41900003",
+      "spotify_url": "https://open.spotify.com/track/1aaUv9RdPa2zEKvaxbHHpc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a243b4b2d58fd2f31d8f1f4a",
+        "https://i.scdn.co/image/ab67616d00001e02a243b4b2d58fd2f31d8f1f4a",
+        "https://i.scdn.co/image/ab67616d00004851a243b4b2d58fd2f31d8f1f4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "32D98VOXYAOrOpMtw9WMTA",
+      "type": "track",
+      "title": "Chitarra nera",
+      "artists": [
+        "Vasco Brondi"
+      ],
+      "artist_ids": [
+        "6SZXiHJt5lhwBQ4OVTGC6S"
+      ],
+      "album": "Chitarra nera",
+      "album_id": "2GaAkCZqvRIEouV6NgfDV4",
+      "album_release_date": "2021-04-02",
+      "duration_ms": 298456,
+      "isrc": "ITF242100009",
+      "spotify_url": "https://open.spotify.com/track/32D98VOXYAOrOpMtw9WMTA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273decf114aab58547998fbe0d3",
+        "https://i.scdn.co/image/ab67616d00001e02decf114aab58547998fbe0d3",
+        "https://i.scdn.co/image/ab67616d00004851decf114aab58547998fbe0d3"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "7BOxPlkwuGNF1hlnWyD1aC",
+      "type": "track",
+      "title": "Elegia",
+      "artists": [
+        "Paolo Conte"
+      ],
+      "artist_ids": [
+        "7bAIYB0KGbYXlGbIjyFAcI"
+      ],
+      "album": "Elegia",
+      "album_id": "7mGtkD8yfNCvz5ffsVrQkW",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 219626,
+      "isrc": "ITR010400001",
+      "spotify_url": "https://open.spotify.com/track/7BOxPlkwuGNF1hlnWyD1aC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a6481e712da7294bec569b70",
+        "https://i.scdn.co/image/ab67616d00001e02a6481e712da7294bec569b70",
+        "https://i.scdn.co/image/ab67616d00004851a6481e712da7294bec569b70"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "37yGDW6a3PVlhv0EJLfjx6",
+      "type": "track",
+      "title": "Vivo",
+      "artists": [
+        "Andrea Laszlo De Simone"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh"
+      ],
+      "album": "Vivo",
+      "album_id": "0PFakRv5XkTy18s1zUwx3r",
+      "album_release_date": "2021-01-15",
+      "duration_ms": 293200,
+      "isrc": "IT3GN2100001",
+      "spotify_url": "https://open.spotify.com/track/37yGDW6a3PVlhv0EJLfjx6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308a8f9c817240cc104e91ada",
+        "https://i.scdn.co/image/ab67616d00001e0208a8f9c817240cc104e91ada",
+        "https://i.scdn.co/image/ab67616d0000485108a8f9c817240cc104e91ada"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3OrWg1VRhAjy2n27ixedud",
+      "type": "track",
+      "title": "Johnny Cash",
+      "artists": [
+        "Lenny Kravitz"
+      ],
+      "artist_ids": [
+        "5gznATMVO85ZcLTkE9ULU7"
+      ],
+      "album": "Raise Vibration",
+      "album_id": "6zXOZuDsPTGu4yEKaTXzlH",
+      "album_release_date": "2018-09-07",
+      "duration_ms": 378040,
+      "isrc": "GB5KW1801094",
+      "spotify_url": "https://open.spotify.com/track/3OrWg1VRhAjy2n27ixedud",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312f47b6b97e774fb411a2a11",
+        "https://i.scdn.co/image/ab67616d00001e0212f47b6b97e774fb411a2a11",
+        "https://i.scdn.co/image/ab67616d0000485112f47b6b97e774fb411a2a11"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1c0hOZ4rGASabvJQbIFeP0",
+      "type": "track",
+      "title": "Ieri L'Altro",
+      "artists": [
+        "Franco126"
+      ],
+      "artist_ids": [
+        "2KkO9uXHF9BVNJASjLekAc"
+      ],
+      "album": "Stanza Singola",
+      "album_id": "5f2LuFGKudyDDp9d93Qvvc",
+      "album_release_date": "2019-01-25",
+      "duration_ms": 230896,
+      "isrc": "ITLGE1800050",
+      "spotify_url": "https://open.spotify.com/track/1c0hOZ4rGASabvJQbIFeP0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337298b42580e291499b23e3c",
+        "https://i.scdn.co/image/ab67616d00001e0237298b42580e291499b23e3c",
+        "https://i.scdn.co/image/ab67616d0000485137298b42580e291499b23e3c"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "2eqKaF9zznD2WWrgAeoq8n",
+      "type": "track",
+      "title": "Ovunque proteggi",
+      "artists": [
+        "Vinicio Capossela"
+      ],
+      "artist_ids": [
+        "6FlxhoUGATC40TALMesaFM"
+      ],
+      "album": "Ovunque proteggi",
+      "album_id": "1AH5HbVj6CpaUWEZRYxisA",
+      "album_release_date": "2006-01-20",
+      "duration_ms": 375000,
+      "isrc": "ITR000500178",
+      "spotify_url": "https://open.spotify.com/track/2eqKaF9zznD2WWrgAeoq8n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730959330851e5fc7c97796995",
+        "https://i.scdn.co/image/ab67616d00001e020959330851e5fc7c97796995",
+        "https://i.scdn.co/image/ab67616d000048510959330851e5fc7c97796995"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2nnay8Gv6f7H9RntIajfqZ",
+      "type": "track",
+      "title": "Al mio funerale",
+      "artists": [
+        "Mapuche"
+      ],
+      "artist_ids": [
+        "1iWNkFnBqBFfOn1xjmtefi"
+      ],
+      "album": "L'uomo nudo",
+      "album_id": "4w8MM1gt2GfUy415QpZUfP",
+      "album_release_date": "2011-01-01",
+      "duration_ms": 228127,
+      "isrc": "ITD541101766",
+      "spotify_url": "https://open.spotify.com/track/2nnay8Gv6f7H9RntIajfqZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d6cdbbe7f5f592db45591fb",
+        "https://i.scdn.co/image/ab67616d00001e027d6cdbbe7f5f592db45591fb",
+        "https://i.scdn.co/image/ab67616d000048517d6cdbbe7f5f592db45591fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6nKlyReoLMVWLZHYVkhjmm",
+      "type": "track",
+      "title": "Ragazzo",
+      "artists": [
+        "Litfiba"
+      ],
+      "artist_ids": [
+        "1HmcAWATwElCmQheMCKGI7"
+      ],
+      "album": "El Diablo",
+      "album_id": "7eNSxsJk4jF5zEyvuX7JZt",
+      "album_release_date": "1990",
+      "duration_ms": 280933,
+      "isrc": "ITR009000231",
+      "spotify_url": "https://open.spotify.com/track/6nKlyReoLMVWLZHYVkhjmm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2244d9be5c17f9a1d1077d7",
+        "https://i.scdn.co/image/ab67616d00001e02e2244d9be5c17f9a1d1077d7",
+        "https://i.scdn.co/image/ab67616d00004851e2244d9be5c17f9a1d1077d7"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "5I6y1KWmUoV5YCaIEcs1qs",
+      "type": "track",
+      "title": "Should Have Known Better",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "artist_ids": [
+        "4MXUO7sVCaFgFjoTI5ox5c"
+      ],
+      "album": "Carrie & Lowell",
+      "album_id": "0U8DeqqKDgIhIiWOdqiQXE",
+      "album_release_date": "2015-03-31",
+      "duration_ms": 307697,
+      "isrc": "US64G1509902",
+      "spotify_url": "https://open.spotify.com/track/5I6y1KWmUoV5YCaIEcs1qs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734dfbe36486a0e8655b119660",
+        "https://i.scdn.co/image/ab67616d00001e024dfbe36486a0e8655b119660",
+        "https://i.scdn.co/image/ab67616d000048514dfbe36486a0e8655b119660"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2VGDntFPvgvqSiUf9ITEfW",
+      "type": "track",
+      "title": "Someone Great",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "artist_ids": [
+        "066X20Nz7iquqkkCW6Jxy6"
+      ],
+      "album": "Sound of Silver",
+      "album_id": "1R8kkopLT4IAxzMMkjic6X",
+      "album_release_date": "2007-03-09",
+      "duration_ms": 390013,
+      "isrc": "US4GE0600017",
+      "spotify_url": "https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e6272ad26e7a55bc342a6dd0",
+        "https://i.scdn.co/image/ab67616d00001e02e6272ad26e7a55bc342a6dd0",
+        "https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "69LI5JYpdxNck1NJc8rqAu",
+      "type": "track",
+      "title": "Just a Moment (feat. Quan)",
+      "artists": [
+        "Nas",
+        "FerQuan"
+      ],
+      "artist_ids": [
+        "20qISvAhX20dpIbOOzGK3q",
+        "0Zx7CLL9EAiibehVEZGwU1"
+      ],
+      "album": "Street's Disciple",
+      "album_id": "0jghcWTsQzux5T9sAfZO13",
+      "album_release_date": "2004-11-30",
+      "duration_ms": 263453,
+      "isrc": "USSM10414227",
+      "spotify_url": "https://open.spotify.com/track/69LI5JYpdxNck1NJc8rqAu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732cf1755770b6c0c9aa38f41c",
+        "https://i.scdn.co/image/ab67616d00001e022cf1755770b6c0c9aa38f41c",
+        "https://i.scdn.co/image/ab67616d000048512cf1755770b6c0c9aa38f41c"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "2kecdnlyueotEMC8rdNlf6",
+      "type": "track",
+      "title": "Joanne",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "artist_ids": [
+        "1HY2Jd0NmPuamShAr6KMms"
+      ],
+      "album": "Joanne (Deluxe)",
+      "album_id": "2ZUwFxlWo0gwTsvZ6L4Meh",
+      "album_release_date": "2016-10-21",
+      "duration_ms": 196906,
+      "isrc": "USUM71609731",
+      "spotify_url": "https://open.spotify.com/track/2kecdnlyueotEMC8rdNlf6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738093238ec0c71ef7c95c8fb1",
+        "https://i.scdn.co/image/ab67616d00001e028093238ec0c71ef7c95c8fb1",
+        "https://i.scdn.co/image/ab67616d000048518093238ec0c71ef7c95c8fb1"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "0wokCRaKD0zPNhMRXAgVsr",
+      "type": "track",
+      "title": "Ordinary World",
+      "artists": [
+        "Duran Duran"
+      ],
+      "artist_ids": [
+        "0lZoBs4Pzo7R89JM9lxwoT"
+      ],
+      "album": "Duran Duran",
+      "album_id": "0PqCkTvKFJxzr9uujq7a3T",
+      "album_release_date": "1993-02-15",
+      "duration_ms": 340200,
+      "isrc": "GBAYE9200048",
+      "spotify_url": "https://open.spotify.com/track/0wokCRaKD0zPNhMRXAgVsr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d11c2fe73a7d376d3b06107",
+        "https://i.scdn.co/image/ab67616d00001e025d11c2fe73a7d376d3b06107",
+        "https://i.scdn.co/image/ab67616d000048515d11c2fe73a7d376d3b06107"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "2buPtPaKomtwoT8YvxO13f",
+      "type": "track",
+      "title": "L'Anno Che Verrà",
+      "artists": [
+        "Lucio Dalla"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl"
+      ],
+      "album": "Lucio Dalla",
+      "album_id": "1QV9aAN5P2Tw1ODM9hiC8E",
+      "album_release_date": "1979",
+      "duration_ms": 266173,
+      "isrc": "ITB007800879",
+      "spotify_url": "https://open.spotify.com/track/2buPtPaKomtwoT8YvxO13f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273302045c6bec32652f01d1d12",
+        "https://i.scdn.co/image/ab67616d00001e02302045c6bec32652f01d1d12",
+        "https://i.scdn.co/image/ab67616d00004851302045c6bec32652f01d1d12"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "2bkwHzn1H2CxyLmmymaKHo",
+      "type": "track",
+      "title": "My House",
+      "artists": [
+        "Lou Reed"
+      ],
+      "artist_ids": [
+        "42TFhl7WlMRXiNqzSrnzPL"
+      ],
+      "album": "The Blue Mask",
+      "album_id": "1CkMvvVcMdvMAYIz4Zhzax",
+      "album_release_date": "1982-02-23",
+      "duration_ms": 325575,
+      "isrc": "USRC18107978",
+      "spotify_url": "https://open.spotify.com/track/2bkwHzn1H2CxyLmmymaKHo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355cd7f355ea7e063fa0f5c29",
+        "https://i.scdn.co/image/ab67616d00001e0255cd7f355ea7e063fa0f5c29",
+        "https://i.scdn.co/image/ab67616d0000485155cd7f355ea7e063fa0f5c29"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "36YlwDfX5flV5fwMSU3MtH",
+      "type": "track",
+      "title": "Il volo",
+      "artists": [
+        "Litfiba"
+      ],
+      "artist_ids": [
+        "1HmcAWATwElCmQheMCKGI7"
+      ],
+      "album": "El Diablo",
+      "album_id": "7eNSxsJk4jF5zEyvuX7JZt",
+      "album_release_date": "1990",
+      "duration_ms": 261760,
+      "isrc": "ITR009000221",
+      "spotify_url": "https://open.spotify.com/track/36YlwDfX5flV5fwMSU3MtH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e2244d9be5c17f9a1d1077d7",
+        "https://i.scdn.co/image/ab67616d00001e02e2244d9be5c17f9a1d1077d7",
+        "https://i.scdn.co/image/ab67616d00004851e2244d9be5c17f9a1d1077d7"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "32dnKMni3I3gwUbWp4mi45",
+      "type": "track",
+      "title": "Shine On You Crazy Diamond, Pts. 1-5 - 2011 Remaster",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "artist_ids": [
+        "0k17h0D3J5VfsdmQ1iZtE9"
+      ],
+      "album": "Wish You Were Here (Remastered Version)",
+      "album_id": "6uvBKDGlJAYLH5Vy6RQVsc",
+      "album_release_date": "1975-09-12",
+      "duration_ms": 810293,
+      "isrc": "GBN9Y1100085",
+      "spotify_url": "https://open.spotify.com/track/32dnKMni3I3gwUbWp4mi45",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273df3aa3f27dfda3285ca7a2e5",
+        "https://i.scdn.co/image/ab67616d00001e02df3aa3f27dfda3285ca7a2e5",
+        "https://i.scdn.co/image/ab67616d00004851df3aa3f27dfda3285ca7a2e5"
+      ],
+      "local": false
+    }
+  ]
+}

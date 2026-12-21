@@ -1,0 +1,187 @@
+{
+  "spotify_id": "7udq6jMIXI1Qo9J9bWCzj0",
+  "name": "Musicabbona - 7 x 7 - 2026 - 29",
+  "description": "A cura di Tullio Chiaramonte",
+  "spotify_url": "https://open.spotify.com/playlist/7udq6jMIXI1Qo9J9bWCzj0",
+  "snapshot_id": "AAAABdajLX/M6L8c4e82p1qT+wXJ9VAu",
+  "detected_at": "2026-12-18T00:17:37+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "abstract hip hop",
+    "breakbeat",
+    "chillwave",
+    "doo-wop",
+    "electronic",
+    "hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6ZKgOtEAEYFcNDKD1TNv4L",
+      "type": "track",
+      "title": "Bella Morning Carousel",
+      "artists": [
+        "DESSAI"
+      ],
+      "artist_ids": [
+        "2k9stP4wt3plsac7A8sdts"
+      ],
+      "album": "72 ore",
+      "album_id": "6ktptE3AiQQtBE6CQc0wdl",
+      "album_release_date": "2026-01-30",
+      "duration_ms": 200666,
+      "isrc": "ITU662500290",
+      "spotify_url": "https://open.spotify.com/track/6ZKgOtEAEYFcNDKD1TNv4L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27353e797aedae9e6a413b0873c",
+        "https://i.scdn.co/image/ab67616d00001e0253e797aedae9e6a413b0873c",
+        "https://i.scdn.co/image/ab67616d0000485153e797aedae9e6a413b0873c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2gMxsK1P5PF65J6q4rsCYl",
+      "type": "track",
+      "title": "He Made A Woman Out Of Me",
+      "artists": [
+        "Bobbie Gentry"
+      ],
+      "artist_ids": [
+        "4E9w0bms6HcEppFlWjeW2d"
+      ],
+      "album": "Fancy",
+      "album_id": "10HnbWEJzWwVI7dhgnT6F6",
+      "album_release_date": "1970-05-01",
+      "duration_ms": 157970,
+      "isrc": "USCA27000162",
+      "spotify_url": "https://open.spotify.com/track/2gMxsK1P5PF65J6q4rsCYl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737e2808d8169ae71b48203a78",
+        "https://i.scdn.co/image/ab67616d00001e027e2808d8169ae71b48203a78",
+        "https://i.scdn.co/image/ab67616d000048517e2808d8169ae71b48203a78"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1ro9ARM5gJpgMEEqkqKbTz",
+      "type": "track",
+      "title": "dettagli",
+      "artists": [
+        "okgiorgio"
+      ],
+      "artist_ids": [
+        "3SAZh4k4iDPFngB60QKpxg"
+      ],
+      "album": "dettagli",
+      "album_id": "6FlVsdTTCVd6VwVS1AW0Dp",
+      "album_release_date": "2026-02-20",
+      "duration_ms": 251642,
+      "isrc": "QM4TX2622165",
+      "spotify_url": "https://open.spotify.com/track/1ro9ARM5gJpgMEEqkqKbTz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff05a96d61a9d9e25cf4feb3",
+        "https://i.scdn.co/image/ab67616d00001e02ff05a96d61a9d9e25cf4feb3",
+        "https://i.scdn.co/image/ab67616d00004851ff05a96d61a9d9e25cf4feb3"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2NHkwSwm6C6eAX3z6xm7Uy",
+      "type": "track",
+      "title": "Resonance",
+      "artists": [
+        "Home"
+      ],
+      "artist_ids": [
+        "2exebQUDoIoT0dXA8BcN1P"
+      ],
+      "album": "Odyssey",
+      "album_id": "1ILCNYIXgZDFsS0B6MNvCY",
+      "album_release_date": "2014-07-01",
+      "duration_ms": 212938,
+      "isrc": "QM4DW1607618",
+      "spotify_url": "https://open.spotify.com/track/2NHkwSwm6C6eAX3z6xm7Uy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a45582a4833bc9cb17ed257",
+        "https://i.scdn.co/image/ab67616d00001e024a45582a4833bc9cb17ed257",
+        "https://i.scdn.co/image/ab67616d000048514a45582a4833bc9cb17ed257"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4OnqJ1ml4Jgr5AAKNrrYCD",
+      "type": "track",
+      "title": "Down in Mexico",
+      "artists": [
+        "The Coasters"
+      ],
+      "artist_ids": [
+        "3QZKZBEmr54lAVI5XvmjnM"
+      ],
+      "album": "The Coasters",
+      "album_id": "3HRX7bzilG4zT8CZ6KTdtO",
+      "album_release_date": "2005-02-08",
+      "duration_ms": 196466,
+      "isrc": "USAT20102486",
+      "spotify_url": "https://open.spotify.com/track/4OnqJ1ml4Jgr5AAKNrrYCD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300d917c9f929b3af841c8c46",
+        "https://i.scdn.co/image/ab67616d00001e0200d917c9f929b3af841c8c46",
+        "https://i.scdn.co/image/ab67616d0000485100d917c9f929b3af841c8c46"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1th3PrxWqMrDJeCxHL6gH1",
+      "type": "track",
+      "title": "The Love Me Or Die",
+      "artists": [
+        "C.W. Stoneking"
+      ],
+      "artist_ids": [
+        "6FfC7T2cxMj6H7Q5mmqAYe"
+      ],
+      "album": "Jungle Blues",
+      "album_id": "5vusynZ8knQTYMS6ZT43P0",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 234600,
+      "isrc": "AUQC30800008",
+      "spotify_url": "https://open.spotify.com/track/1th3PrxWqMrDJeCxHL6gH1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27322ef4c64271f69fe732dc1ea",
+        "https://i.scdn.co/image/ab67616d00001e0222ef4c64271f69fe732dc1ea",
+        "https://i.scdn.co/image/ab67616d0000485122ef4c64271f69fe732dc1ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6GuHh8VrNeSv8RHpZls1sx",
+      "type": "track",
+      "title": "Maläd",
+      "artists": [
+        "Chinese Man"
+      ],
+      "artist_ids": [
+        "6vgw0jwJkUnW2NR1rzsQU3"
+      ],
+      "album": "Shikantaza",
+      "album_id": "0BjPDxIvFhgFWZq17I4riv",
+      "album_release_date": "2017-02-03",
+      "duration_ms": 246374,
+      "isrc": "FRP7S1600320",
+      "spotify_url": "https://open.spotify.com/track/6GuHh8VrNeSv8RHpZls1sx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27375e9fd4c681bf7b3a4196474",
+        "https://i.scdn.co/image/ab67616d00001e0275e9fd4c681bf7b3a4196474",
+        "https://i.scdn.co/image/ab67616d0000485175e9fd4c681bf7b3a4196474"
+      ],
+      "local": false
+    }
+  ]
+}

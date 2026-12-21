@@ -1,0 +1,191 @@
+{
+  "spotify_id": "0Gp3wUapgIXvxc2k6U8lqZ",
+  "name": "Musicabbona - 7 x 7 - 2026 - 23",
+  "description": "A cura di Mirko Boncaldo -  Manca la canzone La Boheme - Aznavour Boubou remix che si trova su Youtube",
+  "spotify_url": "https://open.spotify.com/playlist/0Gp3wUapgIXvxc2k6U8lqZ",
+  "snapshot_id": "AAAAC20SYCTNF0+qB3SPxT/SLid7ruKg",
+  "detected_at": "2026-12-18T00:29:18+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "house",
+    "alternative rock",
+    "art punk",
+    "club",
+    "dance"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2aJDlirz6v2a4HREki98cP",
+      "type": "track",
+      "title": "Glue",
+      "artists": [
+        "BICEP"
+      ],
+      "artist_ids": [
+        "73A3bLnfnz5BoQjb4gNCga"
+      ],
+      "album": "Bicep",
+      "album_id": "4psDRFbIlUM1KUb1omccXo",
+      "album_release_date": "2017-09-01",
+      "duration_ms": 269149,
+      "isrc": "GBCFB1700229",
+      "spotify_url": "https://open.spotify.com/track/2aJDlirz6v2a4HREki98cP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d4322a9004288009f6da2975",
+        "https://i.scdn.co/image/ab67616d00001e02d4322a9004288009f6da2975",
+        "https://i.scdn.co/image/ab67616d00004851d4322a9004288009f6da2975"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6zJUp1ihdid6Kn3Ndgcy82",
+      "type": "track",
+      "title": "Sabrina (i am a party)",
+      "artists": [
+        "Fred again.."
+      ],
+      "artist_ids": [
+        "4oLeXFyACqeem2VImYeBFe"
+      ],
+      "album": "Actual Life (April 14 - December 17 2020)",
+      "album_id": "6o86bV7TAt5x4exc2qLDqC",
+      "album_release_date": "2021-04-15",
+      "duration_ms": 199062,
+      "isrc": "GBAHS2100152",
+      "spotify_url": "https://open.spotify.com/track/6zJUp1ihdid6Kn3Ndgcy82",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
+        "https://i.scdn.co/image/ab67616d00001e02723d4df900fd02eff83579d9",
+        "https://i.scdn.co/image/ab67616d00004851723d4df900fd02eff83579d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2Ns9qqEAYMclhGyfABG8GJ",
+      "type": "track",
+      "title": "The Enemy Between My Ears",
+      "artists": [
+        "Sons Of Charlie"
+      ],
+      "artist_ids": [
+        "0Qa0UCI6GwYzOIYc3dkWCO"
+      ],
+      "album": "The Enemy Between My Ears",
+      "album_id": "2xMNYVUyFsuhAbWhq1IS41",
+      "album_release_date": "2023-01-20",
+      "duration_ms": 256000,
+      "isrc": "DGA082245765",
+      "spotify_url": "https://open.spotify.com/track/2Ns9qqEAYMclhGyfABG8GJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d01c189117b8171bd89e2ed2",
+        "https://i.scdn.co/image/ab67616d00001e02d01c189117b8171bd89e2ed2",
+        "https://i.scdn.co/image/ab67616d00004851d01c189117b8171bd89e2ed2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2ChfoH9EcpqAXe1tX8t67u",
+      "type": "track",
+      "title": "Me Money & Politics",
+      "artists": [
+        "DITTER"
+      ],
+      "artist_ids": [
+        "2XQrzLnabbe3OLJOctSvSQ"
+      ],
+      "album": "Me Money & Politics",
+      "album_id": "0AYKt5JA4FE7WKuaLeBfdb",
+      "album_release_date": "2024-02-16",
+      "duration_ms": 146148,
+      "isrc": "FR9W12404341",
+      "spotify_url": "https://open.spotify.com/track/2ChfoH9EcpqAXe1tX8t67u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e81969aa32ef5982d4b4ca47",
+        "https://i.scdn.co/image/ab67616d00001e02e81969aa32ef5982d4b4ca47",
+        "https://i.scdn.co/image/ab67616d00004851e81969aa32ef5982d4b4ca47"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2NKDga6vEjPD2gdGTLKL12",
+      "type": "track",
+      "title": "L'uomo Albero",
+      "artists": [
+        "laGrandine"
+      ],
+      "artist_ids": [
+        "1lfjpOJYMaX7QBHl7Kw2ei"
+      ],
+      "album": "Questo è per i tuoi occhi",
+      "album_id": "6ZK0bQb5KMIWJbZ7XdpvFA",
+      "album_release_date": "2013-08-19",
+      "duration_ms": 438373,
+      "isrc": "BGA471303132",
+      "spotify_url": "https://open.spotify.com/track/2NKDga6vEjPD2gdGTLKL12",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d13a1946defec81a3828aa9",
+        "https://i.scdn.co/image/ab67616d00001e027d13a1946defec81a3828aa9",
+        "https://i.scdn.co/image/ab67616d000048517d13a1946defec81a3828aa9"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "06prFKg6ot8xAqz7v6X5zI",
+      "type": "track",
+      "title": "Pelle",
+      "artists": [
+        "Afterhours"
+      ],
+      "artist_ids": [
+        "4LAGemASxODFta2tWSAucy"
+      ],
+      "album": "Hai Paura Del Buio?",
+      "album_id": "4hcEsTRkJkDdUsvVKI0oMF",
+      "album_release_date": "1997",
+      "duration_ms": 310186,
+      "isrc": "ITUM71400071",
+      "spotify_url": "https://open.spotify.com/track/06prFKg6ot8xAqz7v6X5zI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737417c8ebd6b30f95d5aeff23",
+        "https://i.scdn.co/image/ab67616d00001e027417c8ebd6b30f95d5aeff23",
+        "https://i.scdn.co/image/ab67616d000048517417c8ebd6b30f95d5aeff23"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0t0WWWHYPt2wD6OAHy4Vvo",
+      "type": "track",
+      "title": "The Good Life",
+      "artists": [
+        "Sleaford Mods",
+        "Gwendoline Christie",
+        "BIG SPECIAL"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh",
+        "5IVTpZihpMnl50YeAvZ9RS",
+        "3hmNB1OCsGQVf8ttZy01e2"
+      ],
+      "album": "The Good Life",
+      "album_id": "7qFDSLH4Pa8nb8wc4LJIdn",
+      "album_release_date": "2025-10-21",
+      "duration_ms": 180553,
+      "isrc": "GBCVZ2500195",
+      "spotify_url": "https://open.spotify.com/track/0t0WWWHYPt2wD6OAHy4Vvo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27326ee2fdaa413c29a8a5c1122",
+        "https://i.scdn.co/image/ab67616d00001e0226ee2fdaa413c29a8a5c1122",
+        "https://i.scdn.co/image/ab67616d0000485126ee2fdaa413c29a8a5c1122"
+      ],
+      "local": false
+    }
+  ]
+}

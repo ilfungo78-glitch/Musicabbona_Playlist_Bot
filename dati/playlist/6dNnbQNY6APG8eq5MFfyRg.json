@@ -1,0 +1,191 @@
+{
+  "spotify_id": "6dNnbQNY6APG8eq5MFfyRg",
+  "name": "Musicabbona - 7 x 7 - 2025/03/14",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/6dNnbQNY6APG8eq5MFfyRg",
+  "snapshot_id": "AAAACTNs1US1Gctb65in8FcXmEhMw5pd",
+  "detected_at": "2026-12-18T01:23:33+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "soul",
+    "funk",
+    "ambient",
+    "art rock",
+    "author",
+    "chamber pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "02AKdVGHQGvijvYMNtZBHo",
+      "type": "track",
+      "title": "Bully Ball",
+      "artists": [
+        "Surprise Chef"
+      ],
+      "artist_ids": [
+        "2Ks1Z1scmEDZfaYaCS7Osj"
+      ],
+      "album": "Bully Ball",
+      "album_id": "2iGvU2T9OmiGCCgSN1xWsE",
+      "album_release_date": "2025-02-03",
+      "duration_ms": 203187,
+      "isrc": "QZ2L62400126",
+      "spotify_url": "https://open.spotify.com/track/02AKdVGHQGvijvYMNtZBHo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e46d26ef46bdde38d501268",
+        "https://i.scdn.co/image/ab67616d00001e024e46d26ef46bdde38d501268",
+        "https://i.scdn.co/image/ab67616d000048514e46d26ef46bdde38d501268"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7zB5BiZszdrM2uvdVFMnz5",
+      "type": "track",
+      "title": "Mr. Brew",
+      "artists": [
+        "El Michels Affair"
+      ],
+      "artist_ids": [
+        "0cLrgpG3pW4MX4nD8h6qCc"
+      ],
+      "album": "Mr. Brew",
+      "album_id": "4NsiIatZKlnxl4u4HMy8l8",
+      "album_release_date": "2025-02-17",
+      "duration_ms": 167835,
+      "isrc": "QZ2L62400123",
+      "spotify_url": "https://open.spotify.com/track/7zB5BiZszdrM2uvdVFMnz5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733bba7ece0f420d0855c70c81",
+        "https://i.scdn.co/image/ab67616d00001e023bba7ece0f420d0855c70c81",
+        "https://i.scdn.co/image/ab67616d000048513bba7ece0f420d0855c70c81"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "18nyO9HS6DyqLJ8NNKErrc",
+      "type": "track",
+      "title": "New World",
+      "artists": [
+        "Tindersticks"
+      ],
+      "artist_ids": [
+        "3dmSPhg0tdao8ePj4pySJ5"
+      ],
+      "album": "Soft Tissue",
+      "album_id": "69QCiIiLoFQdecwRzsgu5s",
+      "album_release_date": "2024-09-13",
+      "duration_ms": 321866,
+      "isrc": "GB5H52400001",
+      "spotify_url": "https://open.spotify.com/track/18nyO9HS6DyqLJ8NNKErrc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732b38fe1ed4560f5332d7810c",
+        "https://i.scdn.co/image/ab67616d00001e022b38fe1ed4560f5332d7810c",
+        "https://i.scdn.co/image/ab67616d000048512b38fe1ed4560f5332d7810c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5VBByeYV9LJl1fY8JzXDuX",
+      "type": "track",
+      "title": "Hal Ashby",
+      "artists": [
+        "Touché Amoré"
+      ],
+      "artist_ids": [
+        "16QCJENzcdhwka9bTKYMVB"
+      ],
+      "album": "Spiral In A Straight Line",
+      "album_id": "0P5CZ4l155R1udzsELjXSC",
+      "album_release_date": "2024-10-11",
+      "duration_ms": 175573,
+      "isrc": "QMRSZ2401245",
+      "spotify_url": "https://open.spotify.com/track/5VBByeYV9LJl1fY8JzXDuX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a0d99c407130cb3316402bf",
+        "https://i.scdn.co/image/ab67616d00001e023a0d99c407130cb3316402bf",
+        "https://i.scdn.co/image/ab67616d000048513a0d99c407130cb3316402bf"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4I939vqD5prXBpMlyDjbuw",
+      "type": "track",
+      "title": "Gumshoe (Dracula From Arkansas)",
+      "artists": [
+        "Youth Lagoon"
+      ],
+      "artist_ids": [
+        "1Z2KInfSmPOzAIYyiaXeti"
+      ],
+      "album": "Rarely Do I Dream",
+      "album_id": "3Wxbhy7dIYmU99V4ZQYvHS",
+      "album_release_date": "2025-02-21",
+      "duration_ms": 246793,
+      "isrc": "USFP72484104",
+      "spotify_url": "https://open.spotify.com/track/4I939vqD5prXBpMlyDjbuw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273caba30f15741db3d3216b4d2",
+        "https://i.scdn.co/image/ab67616d00001e02caba30f15741db3d3216b4d2",
+        "https://i.scdn.co/image/ab67616d00004851caba30f15741db3d3216b4d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1VVRNwkBbgBJLhRD4Ha4xz",
+      "type": "track",
+      "title": "Racecar Driver",
+      "artists": [
+        "Homer",
+        "KIRBY",
+        "Hether"
+      ],
+      "artist_ids": [
+        "7ANZyzPbMcdINl4ZP6wmyb",
+        "5lcDGoJUr5WY5bCFAfYbCU",
+        "5O35zGUolf87RATk2NgSD3"
+      ],
+      "album": "Ensatina",
+      "album_id": "2EvxK6NN9lsxwUL2GoM1ez",
+      "album_release_date": "2024-11-15",
+      "duration_ms": 237540,
+      "isrc": "QZ2L62400019",
+      "spotify_url": "https://open.spotify.com/track/1VVRNwkBbgBJLhRD4Ha4xz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736929de644f7c957ca3da3255",
+        "https://i.scdn.co/image/ab67616d00001e026929de644f7c957ca3da3255",
+        "https://i.scdn.co/image/ab67616d000048516929de644f7c957ca3da3255"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4VVVxQnFbWbsyrAmH2KDKp",
+      "type": "track",
+      "title": "Giovedì al fiume",
+      "artists": [
+        "Liquami"
+      ],
+      "artist_ids": [
+        "7wyIRmUWGF1G4b0E2ZuHAa"
+      ],
+      "album": "PRIME DUE",
+      "album_id": "0sb4eecDOevF7nhZCP1Nni",
+      "album_release_date": "2023-07-19",
+      "duration_ms": 255514,
+      "isrc": "ITP842300178",
+      "spotify_url": "https://open.spotify.com/track/4VVVxQnFbWbsyrAmH2KDKp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732aa40addd13234b80a9e77fe",
+        "https://i.scdn.co/image/ab67616d00001e022aa40addd13234b80a9e77fe",
+        "https://i.scdn.co/image/ab67616d000048512aa40addd13234b80a9e77fe"
+      ],
+      "local": false
+    }
+  ]
+}

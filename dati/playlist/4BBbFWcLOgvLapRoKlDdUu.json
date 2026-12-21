@@ -1,0 +1,191 @@
+{
+  "spotify_id": "4BBbFWcLOgvLapRoKlDdUu",
+  "name": "Musicabbona - 7 x 7 - 2026 - 02",
+  "description": "A cura di Alberto Musco",
+  "spotify_url": "https://open.spotify.com/playlist/4BBbFWcLOgvLapRoKlDdUu",
+  "snapshot_id": "AAAABCzoGEDdOKjjPoTAnSayx7slSzyD",
+  "detected_at": "2026-12-18T00:47:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "contemporary jazz",
+    "folk",
+    "jazz",
+    "jazz and blues",
+    "progressive rock",
+    "ambient"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2I84jTz3TUzysKuTL3M4Gs",
+      "type": "track",
+      "title": "Ur",
+      "artists": [
+        "Steve Tibbetts"
+      ],
+      "artist_ids": [
+        "4VksGqYn2k7ljivxGwRZ8y"
+      ],
+      "album": "Yr",
+      "album_id": "4wIOHWIgESFkXAz0LZqBLK",
+      "album_release_date": "1988-03-07",
+      "duration_ms": 286013,
+      "isrc": "DEB338035501",
+      "spotify_url": "https://open.spotify.com/track/2I84jTz3TUzysKuTL3M4Gs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ada08f1a5cc94a6f26fe236",
+        "https://i.scdn.co/image/ab67616d00001e028ada08f1a5cc94a6f26fe236",
+        "https://i.scdn.co/image/ab67616d000048518ada08f1a5cc94a6f26fe236"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3XNLodoUyZaUqpyGhMIVco",
+      "type": "track",
+      "title": "Clint",
+      "artists": [
+        "John Abercrombie",
+        "Marc Johnson",
+        "Peter Erskine"
+      ],
+      "artist_ids": [
+        "1OCdpTg8d7Ehpj8B9j4iqa",
+        "3AT9157jK9F2gMSViMdRUH",
+        "3Bm6MhzPUczH3Pej2FNqGi"
+      ],
+      "album": "Current Events",
+      "album_id": "7tyaWOfp89r50wKm3d6fJ3",
+      "album_release_date": "1986-04-03",
+      "duration_ms": 366306,
+      "isrc": "DEB338531101",
+      "spotify_url": "https://open.spotify.com/track/3XNLodoUyZaUqpyGhMIVco",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731889cb9ddea2c5fab4e65e8c",
+        "https://i.scdn.co/image/ab67616d00001e021889cb9ddea2c5fab4e65e8c",
+        "https://i.scdn.co/image/ab67616d000048511889cb9ddea2c5fab4e65e8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "65sh0WX600VMfKubAFJIja",
+      "type": "track",
+      "title": "Fly on a Windshield - 2025 Remaster",
+      "artists": [
+        "Genesis"
+      ],
+      "artist_ids": [
+        "3CkvROUTQ6nRi9yQOcsB50"
+      ],
+      "album": "The Lamb Lies Down On Broadway (50th Anniversary Deluxe Edition)",
+      "album_id": "7C0IAJ3u8KenVJHKFGeZ85",
+      "album_release_date": "2025-10-06",
+      "duration_ms": 163600,
+      "isrc": "USRH12403008",
+      "spotify_url": "https://open.spotify.com/track/65sh0WX600VMfKubAFJIja",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d76b4c1b5a33f726f7f241bb",
+        "https://i.scdn.co/image/ab67616d00001e02d76b4c1b5a33f726f7f241bb",
+        "https://i.scdn.co/image/ab67616d00004851d76b4c1b5a33f726f7f241bb"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3dZa4cqfnAOm154H601RbY",
+      "type": "track",
+      "title": "Aerial Boundaries",
+      "artists": [
+        "Michael Hedges"
+      ],
+      "artist_ids": [
+        "3IqoFUpoJi1qvebL8Vi2aK"
+      ],
+      "album": "Aerial Boundaries",
+      "album_id": "2hgrTinAeHSNaSPzLFoamH",
+      "album_release_date": "1984-06-18",
+      "duration_ms": 280893,
+      "isrc": "USWH18401010",
+      "spotify_url": "https://open.spotify.com/track/3dZa4cqfnAOm154H601RbY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a7c7934bbf3a642f66e86378",
+        "https://i.scdn.co/image/ab67616d00001e02a7c7934bbf3a642f66e86378",
+        "https://i.scdn.co/image/ab67616d00004851a7c7934bbf3a642f66e86378"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4KmNq3WnOKlzniPQrYto9S",
+      "type": "track",
+      "title": "When Poets Dreamed Of Angels",
+      "artists": [
+        "David Sylvian"
+      ],
+      "artist_ids": [
+        "2oyWkw7sq99yqj12hVUHtw"
+      ],
+      "album": "Secrets Of The Beehive (Remastered 2003)",
+      "album_id": "0LqXwbrREllWtu2s1dW2eN",
+      "album_release_date": "1987-11-07",
+      "duration_ms": 287480,
+      "isrc": "GBAAA0300440",
+      "spotify_url": "https://open.spotify.com/track/4KmNq3WnOKlzniPQrYto9S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399af698bc95bfd1bfdfbaaec",
+        "https://i.scdn.co/image/ab67616d00001e0299af698bc95bfd1bfdfbaaec",
+        "https://i.scdn.co/image/ab67616d0000485199af698bc95bfd1bfdfbaaec"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0jOjg3RsaWKRZvWaUIUMY6",
+      "type": "track",
+      "title": "Saucers",
+      "artists": [
+        "Ozric Tentacles"
+      ],
+      "artist_ids": [
+        "0Iv00ucAIqr5KVS7bXGFa9"
+      ],
+      "album": "Strangeitude",
+      "album_id": "1O8LiHN6IizBkjNv1kqnKg",
+      "album_release_date": "1991",
+      "duration_ms": 452440,
+      "isrc": "GBCQV9100073",
+      "spotify_url": "https://open.spotify.com/track/0jOjg3RsaWKRZvWaUIUMY6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc9eb8f91f2fedc1d0baacde",
+        "https://i.scdn.co/image/ab67616d00001e02dc9eb8f91f2fedc1d0baacde",
+        "https://i.scdn.co/image/ab67616d00004851dc9eb8f91f2fedc1d0baacde"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0pFQm6WGgNB2Sg9RjTpZ7m",
+      "type": "track",
+      "title": "My Secret Place",
+      "artists": [
+        "Joni Mitchell"
+      ],
+      "artist_ids": [
+        "5hW4L92KnC6dX9t7tYM4Ve"
+      ],
+      "album": "Chalk Mark In A Rain Storm",
+      "album_id": "2qVwLFYnUbFT8kbl27uZ1J",
+      "album_release_date": "1988-03-23",
+      "duration_ms": 300200,
+      "isrc": "USGF19917201",
+      "spotify_url": "https://open.spotify.com/track/0pFQm6WGgNB2Sg9RjTpZ7m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b817421ff0093fb507073997",
+        "https://i.scdn.co/image/ab67616d00001e02b817421ff0093fb507073997",
+        "https://i.scdn.co/image/ab67616d00004851b817421ff0093fb507073997"
+      ],
+      "local": false
+    }
+  ]
+}

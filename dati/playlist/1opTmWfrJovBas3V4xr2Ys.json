@@ -1,0 +1,187 @@
+{
+  "spotify_id": "1opTmWfrJovBas3V4xr2Ys",
+  "name": "Musicabbona - 7 x 7 - 2026 - 30*",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/1opTmWfrJovBas3V4xr2Ys",
+  "snapshot_id": "AAAADIffVaH5u1FGmdLtqqcLDOzshp94",
+  "detected_at": "2026-12-18T00:18:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "experimental rock",
+    "art rock",
+    "post-punk",
+    "post-rock",
+    "art punk",
+    "psychedelic rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0DkazfLyVRaMvSkwycyyfT",
+      "type": "track",
+      "title": "Sugar/Tzu",
+      "artists": [
+        "black midi"
+      ],
+      "artist_ids": [
+        "7Hvq85OU8T7Hsd63zNBwaL"
+      ],
+      "album": "Hellfire",
+      "album_id": "68z6MWYYNmvTcru1QMcYId",
+      "album_release_date": "2022-07-15",
+      "duration_ms": 230687,
+      "isrc": "GBCVZ2200018",
+      "spotify_url": "https://open.spotify.com/track/0DkazfLyVRaMvSkwycyyfT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273079bc2bd9ea16956274efc24",
+        "https://i.scdn.co/image/ab67616d00001e02079bc2bd9ea16956274efc24",
+        "https://i.scdn.co/image/ab67616d00004851079bc2bd9ea16956274efc24"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6JrtUQ97SQqVoMW5bWFd7I",
+      "type": "track",
+      "title": "Building 650",
+      "artists": [
+        "Squid"
+      ],
+      "artist_ids": [
+        "685XjGzGztyivfR3fAjoxo"
+      ],
+      "album": "Cowards",
+      "album_id": "2PXkyoHGhPBTdumrGSh8Ta",
+      "album_release_date": "2025-02-07",
+      "duration_ms": 231677,
+      "isrc": "GBBPW2401151",
+      "spotify_url": "https://open.spotify.com/track/6JrtUQ97SQqVoMW5bWFd7I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739ae052c5f750f7b71cb0ee99",
+        "https://i.scdn.co/image/ab67616d00001e029ae052c5f750f7b71cb0ee99",
+        "https://i.scdn.co/image/ab67616d000048519ae052c5f750f7b71cb0ee99"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4UXwfhy8RTOcH0QWJF8SMg",
+      "type": "track",
+      "title": "Fabienk",
+      "artists": [
+        "Angine de Poitrine"
+      ],
+      "artist_ids": [
+        "13NmOYYfvONNZ9mn2qn8P2"
+      ],
+      "album": "Fabienk",
+      "album_id": "3K7nUC1QKBJi7iB9VSX9GZ",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 391268,
+      "isrc": "CAWK82600202",
+      "spotify_url": "https://open.spotify.com/track/4UXwfhy8RTOcH0QWJF8SMg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea5142aaaa1bc63e7ec7f715",
+        "https://i.scdn.co/image/ab67616d00001e02ea5142aaaa1bc63e7ec7f715",
+        "https://i.scdn.co/image/ab67616d00004851ea5142aaaa1bc63e7ec7f715"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3jtnvfKRzjzkR9AeZUvGb7",
+      "type": "track",
+      "title": "X-Ray",
+      "artists": [
+        "Fight Pausa"
+      ],
+      "artist_ids": [
+        "1BkdvKE1YNIAAWrLNzLWKU"
+      ],
+      "album": "House Baby",
+      "album_id": "4HBxYswFtFlYc6jbPV14Ia",
+      "album_release_date": "2026-03-20",
+      "duration_ms": 154946,
+      "isrc": "ITP842500262",
+      "spotify_url": "https://open.spotify.com/track/3jtnvfKRzjzkR9AeZUvGb7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2952e07a25d956a72650b39",
+        "https://i.scdn.co/image/ab67616d00001e02d2952e07a25d956a72650b39",
+        "https://i.scdn.co/image/ab67616d00004851d2952e07a25d956a72650b39"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1Sbdw0lMZXkfVmjuH1UTb8",
+      "type": "track",
+      "title": "Thin Thing",
+      "artists": [
+        "The Smile"
+      ],
+      "artist_ids": [
+        "6styCzc1Ej4NxISL0LiigM"
+      ],
+      "album": "A Light for Attracting Attention",
+      "album_id": "009EjjwUjtdjvH7UP0wHzi",
+      "album_release_date": "2022-05-13",
+      "duration_ms": 270945,
+      "isrc": "GBBKS2200005",
+      "spotify_url": "https://open.spotify.com/track/1Sbdw0lMZXkfVmjuH1UTb8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273423ac018d0ec2301e40948a0",
+        "https://i.scdn.co/image/ab67616d00001e02423ac018d0ec2301e40948a0",
+        "https://i.scdn.co/image/ab67616d00004851423ac018d0ec2301e40948a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5NEt0Tj1dMxYanz7sEYell",
+      "type": "track",
+      "title": "Irukandji Syndrome",
+      "artists": [
+        "Tropical Fuck Storm"
+      ],
+      "artist_ids": [
+        "0mL6LBSQ4bHe6hWq90KzHL"
+      ],
+      "album": "Fairyland Codex",
+      "album_id": "2SCljWoTOQQORfiWbtGL5j",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 247053,
+      "isrc": "GBCKK2578901",
+      "spotify_url": "https://open.spotify.com/track/5NEt0Tj1dMxYanz7sEYell",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273da8e5b295fde9ec44533d797",
+        "https://i.scdn.co/image/ab67616d00001e02da8e5b295fde9ec44533d797",
+        "https://i.scdn.co/image/ab67616d00004851da8e5b295fde9ec44533d797"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3k2kIiJqUiIP49iUcOLpWT",
+      "type": "track",
+      "title": "The Place Where He Inserted the Blade",
+      "artists": [
+        "Black Country, New Road"
+      ],
+      "artist_ids": [
+        "3PP6ghmOlDl2jaKaH0avUN"
+      ],
+      "album": "Ants From Up There",
+      "album_id": "21xp7NdU1ajmO1CX0w2Egd",
+      "album_release_date": "2022-02-04",
+      "duration_ms": 433360,
+      "isrc": "GBCFB2100672",
+      "spotify_url": "https://open.spotify.com/track/3k2kIiJqUiIP49iUcOLpWT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f4b994c518581bf62157c38",
+        "https://i.scdn.co/image/ab67616d00001e020f4b994c518581bf62157c38",
+        "https://i.scdn.co/image/ab67616d000048510f4b994c518581bf62157c38"
+      ],
+      "local": false
+    }
+  ]
+}

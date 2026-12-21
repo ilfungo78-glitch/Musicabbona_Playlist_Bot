@@ -1,0 +1,193 @@
+{
+  "spotify_id": "5IaJc38WMhSYT1WaZbaEl4",
+  "name": "Musicabbona - 7 x 7 - 2025/03/21",
+  "description": "A cura di Benny Recupero",
+  "spotify_url": "https://open.spotify.com/playlist/5IaJc38WMhSYT1WaZbaEl4",
+  "snapshot_id": "AAAACZNk+jQBtv0JITrgO+Z17sAV+26K",
+  "detected_at": "2026-12-18T01:33:08+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "alternative rock",
+    "american",
+    "desert rock",
+    "downtempo",
+    "glam rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0g9CgVUZfPpwbTJOB3FgGF",
+      "type": "track",
+      "title": "Social Skills",
+      "artists": [
+        "Phlocalyst"
+      ],
+      "artist_ids": [
+        "5xJ9q1lHwa8AShRof94oIt"
+      ],
+      "album": "Social Skills",
+      "album_id": "32kd8MaIhciaCFYiPB3tVZ",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 118620,
+      "isrc": "US3DF2521558",
+      "spotify_url": "https://open.spotify.com/track/0g9CgVUZfPpwbTJOB3FgGF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b9e9c02fa1dea2c2722118f1",
+        "https://i.scdn.co/image/ab67616d00001e02b9e9c02fa1dea2c2722118f1",
+        "https://i.scdn.co/image/ab67616d00004851b9e9c02fa1dea2c2722118f1"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "28pjf49EZJrbskxOol8ic6",
+      "type": "track",
+      "title": "U Don't Have to Call, Squirrel",
+      "artists": [
+        "Blockhead"
+      ],
+      "artist_ids": [
+        "7bHm3B3jJju0q9FUdOgp3b"
+      ],
+      "album": "It's Only a Midlife Crisis If Your Life Is Mid",
+      "album_id": "628Va0gp8iTsWB4x994GEO",
+      "album_release_date": "2025-02-21",
+      "duration_ms": 334160,
+      "isrc": "FRIDO2417350",
+      "spotify_url": "https://open.spotify.com/track/28pjf49EZJrbskxOol8ic6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328aa82c0ce188a53bcaa7370",
+        "https://i.scdn.co/image/ab67616d00001e0228aa82c0ce188a53bcaa7370",
+        "https://i.scdn.co/image/ab67616d0000485128aa82c0ce188a53bcaa7370"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2PEaAW2l39LLfoJD1UBNnI",
+      "type": "track",
+      "title": "FLOW SUI GRADINI #15 (Badman) [feat. Ensi & Jack The Smoker]",
+      "artists": [
+        "Louis Dee",
+        "Big Joe",
+        "Ensi",
+        "Jack The Smoker"
+      ],
+      "artist_ids": [
+        "0cqKe5aIp6diwasKdXzJF6",
+        "4J0rxYDON5UzQSrZpS5adI",
+        "6dKdNHGdsBvEeNDxXV8AMP",
+        "0vZAzVAFQL1gKLBPfnXMaS"
+      ],
+      "album": "FLOW SUI GRADINI #15 (Badman) [feat. Ensi & Jack The Smoker]",
+      "album_id": "65MyXyRVzrMFo9PlerNcGO",
+      "album_release_date": "2025-03-03",
+      "duration_ms": 204120,
+      "isrc": "ITSFT2500049",
+      "spotify_url": "https://open.spotify.com/track/2PEaAW2l39LLfoJD1UBNnI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d834223744d9748fc94a091a",
+        "https://i.scdn.co/image/ab67616d00001e02d834223744d9748fc94a091a",
+        "https://i.scdn.co/image/ab67616d00004851d834223744d9748fc94a091a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2QsabWlGgywpPl8lQTDEDb",
+      "type": "track",
+      "title": "Running Joke - Non-LP Version",
+      "artists": [
+        "Queens of the Stone Age"
+      ],
+      "artist_ids": [
+        "4pejUc4iciQfgdX6OKulQn"
+      ],
+      "album": "Era Vulgaris",
+      "album_id": "1w71aBHYJ1zTOsSsmr2Fca",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 177106,
+      "isrc": "USUM70735752",
+      "spotify_url": "https://open.spotify.com/track/2QsabWlGgywpPl8lQTDEDb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27301b7dc44ae31364925b4eadc",
+        "https://i.scdn.co/image/ab67616d00001e0201b7dc44ae31364925b4eadc",
+        "https://i.scdn.co/image/ab67616d0000485101b7dc44ae31364925b4eadc"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4XjqghtOHPBDD3o2QDjdR7",
+      "type": "track",
+      "title": "Una storia",
+      "artists": [
+        "Baustelle"
+      ],
+      "artist_ids": [
+        "02G0wSA5mAINnHX3nTCaHi"
+      ],
+      "album": "Una storia",
+      "album_id": "0Usiwih4bBfNaPqtBWMoGI",
+      "album_release_date": "2025-02-27",
+      "duration_ms": 207880,
+      "isrc": "ITDV92500008",
+      "spotify_url": "https://open.spotify.com/track/4XjqghtOHPBDD3o2QDjdR7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc8fc783d488aa2e918976f3",
+        "https://i.scdn.co/image/ab67616d00001e02dc8fc783d488aa2e918976f3",
+        "https://i.scdn.co/image/ab67616d00004851dc8fc783d488aa2e918976f3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2Ed4VCrIQWPGknRBPwoKfT",
+      "type": "track",
+      "title": "Gestalt",
+      "artists": [
+        "Gazebo Penguins"
+      ],
+      "artist_ids": [
+        "7w6Xdr6KK4A4g9OySnUOUN"
+      ],
+      "album": "Gestalt",
+      "album_id": "2QfepOeldPxk4QOhZ5ha5N",
+      "album_release_date": "2025-01-24",
+      "duration_ms": 205645,
+      "isrc": "ITYBK2500001",
+      "spotify_url": "https://open.spotify.com/track/2Ed4VCrIQWPGknRBPwoKfT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ee109473da5983a3ec177510",
+        "https://i.scdn.co/image/ab67616d00001e02ee109473da5983a3ec177510",
+        "https://i.scdn.co/image/ab67616d00004851ee109473da5983a3ec177510"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3FQv8bmgMp5wGe2zjegoYz",
+      "type": "track",
+      "title": "GYAG (Get Yourself A Gun)",
+      "artists": [
+        "Bob Vylan"
+      ],
+      "artist_ids": [
+        "6XgIk9Y6qy6JCMZVime6DQ"
+      ],
+      "album": "Humble As The Sun",
+      "album_id": "2ban1kuF669VADhI7VIuXh",
+      "album_release_date": "2024-04-05",
+      "duration_ms": 200713,
+      "isrc": "UK9AV2302233",
+      "spotify_url": "https://open.spotify.com/track/3FQv8bmgMp5wGe2zjegoYz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af91f7849e10023363b58508",
+        "https://i.scdn.co/image/ab67616d00001e02af91f7849e10023363b58508",
+        "https://i.scdn.co/image/ab67616d00004851af91f7849e10023363b58508"
+      ],
+      "local": false
+    }
+  ]
+}

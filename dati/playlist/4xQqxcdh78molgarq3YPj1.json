@@ -1,0 +1,139 @@
+{
+  "spotify_id": "4xQqxcdh78molgarq3YPj1",
+  "name": "Deriva 045",
+  "description": "Selezione a cura di Mario Palladino, dedicata ai Sepultura era Max Cavalera, dagli esordi a Roots",
+  "spotify_url": "https://open.spotify.com/playlist/4xQqxcdh78molgarq3YPj1",
+  "snapshot_id": "AAAAB62Ih2hPrugRS2m2+O3+BE4CMUKB",
+  "detected_at": "2026-12-18T01:40:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative metal",
+    "death metal",
+    "groove metal",
+    "heavy metal",
+    "metal",
+    "thrash metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4xOzqwhAuQRCEYwV1nFgpq",
+      "type": "track",
+      "title": "Necromancer",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Morbid Visions / Bestial Devastation",
+      "album_id": "2fDe3zs6kSnXNHhrh5ySbH",
+      "album_release_date": "1986-11-10",
+      "duration_ms": 233133,
+      "isrc": "NLA329780608",
+      "spotify_url": "https://open.spotify.com/track/4xOzqwhAuQRCEYwV1nFgpq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27302a1d6601e54c3011e1fb42c",
+        "https://i.scdn.co/image/ab67616d00001e0202a1d6601e54c3011e1fb42c",
+        "https://i.scdn.co/image/ab67616d0000485102a1d6601e54c3011e1fb42c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7gKA6q2y4fS3qeVgmKRW7h",
+      "type": "track",
+      "title": "Mayhem",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Morbid Visions / Bestial Devastation",
+      "album_id": "2fDe3zs6kSnXNHhrh5ySbH",
+      "album_release_date": "1986-11-10",
+      "duration_ms": 197933,
+      "isrc": "NLA329780598",
+      "spotify_url": "https://open.spotify.com/track/7gKA6q2y4fS3qeVgmKRW7h",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27302a1d6601e54c3011e1fb42c",
+        "https://i.scdn.co/image/ab67616d00001e0202a1d6601e54c3011e1fb42c",
+        "https://i.scdn.co/image/ab67616d0000485102a1d6601e54c3011e1fb42c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3PWgD7Gk14tGxHIEK8PQ6o",
+      "type": "track",
+      "title": "Desperate Cry",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Arise",
+      "album_id": "7hgWmH16eu70yqrg5Pc3SM",
+      "album_release_date": "1991-03-20",
+      "duration_ms": 401413,
+      "isrc": "NLA329780653",
+      "spotify_url": "https://open.spotify.com/track/3PWgD7Gk14tGxHIEK8PQ6o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ee5427674e1b32a79f7567a",
+        "https://i.scdn.co/image/ab67616d00001e026ee5427674e1b32a79f7567a",
+        "https://i.scdn.co/image/ab67616d000048516ee5427674e1b32a79f7567a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2OoS1aZFAFscH1cUiKlazH",
+      "type": "track",
+      "title": "Refuse / Resist",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Chaos A.D.",
+      "album_id": "5r4qa5AIQUVypFRXQzjaiu",
+      "album_release_date": "1993-09-02",
+      "duration_ms": 199226,
+      "isrc": "NLA329301550",
+      "spotify_url": "https://open.spotify.com/track/2OoS1aZFAFscH1cUiKlazH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c0b2d74cfb910735ca55317",
+        "https://i.scdn.co/image/ab67616d00001e029c0b2d74cfb910735ca55317",
+        "https://i.scdn.co/image/ab67616d000048519c0b2d74cfb910735ca55317"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1k5Jr3Ir3tXJLrI5ZsJ0fo",
+      "type": "track",
+      "title": "Attitude",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Roots",
+      "album_id": "5JjnPCfpp6redrkKpXZAs8",
+      "album_release_date": "1996-02-20",
+      "duration_ms": 255400,
+      "isrc": "NLA329513660",
+      "spotify_url": "https://open.spotify.com/track/1k5Jr3Ir3tXJLrI5ZsJ0fo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730bd5e7cce9765c2ef519424e",
+        "https://i.scdn.co/image/ab67616d00001e020bd5e7cce9765c2ef519424e",
+        "https://i.scdn.co/image/ab67616d000048510bd5e7cce9765c2ef519424e"
+      ],
+      "local": false
+    }
+  ]
+}

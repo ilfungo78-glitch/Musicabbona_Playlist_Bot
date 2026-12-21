@@ -1,0 +1,187 @@
+{
+  "spotify_id": "1BAhzW3RhS7vXXRHgVUZuz",
+  "name": " Musicabbona - 7 x 7 - 2026 - 01 *",
+  "description": "A cura de Il Rimanente",
+  "spotify_url": "https://open.spotify.com/playlist/1BAhzW3RhS7vXXRHgVUZuz",
+  "snapshot_id": "AAAABg1ZNGn1lAXOL/MoF6StHQG0a2Gm",
+  "detected_at": "2026-12-18T00:44:56+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "experimental",
+    "indie pop",
+    "acoustic rock",
+    "art pop",
+    "avant-garde"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7J2gELUzPrI1P1FZTqwK3E",
+      "type": "track",
+      "title": "Forgett",
+      "artists": [
+        "Sibylle Baier"
+      ],
+      "artist_ids": [
+        "2ckfYpz65ZueWZa2dB6yXC"
+      ],
+      "album": "Colour Green",
+      "album_id": "1lf3rLmrO0ObMieg4YqEuB",
+      "album_release_date": "2006-01-01",
+      "duration_ms": 130826,
+      "isrc": "US54F0610028",
+      "spotify_url": "https://open.spotify.com/track/7J2gELUzPrI1P1FZTqwK3E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300b9e955d2b2a0be08152a8c",
+        "https://i.scdn.co/image/ab67616d00001e0200b9e955d2b2a0be08152a8c",
+        "https://i.scdn.co/image/ab67616d0000485100b9e955d2b2a0be08152a8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0BGFWnmml3jalcIY4qlCPv",
+      "type": "track",
+      "title": "Southern Belle",
+      "artists": [
+        "Elliott Smith"
+      ],
+      "artist_ids": [
+        "2ApaG60P4r0yhBoDCGD8YG"
+      ],
+      "album": "Elliott Smith",
+      "album_id": "0w0jXq1fLPMPCNsVmmxNnc",
+      "album_release_date": "1995-07-10",
+      "duration_ms": 186360,
+      "isrc": "USKRS0324604",
+      "spotify_url": "https://open.spotify.com/track/0BGFWnmml3jalcIY4qlCPv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4983a286a861bd8ff67bc53",
+        "https://i.scdn.co/image/ab67616d00001e02e4983a286a861bd8ff67bc53",
+        "https://i.scdn.co/image/ab67616d00004851e4983a286a861bd8ff67bc53"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6tEaGW7fg1JK2QwQCGiihm",
+      "type": "track",
+      "title": "Dieter Meyers Inst.",
+      "artists": [
+        "Kaizers Orchestra"
+      ],
+      "artist_ids": [
+        "1s1DnVoBDfp3jxjjew8cBR"
+      ],
+      "album": "Maestro",
+      "album_id": "52lEzeeKJSoGmO2iVHdCVW",
+      "album_release_date": "2005-08-15",
+      "duration_ms": 334720,
+      "isrc": "NOKAZ0510060",
+      "spotify_url": "https://open.spotify.com/track/6tEaGW7fg1JK2QwQCGiihm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737dfc99b50152d867b9582e1f",
+        "https://i.scdn.co/image/ab67616d00001e027dfc99b50152d867b9582e1f",
+        "https://i.scdn.co/image/ab67616d000048517dfc99b50152d867b9582e1f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4dbc47eDkRtaddUuS3CInF",
+      "type": "track",
+      "title": "Fever",
+      "artists": [
+        "Balthazar"
+      ],
+      "artist_ids": [
+        "4oMBP1OWXtmxyDhAj2aRyQ"
+      ],
+      "album": "Fever",
+      "album_id": "6FjWnzaTZawabmBcUaSNGk",
+      "album_release_date": "2019-01-25",
+      "duration_ms": 365080,
+      "isrc": "GBENL1802323",
+      "spotify_url": "https://open.spotify.com/track/4dbc47eDkRtaddUuS3CInF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c2aff32925fcdd07f42c4498",
+        "https://i.scdn.co/image/ab67616d00001e02c2aff32925fcdd07f42c4498",
+        "https://i.scdn.co/image/ab67616d00004851c2aff32925fcdd07f42c4498"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4sUtgpmJN12HjYkgzcZdzY",
+      "type": "track",
+      "title": "Oh God",
+      "artists": [
+        "Jerskin Fendrix"
+      ],
+      "artist_ids": [
+        "42ktBPs67SvwvkWZDtn6TW"
+      ],
+      "album": "Winterreise",
+      "album_id": "23tjIW6fzlYMWfc55QHSAs",
+      "album_release_date": "2020-04-17",
+      "duration_ms": 227242,
+      "isrc": "UKQC92020009",
+      "spotify_url": "https://open.spotify.com/track/4sUtgpmJN12HjYkgzcZdzY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b1dc4848a450bf40e58b41f",
+        "https://i.scdn.co/image/ab67616d00001e021b1dc4848a450bf40e58b41f",
+        "https://i.scdn.co/image/ab67616d000048511b1dc4848a450bf40e58b41f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7pM9cLbrgRGX1hHElTX92m",
+      "type": "track",
+      "title": "Acid Rain",
+      "artists": [
+        "Lorn"
+      ],
+      "artist_ids": [
+        "1PmVyfIR9KtCxbHWuga8E5"
+      ],
+      "album": "The Maze To Nowhere",
+      "album_id": "4bplGkhwmNIVjMf2rTGeW5",
+      "album_release_date": "2015",
+      "duration_ms": 172473,
+      "isrc": "QM2PV1640378",
+      "spotify_url": "https://open.spotify.com/track/7pM9cLbrgRGX1hHElTX92m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734e7be339cee55cf14e6bc50f",
+        "https://i.scdn.co/image/ab67616d00001e024e7be339cee55cf14e6bc50f",
+        "https://i.scdn.co/image/ab67616d000048514e7be339cee55cf14e6bc50f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "74wUpuW4tRQJJGiucm4JfJ",
+      "type": "track",
+      "title": "AS Too Wrong",
+      "artists": [
+        "Amnesia Scanner"
+      ],
+      "artist_ids": [
+        "2J3LwjEkmryU6BSAubwbMF"
+      ],
+      "album": "Another Life",
+      "album_id": "0H6yPrBlXON15blsgmA4Aq",
+      "album_release_date": "2018-09-07",
+      "duration_ms": 254500,
+      "isrc": "DEX261800436",
+      "spotify_url": "https://open.spotify.com/track/74wUpuW4tRQJJGiucm4JfJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328620773ec77d8f9d605ac93",
+        "https://i.scdn.co/image/ab67616d00001e0228620773ec77d8f9d605ac93",
+        "https://i.scdn.co/image/ab67616d0000485128620773ec77d8f9d605ac93"
+      ],
+      "local": false
+    }
+  ]
+}

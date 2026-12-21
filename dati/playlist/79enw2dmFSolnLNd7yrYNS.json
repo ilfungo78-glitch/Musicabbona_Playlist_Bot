@@ -1,0 +1,141 @@
+{
+  "spotify_id": "79enw2dmFSolnLNd7yrYNS",
+  "name": "Deriva 018",
+  "description": "A cura de IlpotetedellaD",
+  "spotify_url": "https://open.spotify.com/playlist/79enw2dmFSolnLNd7yrYNS",
+  "snapshot_id": "AAAACtgtvKT3D1eCR88eQAj7crPt5lE6",
+  "detected_at": "2026-12-18T01:49:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hardcore punk",
+    "emoviolence",
+    "hardcore metal",
+    "metal",
+    "post-hardcore",
+    "screamo"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0CFZVj8ZWW5lWtNUXaj8MU",
+      "type": "track",
+      "title": "LAMENT",
+      "artists": [
+        "Stained With Silver",
+        "Aaron Matts"
+      ],
+      "artist_ids": [
+        "4VOVIahGBqyaFoUbWvrMeo",
+        "2BPmaqoNVJq5Za6uiaU3du"
+      ],
+      "album": "LAMENT",
+      "album_id": "4xDwBgaKBBF3Ins504RIZV",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 184387,
+      "isrc": "QZNWQ2510714",
+      "spotify_url": "https://open.spotify.com/track/0CFZVj8ZWW5lWtNUXaj8MU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a7bbb642b39d7b1ab91c5c6e",
+        "https://i.scdn.co/image/ab67616d00001e02a7bbb642b39d7b1ab91c5c6e",
+        "https://i.scdn.co/image/ab67616d00004851a7bbb642b39d7b1ab91c5c6e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "54l7Dyz0DZgBz8IhfTvxtU",
+      "type": "track",
+      "title": "Stretched Invisible from London",
+      "artists": [
+        "Jeromes Dream"
+      ],
+      "artist_ids": [
+        "7HUaFFb7vHJVzGAqwEBLJo"
+      ],
+      "album": "The Gray In Between",
+      "album_id": "7iG4oMJ0GNF0HDlfEi1TvQ",
+      "album_release_date": "2023-05-05",
+      "duration_ms": 155091,
+      "isrc": "QM4TW2390811",
+      "spotify_url": "https://open.spotify.com/track/54l7Dyz0DZgBz8IhfTvxtU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e81c5d63e3494736614d96e5",
+        "https://i.scdn.co/image/ab67616d00001e02e81c5d63e3494736614d96e5",
+        "https://i.scdn.co/image/ab67616d00004851e81c5d63e3494736614d96e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0lgTHnoyzcAfmjXMhs47Jy",
+      "type": "track",
+      "title": "A Fresh Breath On The Neck",
+      "artists": [
+        "GUMMO"
+      ],
+      "artist_ids": [
+        "3csNpAN3UYuPE3T6QNlJZc"
+      ],
+      "album": "A Fresh Breath On The Neck",
+      "album_id": "2qexEfddOCwdSrYhzdKZKH",
+      "album_release_date": "2021-10-22",
+      "duration_ms": 59321,
+      "isrc": "QZNWZ2180124",
+      "spotify_url": "https://open.spotify.com/track/0lgTHnoyzcAfmjXMhs47Jy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737f78b366f42280743a8a163b",
+        "https://i.scdn.co/image/ab67616d00001e027f78b366f42280743a8a163b",
+        "https://i.scdn.co/image/ab67616d000048517f78b366f42280743a8a163b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6rS8IW5dx9gkrmRSawYCAT",
+      "type": "track",
+      "title": "Vital Emergence",
+      "artists": [
+        "Magnitude"
+      ],
+      "artist_ids": [
+        "2NwDYPbgMbSAXLbTL0VaUQ"
+      ],
+      "album": "To Whatever Fateful End",
+      "album_id": "1wWEjDKN3nHaJVCqT4NRRA",
+      "album_release_date": "2019-05-10",
+      "duration_ms": 129409,
+      "isrc": "QMCE71302316",
+      "spotify_url": "https://open.spotify.com/track/6rS8IW5dx9gkrmRSawYCAT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae50ef3452929d163dd19bd5",
+        "https://i.scdn.co/image/ab67616d00001e02ae50ef3452929d163dd19bd5",
+        "https://i.scdn.co/image/ab67616d00004851ae50ef3452929d163dd19bd5"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4hxNRl8akTbXwo3RkDrJKr",
+      "type": "track",
+      "title": "Unnecessary Surgery",
+      "artists": [
+        "Final Struggle HCMO"
+      ],
+      "artist_ids": [
+        "2zTcRHW3ZsGUBrCUhlbusa"
+      ],
+      "album": "Unnecessary Surgery",
+      "album_id": "0XQzdj8Xej0gKzeyRdw20S",
+      "album_release_date": "2023-01-04",
+      "duration_ms": 130039,
+      "isrc": "QZFYX2382897",
+      "spotify_url": "https://open.spotify.com/track/4hxNRl8akTbXwo3RkDrJKr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273671f224fb264d31a4afd9cae",
+        "https://i.scdn.co/image/ab67616d00001e02671f224fb264d31a4afd9cae",
+        "https://i.scdn.co/image/ab67616d00004851671f224fb264d31a4afd9cae"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "spotify_id": "2ikcNi012A00w6TjGy3L8b",
+  "name": "Musicabbona - 7 x 7 - 2026 - 26*",
+  "description": "A cura di Marco Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/2ikcNi012A00w6TjGy3L8b",
+  "snapshot_id": "AAAACqmxumJiRPElMlgZzHz2xozrrngt",
+  "detected_at": "2026-12-18T00:23:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "alternative rock",
+    "ambient",
+    "pop",
+    "art pop",
+    "art rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4EMDeyeYIikxxD1Rq2TAjH",
+      "type": "track",
+      "title": "Maledetta Discoteca",
+      "artists": [
+        "Funkool Orchestra"
+      ],
+      "artist_ids": [
+        "4gaQmpOSxtcveUg7jdcC6i"
+      ],
+      "album": "Latin Freaks",
+      "album_id": "2DN0pN5AKNkDhrOeYObBZ3",
+      "album_release_date": "2023-12-12",
+      "duration_ms": 244626,
+      "isrc": "ITZL82300008",
+      "spotify_url": "https://open.spotify.com/track/4EMDeyeYIikxxD1Rq2TAjH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273821dae9ba2883a5ddedae537",
+        "https://i.scdn.co/image/ab67616d00001e02821dae9ba2883a5ddedae537",
+        "https://i.scdn.co/image/ab67616d00004851821dae9ba2883a5ddedae537"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7KHQtpLpoIV3Wfu22YQT8y",
+      "type": "track",
+      "title": "Present Tense",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist_ids": [
+        "4Z8W4fKeB5YxbusRsdQVPb"
+      ],
+      "album": "A Moon Shaped Pool",
+      "album_id": "2ix8vWvvSp2Yo7rKMiWpkg",
+      "album_release_date": "2016-05-08",
+      "duration_ms": 306581,
+      "isrc": "GBBKS1600079",
+      "spotify_url": "https://open.spotify.com/track/7KHQtpLpoIV3Wfu22YQT8y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22",
+        "https://i.scdn.co/image/ab67616d00001e0245643f5cf119cbc9d2811c22",
+        "https://i.scdn.co/image/ab67616d0000485145643f5cf119cbc9d2811c22"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5PBFhuXB9tgBaP31nfbkS5",
+      "type": "track",
+      "title": "Absolute Beginners - 2002 Remaster",
+      "artists": [
+        "David Bowie"
+      ],
+      "artist_ids": [
+        "0oSGxfWSnnOXhD2fKuz2Gy"
+      ],
+      "album": "Absolute Beginners",
+      "album_id": "4YfMtOTb3PcIbv5VI6zibX",
+      "album_release_date": "1986",
+      "duration_ms": 337666,
+      "isrc": "USJT10500038",
+      "spotify_url": "https://open.spotify.com/track/5PBFhuXB9tgBaP31nfbkS5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730a6abeb86588ba97c787dbbf",
+        "https://i.scdn.co/image/ab67616d00001e020a6abeb86588ba97c787dbbf",
+        "https://i.scdn.co/image/ab67616d000048510a6abeb86588ba97c787dbbf"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0L4kaS1yVpZmDGVvsTc5JK",
+      "type": "track",
+      "title": "Kepesh",
+      "artists": [
+        "Arms and Sleepers"
+      ],
+      "artist_ids": [
+        "0KjF9pkI2bO9EMuB7LnHqP"
+      ],
+      "album": "The Organ Hearts",
+      "album_id": "3Tc5JvU9KhnJbgcoojjaHv",
+      "album_release_date": "2011-05-13",
+      "duration_ms": 328125,
+      "isrc": "DEGY61100078",
+      "spotify_url": "https://open.spotify.com/track/0L4kaS1yVpZmDGVvsTc5JK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27323d27ad67013543ef7ef08ef",
+        "https://i.scdn.co/image/ab67616d00001e0223d27ad67013543ef7ef08ef",
+        "https://i.scdn.co/image/ab67616d0000485123d27ad67013543ef7ef08ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3JPykcDhUA7DMrxN6eXzQ4",
+      "type": "track",
+      "title": "Rom-Com Gone Wrong",
+      "artists": [
+        "Matt Maltese"
+      ],
+      "artist_ids": [
+        "12j6dJrPXanCBwY599pZxf"
+      ],
+      "album": "Krystal",
+      "album_id": "0DMKZZanrzK36YjFyI5nfF",
+      "album_release_date": "2020-11-20",
+      "duration_ms": 205836,
+      "isrc": "QMBZ91905942",
+      "spotify_url": "https://open.spotify.com/track/3JPykcDhUA7DMrxN6eXzQ4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f01251e6e914959ebbd88ae5",
+        "https://i.scdn.co/image/ab67616d00001e02f01251e6e914959ebbd88ae5",
+        "https://i.scdn.co/image/ab67616d00004851f01251e6e914959ebbd88ae5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1sotD6Cn8aOtUsL0bd5HTJ",
+      "type": "track",
+      "title": "Never Mess With Sunday",
+      "artists": [
+        "Yppah"
+      ],
+      "artist_ids": [
+        "3Gaqw2nGyE7yM3rcRSzE3U"
+      ],
+      "album": "Ninja Tune XX (Volume 2)",
+      "album_id": "61bYJTYERgYGSgFUamgTCa",
+      "album_release_date": "2010-09-20",
+      "duration_ms": 196000,
+      "isrc": "GBCFB1002229",
+      "spotify_url": "https://open.spotify.com/track/1sotD6Cn8aOtUsL0bd5HTJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27348e2a667de482192fddfeae0",
+        "https://i.scdn.co/image/ab67616d00001e0248e2a667de482192fddfeae0",
+        "https://i.scdn.co/image/ab67616d0000485148e2a667de482192fddfeae0"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6twB0uYXJYW9t5GHfYaQ3i",
+      "type": "track",
+      "title": "ten",
+      "artists": [
+        "Fred again..",
+        "Jozzy"
+      ],
+      "artist_ids": [
+        "4oLeXFyACqeem2VImYeBFe",
+        "6Ja6zFB5d7XRihhfMo6KzY"
+      ],
+      "album": "ten days",
+      "album_id": "3DQueEd1Ft9PHWgovDzPKh",
+      "album_release_date": "2024-09-06",
+      "duration_ms": 181545,
+      "isrc": "GBAHS2301151",
+      "spotify_url": "https://open.spotify.com/track/6twB0uYXJYW9t5GHfYaQ3i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+        "https://i.scdn.co/image/ab67616d00001e029574df129a4a2f4fa4990286",
+        "https://i.scdn.co/image/ab67616d000048519574df129a4a2f4fa4990286"
+      ],
+      "local": false
+    }
+  ]
+}

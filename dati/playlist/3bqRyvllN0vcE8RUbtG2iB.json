@@ -1,0 +1,749 @@
+{
+  "spotify_id": "3bqRyvllN0vcE8RUbtG2iB",
+  "name": "Musicabbona 22 - cover 02",
+  "description": "....e tutte non ci stavano in una playlist",
+  "spotify_url": "https://open.spotify.com/playlist/3bqRyvllN0vcE8RUbtG2iB",
+  "snapshot_id": "AAAAMeugDF1SkHVXiwpUoDL/j3M3csju",
+  "detected_at": "2026-12-18T01:12:54+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "metal",
+    "heavy metal",
+    "alternative rock",
+    "pop",
+    "alternative metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6tEZos60fKqyM6C2QeY02F",
+      "type": "track",
+      "title": "Chop Suey",
+      "artists": [
+        "Eartheater"
+      ],
+      "artist_ids": [
+        "18ca9d5EU5R1AhVKPR1cm0"
+      ],
+      "album": "Powders",
+      "album_id": "3zjvJv9tqkQ5kdX9pOpT6U",
+      "album_release_date": "2023-09-20",
+      "duration_ms": 242413,
+      "isrc": "USZ4V2300192",
+      "spotify_url": "https://open.spotify.com/track/6tEZos60fKqyM6C2QeY02F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c22b071b85b6599997b7bb6",
+        "https://i.scdn.co/image/ab67616d00001e026c22b071b85b6599997b7bb6",
+        "https://i.scdn.co/image/ab67616d000048516c22b071b85b6599997b7bb6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "78YknDXAOrz0E9ves11vnK",
+      "type": "track",
+      "title": "Planet Caravan",
+      "artists": [
+        "Pantera"
+      ],
+      "artist_ids": [
+        "14pVkFUHDL207LzLHtSA18"
+      ],
+      "album": "Far Beyond Driven",
+      "album_id": "70GAqt2avSiKBJ2IEymou1",
+      "album_release_date": "1994",
+      "duration_ms": 243426,
+      "isrc": "USEE10170429",
+      "spotify_url": "https://open.spotify.com/track/78YknDXAOrz0E9ves11vnK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364fa027e7ef7ce20fa8b46f2",
+        "https://i.scdn.co/image/ab67616d00001e0264fa027e7ef7ce20fa8b46f2",
+        "https://i.scdn.co/image/ab67616d0000485164fa027e7ef7ce20fa8b46f2"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2jrmSLNOdNPZvMyYaZt9bm",
+      "type": "track",
+      "title": "What Is Love",
+      "artists": [
+        "Kiesza"
+      ],
+      "artist_ids": [
+        "4zxvC7CRGvggq9EWXOpwAo"
+      ],
+      "album": "Sound Of A Woman",
+      "album_id": "2esSZWmdzMPyQsszbsX0rr",
+      "album_release_date": "2014-10-17",
+      "duration_ms": 188346,
+      "isrc": "USUM71400123",
+      "spotify_url": "https://open.spotify.com/track/2jrmSLNOdNPZvMyYaZt9bm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f495d4df29cd5cbd83423a0",
+        "https://i.scdn.co/image/ab67616d00001e029f495d4df29cd5cbd83423a0",
+        "https://i.scdn.co/image/ab67616d000048519f495d4df29cd5cbd83423a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0fkRxas02SwQR9CLIHTcQP",
+      "type": "track",
+      "title": "Manhattan Skyline (feat. Einar Solberg)",
+      "artists": [
+        "Ihsahn",
+        "Einar Solberg"
+      ],
+      "artist_ids": [
+        "2E1jLcUfqd9w2XtybNB2Za",
+        "20xK8nEhn71rTjjBNoR5nv"
+      ],
+      "album": "Manhattan Skyline (feat. Einar Solberg)",
+      "album_id": "4XWjqYl9rYBoetKbiI1e2r",
+      "album_release_date": "2020-08-28",
+      "duration_ms": 290720,
+      "isrc": "GBUM72001686",
+      "spotify_url": "https://open.spotify.com/track/0fkRxas02SwQR9CLIHTcQP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273318faf696eeede113673e16d",
+        "https://i.scdn.co/image/ab67616d00001e02318faf696eeede113673e16d",
+        "https://i.scdn.co/image/ab67616d00004851318faf696eeede113673e16d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6e8SD9Es9Gal7qS552RApo",
+      "type": "track",
+      "title": "The Chauffeur - 2005 Remaster",
+      "artists": [
+        "Deftones"
+      ],
+      "artist_ids": [
+        "6Ghvu1VvMGScGpOUJBAHNH"
+      ],
+      "album": "Covers",
+      "album_id": "7rLUzHOq0d0mRGGEIqKfli",
+      "album_release_date": "2011-04-16",
+      "duration_ms": 324253,
+      "isrc": "USMV20500176",
+      "spotify_url": "https://open.spotify.com/track/6e8SD9Es9Gal7qS552RApo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d00001e0258df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d0000485158df6181041c38412db1b253"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0JwFvFFBRyvWaqZp5k7dWc",
+      "type": "track",
+      "title": "Something About Us",
+      "artists": [
+        "Pomplamoose"
+      ],
+      "artist_ids": [
+        "5dHfLBNU8zoypgKefzEB1c"
+      ],
+      "album": "Best of 2019",
+      "album_id": "7lxxBLZlPnu0fJOUweuljs",
+      "album_release_date": "2020-05-05",
+      "duration_ms": 217680,
+      "isrc": "QZGWW1943924",
+      "spotify_url": "https://open.spotify.com/track/0JwFvFFBRyvWaqZp5k7dWc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27336d1aff086bfa12d1d4707fc",
+        "https://i.scdn.co/image/ab67616d00001e0236d1aff086bfa12d1d4707fc",
+        "https://i.scdn.co/image/ab67616d0000485136d1aff086bfa12d1d4707fc"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3HC6U39266ytr7fMW9M2Mz",
+      "type": "track",
+      "title": "Changes",
+      "artists": [
+        "Charles Bradley",
+        "The Budos Band"
+      ],
+      "artist_ids": [
+        "462T0buQ5ScBUQCRpodDRf",
+        "5q4eLKmqFVP0xII8087PHz"
+      ],
+      "album": "Changes",
+      "album_id": "4A271CZJOcBKENslfEDsYM",
+      "album_release_date": "2016-04-01",
+      "duration_ms": 342999,
+      "isrc": "QMBZ91507227",
+      "spotify_url": "https://open.spotify.com/track/3HC6U39266ytr7fMW9M2Mz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b04eda8e00a5a3264eb8eb47",
+        "https://i.scdn.co/image/ab67616d00001e02b04eda8e00a5a3264eb8eb47",
+        "https://i.scdn.co/image/ab67616d00004851b04eda8e00a5a3264eb8eb47"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "20X0P4Ab8vv3gmcZpyrVrs",
+      "type": "track",
+      "title": "Du Hast",
+      "artists": [
+        "Dobranotch"
+      ],
+      "artist_ids": [
+        "1hJOWFwinsN0icJyrVslqy"
+      ],
+      "album": "Du Hast",
+      "album_id": "5aJNIraCP84w1HTpGlImIe",
+      "album_release_date": "2015-11-21",
+      "duration_ms": 317817,
+      "isrc": "ushm81533138",
+      "spotify_url": "https://open.spotify.com/track/20X0P4Ab8vv3gmcZpyrVrs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ae73e0efde45ad7da29a6fc",
+        "https://i.scdn.co/image/ab67616d00001e023ae73e0efde45ad7da29a6fc",
+        "https://i.scdn.co/image/ab67616d000048513ae73e0efde45ad7da29a6fc"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7xkFmXiiH04vjq9XWkFPLM",
+      "type": "track",
+      "title": "Paint It Black",
+      "artists": [
+        "Eric Burdon & the Animals"
+      ],
+      "artist_ids": [
+        "70tMW5bZT3TJUa1CWtfVkq"
+      ],
+      "album": "Winds Of Change",
+      "album_id": "0aeV2p7ZUhm9Q2PJAizF7a",
+      "album_release_date": "1967-10-01",
+      "duration_ms": 358306,
+      "isrc": "USUR10080012",
+      "spotify_url": "https://open.spotify.com/track/7xkFmXiiH04vjq9XWkFPLM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c54ef4f37c08e04010201b7a",
+        "https://i.scdn.co/image/ab67616d00001e02c54ef4f37c08e04010201b7a",
+        "https://i.scdn.co/image/ab67616d00004851c54ef4f37c08e04010201b7a"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6fAIezXf7AN4cFxUXH8y0H",
+      "type": "track",
+      "title": "The Ballad of Sacco and Vanzetti",
+      "artists": [
+        "Calibro 35",
+        "Joan As Police Woman"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi",
+        "6PBv8t9YTLggA9ZMwpeoqj"
+      ],
+      "album": "Scacco al Maestro - Volume 2",
+      "album_id": "67xUiBAxO2Mri7wxHd2Ulz",
+      "album_release_date": "2022-10-14",
+      "duration_ms": 291893,
+      "isrc": "ITXMC2200026",
+      "spotify_url": "https://open.spotify.com/track/6fAIezXf7AN4cFxUXH8y0H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273918cba906b7a1905850b18c2",
+        "https://i.scdn.co/image/ab67616d00001e02918cba906b7a1905850b18c2",
+        "https://i.scdn.co/image/ab67616d00004851918cba906b7a1905850b18c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "4V9hISY6WBa3NPyBgcZ9dD",
+      "type": "track",
+      "title": "You Want It Darker (feat. Iggy Pop)",
+      "artists": [
+        "Here It Is",
+        "Iggy Pop"
+      ],
+      "artist_ids": [
+        "1QtALu1sicFWJUIkm4fABw",
+        "33EUXrFKGjpUSGacqEHhU4"
+      ],
+      "album": "You Want It Darker",
+      "album_id": "2MH9oJX77xgvcnkolwPtBp",
+      "album_release_date": "2022-10-07",
+      "duration_ms": 304680,
+      "isrc": "USUM72206548",
+      "spotify_url": "https://open.spotify.com/track/4V9hISY6WBa3NPyBgcZ9dD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb04d35ff0085679cddad0e5",
+        "https://i.scdn.co/image/ab67616d00001e02eb04d35ff0085679cddad0e5",
+        "https://i.scdn.co/image/ab67616d00004851eb04d35ff0085679cddad0e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "4THrHKyBL0yaDDw9yg37Zk",
+      "type": "track",
+      "title": "I Will Survive",
+      "artists": [
+        "CAKE"
+      ],
+      "artist_ids": [
+        "6A43Djmhbe9100UwnI7epV"
+      ],
+      "album": "Fashion Nugget",
+      "album_id": "6kPOXxCYCdXBzEbb9dqE90",
+      "album_release_date": "1996-09-17",
+      "duration_ms": 309661,
+      "isrc": "USCA19686708",
+      "spotify_url": "https://open.spotify.com/track/4THrHKyBL0yaDDw9yg37Zk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737abcd966d8f84b2d031a7739",
+        "https://i.scdn.co/image/ab67616d00001e027abcd966d8f84b2d031a7739",
+        "https://i.scdn.co/image/ab67616d000048517abcd966d8f84b2d031a7739"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "3WZTTw6HPsm0EVRx0u91PJ",
+      "type": "track",
+      "title": "Eleanor Rigby",
+      "artists": [
+        "Black Pumas"
+      ],
+      "artist_ids": [
+        "6eU0jV2eEZ8XTM7EmlguK6"
+      ],
+      "album": "Black Pumas (Deluxe Edition)",
+      "album_id": "1mQYbNrt66xO7xGHIVj3Ep",
+      "album_release_date": "2020-08-28",
+      "duration_ms": 336733,
+      "isrc": "USATO2000303",
+      "spotify_url": "https://open.spotify.com/track/3WZTTw6HPsm0EVRx0u91PJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733732d7a5884420237a4fee5d",
+        "https://i.scdn.co/image/ab67616d00001e023732d7a5884420237a4fee5d",
+        "https://i.scdn.co/image/ab67616d000048513732d7a5884420237a4fee5d"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "4VwDwfhRIX3oIzRVqv6v6p",
+      "type": "track",
+      "title": "Si Viaggiare",
+      "artists": [
+        "Musica Nuda"
+      ],
+      "artist_ids": [
+        "4SCNBobp8MbdOHco1VRiPc"
+      ],
+      "album": "55/21",
+      "album_id": "1LDNzuZkMVkUGfMfshgFVh",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 228600,
+      "isrc": "FR12Q0800340",
+      "spotify_url": "https://open.spotify.com/track/4VwDwfhRIX3oIzRVqv6v6p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739368682ddd045faec1a52392",
+        "https://i.scdn.co/image/ab67616d00001e029368682ddd045faec1a52392",
+        "https://i.scdn.co/image/ab67616d000048519368682ddd045faec1a52392"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "4xteqiQXOUHZqXGSZqAVZ1",
+      "type": "track",
+      "title": "Il bombarolo",
+      "artists": [
+        "Willie Peyote"
+      ],
+      "artist_ids": [
+        "00CsjN69YCczmdW0bDKaCC"
+      ],
+      "album": "Faber Nostrum",
+      "album_id": "1SUSkUAYsK6m0GXvZ495yP",
+      "album_release_date": "2019-04-26",
+      "duration_ms": 218920,
+      "isrc": "ITB001900071",
+      "spotify_url": "https://open.spotify.com/track/4xteqiQXOUHZqXGSZqAVZ1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732654a1a5ae1bb962c075da7a",
+        "https://i.scdn.co/image/ab67616d00001e022654a1a5ae1bb962c075da7a",
+        "https://i.scdn.co/image/ab67616d000048512654a1a5ae1bb962c075da7a"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "5ms2ipnIBNgvgw1ekBHOvW",
+      "type": "track",
+      "title": "All Tomorrow Parties",
+      "artists": [
+        "Gatto Ciliegia Contro Il Grande Freddo",
+        "Trine Dyrholm"
+      ],
+      "artist_ids": [
+        "3e3PnQZpWGJhIbcQWOkIjh",
+        "7LI25h85jCdEB8Xlgeuxel"
+      ],
+      "album": "Nico, 1988 (Original Motion Picture Soundtrack)",
+      "album_id": "0Q2igVdcMnvSouJRzg9Wyo",
+      "album_release_date": "2018-03-18",
+      "duration_ms": 236826,
+      "isrc": "IT3GN1800036",
+      "spotify_url": "https://open.spotify.com/track/5ms2ipnIBNgvgw1ekBHOvW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736414ffcb4df69d2953292bac",
+        "https://i.scdn.co/image/ab67616d00001e026414ffcb4df69d2953292bac",
+        "https://i.scdn.co/image/ab67616d000048516414ffcb4df69d2953292bac"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "5YZXVNIzaJquPCaSCePq98",
+      "type": "track",
+      "title": "War Pigs",
+      "artists": [
+        "T-Pain"
+      ],
+      "artist_ids": [
+        "3aQeKQSyrW4qWr35idm0cy"
+      ],
+      "album": "On Top of The Covers",
+      "album_id": "3nrTn6ARC5PpGw1DZysRNU",
+      "album_release_date": "2023-03-17",
+      "duration_ms": 379647,
+      "isrc": "USUYG1470645",
+      "spotify_url": "https://open.spotify.com/track/5YZXVNIzaJquPCaSCePq98",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27381e0e0910ff2c12be8991406",
+        "https://i.scdn.co/image/ab67616d00001e0281e0e0910ff2c12be8991406",
+        "https://i.scdn.co/image/ab67616d0000485181e0e0910ff2c12be8991406"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "34ls9XrnWo0SrdRfFvlYgU",
+      "type": "track",
+      "title": "Niente piu’",
+      "artists": [
+        "Colapesce"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf"
+      ],
+      "album": "Un meraviglioso declino (Deluxe Edition)",
+      "album_id": "4HH18eZsouxeMrrwieUo0l",
+      "album_release_date": "2013-02-26",
+      "duration_ms": 233146,
+      "isrc": "IT0501332207",
+      "spotify_url": "https://open.spotify.com/track/34ls9XrnWo0SrdRfFvlYgU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d00001e021665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d000048511665d1315f6cf693575e6720"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "1K3LOinFiIOTmFNmX3XJ3Y",
+      "type": "track",
+      "title": "Africain à Paris",
+      "artists": [
+        "Tiken Jah Fakoly"
+      ],
+      "artist_ids": [
+        "3RhKSqhIE9U22yFEobw68e"
+      ],
+      "album": "L'Africain",
+      "album_id": "3uPdbl5It4snYAz6JHDTIX",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 233026,
+      "isrc": "FRUM70700210",
+      "spotify_url": "https://open.spotify.com/track/1K3LOinFiIOTmFNmX3XJ3Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736cd8679c279520b0cb8b68b8",
+        "https://i.scdn.co/image/ab67616d00001e026cd8679c279520b0cb8b68b8",
+        "https://i.scdn.co/image/ab67616d000048516cd8679c279520b0cb8b68b8"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "1lWEjBXFAmXFzqeBHHl5jA",
+      "type": "track",
+      "title": "Malamore",
+      "artists": [
+        "Riccardo Sinigallia"
+      ],
+      "artist_ids": [
+        "43wEeBstQu4lBC5V6oRdNG"
+      ],
+      "album": "Lo spietato (original motion picture soundtrack)",
+      "album_id": "58h5L7n8PLWvJrDCYHrBJv",
+      "album_release_date": "2019-04-12",
+      "duration_ms": 219195,
+      "isrc": "ITC001900386",
+      "spotify_url": "https://open.spotify.com/track/1lWEjBXFAmXFzqeBHHl5jA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb703e5bb8da6528aed3aba7",
+        "https://i.scdn.co/image/ab67616d00001e02bb703e5bb8da6528aed3aba7",
+        "https://i.scdn.co/image/ab67616d00004851bb703e5bb8da6528aed3aba7"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "1kfrqbltG468U8L4xnQp49",
+      "type": "track",
+      "title": "Ain't No Sunshine - Live From Italy/2003",
+      "artists": [
+        "Subsonica"
+      ],
+      "artist_ids": [
+        "7DzxfMQ3VNYR5vw2UFjzSK"
+      ],
+      "album": "Controllo Del Livello Di Rombo",
+      "album_id": "3VsgTqng4IgshNyXwDrWUU",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 224360,
+      "isrc": "ITC530300020",
+      "spotify_url": "https://open.spotify.com/track/1kfrqbltG468U8L4xnQp49",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732215907c468f09200d7e00ad",
+        "https://i.scdn.co/image/ab67616d00001e022215907c468f09200d7e00ad",
+        "https://i.scdn.co/image/ab67616d000048512215907c468f09200d7e00ad"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6Iy5KEB1kO2BVOGnAgVV65",
+      "type": "track",
+      "title": "Message in a Bottle",
+      "artists": [
+        "Machine Head"
+      ],
+      "artist_ids": [
+        "0lVlNsuGaOr9vMHCZIAKMt"
+      ],
+      "album": "The Burning Red",
+      "album_id": "3hOfgUH1xNzCeJgANjO5dA",
+      "album_release_date": "1999-01-01",
+      "duration_ms": 211973,
+      "isrc": "NLA329980229",
+      "spotify_url": "https://open.spotify.com/track/6Iy5KEB1kO2BVOGnAgVV65",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c427cdddec67df2c7cf1d3ba",
+        "https://i.scdn.co/image/ab67616d00001e02c427cdddec67df2c7cf1d3ba",
+        "https://i.scdn.co/image/ab67616d00004851c427cdddec67df2c7cf1d3ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "4HpIh5wWfkq5sSuCLLSwYR",
+      "type": "track",
+      "title": "Please Please Please Let Me Get What I Want - 2005 Remaster",
+      "artists": [
+        "Deftones"
+      ],
+      "artist_ids": [
+        "6Ghvu1VvMGScGpOUJBAHNH"
+      ],
+      "album": "Covers",
+      "album_id": "7rLUzHOq0d0mRGGEIqKfli",
+      "album_release_date": "2011-04-16",
+      "duration_ms": 124173,
+      "isrc": "USMV20500178",
+      "spotify_url": "https://open.spotify.com/track/4HpIh5wWfkq5sSuCLLSwYR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d00001e0258df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d0000485158df6181041c38412db1b253"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "4ZMofBIe1948b23GZJriAd",
+      "type": "track",
+      "title": "Jealous Guy",
+      "artists": [
+        "Donny Hathaway"
+      ],
+      "artist_ids": [
+        "0HU0U9kdXEHZVxUNbuQe8S"
+      ],
+      "album": "Someday We'll All Be Free",
+      "album_id": "6kWqwXiHxRwvLKFScZbbdS",
+      "album_release_date": "2010-03-22",
+      "duration_ms": 188146,
+      "isrc": "USAT20302025",
+      "spotify_url": "https://open.spotify.com/track/4ZMofBIe1948b23GZJriAd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358e8402cf1a7eeb200160de9",
+        "https://i.scdn.co/image/ab67616d00001e0258e8402cf1a7eeb200160de9",
+        "https://i.scdn.co/image/ab67616d0000485158e8402cf1a7eeb200160de9"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "4WWptfUF6ylSOBGRRwczkf",
+      "type": "track",
+      "title": "Champs Elysees",
+      "artists": [
+        "NOFX"
+      ],
+      "artist_ids": [
+        "4S2yOnmsWW97dT87yVoaSZ"
+      ],
+      "album": "So Long & Thanks For All The Shoes",
+      "album_id": "1EaixZGxjvdZIsRiyMBZDb",
+      "album_release_date": "1997-10-21",
+      "duration_ms": 121973,
+      "isrc": "USEP40346109",
+      "spotify_url": "https://open.spotify.com/track/4WWptfUF6ylSOBGRRwczkf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e3548bc00fbd46743eea0577",
+        "https://i.scdn.co/image/ab67616d00001e02e3548bc00fbd46743eea0577",
+        "https://i.scdn.co/image/ab67616d00004851e3548bc00fbd46743eea0577"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "0YEsQRjRxcUvIJER7Ifob8",
+      "type": "track",
+      "title": "Stairway To Heaven",
+      "artists": [
+        "Frank Zappa"
+      ],
+      "artist_ids": [
+        "6ra4GIOgCZQZMOaUECftGN"
+      ],
+      "album": "The Best Band You Never Heard In Your Life",
+      "album_id": "73Ks6qxJTQ4hyHBJOQ16tI",
+      "album_release_date": "1991-04-16",
+      "duration_ms": 559973,
+      "isrc": "USZPE1200607",
+      "spotify_url": "https://open.spotify.com/track/0YEsQRjRxcUvIJER7Ifob8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fecb378adc6aa3f60c3bd014",
+        "https://i.scdn.co/image/ab67616d00001e02fecb378adc6aa3f60c3bd014",
+        "https://i.scdn.co/image/ab67616d00004851fecb378adc6aa3f60c3bd014"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "1GT01OwqUoxjuGkWVKuIAW",
+      "type": "track",
+      "title": "Un tempo piccolo",
+      "artists": [
+        "Mina"
+      ],
+      "artist_ids": [
+        "3HL1CyOnDLFJo1Rr8YBlKy"
+      ],
+      "album": "Un tempo piccolo",
+      "album_id": "2oBaBvMd08rREHMfEcuAGd",
+      "album_release_date": "2020-11-20",
+      "duration_ms": 247546,
+      "isrc": "CH3542000004",
+      "spotify_url": "https://open.spotify.com/track/1GT01OwqUoxjuGkWVKuIAW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bec1fb3efa3deedefe3f21a1",
+        "https://i.scdn.co/image/ab67616d00001e02bec1fb3efa3deedefe3f21a1",
+        "https://i.scdn.co/image/ab67616d00004851bec1fb3efa3deedefe3f21a1"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "5FyTu5E0oOFjUCMN69sn12",
+      "type": "track",
+      "title": "Ziggy Stardust",
+      "artists": [
+        "Bauhaus"
+      ],
+      "artist_ids": [
+        "5N5tQ9Dx1h8Od7aRmGj7Fi"
+      ],
+      "album": "Bauhaus - 1979-1983 Volume Two",
+      "album_id": "7dHMjDZl9EZB2uvID1rijT",
+      "album_release_date": "1986-05-01",
+      "duration_ms": 193266,
+      "isrc": "GBAZP8200081",
+      "spotify_url": "https://open.spotify.com/track/5FyTu5E0oOFjUCMN69sn12",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731482290ab7e7c896c643abb5",
+        "https://i.scdn.co/image/ab67616d00001e021482290ab7e7c896c643abb5",
+        "https://i.scdn.co/image/ab67616d000048511482290ab7e7c896c643abb5"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "6PGqDVCB6YFFQFnO5rcmov",
+      "type": "track",
+      "title": "No Love Lost",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "artist_ids": [
+        "066X20Nz7iquqkkCW6Jxy6"
+      ],
+      "album": "All My Friends",
+      "album_id": "0EUevkDO32qbHQiI5h3y9r",
+      "album_release_date": "2007-05-22",
+      "duration_ms": 220146,
+      "isrc": "US4GE0700041",
+      "spotify_url": "https://open.spotify.com/track/6PGqDVCB6YFFQFnO5rcmov",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357764e7db4a2776c0f2fd10e",
+        "https://i.scdn.co/image/ab67616d00001e0257764e7db4a2776c0f2fd10e",
+        "https://i.scdn.co/image/ab67616d0000485157764e7db4a2776c0f2fd10e"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "4ZnStu58mIdcSaX0dMlzKO",
+      "type": "track",
+      "title": "War - Bob Marley Cover",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Blood-Rooted",
+      "album_id": "1FS91DJzXoWcl8p6AK0CYG",
+      "album_release_date": "1997",
+      "duration_ms": 399000,
+      "isrc": "NLA329616044",
+      "spotify_url": "https://open.spotify.com/track/4ZnStu58mIdcSaX0dMlzKO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b73e1610f3b8dfc418dbf8a6",
+        "https://i.scdn.co/image/ab67616d00001e02b73e1610f3b8dfc418dbf8a6",
+        "https://i.scdn.co/image/ab67616d00004851b73e1610f3b8dfc418dbf8a6"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "spotify_id": "1EVpuP7KHAWEaVyxgm8uVV",
+  "name": "Musicabbona - 7 x 7 - 2026 - 45",
+  "description": "A cura di Davide Leto",
+  "spotify_url": "https://open.spotify.com/playlist/1EVpuP7KHAWEaVyxgm8uVV",
+  "snapshot_id": "AAAADGvnbMASso/VcSu5bUsR1IzqLVIe",
+  "detected_at": "2026-12-18T00:02:01+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "house",
+    "lo-fi house",
+    "club",
+    "dance",
+    "deep house"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4f1RbwBCPfOXNoir5e5hzw",
+      "type": "track",
+      "title": "Lost Tape",
+      "artists": [
+        "Mutual Attraction"
+      ],
+      "artist_ids": [
+        "7tO7Ua6CcKSW6Kb8asyFdi"
+      ],
+      "album": "Lost Tape",
+      "album_id": "02A7KdIVXZSop3lFFfmIGE",
+      "album_release_date": "2015-01-21",
+      "duration_ms": 420063,
+      "isrc": "GX8KD2363743",
+      "spotify_url": "https://open.spotify.com/track/4f1RbwBCPfOXNoir5e5hzw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736559f1201dd79ca1afe138c2",
+        "https://i.scdn.co/image/ab67616d00001e026559f1201dd79ca1afe138c2",
+        "https://i.scdn.co/image/ab67616d000048516559f1201dd79ca1afe138c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4Z4i631BesV0P6LTvfLAdL",
+      "type": "track",
+      "title": "Talk to Me You'll Understand",
+      "artists": [
+        "Ross from Friends"
+      ],
+      "artist_ids": [
+        "1Ma3pJzPIrAyYPNRkp3SUF"
+      ],
+      "album": "You'll Understand",
+      "album_id": "6c94J2yum9wHxmbSB27YXE",
+      "album_release_date": "2017-02-10",
+      "duration_ms": 417099,
+      "isrc": "UKA2G1608004",
+      "spotify_url": "https://open.spotify.com/track/4Z4i631BesV0P6LTvfLAdL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273088d99c85e6de4f30b39679c",
+        "https://i.scdn.co/image/ab67616d00001e02088d99c85e6de4f30b39679c",
+        "https://i.scdn.co/image/ab67616d00004851088d99c85e6de4f30b39679c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5Ikwc36D4AzPANCJGsLncE",
+      "type": "track",
+      "title": "Cloud City",
+      "artists": [
+        "Palms Trax"
+      ],
+      "artist_ids": [
+        "52XSRQqTAfZ8ZrIqkQvQyA"
+      ],
+      "album": "High Point on Low Ground",
+      "album_id": "3SDLT1KLH627WgfP10RA3r",
+      "album_release_date": "2016-02-01",
+      "duration_ms": 361654,
+      "isrc": "NLTH61500056",
+      "spotify_url": "https://open.spotify.com/track/5Ikwc36D4AzPANCJGsLncE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273825d5ca999d6654e5e06b5bb",
+        "https://i.scdn.co/image/ab67616d00001e02825d5ca999d6654e5e06b5bb",
+        "https://i.scdn.co/image/ab67616d00004851825d5ca999d6654e5e06b5bb"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3O8nwcXHLqcyoeq7qxC0xC",
+      "type": "track",
+      "title": "Can’t Get You Outta My Mind",
+      "artists": [
+        "Mall Grab"
+      ],
+      "artist_ids": [
+        "7yF6JnFPDzgml2Ytkyl5D7"
+      ],
+      "album": "Dust",
+      "album_id": "41pNFgJ98Dilj9PTJ6PhQu",
+      "album_release_date": "2023-05-13",
+      "duration_ms": 374839,
+      "isrc": "USHM22360237",
+      "spotify_url": "https://open.spotify.com/track/3O8nwcXHLqcyoeq7qxC0xC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d378a5c1a9452f04ee97da85",
+        "https://i.scdn.co/image/ab67616d00001e02d378a5c1a9452f04ee97da85",
+        "https://i.scdn.co/image/ab67616d00004851d378a5c1a9452f04ee97da85"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5KkRMv91vbi3rJ44HDpeih",
+      "type": "track",
+      "title": "Fade Away - Vocal",
+      "artists": [
+        "Baltra"
+      ],
+      "artist_ids": [
+        "2tEyBfwGBfQgLXeAJW0MgC"
+      ],
+      "album": "Fade Away (Vocal)",
+      "album_id": "6msDH5cKDGewzDXDlOxB1i",
+      "album_release_date": "2016-08-15",
+      "duration_ms": 416880,
+      "isrc": "NLL561606656",
+      "spotify_url": "https://open.spotify.com/track/5KkRMv91vbi3rJ44HDpeih",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273634069e8a0331eac2ce80b52",
+        "https://i.scdn.co/image/ab67616d00001e02634069e8a0331eac2ce80b52",
+        "https://i.scdn.co/image/ab67616d00004851634069e8a0331eac2ce80b52"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6LQB7uh16HfGvBiHfJgFeV",
+      "type": "track",
+      "title": "Deixa A Gira Girar",
+      "artists": [
+        "Pate Jaar"
+      ],
+      "artist_ids": [
+        "705v1M6i1KMBKTKBGoHEEI"
+      ],
+      "album": "Deixa A Gira Girar",
+      "album_id": "5vfHS8T1JqQo6jyh1MjPHC",
+      "album_release_date": "2020-06-17",
+      "duration_ms": 354661,
+      "isrc": "QZHN42128950",
+      "spotify_url": "https://open.spotify.com/track/6LQB7uh16HfGvBiHfJgFeV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733be56b91f7185b49e46eeec7",
+        "https://i.scdn.co/image/ab67616d00001e023be56b91f7185b49e46eeec7",
+        "https://i.scdn.co/image/ab67616d000048513be56b91f7185b49e46eeec7"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1FqCIlKJRNqpuQOAO7HCGd",
+      "type": "track",
+      "title": "Around - Solomun Vox",
+      "artists": [
+        "Noir",
+        "Haze",
+        "Solomun"
+      ],
+      "artist_ids": [
+        "2rHW9XpYMGsHj7BmAOSmr9",
+        "0iUmwPbn9g14HaxZiYzfHJ",
+        "5wJK4kQAkVGjqM9x46KQOC"
+      ],
+      "album": "Around",
+      "album_id": "2HBNLX7RcLK8Bvte2kFGbJ",
+      "album_release_date": "2012-07-09",
+      "duration_ms": 418594,
+      "isrc": "GBTEZ1100351",
+      "spotify_url": "https://open.spotify.com/track/1FqCIlKJRNqpuQOAO7HCGd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27378ba7cdcc689efa1d5f417af",
+        "https://i.scdn.co/image/ab67616d00001e0278ba7cdcc689efa1d5f417af",
+        "https://i.scdn.co/image/ab67616d0000485178ba7cdcc689efa1d5f417af"
+      ],
+      "local": false
+    }
+  ]
+}

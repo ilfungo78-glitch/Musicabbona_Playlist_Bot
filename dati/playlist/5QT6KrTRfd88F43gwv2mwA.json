@@ -1,0 +1,263 @@
+{
+  "spotify_id": "5QT6KrTRfd88F43gwv2mwA",
+  "name": "Musicabbona 43 - il meglio di aprile",
+  "description": "Playlist collaborativa con le nostre scelte tra le uscite di aprile ",
+  "spotify_url": "https://open.spotify.com/playlist/5QT6KrTRfd88F43gwv2mwA",
+  "snapshot_id": "AAAADn+ljfI9KitLA9f62kv7O3upxV0B",
+  "detected_at": "2026-12-18T00:08:02+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "art rock",
+    "alternative rock",
+    "experimental",
+    "hip hop",
+    "jazz fusion",
+    "abstract hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7c5JxJWGMJqG0IYABA04WS",
+      "type": "track",
+      "title": "She Knows Too Much",
+      "artists": [
+        "Thundercat",
+        "Mac Miller"
+      ],
+      "artist_ids": [
+        "4frXpPxQQZwbCu3eTGnZEw",
+        "4LLpKhyESsyAXpc4laK94U"
+      ],
+      "album": "She Knows Too Much",
+      "album_id": "2WMCxpz3fhohhgz2BCZxmZ",
+      "album_release_date": "2026-02-17",
+      "duration_ms": 213106,
+      "isrc": "GBCFB2500644",
+      "spotify_url": "https://open.spotify.com/track/7c5JxJWGMJqG0IYABA04WS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c8bb2873bdda4472abceb267",
+        "https://i.scdn.co/image/ab67616d00001e02c8bb2873bdda4472abceb267",
+        "https://i.scdn.co/image/ab67616d00004851c8bb2873bdda4472abceb267"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5NbqfRa4yjiYe5fa2LkVtT",
+      "type": "track",
+      "title": "When You're My Clown (Nothing Happens)",
+      "artists": [
+        "Guided By Voices"
+      ],
+      "artist_ids": [
+        "4oV5EVJ0XFWsJKoOvdRPvl"
+      ],
+      "album": "When You're My Clown (Nothing Happens)",
+      "album_id": "2NqowyKMRRPAkh30UeMkl1",
+      "album_release_date": "2026-04-22",
+      "duration_ms": 206537,
+      "isrc": "USNUM2612512",
+      "spotify_url": "https://open.spotify.com/track/5NbqfRa4yjiYe5fa2LkVtT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736db92544b07dd1dd99eb56d8",
+        "https://i.scdn.co/image/ab67616d00001e026db92544b07dd1dd99eb56d8",
+        "https://i.scdn.co/image/ab67616d000048516db92544b07dd1dd99eb56d8"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "38DRiXqy8KeUnWye43zpMa",
+      "type": "track",
+      "title": "1 Watt",
+      "artists": [
+        "Lewis OfMan"
+      ],
+      "artist_ids": [
+        "1hkRfKGoJisJDbo6eSf1pg"
+      ],
+      "album": "50KWTTS",
+      "album_id": "4yMBeYLgk0aO0O8EbQ6j58",
+      "album_release_date": "2026-04-02",
+      "duration_ms": 145452,
+      "isrc": "FR9W12566603",
+      "spotify_url": "https://open.spotify.com/track/38DRiXqy8KeUnWye43zpMa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738509640b5a881d9237b6f541",
+        "https://i.scdn.co/image/ab67616d00001e028509640b5a881d9237b6f541",
+        "https://i.scdn.co/image/ab67616d000048518509640b5a881d9237b6f541"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "21fAczFbV8O9NwthEEDhVu",
+      "type": "track",
+      "title": "Non è reale - Malik Djoudi rework",
+      "artists": [
+        "Andrea Laszlo De Simone",
+        "Malik Djoudi"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh",
+        "5STTEE3TlZg9gb3xNC4RHF"
+      ],
+      "album": "Una lunghissima ombra (reframed)",
+      "album_id": "7fPkFmChRYTbapTzvluzuU",
+      "album_release_date": "2026-04-24",
+      "duration_ms": 204680,
+      "isrc": "FRPDG2500640",
+      "spotify_url": "https://open.spotify.com/track/21fAczFbV8O9NwthEEDhVu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9b5e1f4f0c21164bb7fb749",
+        "https://i.scdn.co/image/ab67616d00001e02f9b5e1f4f0c21164bb7fb749",
+        "https://i.scdn.co/image/ab67616d00004851f9b5e1f4f0c21164bb7fb749"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3seui1GIXrrUalvyeMD4SQ",
+      "type": "track",
+      "title": "K2 Central",
+      "artists": [
+        "Squarepusher"
+      ],
+      "artist_ids": [
+        "4mtHSXwIHihO6MWNq5Qoko"
+      ],
+      "album": "Kammerkonzert",
+      "album_id": "4YRwqvWAu1cjBDyRRXz0Ee",
+      "album_release_date": "2026-04-10",
+      "duration_ms": 264374,
+      "isrc": "GBBPW2502130",
+      "spotify_url": "https://open.spotify.com/track/3seui1GIXrrUalvyeMD4SQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a73c241e80edd3e561e0a809",
+        "https://i.scdn.co/image/ab67616d00001e02a73c241e80edd3e561e0a809",
+        "https://i.scdn.co/image/ab67616d00004851a73c241e80edd3e561e0a809"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4RZVU3ZTz7nOI4WRfB3He6",
+      "type": "track",
+      "title": "Basta!",
+      "artists": [
+        "Rancore"
+      ],
+      "artist_ids": [
+        "5DkmrXKeWgDS86KKEw45o6"
+      ],
+      "album": "TAREK DA COLORARE",
+      "album_id": "702yHXFNhrle5tk9VXdjl8",
+      "album_release_date": "2026-04-03",
+      "duration_ms": 222302,
+      "isrc": "ITX0D2600002",
+      "spotify_url": "https://open.spotify.com/track/4RZVU3ZTz7nOI4WRfB3He6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273461773bca1c479e947660bba",
+        "https://i.scdn.co/image/ab67616d00001e02461773bca1c479e947660bba",
+        "https://i.scdn.co/image/ab67616d00004851461773bca1c479e947660bba"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5WU3aZ3j4bomttcpiQfIqv",
+      "type": "track",
+      "title": "Shadow Mirror",
+      "artists": [
+        "Gnod"
+      ],
+      "artist_ids": [
+        "0M7HBnNJoTfTWouL5O7FtO"
+      ],
+      "album": "Chronicles of Gnowt (Vol 1)",
+      "album_id": "22cMoC9PLqzGvKJOcQpVoJ",
+      "album_release_date": "2026-04-10",
+      "duration_ms": 426500,
+      "isrc": "UK2SX2604102",
+      "spotify_url": "https://open.spotify.com/track/5WU3aZ3j4bomttcpiQfIqv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b923441feecee3743bf5ede",
+        "https://i.scdn.co/image/ab67616d00001e026b923441feecee3743bf5ede",
+        "https://i.scdn.co/image/ab67616d000048516b923441feecee3743bf5ede"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "1KVkzkmFBx4A8bCma6ruKA",
+      "type": "track",
+      "title": "Fabienk",
+      "artists": [
+        "Angine de Poitrine"
+      ],
+      "artist_ids": [
+        "13NmOYYfvONNZ9mn2qn8P2"
+      ],
+      "album": "Vol.II",
+      "album_id": "3FqqIeynZXFBcyLS9FlWMo",
+      "album_release_date": "2026-04-03",
+      "duration_ms": 391268,
+      "isrc": "CAWK82600202",
+      "spotify_url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+        "https://i.scdn.co/image/ab67616d00001e024821b77fd92093513d7634b5",
+        "https://i.scdn.co/image/ab67616d000048514821b77fd92093513d7634b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4BxtqwKxJM2XdDgr4WNaqJ",
+      "type": "track",
+      "title": "Heart of Darkness",
+      "artists": [
+        "My New Band Believe"
+      ],
+      "artist_ids": [
+        "5bPSCPf8wOY03ENKd6Aw9O"
+      ],
+      "album": "My New Band Believe",
+      "album_id": "0FypCc1StF9mNiLemcuJ3J",
+      "album_release_date": "2026-04-10",
+      "duration_ms": 511308,
+      "isrc": "GBCVZ2500308",
+      "spotify_url": "https://open.spotify.com/track/4BxtqwKxJM2XdDgr4WNaqJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b2de727fc0b3d644cd8b7e57",
+        "https://i.scdn.co/image/ab67616d00001e02b2de727fc0b3d644cd8b7e57",
+        "https://i.scdn.co/image/ab67616d00004851b2de727fc0b3d644cd8b7e57"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "0SnkdXrItQac8cBIkCYCd1",
+      "type": "track",
+      "title": "Still Around",
+      "artists": [
+        "Friko"
+      ],
+      "artist_ids": [
+        "5HViQsHNdOovxKa420CPGR"
+      ],
+      "album": "Something Worth Waiting For",
+      "album_id": "4myypnSDFC6PrjZRDYcBaC",
+      "album_release_date": "2026-04-24",
+      "duration_ms": 204123,
+      "isrc": "USATO2500440",
+      "spotify_url": "https://open.spotify.com/track/0SnkdXrItQac8cBIkCYCd1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739171a712617b6f16dd897746",
+        "https://i.scdn.co/image/ab67616d00001e029171a712617b6f16dd897746",
+        "https://i.scdn.co/image/ab67616d000048519171a712617b6f16dd897746"
+      ],
+      "local": false
+    }
+  ]
+}

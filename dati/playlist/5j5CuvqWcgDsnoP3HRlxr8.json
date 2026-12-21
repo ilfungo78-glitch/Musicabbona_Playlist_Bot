@@ -1,0 +1,141 @@
+{
+  "spotify_id": "5j5CuvqWcgDsnoP3HRlxr8",
+  "name": "Deriva 038 - Fuku",
+  "description": "A cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/5j5CuvqWcgDsnoP3HRlxr8",
+  "snapshot_id": "AAAACXgIYfgu6NHcTwkQ/VQQJf/B0SVx",
+  "detected_at": "2026-12-18T01:41:06+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "electronic",
+    "hip hop",
+    "alternative pop",
+    "alternative rock",
+    "art pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "065bY5WrLvI3NN9VCK0QLe",
+      "type": "track",
+      "title": "Jerk",
+      "artists": [
+        "Oliver Tree"
+      ],
+      "artist_ids": [
+        "6TLwD7HPWuiOzvXEa3oCNe"
+      ],
+      "album": "Ugly is Beautiful",
+      "album_id": "1HmWQo43Gt8BR2dylfv3o4",
+      "album_release_date": "2020-07-17",
+      "duration_ms": 135020,
+      "isrc": "USAT22003722",
+      "spotify_url": "https://open.spotify.com/track/065bY5WrLvI3NN9VCK0QLe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c1bdf5564ed647ab6cb12f4b",
+        "https://i.scdn.co/image/ab67616d00001e02c1bdf5564ed647ab6cb12f4b",
+        "https://i.scdn.co/image/ab67616d00004851c1bdf5564ed647ab6cb12f4b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3lCQOU4BWvyWhoNAKGoO6l",
+      "type": "track",
+      "title": "SHUT YOUR DAMN 95.7892",
+      "artists": [
+        "Labrinth"
+      ],
+      "artist_ids": [
+        "2feDdbD5araYcm6JhFHHw7"
+      ],
+      "album": "SHUT YOUR DAMN 95.7892",
+      "album_id": "2BMDpo4X23IpQDqQYCBhDY",
+      "album_release_date": "2026-04-12",
+      "duration_ms": 184034,
+      "isrc": "USSM12601569",
+      "spotify_url": "https://open.spotify.com/track/3lCQOU4BWvyWhoNAKGoO6l",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fbf1df4b0ae409efeeb655ff",
+        "https://i.scdn.co/image/ab67616d00001e02fbf1df4b0ae409efeeb655ff",
+        "https://i.scdn.co/image/ab67616d00004851fbf1df4b0ae409efeeb655ff"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2Ms80o5izRuGsYs7PPhZN6",
+      "type": "track",
+      "title": "The Chicken is Naked and Afraid",
+      "artists": [
+        "SOFIA ISELLA"
+      ],
+      "artist_ids": [
+        "40Aif8AfzbNGA2s52ESEE2"
+      ],
+      "album": "Something is a shell .",
+      "album_id": "2QlGlvLUEon9SaUGNj78cy",
+      "album_release_date": "2026-04-17",
+      "duration_ms": 220923,
+      "isrc": "QT6622658801",
+      "spotify_url": "https://open.spotify.com/track/2Ms80o5izRuGsYs7PPhZN6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c140226d844ce61e8e7f2fb4",
+        "https://i.scdn.co/image/ab67616d00001e02c140226d844ce61e8e7f2fb4",
+        "https://i.scdn.co/image/ab67616d00004851c140226d844ce61e8e7f2fb4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2u5JordgUNEliQRWGkAiHP",
+      "type": "track",
+      "title": "Gacked on Anger",
+      "artists": [
+        "Amyl and The Sniffers"
+      ],
+      "artist_ids": [
+        "3NqV2DJoAWsjl787bWaHW7"
+      ],
+      "album": "Amyl and The Sniffers",
+      "album_id": "78lob7vtivvo4vm41e362A",
+      "album_release_date": "2019-05-24",
+      "duration_ms": 109280,
+      "isrc": "GBCVZ1900017",
+      "spotify_url": "https://open.spotify.com/track/2u5JordgUNEliQRWGkAiHP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b2bbd20cb70c2d5c62077f8c",
+        "https://i.scdn.co/image/ab67616d00001e02b2bbd20cb70c2d5c62077f8c",
+        "https://i.scdn.co/image/ab67616d00004851b2bbd20cb70c2d5c62077f8c"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1udZukLBh5qA8zJ4M0TOmt",
+      "type": "track",
+      "title": "Cyka",
+      "artists": [
+        "Russian Village Boys",
+        "Cosmo & Skoro"
+      ],
+      "artist_ids": [
+        "1AsruX0vcpmL1O82dfWZBD",
+        "5cF3C7YV5UCwODmFDcVhOz"
+      ],
+      "album": "Cyka",
+      "album_id": "6GEUOQ5TZMlMN6p9vwTGgy",
+      "album_release_date": "2020-12-18",
+      "duration_ms": 203837,
+      "isrc": "QZNJX2088807",
+      "spotify_url": "https://open.spotify.com/track/1udZukLBh5qA8zJ4M0TOmt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273481b38997cca6ce736f83fc5",
+        "https://i.scdn.co/image/ab67616d00001e02481b38997cca6ce736f83fc5",
+        "https://i.scdn.co/image/ab67616d00004851481b38997cca6ce736f83fc5"
+      ],
+      "local": false
+    }
+  ]
+}

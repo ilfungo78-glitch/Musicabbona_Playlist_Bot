@@ -1,0 +1,499 @@
+{
+  "spotify_id": "7prBOtbSQNufCXBXUIxs7u",
+  "name": "Musicabbona 30 - mille non più mille",
+  "description": "canzoni del millennio passato",
+  "spotify_url": "https://open.spotify.com/playlist/7prBOtbSQNufCXBXUIxs7u",
+  "snapshot_id": "AAAAF/6bPoaCAftM0lmVB2tWimc80bW7",
+  "detected_at": "2026-12-18T00:58:25+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "pop",
+    "jazz",
+    "art rock",
+    "blues rock",
+    "classic pop and rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4tSTpnw8UYNlroCEo774tm",
+      "type": "track",
+      "title": "Bobby Brown Goes Down",
+      "artists": [
+        "Frank Zappa"
+      ],
+      "artist_ids": [
+        "6ra4GIOgCZQZMOaUECftGN"
+      ],
+      "album": "Sheik Yerbouti",
+      "album_id": "4hBKoHOpEvQ6g4CQFsEAdU",
+      "album_release_date": "1979-03-03",
+      "duration_ms": 169066,
+      "isrc": "USZPE1200245",
+      "spotify_url": "https://open.spotify.com/track/4tSTpnw8UYNlroCEo774tm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273885d9d53e458006a99de2642",
+        "https://i.scdn.co/image/ab67616d00001e02885d9d53e458006a99de2642",
+        "https://i.scdn.co/image/ab67616d00004851885d9d53e458006a99de2642"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4fEwa94nof9y7CByy7Da0X",
+      "type": "track",
+      "title": "John Barleycorn (Must Die) - Remastered 2010",
+      "artists": [
+        "Traffic"
+      ],
+      "artist_ids": [
+        "1CD77o9fbdyQFrHnUPUEsF"
+      ],
+      "album": "John Barleycorn Must Die Deluxe Edition",
+      "album_id": "6wDCNTOXnKI8E4WrsdeJH9",
+      "album_release_date": "1970-07-01",
+      "duration_ms": 382893,
+      "isrc": "GBUM71030671",
+      "spotify_url": "https://open.spotify.com/track/4fEwa94nof9y7CByy7Da0X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342e2ef73391504cb40c95fd6",
+        "https://i.scdn.co/image/ab67616d00001e0242e2ef73391504cb40c95fd6",
+        "https://i.scdn.co/image/ab67616d0000485142e2ef73391504cb40c95fd6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "74vfedGgRZKqkbr8gdzvkK",
+      "type": "track",
+      "title": "Cloudbusting - 2018 Remaster",
+      "artists": [
+        "Kate Bush"
+      ],
+      "artist_ids": [
+        "1aSxMhuvixZ8h9dK9jIDwL"
+      ],
+      "album": "Hounds of Love (2018 Remaster)",
+      "album_id": "1ww8GdNvrF0dgJbrnVZmAr",
+      "album_release_date": "1985-09-16",
+      "duration_ms": 309973,
+      "isrc": "GBAYE1800888",
+      "spotify_url": "https://open.spotify.com/track/74vfedGgRZKqkbr8gdzvkK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273325778dcafe6ac93d904a9c2",
+        "https://i.scdn.co/image/ab67616d00001e02325778dcafe6ac93d904a9c2",
+        "https://i.scdn.co/image/ab67616d00004851325778dcafe6ac93d904a9c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7LWYZANAhLIMciIi2n3YeI",
+      "type": "track",
+      "title": "Un sorriso dentro al pianto",
+      "artists": [
+        "Ornella Vanoni"
+      ],
+      "artist_ids": [
+        "4MR6tQyIrWK82b56cYPBDv"
+      ],
+      "album": "Unica",
+      "album_id": "5nLXk0H01izgaHQZtd68lv",
+      "album_release_date": "2021-06-25",
+      "duration_ms": 223973,
+      "isrc": "ITDV92000162",
+      "spotify_url": "https://open.spotify.com/track/7LWYZANAhLIMciIi2n3YeI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e046306adcc8f7ac1307340e",
+        "https://i.scdn.co/image/ab67616d00001e02e046306adcc8f7ac1307340e",
+        "https://i.scdn.co/image/ab67616d00004851e046306adcc8f7ac1307340e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1NLF12A9HkmEYJ12wzEmcZ",
+      "type": "track",
+      "title": "Malizia",
+      "artists": [
+        "Fred Bongusto"
+      ],
+      "artist_ids": [
+        "03zMprDSi8xGJbXYayx6ly"
+      ],
+      "album": "Fred Bongusto International",
+      "album_id": "2aaQqWuBP044pFBCjz3OON",
+      "album_release_date": "1973-01-01",
+      "duration_ms": 154428,
+      "isrc": "ITA647301203",
+      "spotify_url": "https://open.spotify.com/track/1NLF12A9HkmEYJ12wzEmcZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364ec4279c300012d08a37ad5",
+        "https://i.scdn.co/image/ab67616d00001e0264ec4279c300012d08a37ad5",
+        "https://i.scdn.co/image/ab67616d0000485164ec4279c300012d08a37ad5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6bEjOYezTuD2gYq5X7tGlP",
+      "type": "track",
+      "title": "Mind Your Own Business",
+      "artists": [
+        "Delta 5"
+      ],
+      "artist_ids": [
+        "2qe52cWdi4IRtgg14CLInb"
+      ],
+      "album": "Singles and Sessions 1979-1981",
+      "album_id": "7dyzbiN0P6EfoxdRIgk6lL",
+      "album_release_date": "2006",
+      "duration_ms": 193373,
+      "isrc": "USKRS0641501",
+      "spotify_url": "https://open.spotify.com/track/6bEjOYezTuD2gYq5X7tGlP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3a18ce7493529a2f964b487",
+        "https://i.scdn.co/image/ab67616d00001e02b3a18ce7493529a2f964b487",
+        "https://i.scdn.co/image/ab67616d00004851b3a18ce7493529a2f964b487"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2l1uojDvgsTuPStmxbau5f",
+      "type": "track",
+      "title": "The 900 Number",
+      "artists": [
+        "45 King"
+      ],
+      "artist_ids": [
+        "5g41NCgZ70kV1xXoSYoL8f"
+      ],
+      "album": "The 900 Number (The Remixes)",
+      "album_id": "51aHWWX2zcOWP1GsKgYuyX",
+      "album_release_date": "1991-12-27",
+      "duration_ms": 185400,
+      "isrc": "USA2P2029069",
+      "spotify_url": "https://open.spotify.com/track/2l1uojDvgsTuPStmxbau5f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736607738ea0be37bfdd302d3d",
+        "https://i.scdn.co/image/ab67616d00001e026607738ea0be37bfdd302d3d",
+        "https://i.scdn.co/image/ab67616d000048516607738ea0be37bfdd302d3d"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "51R2M1JgyFfRS3e6v5wCt3",
+      "type": "track",
+      "title": "Clandestino",
+      "artists": [
+        "Manu Chao"
+      ],
+      "artist_ids": [
+        "6wH6iStAh4KIaWfuhf0NYM"
+      ],
+      "album": "Clandestino",
+      "album_id": "3xoAUqjKs7Ps7wR26VAMbq",
+      "album_release_date": "1998-10-06",
+      "duration_ms": 149173,
+      "isrc": "FRZ189800011",
+      "spotify_url": "https://open.spotify.com/track/51R2M1JgyFfRS3e6v5wCt3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27372c5875a8e4b49075978cd04",
+        "https://i.scdn.co/image/ab67616d00001e0272c5875a8e4b49075978cd04",
+        "https://i.scdn.co/image/ab67616d0000485172c5875a8e4b49075978cd04"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3GXo1eWlT2flv4x01l5OTu",
+      "type": "track",
+      "title": "Disco Inferno - Edit",
+      "artists": [
+        "The Trammps"
+      ],
+      "artist_ids": [
+        "1zgNpeHQe8GulzfVkYP2VK"
+      ],
+      "album": "Playlist: The Best Of The Trammps",
+      "album_id": "2fbPRtAt1i5f68lZegx1iB",
+      "album_release_date": "2016-06-17",
+      "duration_ms": 215626,
+      "isrc": "USAT20300384",
+      "spotify_url": "https://open.spotify.com/track/3GXo1eWlT2flv4x01l5OTu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cd7db85678ea7ba817771fe7",
+        "https://i.scdn.co/image/ab67616d00001e02cd7db85678ea7ba817771fe7",
+        "https://i.scdn.co/image/ab67616d00004851cd7db85678ea7ba817771fe7"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1iW2ktyrQHNKZwFTvgP0Ta",
+      "type": "track",
+      "title": "Burn - Remastered 2004",
+      "artists": [
+        "Deep Purple"
+      ],
+      "artist_ids": [
+        "568ZhdwyaiCyOGJRtNYhWf"
+      ],
+      "album": "Burn (30th Anniversary Edition)",
+      "album_id": "3wR7UC2ij2dx0TbtiMP4J9",
+      "album_release_date": "1974-02-15",
+      "duration_ms": 364933,
+      "isrc": "GBDXG0400001",
+      "spotify_url": "https://open.spotify.com/track/1iW2ktyrQHNKZwFTvgP0Ta",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273189077bdd7db03dfa349afee",
+        "https://i.scdn.co/image/ab67616d00001e02189077bdd7db03dfa349afee",
+        "https://i.scdn.co/image/ab67616d00004851189077bdd7db03dfa349afee"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "7eG14zW8Vlevb4oOQnu5eU",
+      "type": "track",
+      "title": "Working Class Hero",
+      "artists": [
+        "Marianne Faithfull"
+      ],
+      "artist_ids": [
+        "7mlge4peaoNgzTsY6M32RB"
+      ],
+      "album": "Broken English",
+      "album_id": "3H0cWLh4X4x5TB8TTkE3LE",
+      "album_release_date": "1979-11-02",
+      "duration_ms": 281253,
+      "isrc": "GBAAN7900010",
+      "spotify_url": "https://open.spotify.com/track/7eG14zW8Vlevb4oOQnu5eU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733c252389bd832c823935d550",
+        "https://i.scdn.co/image/ab67616d00001e023c252389bd832c823935d550",
+        "https://i.scdn.co/image/ab67616d000048513c252389bd832c823935d550"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3soCx6Iaz4UbJQ01sP1n5y",
+      "type": "track",
+      "title": "Loverman - 2011 Remaster",
+      "artists": [
+        "Nick Cave & The Bad Seeds"
+      ],
+      "artist_ids": [
+        "4UXJsSlnKd7ltsrHebV79Q"
+      ],
+      "album": "Let Love In (2011 Remaster)",
+      "album_id": "3OlT3zr0bvzYYg2Dwn6Fkx",
+      "album_release_date": "1994-04-18",
+      "duration_ms": 381480,
+      "isrc": "GBAJH1000619",
+      "spotify_url": "https://open.spotify.com/track/3soCx6Iaz4UbJQ01sP1n5y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399249d4ab96f4760017c40ae",
+        "https://i.scdn.co/image/ab67616d00001e0299249d4ab96f4760017c40ae",
+        "https://i.scdn.co/image/ab67616d0000485199249d4ab96f4760017c40ae"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "63T7DJ1AFDD6Bn8VzG6JE8",
+      "type": "track",
+      "title": "Paint It, Black",
+      "artists": [
+        "The Rolling Stones"
+      ],
+      "artist_ids": [
+        "22bE4uQ6baNwSHPVcDxLCe"
+      ],
+      "album": "Aftermath",
+      "album_id": "72qrnM4yUNMDDlWiqKc8iY",
+      "album_release_date": "1966-04-15",
+      "duration_ms": 202266,
+      "isrc": "USA176610020",
+      "spotify_url": "https://open.spotify.com/track/63T7DJ1AFDD6Bn8VzG6JE8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bad7062c3fd2f2d037989694",
+        "https://i.scdn.co/image/ab67616d00001e02bad7062c3fd2f2d037989694",
+        "https://i.scdn.co/image/ab67616d00004851bad7062c3fd2f2d037989694"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "7pmfVvVwSuqgFDu4m95MF0",
+      "type": "track",
+      "title": "Questo Pazzo Pazzo Mondo Di Tasse",
+      "artists": [
+        "Afterhours"
+      ],
+      "artist_ids": [
+        "4LAGemASxODFta2tWSAucy"
+      ],
+      "album": "Hai Paura Del Buio?",
+      "album_id": "4hcEsTRkJkDdUsvVKI0oMF",
+      "album_release_date": "1997",
+      "duration_ms": 179213,
+      "isrc": "ITUM71400081",
+      "spotify_url": "https://open.spotify.com/track/7pmfVvVwSuqgFDu4m95MF0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737417c8ebd6b30f95d5aeff23",
+        "https://i.scdn.co/image/ab67616d00001e027417c8ebd6b30f95d5aeff23",
+        "https://i.scdn.co/image/ab67616d000048517417c8ebd6b30f95d5aeff23"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "5PgSSjSTgTi1nrKyzZMqEJ",
+      "type": "track",
+      "title": "Mood Indigo",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "artist_ids": [
+        "4F7Q5NV6h5TSwCainz8S5A"
+      ],
+      "album": "Ellington Indigos (Expanded Edition)",
+      "album_id": "5BymHphSwXImKUTljcMJvu",
+      "album_release_date": "1958-02-10",
+      "duration_ms": 183546,
+      "isrc": "USSM10027578",
+      "spotify_url": "https://open.spotify.com/track/5PgSSjSTgTi1nrKyzZMqEJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273160aa011e35301c4fdff9d78",
+        "https://i.scdn.co/image/ab67616d00001e02160aa011e35301c4fdff9d78",
+        "https://i.scdn.co/image/ab67616d00004851160aa011e35301c4fdff9d78"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6nfZUEYD5hcUnMUR55gAXD",
+      "type": "track",
+      "title": "Le sud",
+      "artists": [
+        "Nino Ferrer"
+      ],
+      "artist_ids": [
+        "3THqHCN7gq2Z9hLleof9uv"
+      ],
+      "album": "Nino and Radiah",
+      "album_id": "7pkw9VOKHEuKArPQkUrpu7",
+      "album_release_date": "2024-06-28",
+      "duration_ms": 276320,
+      "isrc": "FRZLH7480010",
+      "spotify_url": "https://open.spotify.com/track/6nfZUEYD5hcUnMUR55gAXD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319812f022e6247b0807cc706",
+        "https://i.scdn.co/image/ab67616d00001e0219812f022e6247b0807cc706",
+        "https://i.scdn.co/image/ab67616d0000485119812f022e6247b0807cc706"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "5iKe8HJ1GVyJuHc1EhOYoI",
+      "type": "track",
+      "title": "Loop - Remastered 2021",
+      "artists": [
+        "24 Grana"
+      ],
+      "artist_ids": [
+        "3aEc0sswNXn2Mteu8YlVIS"
+      ],
+      "album": "Loop (Remastered 2021)",
+      "album_id": "2DUfuZLzanqvLt1oLAHump",
+      "album_release_date": "1997",
+      "duration_ms": 269824,
+      "isrc": "ITCTT2100031",
+      "spotify_url": "https://open.spotify.com/track/5iKe8HJ1GVyJuHc1EhOYoI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730e5029d82128287ff865b240",
+        "https://i.scdn.co/image/ab67616d00001e020e5029d82128287ff865b240",
+        "https://i.scdn.co/image/ab67616d000048510e5029d82128287ff865b240"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "1eE1BndZyQSBo9wqUxnAOA",
+      "type": "track",
+      "title": "Africa",
+      "artists": [
+        "Rico Rodriguez"
+      ],
+      "artist_ids": [
+        "3xMQnjb0NrcSJ094beuXVy"
+      ],
+      "album": "Roots To The Bone",
+      "album_id": "3ub0FwzpoRVw2M0wtoBQSr",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 274533,
+      "isrc": "GBAPA7600022",
+      "spotify_url": "https://open.spotify.com/track/1eE1BndZyQSBo9wqUxnAOA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738481bfee2b4813ae2bd881d8",
+        "https://i.scdn.co/image/ab67616d00001e028481bfee2b4813ae2bd881d8",
+        "https://i.scdn.co/image/ab67616d000048518481bfee2b4813ae2bd881d8"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3Uo9v3LrGodSINa5ES1rOe",
+      "type": "track",
+      "title": "Se Dice De Mi",
+      "artists": [
+        "Tita Merello"
+      ],
+      "artist_ids": [
+        "7r4Bb7uhP2AhJ4qlRp2vgP"
+      ],
+      "album": "Se Dice De Mi",
+      "album_id": "0lgV1svnZdzfuQIi5bW5bL",
+      "album_release_date": "2023-11-19",
+      "duration_ms": 208533,
+      "isrc": "DETL61624852",
+      "spotify_url": "https://open.spotify.com/track/3Uo9v3LrGodSINa5ES1rOe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273917987170ec8944fc6145610",
+        "https://i.scdn.co/image/ab67616d00001e02917987170ec8944fc6145610",
+        "https://i.scdn.co/image/ab67616d00004851917987170ec8944fc6145610"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "38xcUjiTP1ivfb7ObwjyGA",
+      "type": "track",
+      "title": "Watermelon Man - Remastered 2007",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "artist_ids": [
+        "2ZvrvbQNrHKwjT7qfGFFUW"
+      ],
+      "album": "Takin' Off (Expanded Edition)",
+      "album_id": "61bXefFZqGbVkmb7qzIIOl",
+      "album_release_date": "1962-05-28",
+      "duration_ms": 429266,
+      "isrc": "USBN20700544",
+      "spotify_url": "https://open.spotify.com/track/38xcUjiTP1ivfb7ObwjyGA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1bac93adf4492db2e6ff9f8",
+        "https://i.scdn.co/image/ab67616d00001e02d1bac93adf4492db2e6ff9f8",
+        "https://i.scdn.co/image/ab67616d00004851d1bac93adf4492db2e6ff9f8"
+      ],
+      "local": false
+    }
+  ]
+}

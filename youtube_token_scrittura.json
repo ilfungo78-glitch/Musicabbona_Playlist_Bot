@@ -1,0 +1,8 @@
+{
+  "access_token": "ya29.a0AehfTOk-gxhspPzrNS4J_LStw334T01hdhZBeuDKyWkJU1qERtdPMv2CWjs3a0KV_1Dfkn4TxdLuLfP4OWlPZ6Rm92ZXLcVYEYdXTp03s3-J5Kux23PbKOjQRWdjUTvbv0i6vQaYPlQO3EPkJbdftLRyEHvePt5v4z3hxh5lFWjfu4GQfN-w6FY-arv7tmlOmrrlmBzWQAaCgYKAeMSARMSFQHGX2Mi1F1yNSwXKF3ewBxsQZXyTQ0209",
+  "expires_in": 3599,
+  "refresh_token": "1//03tVDBoKxneMbCgYIARAAGAMSNwF-L9IrbwjfZXylQOe7RMlFLNvXyXNgGSRWyKo2pvrfhG2l4X9Mcjjz3gSiHFW_oJ3GFFLIfz0",
+  "scope": "https://www.googleapis.com/auth/youtube.force-ssl",
+  "token_type": "Bearer",
+  "expires_at": 1796642833
+}

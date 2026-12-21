@@ -1,0 +1,139 @@
+{
+  "spotify_id": "2Hji8ewgh10zMQOM4VcQsv",
+  "name": "Deriva 015",
+  "description": "A cura de Il Rimanente",
+  "spotify_url": "https://open.spotify.com/playlist/2Hji8ewgh10zMQOM4VcQsv",
+  "snapshot_id": "AAAABOrSmlWhFxb3K5r+VHNVVpHiQE+M",
+  "detected_at": "2026-12-18T01:49:47+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "experimental",
+    "grindcore",
+    "hardcore",
+    "math rock",
+    "mathcore",
+    "noise rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3aQ84GRI9NoexxPwezhUIB",
+      "type": "track",
+      "title": "Eventually",
+      "artists": [
+        "departmefrombearisland"
+      ],
+      "artist_ids": [
+        "7ocHgk6jaUOwvzkNyU0op0"
+      ],
+      "album": "Eventually",
+      "album_id": "2XSqhvHoAc6uVcu3WCpaFE",
+      "album_release_date": "2023-06-16",
+      "duration_ms": 76231,
+      "isrc": "QZMEN2377903",
+      "spotify_url": "https://open.spotify.com/track/3aQ84GRI9NoexxPwezhUIB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb2390d4385f3a42da306afc",
+        "https://i.scdn.co/image/ab67616d00001e02bb2390d4385f3a42da306afc",
+        "https://i.scdn.co/image/ab67616d00004851bb2390d4385f3a42da306afc"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7oAODc4olYeIJFEFfxel4B",
+      "type": "track",
+      "title": "Judge",
+      "artists": [
+        "Prostitute"
+      ],
+      "artist_ids": [
+        "7fY4LrglQCCiDGUpz4ts47"
+      ],
+      "album": "Attempted Martyr",
+      "album_id": "4T0c6hgjBo2qYPXmG03UBf",
+      "album_release_date": "2025-11-11",
+      "duration_ms": 233205,
+      "isrc": "QZWFT2401468",
+      "spotify_url": "https://open.spotify.com/track/7oAODc4olYeIJFEFfxel4B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ece8b35bfbc8650fa2cf7cd2",
+        "https://i.scdn.co/image/ab67616d00001e02ece8b35bfbc8650fa2cf7cd2",
+        "https://i.scdn.co/image/ab67616d00004851ece8b35bfbc8650fa2cf7cd2"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4f4IX60cyRR99gYakU6wK2",
+      "type": "track",
+      "title": "ستة",
+      "artists": [
+        "Admiral Angry"
+      ],
+      "artist_ids": [
+        "7H1H7fhCA84oS0uv4lqyRC"
+      ],
+      "album": "Albania",
+      "album_id": "5JKCmEANkogC3ShLJb0GIK",
+      "album_release_date": "2024-05-24",
+      "duration_ms": 64178,
+      "isrc": "QZMEQ2433070",
+      "spotify_url": "https://open.spotify.com/track/4f4IX60cyRR99gYakU6wK2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273058a9d3ee513c33de57dd6d5",
+        "https://i.scdn.co/image/ab67616d00001e02058a9d3ee513c33de57dd6d5",
+        "https://i.scdn.co/image/ab67616d00004851058a9d3ee513c33de57dd6d5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4Ww1ebVS4pbA648NflopOA",
+      "type": "track",
+      "title": "Survivors Guilt",
+      "artists": [
+        "Roman Candle"
+      ],
+      "artist_ids": [
+        "5u1YdY7ZKkBNRvsAQXhFVy"
+      ],
+      "album": "Discount Fireworks",
+      "album_id": "4wOChvXitIK8h5zXak0w7N",
+      "album_release_date": "2022-10-21",
+      "duration_ms": 163727,
+      "isrc": "QZTAT2239748",
+      "spotify_url": "https://open.spotify.com/track/4Ww1ebVS4pbA648NflopOA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a290058489161d780325850",
+        "https://i.scdn.co/image/ab67616d00001e023a290058489161d780325850",
+        "https://i.scdn.co/image/ab67616d000048513a290058489161d780325850"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2Z2CT4L3TdCOgF9K7yTAWo",
+      "type": "track",
+      "title": "The Reason They Hate Me",
+      "artists": [
+        "Daughters"
+      ],
+      "artist_ids": [
+        "1LhK7wn59Hq6GNN4sUS3ih"
+      ],
+      "album": "You Won't Get What You Want",
+      "album_id": "5jiQPEVSDc1qCpVdQ8V0Ok",
+      "album_release_date": "2018-10-26",
+      "duration_ms": 235907,
+      "isrc": "QM5WW1500574",
+      "spotify_url": "https://open.spotify.com/track/2Z2CT4L3TdCOgF9K7yTAWo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b0836d172cbb9833f19f33e4",
+        "https://i.scdn.co/image/ab67616d00001e02b0836d172cbb9833f19f33e4",
+        "https://i.scdn.co/image/ab67616d00004851b0836d172cbb9833f19f33e4"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "0ZmnPBCm1C0wsT0CirZ2Mm",
+  "name": "Musicabbona - 7 x 7 - 2026 - 15",
+  "description": "A cura di Oscar Basile",
+  "spotify_url": "https://open.spotify.com/playlist/0ZmnPBCm1C0wsT0CirZ2Mm",
+  "snapshot_id": "AAAADTAGqHssckv2gFth8fVdy59pOqKX",
+  "detected_at": "2026-12-18T00:47:30+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "dance-pop",
+    "[p[",
+    "alternative hip hop",
+    "cantautorato",
+    "conscious hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2BMCVC1kKFxiw1fy5CpwAh",
+      "type": "track",
+      "title": "Earth Song - Remastered Version",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "artist_ids": [
+        "3fMbdgg4jU18AjLCKBhRSm"
+      ],
+      "album": "Michael Jackson's This Is It",
+      "album_id": "7pMVCMwGykuEu9rzTHxLCm",
+      "album_release_date": "2009-10-26",
+      "duration_ms": 406280,
+      "isrc": "USSM10905827",
+      "spotify_url": "https://open.spotify.com/track/2BMCVC1kKFxiw1fy5CpwAh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379b8d5f5821bddae3bc5e6a9",
+        "https://i.scdn.co/image/ab67616d00001e0279b8d5f5821bddae3bc5e6a9",
+        "https://i.scdn.co/image/ab67616d0000485179b8d5f5821bddae3bc5e6a9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1Q4JNJowlBd2EsJiD56OCy",
+      "type": "track",
+      "title": "Attitudini: nessuna",
+      "artists": [
+        "Brunori Sas"
+      ],
+      "artist_ids": [
+        "2p2SZoUTvT4dbL2xXXJXwy"
+      ],
+      "album": "Attitudini: nessuna",
+      "album_id": "4fr0LS6QjF35GwB67wNjKi",
+      "album_release_date": "2025-12-03",
+      "duration_ms": 175248,
+      "isrc": "ITUM72500830",
+      "spotify_url": "https://open.spotify.com/track/1Q4JNJowlBd2EsJiD56OCy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738febf167e6ac8bcea003c999",
+        "https://i.scdn.co/image/ab67616d00001e028febf167e6ac8bcea003c999",
+        "https://i.scdn.co/image/ab67616d000048518febf167e6ac8bcea003c999"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5tewIdMVsaJWN19ZnmnPNN",
+      "type": "track",
+      "title": "Hunting High and Low",
+      "artists": [
+        "a-ha"
+      ],
+      "artist_ids": [
+        "2jzc5TC5TVFLXQlBNiIUzE"
+      ],
+      "album": "Hunting High and Low",
+      "album_id": "1ER3B6zev5JEAaqhnyyfbf",
+      "album_release_date": "1985-06-01",
+      "duration_ms": 228693,
+      "isrc": "USWB19901216",
+      "spotify_url": "https://open.spotify.com/track/5tewIdMVsaJWN19ZnmnPNN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e8dd4db47e7177c63b0b7d53",
+        "https://i.scdn.co/image/ab67616d00001e02e8dd4db47e7177c63b0b7d53",
+        "https://i.scdn.co/image/ab67616d00004851e8dd4db47e7177c63b0b7d53"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4vvGlA0cEHfTgJvRXHYBQa",
+      "type": "track",
+      "title": "Gli occhi della mente",
+      "artists": [
+        "Caparezza"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB"
+      ],
+      "album": "Orbit Orbit",
+      "album_id": "2qtPd2WzqpICxTS6FfMgPp",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 236316,
+      "isrc": "ITDV92500239",
+      "spotify_url": "https://open.spotify.com/track/4vvGlA0cEHfTgJvRXHYBQa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f0aa33b2b0177eceaa9716b",
+        "https://i.scdn.co/image/ab67616d00001e029f0aa33b2b0177eceaa9716b",
+        "https://i.scdn.co/image/ab67616d000048519f0aa33b2b0177eceaa9716b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4FlVWZcEfmiE49MtAG9g5X",
+      "type": "track",
+      "title": "Hemingway - Remastered 2019",
+      "artists": [
+        "Negrita"
+      ],
+      "artist_ids": [
+        "0Tuudqq2NACRXkvTQGazY2"
+      ],
+      "album": "Radio Zombi (Remastered 2020)",
+      "album_id": "2EnEYGNCXE6Q1bdnixC5rW",
+      "album_release_date": "2001",
+      "duration_ms": 250760,
+      "isrc": "ITUM71900018",
+      "spotify_url": "https://open.spotify.com/track/4FlVWZcEfmiE49MtAG9g5X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e6235300ef1a65c0756e3740",
+        "https://i.scdn.co/image/ab67616d00001e02e6235300ef1a65c0756e3740",
+        "https://i.scdn.co/image/ab67616d00004851e6235300ef1a65c0756e3740"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3ycj36w66i2rIGJli4Ruhi",
+      "type": "track",
+      "title": "Eco",
+      "artists": [
+        "Joan Thiele"
+      ],
+      "artist_ids": [
+        "2X1CuKIwl9B7zMjXi41bi5"
+      ],
+      "album": "Eco",
+      "album_id": "4iCnGvbZKQwj252lciCfLc",
+      "album_release_date": "2025-02-12",
+      "duration_ms": 194085,
+      "isrc": "ITB002401482",
+      "spotify_url": "https://open.spotify.com/track/3ycj36w66i2rIGJli4Ruhi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b790cf44b1a66c86a85c1c04",
+        "https://i.scdn.co/image/ab67616d00001e02b790cf44b1a66c86a85c1c04",
+        "https://i.scdn.co/image/ab67616d00004851b790cf44b1a66c86a85c1c04"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2bBfij1zEsNlhQ5uxLJwIo",
+      "type": "track",
+      "title": "A bocca chiusa",
+      "artists": [
+        "Daniele Silvestri"
+      ],
+      "artist_ids": [
+        "6q8f3fxaWqkXzkbxtKOzYF"
+      ],
+      "album": "Che nemmeno Mennea",
+      "album_id": "4GCuqwQWKLMeCVZMy2fro0",
+      "album_release_date": "2013-02-13",
+      "duration_ms": 234360,
+      "isrc": "ITB001300047",
+      "spotify_url": "https://open.spotify.com/track/2bBfij1zEsNlhQ5uxLJwIo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27333f9cbb33f1bb5311e2238d9",
+        "https://i.scdn.co/image/ab67616d00001e0233f9cbb33f1bb5311e2238d9",
+        "https://i.scdn.co/image/ab67616d0000485133f9cbb33f1bb5311e2238d9"
+      ],
+      "local": false
+    }
+  ]
+}

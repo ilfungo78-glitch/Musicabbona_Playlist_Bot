@@ -1,0 +1,557 @@
+{
+  "spotify_id": "3VDdCnDXznRnxnBLQqaBir",
+  "name": "Musicabbona 49 - il meglio di settembre e ottobre",
+  "description": "Le nostre scelte tra le uscite discografiche di settembre e ottobre",
+  "spotify_url": "https://open.spotify.com/playlist/3VDdCnDXznRnxnBLQqaBir",
+  "snapshot_id": "AAAAQTMUTrVuhhX4fjC2Y3ELisKYAAxP",
+  "detected_at": "2026-12-17T23:29:55+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "indie rock",
+    "jazz",
+    "krautrock",
+    "ambient",
+    "electronic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2IYGvTGvwmpAH1DKaMU1Xc",
+      "type": "track",
+      "title": "You You You",
+      "artists": [
+        "Arab Strap"
+      ],
+      "artist_ids": [
+        "6g8Jqb5JMfv92eB2r0awTN"
+      ],
+      "album": "Half-Told Tales",
+      "album_id": "12dPsO3WXjHBvZnG7Czr1u",
+      "album_release_date": "2026-09-04",
+      "duration_ms": 330576,
+      "isrc": "GBGDZ2600019",
+      "spotify_url": "https://open.spotify.com/track/2IYGvTGvwmpAH1DKaMU1Xc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27334c1147b6193167519a0e98a",
+        "https://i.scdn.co/image/ab67616d00001e0234c1147b6193167519a0e98a",
+        "https://i.scdn.co/image/ab67616d0000485134c1147b6193167519a0e98a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1VoYWPkj2bAzUG5cvAUGQ0",
+      "type": "track",
+      "title": "La Alusión (feat. Lorelle Meets The Obsolete)",
+      "artists": [
+        "The Oscillation",
+        "Lorelle Meets The Obsolete"
+      ],
+      "artist_ids": [
+        "4LKwDbrupnIDmdBqNs4aAG",
+        "79ckv9yY9WAKcH8KfrvmiP"
+      ],
+      "album": "Interference",
+      "album_id": "6g89rbg7AASrUO4mE5oYHO",
+      "album_release_date": "2026-10-30",
+      "duration_ms": 406625,
+      "isrc": "UKRNU2101401",
+      "spotify_url": "https://open.spotify.com/track/1VoYWPkj2bAzUG5cvAUGQ0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb779a9aa2b69dc28167120d",
+        "https://i.scdn.co/image/ab67616d00001e02cb779a9aa2b69dc28167120d",
+        "https://i.scdn.co/image/ab67616d00004851cb779a9aa2b69dc28167120d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "163i3vorYBLs7pv97l4dQH",
+      "type": "track",
+      "title": "Get Well Soon",
+      "artists": [
+        "Surprise Chef"
+      ],
+      "artist_ids": [
+        "2Ks1Z1scmEDZfaYaCS7Osj"
+      ],
+      "album": "Frogs In A Pond",
+      "album_id": "2eRC4iLJJHPgq7y5QdcV5E",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 263550,
+      "isrc": "USC4R2668128",
+      "spotify_url": "https://open.spotify.com/track/163i3vorYBLs7pv97l4dQH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273abc900e2b29bf2129e03da95",
+        "https://i.scdn.co/image/ab67616d00001e02abc900e2b29bf2129e03da95",
+        "https://i.scdn.co/image/ab67616d00004851abc900e2b29bf2129e03da95"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5sbCqST9M4Q1sRSJM6L6oT",
+      "type": "track",
+      "title": "Don’t You Want Me (with Cat Power)",
+      "artists": [
+        "Meshell Ndegeocello",
+        "Cat Power"
+      ],
+      "artist_ids": [
+        "0uZRjholJ0fVC2J9EvnYnj",
+        "6G7OerKc3eBO9sVkRNopFC"
+      ],
+      "album": "Synonym",
+      "album_id": "6ssRIhqoOblT5x1xdJDkJQ",
+      "album_release_date": "2026-10-02",
+      "duration_ms": 275997,
+      "isrc": "USUM72605410",
+      "spotify_url": "https://open.spotify.com/track/5sbCqST9M4Q1sRSJM6L6oT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736cd4a28c470b59f3d07cba39",
+        "https://i.scdn.co/image/ab67616d00001e026cd4a28c470b59f3d07cba39",
+        "https://i.scdn.co/image/ab67616d000048516cd4a28c470b59f3d07cba39"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2AZlWuIe2PolLSvVMjAouM",
+      "type": "track",
+      "title": "Field Notes",
+      "artists": [
+        "Shabazz Palaces"
+      ],
+      "artist_ids": [
+        "6C403AR4y6PjN0xNNGh42m"
+      ],
+      "album": "It's a Style Sport",
+      "album_id": "24MyPYK5qT4OloO3ta5Noj",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 222976,
+      "isrc": "USSUB2571502",
+      "spotify_url": "https://open.spotify.com/track/2AZlWuIe2PolLSvVMjAouM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731eeeeb22c9e71adc45bc6bd9",
+        "https://i.scdn.co/image/ab67616d00001e021eeeeb22c9e71adc45bc6bd9",
+        "https://i.scdn.co/image/ab67616d000048511eeeeb22c9e71adc45bc6bd9"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4CN1RakhraLEQYwr8W0j3i",
+      "type": "track",
+      "title": "N of 1",
+      "artists": [
+        "Dummy"
+      ],
+      "artist_ids": [
+        "51ymXnZGhf6Z4OcNXPviZC"
+      ],
+      "album": "do you love the color of the sky?",
+      "album_id": "4oFyh9SJqMDWb4RRr4Ix9X",
+      "album_release_date": "2026-10-16",
+      "duration_ms": 303720,
+      "isrc": "US3R42653609",
+      "spotify_url": "https://open.spotify.com/track/4CN1RakhraLEQYwr8W0j3i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273097c9936af7f5765dd1665c6",
+        "https://i.scdn.co/image/ab67616d00001e02097c9936af7f5765dd1665c6",
+        "https://i.scdn.co/image/ab67616d00004851097c9936af7f5765dd1665c6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1NnuQNv5LVFvZwSRtFNfN2",
+      "type": "track",
+      "title": "Un andalucito más",
+      "artists": [
+        "Viva Belgrado"
+      ],
+      "artist_ids": [
+        "37gLE2S4JxurgPNf1sx6HK"
+      ],
+      "album": "Mientras el Guadalquivir fluye y fluye y fluye",
+      "album_id": "1K33sAPS3Ss1IA0M2bjVLL",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 227310,
+      "isrc": "QMBZ92637300",
+      "spotify_url": "https://open.spotify.com/track/1NnuQNv5LVFvZwSRtFNfN2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9a9ed9082daa4381609ec29",
+        "https://i.scdn.co/image/ab67616d00001e02f9a9ed9082daa4381609ec29",
+        "https://i.scdn.co/image/ab67616d00004851f9a9ed9082daa4381609ec29"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "06ENBxEkSAG4h0CEsDhqnA",
+      "type": "track",
+      "title": "La vampa",
+      "artists": [
+        "Francesco Less"
+      ],
+      "artist_ids": [
+        "4z8juRFFTL9H28TyA0Oi13"
+      ],
+      "album": "Vuci di Diu",
+      "album_id": "6iikagNoDgajBiLqsrOSj2",
+      "album_release_date": "2026-11-16",
+      "duration_ms": 167022,
+      "isrc": "ITA882600865",
+      "spotify_url": "https://open.spotify.com/track/06ENBxEkSAG4h0CEsDhqnA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa3a47d2edbacc8d6ee7de6a",
+        "https://i.scdn.co/image/ab67616d00001e02fa3a47d2edbacc8d6ee7de6a",
+        "https://i.scdn.co/image/ab67616d00004851fa3a47d2edbacc8d6ee7de6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6fxrkrFagp3S5IK1mxRJxZ",
+      "type": "track",
+      "title": "BATTISTA",
+      "artists": [
+        "BATTISTA"
+      ],
+      "artist_ids": [
+        "3KJThiZga1k8NPhQIwQsxN"
+      ],
+      "album": "BATTISTA",
+      "album_id": "5RXKKAHYE74klzuSYYhgtW",
+      "album_release_date": "2026-09-25",
+      "duration_ms": 157989,
+      "isrc": "QT9XH2660795",
+      "spotify_url": "https://open.spotify.com/track/6fxrkrFagp3S5IK1mxRJxZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bbd40c85bf3bdad54a8b1646",
+        "https://i.scdn.co/image/ab67616d00001e02bbd40c85bf3bdad54a8b1646",
+        "https://i.scdn.co/image/ab67616d00004851bbd40c85bf3bdad54a8b1646"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6LrUyjzCB1O64pW5PEnMCZ",
+      "type": "track",
+      "title": "WASTELAND",
+      "artists": [
+        "Travo"
+      ],
+      "artist_ids": [
+        "4MfJiaWvv1JRoovI4WKdbE"
+      ],
+      "album": "WASTELAND",
+      "album_id": "00lBs68wBIqzR5dL2J0pH3",
+      "album_release_date": "2026-10-02",
+      "duration_ms": 319920,
+      "isrc": "UKRNU2101388",
+      "spotify_url": "https://open.spotify.com/track/6LrUyjzCB1O64pW5PEnMCZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a54182e5fdb7fc5f687f0139",
+        "https://i.scdn.co/image/ab67616d00001e02a54182e5fdb7fc5f687f0139",
+        "https://i.scdn.co/image/ab67616d00004851a54182e5fdb7fc5f687f0139"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "7nztubhDQgD4H39jTRyysI",
+      "type": "track",
+      "title": "Jubilee Feeling",
+      "artists": [
+        "Ezra Collective"
+      ],
+      "artist_ids": [
+        "5BRAUN0yN8557PLRZIr02W"
+      ],
+      "album": "Here Because of Hope",
+      "album_id": "4BKNpqrUgWxpA1d8u5e95j",
+      "album_release_date": "2026-09-11",
+      "duration_ms": 255227,
+      "isrc": "USBQU2600065",
+      "spotify_url": "https://open.spotify.com/track/7nztubhDQgD4H39jTRyysI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736d02e8be17bfe4eb4afb2141",
+        "https://i.scdn.co/image/ab67616d00001e026d02e8be17bfe4eb4afb2141",
+        "https://i.scdn.co/image/ab67616d000048516d02e8be17bfe4eb4afb2141"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "57rqH0ceGjerSdSBrDqhCX",
+      "type": "track",
+      "title": "Youth’s Fountain",
+      "artists": [
+        "Bonobo",
+        "Nilüfer Yanya"
+      ],
+      "artist_ids": [
+        "0cmWgDlu9CwTgxPhf403hb",
+        "09kXLeOXRyfNQMXRaDO4qA"
+      ],
+      "album": "Distance in Static",
+      "album_id": "2FMGW8WrG0BE0ZimHbHw2M",
+      "album_release_date": "2026-09-11",
+      "duration_ms": 238051,
+      "isrc": "GBCFB2600211",
+      "spotify_url": "https://open.spotify.com/track/57rqH0ceGjerSdSBrDqhCX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd6e0f2e911f3d04f576aba9",
+        "https://i.scdn.co/image/ab67616d00001e02dd6e0f2e911f3d04f576aba9",
+        "https://i.scdn.co/image/ab67616d00004851dd6e0f2e911f3d04f576aba9"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "42p0NqbvXhs8soIy8a9KHI",
+      "type": "track",
+      "title": "Broken Jazz",
+      "artists": [
+        "Takuya Nakamura",
+        "Tim Reaper"
+      ],
+      "artist_ids": [
+        "2dsG3u5vUZSGpQGEsq1unH",
+        "03KZUWKQujlCcgEdcrkvWd"
+      ],
+      "album": "Shape The Future (Studio Session)",
+      "album_id": "4ieriQ7USF7O2CM7tOAPkI",
+      "album_release_date": "2026-10-29",
+      "duration_ms": 263740,
+      "isrc": "GBEXH2600269",
+      "spotify_url": "https://open.spotify.com/track/42p0NqbvXhs8soIy8a9KHI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273534d134df1d893806866f9c6",
+        "https://i.scdn.co/image/ab67616d00001e02534d134df1d893806866f9c6",
+        "https://i.scdn.co/image/ab67616d00004851534d134df1d893806866f9c6"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "0qKSgrlW1MuQEEdQ6oZ3f6",
+      "type": "track",
+      "title": "Sibo Odia",
+      "artists": [
+        "Orchestra Baobab"
+      ],
+      "artist_ids": [
+        "7xT0arvCDupDU1YYy0BNv9"
+      ],
+      "album": "Made In Senegal",
+      "album_id": "7IbmxU46JigXBR3utnRosM",
+      "album_release_date": "2026-10-23",
+      "duration_ms": 404946,
+      "isrc": "DEG932601881",
+      "spotify_url": "https://open.spotify.com/track/0qKSgrlW1MuQEEdQ6oZ3f6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b787c19d594a1533848036f8",
+        "https://i.scdn.co/image/ab67616d00001e02b787c19d594a1533848036f8",
+        "https://i.scdn.co/image/ab67616d00004851b787c19d594a1533848036f8"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3FBXqwkeoFbUilXp8PW0he",
+      "type": "track",
+      "title": "Old Gold",
+      "artists": [
+        "Gnod"
+      ],
+      "artist_ids": [
+        "0M7HBnNJoTfTWouL5O7FtO"
+      ],
+      "album": "Chronicles of Gnowt (Vol 2)",
+      "album_id": "3CVFXNmW8bXOBMYYIfyFMl",
+      "album_release_date": "2026-10-09",
+      "duration_ms": 460506,
+      "isrc": "UK2SX2610094",
+      "spotify_url": "https://open.spotify.com/track/3FBXqwkeoFbUilXp8PW0he",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273889eb60f4867a9b1b8d4c4b0",
+        "https://i.scdn.co/image/ab67616d00001e02889eb60f4867a9b1b8d4c4b0",
+        "https://i.scdn.co/image/ab67616d00004851889eb60f4867a9b1b8d4c4b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "3tBTzT4bpHkp9pctDVQO37",
+      "type": "track",
+      "title": "Feed the Sewer",
+      "artists": [
+        "Protomartyr"
+      ],
+      "artist_ids": [
+        "2YFBqMMiIIL4XyiEwqySUQ"
+      ],
+      "album": "Hotel Usona",
+      "album_id": "1VFSC60Y9e1DxIvSvZdane",
+      "album_release_date": "2026-09-25",
+      "duration_ms": 276520,
+      "isrc": "GBCEL2600043",
+      "spotify_url": "https://open.spotify.com/track/3tBTzT4bpHkp9pctDVQO37",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea6e230375039568a2c13000",
+        "https://i.scdn.co/image/ab67616d00001e02ea6e230375039568a2c13000",
+        "https://i.scdn.co/image/ab67616d00004851ea6e230375039568a2c13000"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6yZ1ma0MqAP1R8V1kECc7K",
+      "type": "track",
+      "title": "Anvil",
+      "artists": [
+        "Emma Ruth Rundle"
+      ],
+      "artist_ids": [
+        "34gLicNdz493863yZTanvC"
+      ],
+      "album": "These Killing Times",
+      "album_id": "2qTYkMZ8qtOcyEgD5LTawC",
+      "album_release_date": "2026-09-18",
+      "duration_ms": 322040,
+      "isrc": "DEVF42203402",
+      "spotify_url": "https://open.spotify.com/track/6yZ1ma0MqAP1R8V1kECc7K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273915da323f2573bacfa9fb284",
+        "https://i.scdn.co/image/ab67616d00001e02915da323f2573bacfa9fb284",
+        "https://i.scdn.co/image/ab67616d00004851915da323f2573bacfa9fb284"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "1rloacX9UL7CDpJ9Kty7A7",
+      "type": "track",
+      "title": "Breakneck Speed",
+      "artists": [
+        "Radioactive Man"
+      ],
+      "artist_ids": [
+        "3phNexX9ywXXZYuOxZRthf"
+      ],
+      "album": "Hole In The Fire EP",
+      "album_id": "19uxdZp3pcWaEYAV1kJFLy",
+      "album_release_date": "2026-10-30",
+      "duration_ms": 357293,
+      "isrc": "UKJK92600076",
+      "spotify_url": "https://open.spotify.com/track/1rloacX9UL7CDpJ9Kty7A7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385680d291e4c219a3a126652",
+        "https://i.scdn.co/image/ab67616d00001e0285680d291e4c219a3a126652",
+        "https://i.scdn.co/image/ab67616d0000485185680d291e4c219a3a126652"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6pzqlBQEh1G1LZ7uPQIPBF",
+      "type": "track",
+      "title": "Deep Blue",
+      "artists": [
+        "Chat Pile"
+      ],
+      "artist_ids": [
+        "4yRSUmhuSJ3KcIMljdh4fH"
+      ],
+      "album": "Who Loves The Sun",
+      "album_id": "2ITnf8HOokOJxjv483Dszk",
+      "album_release_date": "2026-09-04",
+      "duration_ms": 245293,
+      "isrc": "USA2Z2600379",
+      "spotify_url": "https://open.spotify.com/track/6pzqlBQEh1G1LZ7uPQIPBF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ab1229a45362b56b4d06a405",
+        "https://i.scdn.co/image/ab67616d00001e02ab1229a45362b56b4d06a405",
+        "https://i.scdn.co/image/ab67616d00004851ab1229a45362b56b4d06a405"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6k1epdmkEZqVOpG3Fue8DW",
+      "type": "track",
+      "title": "Far Country",
+      "artists": [
+        "Caspian"
+      ],
+      "artist_ids": [
+        "4SXj7TVoA3bgfR8AVssACa"
+      ],
+      "album": "Caspian",
+      "album_id": "4jK6fRarLkDV5sxXnjzBl0",
+      "album_release_date": "2026-10-16",
+      "duration_ms": 363400,
+      "isrc": "QZNWP2676302",
+      "spotify_url": "https://open.spotify.com/track/6k1epdmkEZqVOpG3Fue8DW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b014ece88b0f00073a036630",
+        "https://i.scdn.co/image/ab67616d00001e02b014ece88b0f00073a036630",
+        "https://i.scdn.co/image/ab67616d00004851b014ece88b0f00073a036630"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2tIOuFt9KZsChIk66mCiRm",
+      "type": "track",
+      "title": "Nel mio Mondo",
+      "artists": [
+        "Suarez"
+      ],
+      "artist_ids": [
+        "4RQg3XS9n0arqNyqIIjIFI"
+      ],
+      "album": "PILLS",
+      "album_id": "4mPhjlUETarovKFt4jZLQu",
+      "album_release_date": "2026-09-18",
+      "duration_ms": 164124,
+      "isrc": "QT6J42632825",
+      "spotify_url": "https://open.spotify.com/track/2tIOuFt9KZsChIk66mCiRm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273243e65d834402f716b56a883",
+        "https://i.scdn.co/image/ab67616d00001e02243e65d834402f716b56a883",
+        "https://i.scdn.co/image/ab67616d00004851243e65d834402f716b56a883"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "1geL6VbTSMFPHYNtJ6LYe8",
+      "type": "track",
+      "title": "Conundrum",
+      "artists": [
+        "Dom & Roland",
+        "Paradox"
+      ],
+      "artist_ids": [
+        "05H1pstZ1Lu9ucH1Xg49aZ",
+        "0mgNs8G47LhbfqgsQhueOv"
+      ],
+      "album": "Reflect The Technique / Conundrum",
+      "album_id": "0SYDNU2WzCKfMB7vQUNvpR",
+      "album_release_date": "2026-10-02",
+      "duration_ms": 412333,
+      "isrc": "UKN6K2601089",
+      "spotify_url": "https://open.spotify.com/track/1geL6VbTSMFPHYNtJ6LYe8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739760797f1d6c6a0f05c0defc",
+        "https://i.scdn.co/image/ab67616d00001e029760797f1d6c6a0f05c0defc",
+        "https://i.scdn.co/image/ab67616d000048519760797f1d6c6a0f05c0defc"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "4BEYFoeUYSotsTq4h9NWQ9",
+  "name": "Musicabbona - 7 x 7 - 2026 - 34 \"Stranitalia\" ",
+  "description": "A cura di Tadd Euro",
+  "spotify_url": "https://open.spotify.com/playlist/4BEYFoeUYSotsTq4h9NWQ9",
+  "snapshot_id": "AAAAC+96dzPP+YfqmwVr0UKphoocPBTn",
+  "detected_at": "2026-12-18T00:07:06+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "pop",
+    "progressive rock",
+    "art pop",
+    "baroque pop",
+    "bebop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5gEcx6D1b1sl0cnl8nv65j",
+      "type": "track",
+      "title": "Suicidio",
+      "artists": [
+        "Faust'o"
+      ],
+      "artist_ids": [
+        "4BgqktLeGqB17L9WEVoGjV"
+      ],
+      "album": "Suicidio",
+      "album_id": "0hL1QZ2GTU2EN9auyN4DcA",
+      "album_release_date": "1995-01-11",
+      "duration_ms": 222906,
+      "isrc": "ITR007800021",
+      "spotify_url": "https://open.spotify.com/track/5gEcx6D1b1sl0cnl8nv65j",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00001e02223143ba5b668903fa7c76ba",
+        "https://i.scdn.co/image/ab67616d00004851223143ba5b668903fa7c76ba"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7HotWmDuOGYXHTcFuqiub5",
+      "type": "track",
+      "title": "La croce",
+      "artists": [
+        "Alessio Bonomo"
+      ],
+      "artist_ids": [
+        "7fQCbtz91iUmFmyjIJw5Ee"
+      ],
+      "album": "La rosa dei venti",
+      "album_id": "2i9OrEzC0D8UXiijNW4HxJ",
+      "album_release_date": "2001-01-19",
+      "duration_ms": 161813,
+      "isrc": "ITZ040100657",
+      "spotify_url": "https://open.spotify.com/track/7HotWmDuOGYXHTcFuqiub5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273970e7c42105c3ee79e0b1711",
+        "https://i.scdn.co/image/ab67616d00001e02970e7c42105c3ee79e0b1711",
+        "https://i.scdn.co/image/ab67616d00004851970e7c42105c3ee79e0b1711"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4hPBQ410DDm6A94HBm0q6Q",
+      "type": "track",
+      "title": "Faccia di cane",
+      "artists": [
+        "New Trolls"
+      ],
+      "artist_ids": [
+        "5RN8L3RHQZ87m7gNWUyFmu"
+      ],
+      "album": "Quelli come noi",
+      "album_id": "6hfaUyfXW9tiNbr7d5ghvr",
+      "album_release_date": "1992-02-01",
+      "duration_ms": 270605,
+      "isrc": "ITA980903350",
+      "spotify_url": "https://open.spotify.com/track/4hPBQ410DDm6A94HBm0q6Q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360c4251af3a948424fcf67be",
+        "https://i.scdn.co/image/ab67616d00001e0260c4251af3a948424fcf67be",
+        "https://i.scdn.co/image/ab67616d0000485160c4251af3a948424fcf67be"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3iYh1XDAxHuzNspxTB9pbR",
+      "type": "track",
+      "title": "Meccanica",
+      "artists": [
+        "Franco Battiato"
+      ],
+      "artist_ids": [
+        "4lianjyuR1tqf6oUX8kjrZ"
+      ],
+      "album": "Fetus",
+      "album_id": "2k8k4pIJMqSVsOA4WOqFuS",
+      "album_release_date": "1972-11-23",
+      "duration_ms": 371000,
+      "isrc": "ITB007271634",
+      "spotify_url": "https://open.spotify.com/track/3iYh1XDAxHuzNspxTB9pbR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af3fcbbf0db60ffcc8e625e6",
+        "https://i.scdn.co/image/ab67616d00001e02af3fcbbf0db60ffcc8e625e6",
+        "https://i.scdn.co/image/ab67616d00004851af3fcbbf0db60ffcc8e625e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0ZuQqcAPNEYyUxs614BzMr",
+      "type": "track",
+      "title": "Altrove",
+      "artists": [
+        "Morgan"
+      ],
+      "artist_ids": [
+        "6RUY9TXdPIoeOExtd9twr0"
+      ],
+      "album": "Canzoni Dell'Appartamento",
+      "album_id": "4XbtTCgviO0ez2bVeQAOV3",
+      "album_release_date": "2003-05-06",
+      "duration_ms": 343320,
+      "isrc": "ITM000300159",
+      "spotify_url": "https://open.spotify.com/track/0ZuQqcAPNEYyUxs614BzMr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00001e02c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00004851c9f7fc97fc2794c5d15e22a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0J2c5SkgLd54USYS0AxuZR",
+      "type": "track",
+      "title": "Le allettanti promesse",
+      "artists": [
+        "Lucio Battisti"
+      ],
+      "artist_ids": [
+        "2caOYPej26UoQOyFnzXW3G"
+      ],
+      "album": "Il nostro caro angelo (2019 Remastered Version)",
+      "album_id": "204pS19s4av4IV22w9jaVb",
+      "album_release_date": "1973",
+      "duration_ms": 310357,
+      "isrc": "ITB001700495",
+      "spotify_url": "https://open.spotify.com/track/0J2c5SkgLd54USYS0AxuZR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ba23ecff9298d99b2e6664e4",
+        "https://i.scdn.co/image/ab67616d00001e02ba23ecff9298d99b2e6664e4",
+        "https://i.scdn.co/image/ab67616d00004851ba23ecff9298d99b2e6664e4"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4BQhcyuHF87sZ3vTPnTTVh",
+      "type": "track",
+      "title": "Moby Dick",
+      "artists": [
+        "Banco Del Mutuo Soccorso"
+      ],
+      "artist_ids": [
+        "4RuYtHjAKBufQRqBUMiOfK"
+      ],
+      "album": "Banco",
+      "album_id": "1jPGGyuK1EgRoPIwhT8lW6",
+      "album_release_date": "1983-06-28",
+      "duration_ms": 319533,
+      "isrc": "ITM000001927",
+      "spotify_url": "https://open.spotify.com/track/4BQhcyuHF87sZ3vTPnTTVh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273768cd3575fae303adabd9930",
+        "https://i.scdn.co/image/ab67616d00001e02768cd3575fae303adabd9930",
+        "https://i.scdn.co/image/ab67616d00004851768cd3575fae303adabd9930"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "spotify_id": "3mBvhjje4pNPsfZwCn8R2A",
+  "name": "Musicabbona 09 - Halloween special",
+  "description": "24 canzoni de paura ",
+  "spotify_url": "https://open.spotify.com/playlist/3mBvhjje4pNPsfZwCn8R2A",
+  "snapshot_id": "AAAAJl8dHfmSUlvPF49Ndzm3HbC/3rnH",
+  "detected_at": "2026-12-18T02:13:02+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "heavy metal",
+    "metal",
+    "punk rock",
+    "hard rock",
+    "punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "38L0nnjzwqCP4GN9IqyqHP",
+      "type": "track",
+      "title": "Sheena Is A Parasite",
+      "artists": [
+        "The Horrors"
+      ],
+      "artist_ids": [
+        "7EFB09NxZrMi9pGlOnuBpd"
+      ],
+      "album": "Strange House",
+      "album_id": "6Da9UY5o1LYM6h3lDokVTj",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 101906,
+      "isrc": "GBUM70700436",
+      "spotify_url": "https://open.spotify.com/track/38L0nnjzwqCP4GN9IqyqHP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d25745f61791c63a3b3daf38",
+        "https://i.scdn.co/image/ab67616d00001e02d25745f61791c63a3b3daf38",
+        "https://i.scdn.co/image/ab67616d00004851d25745f61791c63a3b3daf38"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "07b5vArZtW08PuEqCw61Ei",
+      "type": "track",
+      "title": "Pet Sematary",
+      "artists": [
+        "Ramones"
+      ],
+      "artist_ids": [
+        "1co4F2pPNH8JjTutZkmgSm"
+      ],
+      "album": "Brain Drain",
+      "album_id": "2HTLCIs9enszF8Wj4fm3IP",
+      "album_release_date": "1989-03-23",
+      "duration_ms": 209106,
+      "isrc": "GBAYK8900066",
+      "spotify_url": "https://open.spotify.com/track/07b5vArZtW08PuEqCw61Ei",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273532f32e437cc4221cc495bbb",
+        "https://i.scdn.co/image/ab67616d00001e02532f32e437cc4221cc495bbb",
+        "https://i.scdn.co/image/ab67616d00004851532f32e437cc4221cc495bbb"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5QTxFnGygVM4jFQiBovmRo",
+      "type": "track",
+      "title": "(Don't Fear) The Reaper",
+      "artists": [
+        "Blue Öyster Cult"
+      ],
+      "artist_ids": [
+        "00tVTdpEhQQw1bqdu8RCx2"
+      ],
+      "album": "Agents Of Fortune",
+      "album_id": "6C9WzlQANeoD0GW5B41YJt",
+      "album_release_date": "1976",
+      "duration_ms": 308123,
+      "isrc": "USSM17600477",
+      "spotify_url": "https://open.spotify.com/track/5QTxFnGygVM4jFQiBovmRo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aa802dc9f870e66a8bb6a2a2",
+        "https://i.scdn.co/image/ab67616d00001e02aa802dc9f870e66a8bb6a2a2",
+        "https://i.scdn.co/image/ab67616d00004851aa802dc9f870e66a8bb6a2a2"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5j3iBuHq6vv7VcBo4Y2QrK",
+      "type": "track",
+      "title": "Cirice",
+      "artists": [
+        "Ghost"
+      ],
+      "artist_ids": [
+        "1Qp56T7n950O3EGMsSl81D"
+      ],
+      "album": "Meliora",
+      "album_id": "7wcMxzlZFIxccoeiSix0O2",
+      "album_release_date": "2015-01-01",
+      "duration_ms": 362093,
+      "isrc": "SEUM71500656",
+      "spotify_url": "https://open.spotify.com/track/5j3iBuHq6vv7VcBo4Y2QrK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320b19a218a86e6946387f56e",
+        "https://i.scdn.co/image/ab67616d00001e0220b19a218a86e6946387f56e",
+        "https://i.scdn.co/image/ab67616d0000485120b19a218a86e6946387f56e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0rlfGg5Ym6J9AA97ah7voH",
+      "type": "track",
+      "title": "Suspirium",
+      "artists": [
+        "Thom Yorke"
+      ],
+      "artist_ids": [
+        "4CvTDPKA6W06DRfBnZKrau"
+      ],
+      "album": "Suspiria (Music for the Luca Guadagnino Film)",
+      "album_id": "0nZg85VbGkPcr7zQ6EsJKa",
+      "album_release_date": "2018-10-26",
+      "duration_ms": 201768,
+      "isrc": "GB4YG1800147",
+      "spotify_url": "https://open.spotify.com/track/0rlfGg5Ym6J9AA97ah7voH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324d34e800313040a1001e590",
+        "https://i.scdn.co/image/ab67616d00001e0224d34e800313040a1001e590",
+        "https://i.scdn.co/image/ab67616d0000485124d34e800313040a1001e590"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "29njTP2Su7JlQccvRox1Jr",
+      "type": "track",
+      "title": "Profondo rosso",
+      "artists": [
+        "Goblin"
+      ],
+      "artist_ids": [
+        "7H92g6n1BvyzvQwaERZKZl"
+      ],
+      "album": "Goblin Greatest Hits",
+      "album_id": "3ZsVOOGUcdqGNyIlLY812D",
+      "album_release_date": "2011-01-01",
+      "duration_ms": 224885,
+      "isrc": "ITC047501234",
+      "spotify_url": "https://open.spotify.com/track/29njTP2Su7JlQccvRox1Jr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac85f04f145c32ca9a9ac98b",
+        "https://i.scdn.co/image/ab67616d00001e02ac85f04f145c32ca9a9ac98b",
+        "https://i.scdn.co/image/ab67616d00004851ac85f04f145c32ca9a9ac98b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5tIKR7hREMVBCLHLz0xvsQ",
+      "type": "track",
+      "title": "Dead Souls",
+      "artists": [
+        "Joy Division"
+      ],
+      "artist_ids": [
+        "432R46LaYsJZV2Gmc4jUV5"
+      ],
+      "album": "The Best Of",
+      "album_id": "0p8Zy0wEzDYiFDcSt07UHe",
+      "album_release_date": "2008-03-20",
+      "duration_ms": 295506,
+      "isrc": "GBAAP9700219",
+      "spotify_url": "https://open.spotify.com/track/5tIKR7hREMVBCLHLz0xvsQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4bd5e92d66207ec37255902",
+        "https://i.scdn.co/image/ab67616d00001e02f4bd5e92d66207ec37255902",
+        "https://i.scdn.co/image/ab67616d00004851f4bd5e92d66207ec37255902"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "4V78u7Pbx6G33eej60wwOK",
+      "type": "track",
+      "title": "Somebody Someone",
+      "artists": [
+        "Korn"
+      ],
+      "artist_ids": [
+        "3RNrq3jvMZxD9ZyoOZbQOD"
+      ],
+      "album": "Issues",
+      "album_id": "5U0pevIOTrPoDsN8YsBCBh",
+      "album_release_date": "1999-11-09",
+      "duration_ms": 227590,
+      "isrc": "USSM19922488",
+      "spotify_url": "https://open.spotify.com/track/4V78u7Pbx6G33eej60wwOK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e19ecb8de414a0294bd0bf13",
+        "https://i.scdn.co/image/ab67616d00001e02e19ecb8de414a0294bd0bf13",
+        "https://i.scdn.co/image/ab67616d00004851e19ecb8de414a0294bd0bf13"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3Vn9oCZbdI1EMO7jxdz2Rc",
+      "type": "track",
+      "title": "Lazarus",
+      "artists": [
+        "David Bowie"
+      ],
+      "artist_ids": [
+        "0oSGxfWSnnOXhD2fKuz2Gy"
+      ],
+      "album": "Blackstar",
+      "album_id": "2w1YJXWMIco6EBf0CovvVN",
+      "album_release_date": "2016-01-08",
+      "duration_ms": 382386,
+      "isrc": "USRF31500003",
+      "spotify_url": "https://open.spotify.com/track/3Vn9oCZbdI1EMO7jxdz2Rc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734ff4ced89fcfe48079c11b37",
+        "https://i.scdn.co/image/ab67616d00001e024ff4ced89fcfe48079c11b37",
+        "https://i.scdn.co/image/ab67616d000048514ff4ced89fcfe48079c11b37"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "3U9gogDStAfWxSm91PJuxb",
+      "type": "track",
+      "title": "South Of Heaven",
+      "artists": [
+        "Slayer"
+      ],
+      "artist_ids": [
+        "1IQ2e1buppatiN1bxUVkrk"
+      ],
+      "album": "South Of Heaven",
+      "album_id": "2UqJjz5eMYRzbbKToD3Peh",
+      "album_release_date": "1988-01-01",
+      "duration_ms": 298533,
+      "isrc": "USSM18800154",
+      "spotify_url": "https://open.spotify.com/track/3U9gogDStAfWxSm91PJuxb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b5a07577377bb68b33e908c",
+        "https://i.scdn.co/image/ab67616d00001e026b5a07577377bb68b33e908c",
+        "https://i.scdn.co/image/ab67616d000048516b5a07577377bb68b33e908c"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "5ALCHMO9Fmvn1Ly18Q3apL",
+      "type": "track",
+      "title": "Last Caress - C.I. Recording 1978",
+      "artists": [
+        "Misfits"
+      ],
+      "artist_ids": [
+        "1cXi8ALPQCBHZbf0EgP4Ey"
+      ],
+      "album": "The Misfits Box Set",
+      "album_id": "6vZ6KNlP8hReYxJVuU7G42",
+      "album_release_date": "1996-02-27",
+      "duration_ms": 117080,
+      "isrc": "USCN39500056",
+      "spotify_url": "https://open.spotify.com/track/5ALCHMO9Fmvn1Ly18Q3apL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730adf29d267ea9a7e149b2ae0",
+        "https://i.scdn.co/image/ab67616d00001e020adf29d267ea9a7e149b2ae0",
+        "https://i.scdn.co/image/ab67616d000048510adf29d267ea9a7e149b2ae0"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5IPCeuuTLjdKJGruJ1x6kL",
+      "type": "track",
+      "title": "Mommy's Little Monster",
+      "artists": [
+        "Social Distortion"
+      ],
+      "artist_ids": [
+        "16nn7kCHPWIB6uK09GQCNI"
+      ],
+      "album": "Mommy's Little Monster",
+      "album_id": "6vR60BFJ7zZgKmlEY0p2w9",
+      "album_release_date": "1982-01-01",
+      "duration_ms": 212933,
+      "isrc": "USTB38200103",
+      "spotify_url": "https://open.spotify.com/track/5IPCeuuTLjdKJGruJ1x6kL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736daa2a7517da1a24158c877e",
+        "https://i.scdn.co/image/ab67616d00001e026daa2a7517da1a24158c877e",
+        "https://i.scdn.co/image/ab67616d000048516daa2a7517da1a24158c877e"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0p6536JLrjA4JFsI5xOhg2",
+      "type": "track",
+      "title": "Devil's Dance - From \"The Witches of Eastwick\"",
+      "artists": [
+        "John Williams",
+        "Anne-Sophie Mutter",
+        "Wiener Philharmoniker"
+      ],
+      "artist_ids": [
+        "3dRfiJ2650SZu6GbydcHNb",
+        "6pzfUmBsQAKxOhy0NSi8zn",
+        "003f4bk13c6Q3gAUXv7dGJ"
+      ],
+      "album": "Halloween Musica Horror",
+      "album_id": "0Dd6CaYNJB0vbGGSPHAHS9",
+      "album_release_date": "2020-10-30",
+      "duration_ms": 350653,
+      "isrc": "DEN962000040",
+      "spotify_url": "https://open.spotify.com/track/0p6536JLrjA4JFsI5xOhg2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4693678fe9796392c43e71d",
+        "https://i.scdn.co/image/ab67616d00001e02a4693678fe9796392c43e71d",
+        "https://i.scdn.co/image/ab67616d00004851a4693678fe9796392c43e71d"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "2CzKVfVA9U7OKbIpAVPZOk",
+      "type": "track",
+      "title": "Sabbath Bloody Sabbath",
+      "artists": [
+        "Black Sabbath"
+      ],
+      "artist_ids": [
+        "5M52tdBnJaKSvOpJGz8mfZ"
+      ],
+      "album": "Sabbath Bloody Sabbath (2009 Remastered Version)",
+      "album_id": "6vKZWeBFGy7phxXP727tOa",
+      "album_release_date": "1973-12-01",
+      "duration_ms": 347626,
+      "isrc": "GBAJE7300022",
+      "spotify_url": "https://open.spotify.com/track/2CzKVfVA9U7OKbIpAVPZOk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273876dd2bbe17e15208b25779b",
+        "https://i.scdn.co/image/ab67616d00001e02876dd2bbe17e15208b25779b",
+        "https://i.scdn.co/image/ab67616d00004851876dd2bbe17e15208b25779b"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "3avh2qc28kb7b6RcDVJt22",
+      "type": "track",
+      "title": "Halloween",
+      "artists": [
+        "King Diamond"
+      ],
+      "artist_ids": [
+        "5i0ph60TnwTlIGrOZAmcZa"
+      ],
+      "album": "Fatal Portrait",
+      "album_id": "4RrGMigLgzop4I5EotU2YQ",
+      "album_release_date": "1986-02-17",
+      "duration_ms": 253666,
+      "isrc": "NLA329780476",
+      "spotify_url": "https://open.spotify.com/track/3avh2qc28kb7b6RcDVJt22",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5b9c71997121a428a046fae",
+        "https://i.scdn.co/image/ab67616d00001e02f5b9c71997121a428a046fae",
+        "https://i.scdn.co/image/ab67616d00004851f5b9c71997121a428a046fae"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6jTpj6yGuX2Bp8L21GD4pf",
+      "type": "track",
+      "title": "All Hallows Eve",
+      "artists": [
+        "Type O Negative"
+      ],
+      "artist_ids": [
+        "0blJzvevdXrp21YeI2vbco"
+      ],
+      "album": "World Coming Down",
+      "album_id": "19GlIEIJqujc5U5B7PETZW",
+      "album_release_date": "1999-09-13",
+      "duration_ms": 515933,
+      "isrc": "NLA329980352",
+      "spotify_url": "https://open.spotify.com/track/6jTpj6yGuX2Bp8L21GD4pf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27319dba8c09733c29f11d74a6a",
+        "https://i.scdn.co/image/ab67616d00001e0219dba8c09733c29f11d74a6a",
+        "https://i.scdn.co/image/ab67616d0000485119dba8c09733c29f11d74a6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "5Irah2ymu0PQy41kglK4HH",
+      "type": "track",
+      "title": "Dim",
+      "artists": [
+        "Cult Of Luna"
+      ],
+      "artist_ids": [
+        "7E7fJJpdVgr1F3pfAfRtHe"
+      ],
+      "album": "Somewhere Along The Highway",
+      "album_id": "23ISdAi8LzEGzhYETnQe8Q",
+      "album_release_date": "2006",
+      "duration_ms": 706826,
+      "isrc": "GBBPB0701729",
+      "spotify_url": "https://open.spotify.com/track/5Irah2ymu0PQy41kglK4HH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735a5b03d38f54be96bbaa1491",
+        "https://i.scdn.co/image/ab67616d00001e025a5b03d38f54be96bbaa1491",
+        "https://i.scdn.co/image/ab67616d000048515a5b03d38f54be96bbaa1491"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2Kn9ZLazk6yQT3nnXKBN2M",
+      "type": "track",
+      "title": "Ben Burton Park",
+      "artists": [
+        "Quadiliacha"
+      ],
+      "artist_ids": [
+        "5CfXc1Gfgnqb4bHOGSzsWl"
+      ],
+      "album": "Es Muerto",
+      "album_id": "0XX6KWFkhxLWpWzgEZ2yxF",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 167903,
+      "isrc": "QM6MZ1979123",
+      "spotify_url": "https://open.spotify.com/track/2Kn9ZLazk6yQT3nnXKBN2M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273190ef0140c0a3df599c21c42",
+        "https://i.scdn.co/image/ab67616d00001e02190ef0140c0a3df599c21c42",
+        "https://i.scdn.co/image/ab67616d00004851190ef0140c0a3df599c21c42"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "1HLzOkMLl4m7phBs846sNG",
+      "type": "track",
+      "title": "Youngblood",
+      "artists": [
+        "Russian Circles"
+      ],
+      "artist_ids": [
+        "0AZ3VR0YbFcS0Kgei7L2QF"
+      ],
+      "album": "Station",
+      "album_id": "4YMCNSRMOzAyFfC4ToQ60x",
+      "album_release_date": "2008-05-06",
+      "duration_ms": 454560,
+      "isrc": "US33X0807005",
+      "spotify_url": "https://open.spotify.com/track/1HLzOkMLl4m7phBs846sNG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273de017745af48f827d119a3b5",
+        "https://i.scdn.co/image/ab67616d00001e02de017745af48f827d119a3b5",
+        "https://i.scdn.co/image/ab67616d00004851de017745af48f827d119a3b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "0kZpg64mTDk3V6jhGGEd7M",
+      "type": "track",
+      "title": "Am I Demon",
+      "artists": [
+        "Danzig"
+      ],
+      "artist_ids": [
+        "34c4iQ5tkaZKu6Sv28BTde"
+      ],
+      "album": "Danzig",
+      "album_id": "3elIDlrTtrgKfbxYVgp3uW",
+      "album_release_date": "1988-01-01",
+      "duration_ms": 297293,
+      "isrc": "USSM18800168",
+      "spotify_url": "https://open.spotify.com/track/0kZpg64mTDk3V6jhGGEd7M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc8d8db760af7b9d0c91747f",
+        "https://i.scdn.co/image/ab67616d00001e02bc8d8db760af7b9d0c91747f",
+        "https://i.scdn.co/image/ab67616d00004851bc8d8db760af7b9d0c91747f"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "2bMbJAmzlieRzChjjx4Jtp",
+      "type": "track",
+      "title": "Die, Die My Darling",
+      "artists": [
+        "Misfits"
+      ],
+      "artist_ids": [
+        "1cXi8ALPQCBHZbf0EgP4Ey"
+      ],
+      "album": "Earth A.D. / Die, Die My Darling",
+      "album_id": "6P2nv7OF0UngkW3OIcoMog",
+      "album_release_date": "1984-01-01",
+      "duration_ms": 191733,
+      "isrc": "USCN38300017",
+      "spotify_url": "https://open.spotify.com/track/2bMbJAmzlieRzChjjx4Jtp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f52e94692944d40e7faf3c81",
+        "https://i.scdn.co/image/ab67616d00001e02f52e94692944d40e7faf3c81",
+        "https://i.scdn.co/image/ab67616d00004851f52e94692944d40e7faf3c81"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6p8eFfPw3nQkf37aT3AkmK",
+      "type": "track",
+      "title": "Fear of the Dark - 2015 Remaster",
+      "artists": [
+        "Iron Maiden"
+      ],
+      "artist_ids": [
+        "6mdiAmATAx73kdxrNrnlao"
+      ],
+      "album": "Fear of the Dark (2015 Remaster)",
+      "album_id": "16Su3EUFLPqWVyrwN1q5wO",
+      "album_release_date": "1992",
+      "duration_ms": 438120,
+      "isrc": "GBCHB1800082",
+      "spotify_url": "https://open.spotify.com/track/6p8eFfPw3nQkf37aT3AkmK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dda9c11454b9053d07f585a",
+        "https://i.scdn.co/image/ab67616d00001e020dda9c11454b9053d07f585a",
+        "https://i.scdn.co/image/ab67616d000048510dda9c11454b9053d07f585a"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "2aIB1CdRRG7YLBu9hNw9nR",
+      "type": "track",
+      "title": "The Beautiful People",
+      "artists": [
+        "Marilyn Manson"
+      ],
+      "artist_ids": [
+        "2VYQTNDsvvKN9wmU5W7xpj"
+      ],
+      "album": "Antichrist Superstar",
+      "album_id": "7APnZJwayR3lH9aUDPDYQB",
+      "album_release_date": "1996",
+      "duration_ms": 218826,
+      "isrc": "USIR19601008",
+      "spotify_url": "https://open.spotify.com/track/2aIB1CdRRG7YLBu9hNw9nR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c61d3a663bd18fe8cd97c947",
+        "https://i.scdn.co/image/ab67616d00001e02c61d3a663bd18fe8cd97c947",
+        "https://i.scdn.co/image/ab67616d00004851c61d3a663bd18fe8cd97c947"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "3QLwYL9Qwu8zlvuhR1HjMH",
+      "type": "track",
+      "title": "The Conjuring - Remastered 2011",
+      "artists": [
+        "Megadeth"
+      ],
+      "artist_ids": [
+        "1Yox196W7bzVNZI7RBaPnf"
+      ],
+      "album": "Peace Sells...But Who's Buying (Deluxe Edition - Remastered)",
+      "album_id": "4PqSk2iBHnsYQK0ecXjS9k",
+      "album_release_date": "1986",
+      "duration_ms": 304386,
+      "isrc": "USCA21101250",
+      "spotify_url": "https://open.spotify.com/track/3QLwYL9Qwu8zlvuhR1HjMH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f783e735d0f43f071109a90",
+        "https://i.scdn.co/image/ab67616d00001e020f783e735d0f43f071109a90",
+        "https://i.scdn.co/image/ab67616d000048510f783e735d0f43f071109a90"
+      ],
+      "local": false
+    }
+  ]
+}

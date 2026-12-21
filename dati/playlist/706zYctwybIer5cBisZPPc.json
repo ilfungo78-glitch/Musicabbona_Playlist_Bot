@@ -1,0 +1,259 @@
+{
+  "spotify_id": "706zYctwybIer5cBisZPPc",
+  "name": "Deriva 051 - Rap metal pt.2",
+  "description": "Seconda Deriva dedicata all&#x27;incontro tra rap e metal nei primi anni &#x27;90",
+  "spotify_url": "https://open.spotify.com/playlist/706zYctwybIer5cBisZPPc",
+  "snapshot_id": "AAAAD9T8i01x5/M8gs8nC3yWCu4pdwMQ",
+  "detected_at": "2026-12-18T01:39:03+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative metal",
+    "metal",
+    "rap metal",
+    "funk metal",
+    "rapcore",
+    "thrash metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "366QnqE4xeIFpnNQf3lJuK",
+      "type": "track",
+      "title": "Demagogue",
+      "artists": [
+        "Urban Dance Squad"
+      ],
+      "artist_ids": [
+        "0Vo614yFlepUdpdbkggrmC"
+      ],
+      "album": "Persona Non Grata (Chicago Live 1995)",
+      "album_id": "7sncEqYf6ZZR2IKNHxubCe",
+      "album_release_date": "2007-06-11",
+      "duration_ms": 253533,
+      "isrc": "NLX620600106",
+      "spotify_url": "https://open.spotify.com/track/366QnqE4xeIFpnNQf3lJuK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a703b0af2fcc429fbcf7492c",
+        "https://i.scdn.co/image/ab67616d00001e02a703b0af2fcc429fbcf7492c",
+        "https://i.scdn.co/image/ab67616d00004851a703b0af2fcc429fbcf7492c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5eVNQpbryjGzA6LvJnGEba",
+      "type": "track",
+      "title": "Stuntman",
+      "artists": [
+        "24-7 Spyz"
+      ],
+      "artist_ids": [
+        "5EvYDcSvmVxZuMe4faStNq"
+      ],
+      "album": "Strength In Numbers",
+      "album_id": "4cIsAEkxSuMadGd9B3KbXX",
+      "album_release_date": "1992",
+      "duration_ms": 241066,
+      "isrc": "USAT20611989",
+      "spotify_url": "https://open.spotify.com/track/5eVNQpbryjGzA6LvJnGEba",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c328c2ac5c3ee6c64cdc5f04",
+        "https://i.scdn.co/image/ab67616d00001e02c328c2ac5c3ee6c64cdc5f04",
+        "https://i.scdn.co/image/ab67616d00004851c328c2ac5c3ee6c64cdc5f04"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1N0nisxz5mF0gE7k8rqNOU",
+      "type": "track",
+      "title": "Servitude",
+      "artists": [
+        "Fishbone"
+      ],
+      "artist_ids": [
+        "2X3pNc13eRGofTO9Yt3sMi"
+      ],
+      "album": "Give A Monkey A Brain And He'll Swear He's The Center Of The Universe",
+      "album_id": "4T0vZwqyKlrDL25ywFhRyI",
+      "album_release_date": "1993-05-24",
+      "duration_ms": 324000,
+      "isrc": "USSM10017622",
+      "spotify_url": "https://open.spotify.com/track/1N0nisxz5mF0gE7k8rqNOU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739535832024798c7e3561781a",
+        "https://i.scdn.co/image/ab67616d00001e029535832024798c7e3561781a",
+        "https://i.scdn.co/image/ab67616d000048519535832024798c7e3561781a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1j77uAMgEtFOcycOwQCiLh",
+      "type": "track",
+      "title": "No Fronts",
+      "artists": [
+        "Dog Eat Dog"
+      ],
+      "artist_ids": [
+        "3K6gIioKTRy1TWaoJlHMgx"
+      ],
+      "album": "All Boro Kings",
+      "album_id": "09PxIIpRMqn6aMINUM5ty0",
+      "album_release_date": "1994",
+      "duration_ms": 276066,
+      "isrc": "NLA321089756",
+      "spotify_url": "https://open.spotify.com/track/1j77uAMgEtFOcycOwQCiLh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733fe4bd396ae8525f11f59dd5",
+        "https://i.scdn.co/image/ab67616d00001e023fe4bd396ae8525f11f59dd5",
+        "https://i.scdn.co/image/ab67616d000048513fe4bd396ae8525f11f59dd5"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3eI2C0gohXlg4AsavdYSiz",
+      "type": "track",
+      "title": "Punishment",
+      "artists": [
+        "Biohazard"
+      ],
+      "artist_ids": [
+        "3nhxXtHwC2TookQyqQlFK1"
+      ],
+      "album": "Urban Discipline",
+      "album_id": "4ZtfEq2ES0vRMUY5shqDws",
+      "album_release_date": "1992",
+      "duration_ms": 284066,
+      "isrc": "NLA329880386",
+      "spotify_url": "https://open.spotify.com/track/3eI2C0gohXlg4AsavdYSiz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27369ea37238ccefe6b923e4273",
+        "https://i.scdn.co/image/ab67616d00001e0269ea37238ccefe6b923e4273",
+        "https://i.scdn.co/image/ab67616d0000485169ea37238ccefe6b923e4273"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6FzpS89LfPocXySAhjKUOS",
+      "type": "track",
+      "title": "Foul Taste of Freedom",
+      "artists": [
+        "Pro-Pain"
+      ],
+      "artist_ids": [
+        "56F64pmwSSCcmS1CxAnPk8"
+      ],
+      "album": "Foul Taste of Freedom",
+      "album_id": "65zfi769e9T56yTktX72Fu",
+      "album_release_date": "1992-10-06",
+      "duration_ms": 221355,
+      "isrc": "QZK6N2419617",
+      "spotify_url": "https://open.spotify.com/track/6FzpS89LfPocXySAhjKUOS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27349a411952a952f657a917030",
+        "https://i.scdn.co/image/ab67616d00001e0249a411952a952f657a917030",
+        "https://i.scdn.co/image/ab67616d0000485149a411952a952f657a917030"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3rUcyCjmcwLXJcmjCwgRoI",
+      "type": "track",
+      "title": "Ich Bin Ein Auslander",
+      "artists": [
+        "Pop Will Eat Itself"
+      ],
+      "artist_ids": [
+        "5rIXueJu7zVE2gDZjUM6g8"
+      ],
+      "album": "Dos Dedos Mis Amigos",
+      "album_id": "3v0F8eGQuO2aTlN5kuIWrm",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 240840,
+      "isrc": "GBAHT1800808",
+      "spotify_url": "https://open.spotify.com/track/3rUcyCjmcwLXJcmjCwgRoI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273372301b8e6e263303319eaf5",
+        "https://i.scdn.co/image/ab67616d00001e02372301b8e6e263303319eaf5",
+        "https://i.scdn.co/image/ab67616d00004851372301b8e6e263303319eaf5"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "6aYyJYL3zijGQOgWGKScMo",
+      "type": "track",
+      "title": "Snappin' Necks",
+      "artists": [
+        "Stuck Mojo"
+      ],
+      "artist_ids": [
+        "4Bqt1X3kNYGUWtbs0fCKTB"
+      ],
+      "album": "Snappin' Necks",
+      "album_id": "7tu0l7cOZ8ejkT4j69hNWs",
+      "album_release_date": "1995",
+      "duration_ms": 214520,
+      "isrc": "US4E40478802",
+      "spotify_url": "https://open.spotify.com/track/6aYyJYL3zijGQOgWGKScMo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273faa37ae73ae3742bf4fe243f",
+        "https://i.scdn.co/image/ab67616d00001e02faa37ae73ae3742bf4fe243f",
+        "https://i.scdn.co/image/ab67616d00004851faa37ae73ae3742bf4fe243f"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "2UqRoHkblOVkcKWiMOfQjk",
+      "type": "track",
+      "title": "Every Day's a Holiday",
+      "artists": [
+        "Mordred"
+      ],
+      "artist_ids": [
+        "6j9XQbYFbPRyJpZM6cHUqK"
+      ],
+      "album": "Fool's Game",
+      "album_id": "4sl2NfBQqFuysPnWhJ29b8",
+      "album_release_date": "1989-05-01",
+      "duration_ms": 167160,
+      "isrc": "GB5KW1904061",
+      "spotify_url": "https://open.spotify.com/track/2UqRoHkblOVkcKWiMOfQjk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737029750ff76f6b3e4ffec739",
+        "https://i.scdn.co/image/ab67616d00001e027029750ff76f6b3e4ffec739",
+        "https://i.scdn.co/image/ab67616d000048517029750ff76f6b3e4ffec739"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5YqGQMtU8Ax83D8kuYsdMM",
+      "type": "track",
+      "title": "You Can't Bring Me Down",
+      "artists": [
+        "Suicidal Tendencies"
+      ],
+      "artist_ids": [
+        "3WPKDlucMsXH6FC1XaclZC"
+      ],
+      "album": "Lights camera Revolution",
+      "album_id": "5SIrQKZOggOKJlpzYq8SYD",
+      "album_release_date": "1990",
+      "duration_ms": 348093,
+      "isrc": "USSM19000164",
+      "spotify_url": "https://open.spotify.com/track/5YqGQMtU8Ax83D8kuYsdMM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27383ee0a6eb6029b17c81d6325",
+        "https://i.scdn.co/image/ab67616d00001e0283ee0a6eb6029b17c81d6325",
+        "https://i.scdn.co/image/ab67616d0000485183ee0a6eb6029b17c81d6325"
+      ],
+      "local": false
+    }
+  ]
+}

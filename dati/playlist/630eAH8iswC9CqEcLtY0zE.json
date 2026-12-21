@@ -1,0 +1,191 @@
+{
+  "spotify_id": "630eAH8iswC9CqEcLtY0zE",
+  "name": "Musicabbona - 7 x 7 - 2026 - 41*",
+  "description": "A cura di flm",
+  "spotify_url": "https://open.spotify.com/playlist/630eAH8iswC9CqEcLtY0zE",
+  "snapshot_id": "AAAAC2cFGzrwU1OPUhP/8r8iYybXpsyQ",
+  "detected_at": "2026-12-18T00:03:40+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "coldwave",
+    "ebm",
+    "boom bap",
+    "drone",
+    "east coast hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "639zLmMqth7OXOV7NxsHL8",
+      "type": "track",
+      "title": "Prophet",
+      "artists": [
+        "Venna"
+      ],
+      "artist_ids": [
+        "7qKJMpPZfyGHHwPgsjgFCP"
+      ],
+      "album": "MALIK",
+      "album_id": "0X8L8zMHTYQr5wX9zeHPqf",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 296186,
+      "isrc": "US38Y2510627",
+      "spotify_url": "https://open.spotify.com/track/639zLmMqth7OXOV7NxsHL8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e2eb29736b4f40588e4dc63",
+        "https://i.scdn.co/image/ab67616d00001e026e2eb29736b4f40588e4dc63",
+        "https://i.scdn.co/image/ab67616d000048516e2eb29736b4f40588e4dc63"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "32YgRRpaYHVbyzjSTf83ip",
+      "type": "track",
+      "title": "Frisco Blues",
+      "artists": [
+        "Lewis OfMan"
+      ],
+      "artist_ids": [
+        "1hkRfKGoJisJDbo6eSf1pg"
+      ],
+      "album": "Cristal Medium Blue",
+      "album_id": "5wOsAojJKCvanW8gkgjVxC",
+      "album_release_date": "2024-02-09",
+      "duration_ms": 247800,
+      "isrc": "FR9W12345184",
+      "spotify_url": "https://open.spotify.com/track/32YgRRpaYHVbyzjSTf83ip",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273628b054d611cc9e94f51db18",
+        "https://i.scdn.co/image/ab67616d00001e02628b054d611cc9e94f51db18",
+        "https://i.scdn.co/image/ab67616d00004851628b054d611cc9e94f51db18"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1tLbq4OYVLa7dS0dTWa47G",
+      "type": "track",
+      "title": "Kemet",
+      "artists": [
+        "BowLand"
+      ],
+      "artist_ids": [
+        "6wP8Zgqr5XdEcCPn97OBFl"
+      ],
+      "album": "Kemet",
+      "album_id": "3f0nsvHVNliWJfHRLM3EWd",
+      "album_release_date": "2019-11-22",
+      "duration_ms": 177560,
+      "isrc": "ITB001900642",
+      "spotify_url": "https://open.spotify.com/track/1tLbq4OYVLa7dS0dTWa47G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731d17bceb1d57d4e684d4b0ec",
+        "https://i.scdn.co/image/ab67616d00001e021d17bceb1d57d4e684d4b0ec",
+        "https://i.scdn.co/image/ab67616d000048511d17bceb1d57d4e684d4b0ec"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7yeGffuVRpM2R10caG2Pvl",
+      "type": "track",
+      "title": "Systematic",
+      "artists": [
+        "DJ Shadow",
+        "Nas"
+      ],
+      "artist_ids": [
+        "5CE2IfdYZEQGIDsfiRm8SI",
+        "20qISvAhX20dpIbOOzGK3q"
+      ],
+      "album": "The Mountain Has Fallen - EP",
+      "album_id": "0eHDvkIkSZEE3mErPI8UFq",
+      "album_release_date": "2017-07-07",
+      "duration_ms": 205000,
+      "isrc": "QM8RL1400470",
+      "spotify_url": "https://open.spotify.com/track/7yeGffuVRpM2R10caG2Pvl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a5a6f9ed47ff98c4a2f20611",
+        "https://i.scdn.co/image/ab67616d00001e02a5a6f9ed47ff98c4a2f20611",
+        "https://i.scdn.co/image/ab67616d00004851a5a6f9ed47ff98c4a2f20611"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5sMJP9TRb930RzMVaAUq2v",
+      "type": "track",
+      "title": "Antitaxi",
+      "artists": [
+        "La Femme"
+      ],
+      "artist_ids": [
+        "5VTWoYYizcOY3uIKnxeCGI"
+      ],
+      "album": "Psycho Tropical Berlin",
+      "album_id": "7tzlVJedDBNAlH4BJHRKLp",
+      "album_release_date": "2013-04-20",
+      "duration_ms": 248933,
+      "isrc": "FR9W11302353",
+      "spotify_url": "https://open.spotify.com/track/5sMJP9TRb930RzMVaAUq2v",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7e9d36037713a91d47f6515",
+        "https://i.scdn.co/image/ab67616d00001e02d7e9d36037713a91d47f6515",
+        "https://i.scdn.co/image/ab67616d00004851d7e9d36037713a91d47f6515"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "13AsTzqHpaD6qleOQ7ypPM",
+      "type": "track",
+      "title": "Orck",
+      "artists": [
+        "Gesaffelstein"
+      ],
+      "artist_ids": [
+        "3hteYQFiMFbJY7wS0xDymP"
+      ],
+      "album": "Novo Sonic System",
+      "album_id": "18y6apqHKwutkZho4fc8Sj",
+      "album_release_date": "2019-10-04",
+      "duration_ms": 189013,
+      "isrc": "USQX91902437",
+      "spotify_url": "https://open.spotify.com/track/13AsTzqHpaD6qleOQ7ypPM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b7bfedaa00f9e36173f280b",
+        "https://i.scdn.co/image/ab67616d00001e026b7bfedaa00f9e36173f280b",
+        "https://i.scdn.co/image/ab67616d000048516b7bfedaa00f9e36173f280b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5KjkFZTtZTy3KegWKKjcHv",
+      "type": "track",
+      "title": "PAIN - REMIX",
+      "artists": [
+        "BIJAN",
+        "BOY HARSHER"
+      ],
+      "artist_ids": [
+        "1WDZsKoDwJMeLcn89n3PAV",
+        "5zw93En0ZStUFlnZl3sluD"
+      ],
+      "album": "PAIN (REMIX)",
+      "album_id": "3bxIGX79KjLeJ3LDGwqLGU",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 360000,
+      "isrc": "QZTAZ2528512",
+      "spotify_url": "https://open.spotify.com/track/5KjkFZTtZTy3KegWKKjcHv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360c8fde5256bb5b6878f9fc7",
+        "https://i.scdn.co/image/ab67616d00001e0260c8fde5256bb5b6878f9fc7",
+        "https://i.scdn.co/image/ab67616d0000485160c8fde5256bb5b6878f9fc7"
+      ],
+      "local": false
+    }
+  ]
+}

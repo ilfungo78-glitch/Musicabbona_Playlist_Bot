@@ -1,0 +1,193 @@
+{
+  "spotify_id": "1LKAngQf7CoYn5nTiX30uf",
+  "name": "Musicabbona - 7 x 7 - 2025/08/08",
+  "description": "A cura di Salvatore Parrocchiale",
+  "spotify_url": "https://open.spotify.com/playlist/1LKAngQf7CoYn5nTiX30uf",
+  "snapshot_id": "AAAACXDd2fV+0QqxpkvtcRHbTK64Bgx+",
+  "detected_at": "2026-12-18T01:28:43+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "funk",
+    "jazz",
+    "soul",
+    "contemporary r&b",
+    "electronic",
+    "hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "58g78TAudwqiMzSJHrhjYB",
+      "type": "track",
+      "title": "Billy Jack",
+      "artists": [
+        "Curtis Mayfield"
+      ],
+      "artist_ids": [
+        "2AV6XDIs32ofIJhkkDevjm"
+      ],
+      "album": "There's No Place Like America Today",
+      "album_id": "3Jm5rknuSOa0tTFDLpJbCg",
+      "album_release_date": "1975",
+      "duration_ms": 367266,
+      "isrc": "USRH10553345",
+      "spotify_url": "https://open.spotify.com/track/58g78TAudwqiMzSJHrhjYB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5938a2da18fbb6184daf6e2",
+        "https://i.scdn.co/image/ab67616d00001e02b5938a2da18fbb6184daf6e2",
+        "https://i.scdn.co/image/ab67616d00004851b5938a2da18fbb6184daf6e2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "12wvLk3fOmOonVmH0TtQ8L",
+      "type": "track",
+      "title": "Next To You",
+      "artists": [
+        "Erykah Badu",
+        "The Alchemist"
+      ],
+      "artist_ids": [
+        "7IfculRW2WXyzNQ8djX8WX",
+        "0eVyjRhzZKke2KFYTcDkeu"
+      ],
+      "album": "Next To You",
+      "album_id": "3w2VgrN4DUnNijMa24X06D",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 245951,
+      "isrc": "USUYG1734624",
+      "spotify_url": "https://open.spotify.com/track/12wvLk3fOmOonVmH0TtQ8L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273073611e9a9c43403954457ce",
+        "https://i.scdn.co/image/ab67616d00001e02073611e9a9c43403954457ce",
+        "https://i.scdn.co/image/ab67616d00004851073611e9a9c43403954457ce"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "19kHhX6f6EfLU7rcO3RqjO",
+      "type": "track",
+      "title": "Back On 74",
+      "artists": [
+        "Jungle"
+      ],
+      "artist_ids": [
+        "59oA5WbbQvomJz2BuRG071"
+      ],
+      "album": "Volcano",
+      "album_id": "5xnXOCf5aZgZ43DgGN4EDv",
+      "album_release_date": "2023-08-11",
+      "duration_ms": 209482,
+      "isrc": "QM4TX2336316",
+      "spotify_url": "https://open.spotify.com/track/19kHhX6f6EfLU7rcO3RqjO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27377619f14cb03e11baf5761d1",
+        "https://i.scdn.co/image/ab67616d00001e0277619f14cb03e11baf5761d1",
+        "https://i.scdn.co/image/ab67616d0000485177619f14cb03e11baf5761d1"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "09Btkoj4YIm36KVJqomiCE",
+      "type": "track",
+      "title": "Found A Light (Beale Street)",
+      "artists": [
+        "BADBADNOTGOOD",
+        "V.C.R"
+      ],
+      "artist_ids": [
+        "65dGLGjkw3UbddUg2GKQoZ",
+        "3kCN1Q6YPXCtKflf3NPXKw"
+      ],
+      "album": "Found A Light (Beale Street)",
+      "album_id": "3bryfCCYVWa9IpMyObn3PN",
+      "album_release_date": "2025-04-29",
+      "duration_ms": 436130,
+      "isrc": "GBBKS2500079",
+      "spotify_url": "https://open.spotify.com/track/09Btkoj4YIm36KVJqomiCE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b4c67fd42fa98c6cbe36b6ab",
+        "https://i.scdn.co/image/ab67616d00001e02b4c67fd42fa98c6cbe36b6ab",
+        "https://i.scdn.co/image/ab67616d00004851b4c67fd42fa98c6cbe36b6ab"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0bV0jAPUTN9xdVcW0nFos2",
+      "type": "track",
+      "title": "Entre Dos Aguas",
+      "artists": [
+        "Paco de Lucía"
+      ],
+      "artist_ids": [
+        "3h8OjAdgYXVRoMZ8jFd6Uw"
+      ],
+      "album": "Entre Dos Aguas",
+      "album_id": "0gngm3t4XbkoINeHU4Pc6R",
+      "album_release_date": "1981-03-03",
+      "duration_ms": 362093,
+      "isrc": "ES5709901831",
+      "spotify_url": "https://open.spotify.com/track/0bV0jAPUTN9xdVcW0nFos2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f2c3758667210457d73dc9ac",
+        "https://i.scdn.co/image/ab67616d00001e02f2c3758667210457d73dc9ac",
+        "https://i.scdn.co/image/ab67616d00004851f2c3758667210457d73dc9ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0dSM1CKO3i3ojiDiPrPlQP",
+      "type": "track",
+      "title": "Baile De Sol",
+      "artists": [
+        "The Architect"
+      ],
+      "artist_ids": [
+        "6HzVTgf7SWVWNo93bT5TEv"
+      ],
+      "album": "Une plage sur la lune",
+      "album_id": "1kt8IlNyXJwm3qSJbHGy6Z",
+      "album_release_date": "2020-06-12",
+      "duration_ms": 207901,
+      "isrc": "FR2R02000280",
+      "spotify_url": "https://open.spotify.com/track/0dSM1CKO3i3ojiDiPrPlQP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fe348218742cfd785b4e8cfb",
+        "https://i.scdn.co/image/ab67616d00001e02fe348218742cfd785b4e8cfb",
+        "https://i.scdn.co/image/ab67616d00004851fe348218742cfd785b4e8cfb"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4FKT3e93KFlXf5KBh715EV",
+      "type": "track",
+      "title": "Bleu de lune (El Buho Remix)",
+      "artists": [
+        "Zoufris Maracas",
+        "El Búho"
+      ],
+      "artist_ids": [
+        "2aW5pvTZYAAZxbh75uVzZD",
+        "1I7FVmvisCtSFzmm87mbLR"
+      ],
+      "album": "Bleu de lune (El Buho Remix)",
+      "album_id": "1NB4UnMNf4SOXCY7iIIdyZ",
+      "album_release_date": "2021-03-05",
+      "duration_ms": 281100,
+      "isrc": "FR6F32100350",
+      "spotify_url": "https://open.spotify.com/track/4FKT3e93KFlXf5KBh715EV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27347c7fc2d85a79b51cff570c0",
+        "https://i.scdn.co/image/ab67616d00001e0247c7fc2d85a79b51cff570c0",
+        "https://i.scdn.co/image/ab67616d0000485147c7fc2d85a79b51cff570c0"
+      ],
+      "local": false
+    }
+  ]
+}

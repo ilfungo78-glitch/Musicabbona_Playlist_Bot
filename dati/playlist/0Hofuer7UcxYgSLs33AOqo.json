@@ -1,0 +1,139 @@
+{
+  "spotify_id": "0Hofuer7UcxYgSLs33AOqo",
+  "name": "Deriva 013",
+  "description": "Avere 40 anni! 5 brani HC dal 1985 ",
+  "spotify_url": "https://open.spotify.com/playlist/0Hofuer7UcxYgSLs33AOqo",
+  "snapshot_id": "AAAABwkfNq3Se2hIHcPR67JcHCljw2/N",
+  "detected_at": "2026-12-18T01:50:09+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "punk",
+    "hardcore punk",
+    "post-hardcore",
+    "punk rock",
+    "rock",
+    "80 s punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5PAaBxsO3FePukkRfJ2fpu",
+      "type": "track",
+      "title": "Chicken Farm",
+      "artists": [
+        "Dead Kennedys"
+      ],
+      "artist_ids": [
+        "30U8fYtiNpeA5KH6H87QUV"
+      ],
+      "album": "Frankenchrist",
+      "album_id": "2Eip0wqFaPzwCslIB0u21W",
+      "album_release_date": "1985-12-21",
+      "duration_ms": 305960,
+      "isrc": "USA560456417",
+      "spotify_url": "https://open.spotify.com/track/5PAaBxsO3FePukkRfJ2fpu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bda3cf1eedcd15cabfa03281",
+        "https://i.scdn.co/image/ab67616d00001e02bda3cf1eedcd15cabfa03281",
+        "https://i.scdn.co/image/ab67616d00004851bda3cf1eedcd15cabfa03281"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "01z6GU6MEexuS266ZEeoab",
+      "type": "track",
+      "title": "Retired at 21",
+      "artists": [
+        "Black Flag"
+      ],
+      "artist_ids": [
+        "5Mhs3Eu8lU6sRCtRYsmABV"
+      ],
+      "album": "In My Head",
+      "album_id": "5QQ93YAfdeqIVRptVAvJpX",
+      "album_release_date": "1985-10-01",
+      "duration_ms": 303360,
+      "isrc": "USA370538588",
+      "spotify_url": "https://open.spotify.com/track/01z6GU6MEexuS266ZEeoab",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27363a0a7643835d4868e6c701e",
+        "https://i.scdn.co/image/ab67616d00001e0263a0a7643835d4868e6c701e",
+        "https://i.scdn.co/image/ab67616d0000485163a0a7643835d4868e6c701e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6tHZNpTqtOy64NMWqxMCjT",
+      "type": "track",
+      "title": "Kerosene",
+      "artists": [
+        "Big Black"
+      ],
+      "artist_ids": [
+        "5EYkvHZuGM3pwU3DZUrrZ3"
+      ],
+      "album": "Atomizer (Remastered)",
+      "album_id": "329GMS2ylgBXJUXx26vyae",
+      "album_release_date": "1985-06-01",
+      "duration_ms": 363906,
+      "isrc": "USTG31409304",
+      "spotify_url": "https://open.spotify.com/track/6tHZNpTqtOy64NMWqxMCjT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273521b7d2c73ef8ec3530216a5",
+        "https://i.scdn.co/image/ab67616d00001e02521b7d2c73ef8ec3530216a5",
+        "https://i.scdn.co/image/ab67616d00004851521b7d2c73ef8ec3530216a5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1Aw5JwUUQ3tW1BpoD5C17o",
+      "type": "track",
+      "title": "Celebrated Summer",
+      "artists": [
+        "Hüsker Dü"
+      ],
+      "artist_ids": [
+        "16bN8mhtDFdegWbg0z3s10"
+      ],
+      "album": "New Day Rising",
+      "album_id": "2eOu9QDLP2MoO04ZtII2Vm",
+      "album_release_date": "1985-01-01",
+      "duration_ms": 242733,
+      "isrc": "USA560766831",
+      "spotify_url": "https://open.spotify.com/track/1Aw5JwUUQ3tW1BpoD5C17o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/7c944de91fbd3bb5fbf045fef44f6ad267ba517f",
+        "https://i.scdn.co/image/ad6f06b912da54d008de0bb7d8cd2bc7178d3ecf",
+        "https://i.scdn.co/image/4aa1c073383e6f8a9669853c189081dd7ffe9951"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0cKKCkP4zw2CETcK3JSIkE",
+      "type": "track",
+      "title": "Mi Ami?",
+      "artists": [
+        "CCCP – Fedeli Alla Linea"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0"
+      ],
+      "album": "Ortodossia II/Compagni, Cittadini, Fratelli, Partigiani (2008 Remastered Edition)",
+      "album_id": "6goeIX9phdfpYUcHgwgbc0",
+      "album_release_date": "2006-09-12",
+      "duration_ms": 167813,
+      "isrc": "ITK400800006",
+      "spotify_url": "https://open.spotify.com/track/0cKKCkP4zw2CETcK3JSIkE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00001e02e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00004851e012bf5c2b61cc2869198d92"
+      ],
+      "local": false
+    }
+  ]
+}

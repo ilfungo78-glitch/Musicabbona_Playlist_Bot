@@ -1,0 +1,499 @@
+{
+  "spotify_id": "1BWFQEkOOU6GcG06dj60qg",
+  "name": "Musicabbona 16 - Metal",
+  "description": "Poco da aggiungere, o lo ami o... ;)",
+  "spotify_url": "https://open.spotify.com/playlist/1BWFQEkOOU6GcG06dj60qg",
+  "snapshot_id": "AAAAHNuxRcswfGrb7fSg0KXkkbgqk1i/",
+  "detected_at": "2026-12-18T01:58:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "progressive metal",
+    "death metal",
+    "black metal",
+    "heavy metal",
+    "thrash metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "62puDJaynqeBkJODcZglYK",
+      "type": "track",
+      "title": "Amoral",
+      "artists": [
+        "Napalm Death"
+      ],
+      "artist_ids": [
+        "3UqRgrDIQ208yNGiWKRMNt"
+      ],
+      "album": "Throes Of Joy In The Jaws Of Defeatism (Bonus Tracks Version)",
+      "album_id": "3AASIPHf14TujhNRkluEiA",
+      "album_release_date": "2020-09-18",
+      "duration_ms": 185063,
+      "isrc": "GBDHC2013011",
+      "spotify_url": "https://open.spotify.com/track/62puDJaynqeBkJODcZglYK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739dd56960b48391885be23d8a",
+        "https://i.scdn.co/image/ab67616d00001e029dd56960b48391885be23d8a",
+        "https://i.scdn.co/image/ab67616d000048519dd56960b48391885be23d8a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1kbwEcixFWVj5dFO9Kso3J",
+      "type": "track",
+      "title": "Executioner's Tax (Swing of the Axe)",
+      "artists": [
+        "Power Trip"
+      ],
+      "artist_ids": [
+        "3TmaQHOfq1olDKHtE38zYT"
+      ],
+      "album": "Nightmare Logic",
+      "album_id": "3suNG9n4WGYQabXhUTkQ70",
+      "album_release_date": "2017-02-24",
+      "duration_ms": 225245,
+      "isrc": "USZPA0901385",
+      "spotify_url": "https://open.spotify.com/track/1kbwEcixFWVj5dFO9Kso3J",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fbe6b24ddc7dc5075cbab217",
+        "https://i.scdn.co/image/ab67616d00001e02fbe6b24ddc7dc5075cbab217",
+        "https://i.scdn.co/image/ab67616d00004851fbe6b24ddc7dc5075cbab217"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2pSWdyP8DdwO8J0bmkgimf",
+      "type": "track",
+      "title": "The Living Dead at the Manchester Morgue",
+      "artists": [
+        "Carcass"
+      ],
+      "artist_ids": [
+        "5lhaM01nwvsMZpmPY2HVER"
+      ],
+      "album": "Despicable",
+      "album_id": "4BPQFIEw6Jfgk7vhbZmw45",
+      "album_release_date": "2020-10-30",
+      "duration_ms": 358946,
+      "isrc": "DED831901493",
+      "spotify_url": "https://open.spotify.com/track/2pSWdyP8DdwO8J0bmkgimf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737705625db49bd32b1121f4ad",
+        "https://i.scdn.co/image/ab67616d00001e027705625db49bd32b1121f4ad",
+        "https://i.scdn.co/image/ab67616d000048517705625db49bd32b1121f4ad"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2fed1yXI1clOEddfGyKyH2",
+      "type": "track",
+      "title": "Locust",
+      "artists": [
+        "Machine Head"
+      ],
+      "artist_ids": [
+        "0lVlNsuGaOr9vMHCZIAKMt"
+      ],
+      "album": "Unto the Locust (Special Edition)",
+      "album_id": "79EwDnZoH0n7vIAXmYP1cz",
+      "album_release_date": "2011-09-21",
+      "duration_ms": 456320,
+      "isrc": "NLA321191503",
+      "spotify_url": "https://open.spotify.com/track/2fed1yXI1clOEddfGyKyH2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737628f0efee3b43bbe5399667",
+        "https://i.scdn.co/image/ab67616d00001e027628f0efee3b43bbe5399667",
+        "https://i.scdn.co/image/ab67616d000048517628f0efee3b43bbe5399667"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3sSonVXqDeoEFj2lM7mpYT",
+      "type": "track",
+      "title": "Spirit Crusher",
+      "artists": [
+        "Death"
+      ],
+      "artist_ids": [
+        "4f5V3PQ66nIrBCqugJtaGn"
+      ],
+      "album": "The Sound of Perseverance - Reissue",
+      "album_id": "0p6DxsQOhQ5qiBnUu9G1PB",
+      "album_release_date": "1998",
+      "duration_ms": 407000,
+      "isrc": "US2641115403",
+      "spotify_url": "https://open.spotify.com/track/3sSonVXqDeoEFj2lM7mpYT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27391fcdc499f2dbfbcd7e58b59",
+        "https://i.scdn.co/image/ab67616d00001e0291fcdc499f2dbfbcd7e58b59",
+        "https://i.scdn.co/image/ab67616d0000485191fcdc499f2dbfbcd7e58b59"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0wwnihbJxR27QOGNaluGyJ",
+      "type": "track",
+      "title": "Wrath",
+      "artists": [
+        "Nasum"
+      ],
+      "artist_ids": [
+        "7ubUEBqbef0F5Z7GLo1t8j"
+      ],
+      "album": "Shift",
+      "album_id": "0oxJZFNgq2An5SS7OIKJ3e",
+      "album_release_date": "2004-10-26",
+      "duration_ms": 136866,
+      "isrc": "SEVHC0405050",
+      "spotify_url": "https://open.spotify.com/track/0wwnihbJxR27QOGNaluGyJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732cc4fdab6e853aaaf1c72d49",
+        "https://i.scdn.co/image/ab67616d00001e022cc4fdab6e853aaaf1c72d49",
+        "https://i.scdn.co/image/ab67616d000048512cc4fdab6e853aaaf1c72d49"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0q3TiK6ekEhjEcM3xaTqjj",
+      "type": "track",
+      "title": "Textures",
+      "artists": [
+        "Cynic"
+      ],
+      "artist_ids": [
+        "5nXldeedEas60jZnMi40p4"
+      ],
+      "album": "Focus",
+      "album_id": "549e0F39N284sxDE7sqGi3",
+      "album_release_date": "1993",
+      "duration_ms": 280266,
+      "isrc": "NLA329300860",
+      "spotify_url": "https://open.spotify.com/track/0q3TiK6ekEhjEcM3xaTqjj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731690306d92ae4f7bb1106714",
+        "https://i.scdn.co/image/ab67616d00001e021690306d92ae4f7bb1106714",
+        "https://i.scdn.co/image/ab67616d000048511690306d92ae4f7bb1106714"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "13PTeyolTtFkGCPTemACw3",
+      "type": "track",
+      "title": "Tuskegee",
+      "artists": [
+        "Zeal & Ardor"
+      ],
+      "artist_ids": [
+        "6yCjbLFZ9qAnWfsy9ujm5Y"
+      ],
+      "album": "Wake of a Nation",
+      "album_id": "5s02KPkBjMkrz9zUJBWXDA",
+      "album_release_date": "2020-10-23",
+      "duration_ms": 228554,
+      "isrc": "CH8092001523",
+      "spotify_url": "https://open.spotify.com/track/13PTeyolTtFkGCPTemACw3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c879ec62069100fbf4228ba7",
+        "https://i.scdn.co/image/ab67616d00001e02c879ec62069100fbf4228ba7",
+        "https://i.scdn.co/image/ab67616d00004851c879ec62069100fbf4228ba7"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6vmHvdnlQ2CLib9HoAfphQ",
+      "type": "track",
+      "title": "Frost",
+      "artists": [
+        "Glacial Fear"
+      ],
+      "artist_ids": [
+        "5zY3PLrEyou9Ca19eyfFGN"
+      ],
+      "album": "Frost",
+      "album_id": "4e4PSdTy24YmXVH1ueAght",
+      "album_release_date": "2020-06-23",
+      "duration_ms": 236367,
+      "isrc": "QZGWW2119491",
+      "spotify_url": "https://open.spotify.com/track/6vmHvdnlQ2CLib9HoAfphQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273955355a70dd6304568e5a192",
+        "https://i.scdn.co/image/ab67616d00001e02955355a70dd6304568e5a192",
+        "https://i.scdn.co/image/ab67616d00004851955355a70dd6304568e5a192"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1G6czdqgskwJ4cBgx9CDAJ",
+      "type": "track",
+      "title": "Forever",
+      "artists": [
+        "Code Orange"
+      ],
+      "artist_ids": [
+        "6qtECqesbU29iftyeWmldK"
+      ],
+      "album": "Forever",
+      "album_id": "2V7axnEU5HQoN9Tu5JVl4S",
+      "album_release_date": "2017-01-13",
+      "duration_ms": 187946,
+      "isrc": "NLA321600206",
+      "spotify_url": "https://open.spotify.com/track/1G6czdqgskwJ4cBgx9CDAJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a5d7ec5764c387e36dcd9e6f",
+        "https://i.scdn.co/image/ab67616d00001e02a5d7ec5764c387e36dcd9e6f",
+        "https://i.scdn.co/image/ab67616d00004851a5d7ec5764c387e36dcd9e6f"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "1r70t4eOFMHriaXaFF9Xxf",
+      "type": "track",
+      "title": "Uinuos Syömein Sota",
+      "artists": [
+        "Havukruunu"
+      ],
+      "artist_ids": [
+        "2ccokPZoXdXaj4yiZqMxIJ"
+      ],
+      "album": "Uinuos Syömein Sota",
+      "album_id": "3CdNDAIQpOcZJEhgkctLns",
+      "album_release_date": "2020-07-17",
+      "duration_ms": 346625,
+      "isrc": "ESA012084192",
+      "spotify_url": "https://open.spotify.com/track/1r70t4eOFMHriaXaFF9Xxf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d28d083c3b9eed2ac00990f6",
+        "https://i.scdn.co/image/ab67616d00001e02d28d083c3b9eed2ac00990f6",
+        "https://i.scdn.co/image/ab67616d00004851d28d083c3b9eed2ac00990f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "4exp8cVpkcjhAH1OkHMnGR",
+      "type": "track",
+      "title": "Blood Eagle Wings",
+      "artists": [
+        "Anthrax"
+      ],
+      "artist_ids": [
+        "3JysSUOyfVs1UQ0UaESheP"
+      ],
+      "album": "For All Kings",
+      "album_id": "4m6zTuDlTVlsxikUarA0UK",
+      "album_release_date": "2016-02-26",
+      "duration_ms": 473311,
+      "isrc": "USME31500807",
+      "spotify_url": "https://open.spotify.com/track/4exp8cVpkcjhAH1OkHMnGR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731628b67a8aa0afafd84e1f14",
+        "https://i.scdn.co/image/ab67616d00001e021628b67a8aa0afafd84e1f14",
+        "https://i.scdn.co/image/ab67616d000048511628b67a8aa0afafd84e1f14"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1Ph2EtzV2wW7I4AC2YjoJn",
+      "type": "track",
+      "title": "Sleeping Giant",
+      "artists": [
+        "Mastodon"
+      ],
+      "artist_ids": [
+        "1Dvfqq39HxvCJ3GvfeIFuT"
+      ],
+      "album": "Blood Mountain",
+      "album_id": "1n8QZFcwx5aQ2LIIlj0iYe",
+      "album_release_date": "2006-09-08",
+      "duration_ms": 336293,
+      "isrc": "USRE10602060",
+      "spotify_url": "https://open.spotify.com/track/1Ph2EtzV2wW7I4AC2YjoJn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273abe244c2bab281947c3209cc",
+        "https://i.scdn.co/image/ab67616d00001e02abe244c2bab281947c3209cc",
+        "https://i.scdn.co/image/ab67616d00004851abe244c2bab281947c3209cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "3B0GXJ8ssdSk4PFlOsTbQd",
+      "type": "track",
+      "title": "The Coffin Ships",
+      "artists": [
+        "Primordial"
+      ],
+      "artist_ids": [
+        "0BZr6WHaejNA63uhZZZZek"
+      ],
+      "album": "The Gathering Wilderness",
+      "album_id": "5JfBGmC3ICqSvy0RleiOlV",
+      "album_release_date": "2005-02-07",
+      "duration_ms": 598146,
+      "isrc": "USMBR0501806",
+      "spotify_url": "https://open.spotify.com/track/3B0GXJ8ssdSk4PFlOsTbQd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bea52f6dacc4aab2e9e8ad08",
+        "https://i.scdn.co/image/ab67616d00001e02bea52f6dacc4aab2e9e8ad08",
+        "https://i.scdn.co/image/ab67616d00004851bea52f6dacc4aab2e9e8ad08"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "6tvE29461Ed6Jku2Mt484A",
+      "type": "track",
+      "title": "Inside Four Walls",
+      "artists": [
+        "Nevermore"
+      ],
+      "artist_ids": [
+        "1wUArE0NhHB8M1bU2WSplY"
+      ],
+      "album": "Dead Heart In a Dead World",
+      "album_id": "1v1hdLXVBjFel9srMX8paD",
+      "album_release_date": "2000-07-13",
+      "duration_ms": 279853,
+      "isrc": "US4E40401003",
+      "spotify_url": "https://open.spotify.com/track/6tvE29461Ed6Jku2Mt484A",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27378ae18a19ac33612ff44d58b",
+        "https://i.scdn.co/image/ab67616d00001e0278ae18a19ac33612ff44d58b",
+        "https://i.scdn.co/image/ab67616d0000485178ae18a19ac33612ff44d58b"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "7LOZaCYMbOuxzwTsUou8q7",
+      "type": "track",
+      "title": "Another World",
+      "artists": [
+        "Gojira"
+      ],
+      "artist_ids": [
+        "0GDGKpJFhVpcjIGF8N6Ewt"
+      ],
+      "album": "Born For One Thing",
+      "album_id": "7jfuAetoPfNCY70BaQVwMd",
+      "album_release_date": "2021-02-17",
+      "duration_ms": 264947,
+      "isrc": "NLA322000226",
+      "spotify_url": "https://open.spotify.com/track/7LOZaCYMbOuxzwTsUou8q7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27343018468b17b1fff982cd57a",
+        "https://i.scdn.co/image/ab67616d00001e0243018468b17b1fff982cd57a",
+        "https://i.scdn.co/image/ab67616d0000485143018468b17b1fff982cd57a"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6wHZbjc6EiEL2guFMKuyCZ",
+      "type": "track",
+      "title": "Stridig",
+      "artists": [
+        "Ihsahn"
+      ],
+      "artist_ids": [
+        "2E1jLcUfqd9w2XtybNB2Za"
+      ],
+      "album": "Stridig",
+      "album_id": "44r06kSjMXCBD2yWZ0zr9j",
+      "album_release_date": "2019-12-13",
+      "duration_ms": 331666,
+      "isrc": "GBUM71904681",
+      "spotify_url": "https://open.spotify.com/track/6wHZbjc6EiEL2guFMKuyCZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738e0be4e3d1f1842223e2409c",
+        "https://i.scdn.co/image/ab67616d00001e028e0be4e3d1f1842223e2409c",
+        "https://i.scdn.co/image/ab67616d000048518e0be4e3d1f1842223e2409c"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "17Iq7ApAAlNFD2FkY2YtsV",
+      "type": "track",
+      "title": "The Satanist",
+      "artists": [
+        "Behemoth"
+      ],
+      "artist_ids": [
+        "1MK0sGeyTNkbefYGj673e9"
+      ],
+      "album": "The Satanist",
+      "album_id": "3KMD4mCBn8KS8bhtwn3cnq",
+      "album_release_date": "2014-02-07",
+      "duration_ms": 333826,
+      "isrc": "USMBR1410427",
+      "spotify_url": "https://open.spotify.com/track/17Iq7ApAAlNFD2FkY2YtsV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273180987ab035f6ae9d4459415",
+        "https://i.scdn.co/image/ab67616d00001e02180987ab035f6ae9d4459415",
+        "https://i.scdn.co/image/ab67616d00004851180987ab035f6ae9d4459415"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6rRtyROA5TJLZZD2shYX4T",
+      "type": "track",
+      "title": "Always Moving",
+      "artists": [
+        "Voivod"
+      ],
+      "artist_ids": [
+        "0lFiKrJUofJpnrAJnMsnQ3"
+      ],
+      "album": "The Wake (Deluxe Edition)",
+      "album_id": "097DmmcskEDBUEgFJaIbvG",
+      "album_release_date": "2018-09-21",
+      "duration_ms": 311586,
+      "isrc": "CA40B1700007",
+      "spotify_url": "https://open.spotify.com/track/6rRtyROA5TJLZZD2shYX4T",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733e7f1db503da2a8e23127e3c",
+        "https://i.scdn.co/image/ab67616d00001e023e7f1db503da2a8e23127e3c",
+        "https://i.scdn.co/image/ab67616d000048513e7f1db503da2a8e23127e3c"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "34IIhGDYkfNOTYA86ckaTA",
+      "type": "track",
+      "title": "Awakening from the Dream of Existence to the Multidimensional Nature of Our Reality (Mirror of the Soul)",
+      "artists": [
+        "Blood Incantation"
+      ],
+      "artist_ids": [
+        "6FGv87WQ3mJWn3cmLUww6x"
+      ],
+      "album": "Hidden History of the Human Race",
+      "album_id": "0SdKqbCAKdkEFPW5NyzK7R",
+      "album_release_date": "2019-11-22",
+      "duration_ms": 1082327,
+      "isrc": "QZJ461900004",
+      "spotify_url": "https://open.spotify.com/track/34IIhGDYkfNOTYA86ckaTA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732dabdcbffe316f63c90ac283",
+        "https://i.scdn.co/image/ab67616d00001e022dabdcbffe316f63c90ac283",
+        "https://i.scdn.co/image/ab67616d000048512dabdcbffe316f63c90ac283"
+      ],
+      "local": false
+    }
+  ]
+}

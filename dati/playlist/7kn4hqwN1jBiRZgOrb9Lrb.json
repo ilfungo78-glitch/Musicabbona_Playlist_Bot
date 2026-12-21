@@ -1,0 +1,163 @@
+{
+  "spotify_id": "7kn4hqwN1jBiRZgOrb9Lrb",
+  "name": "Deriva 028",
+  "description": "A cura de IlpoteredellaD. La quarta traccia scelta era &quot;Your Patron Saints&quot; dei Wargasm (UK) ma c&#x27;è solo su YouTube. La quinta traccia è sdoppiata in intro (opening) e canzone",
+  "spotify_url": "https://open.spotify.com/playlist/7kn4hqwN1jBiRZgOrb9Lrb",
+  "snapshot_id": "AAAAEOEY/MoOBMlnyX+DYeNnoblChMmW",
+  "detected_at": "2026-12-18T01:45:41+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metalcore",
+    "visual kei",
+    "electronic rock",
+    "electronicore",
+    "experimental",
+    "j-rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1YT8RiexjSXtUcLjD92N8V",
+      "type": "track",
+      "title": "Ravenous, Ravenous Rhinos",
+      "artists": [
+        "I Set My Friends On Fire"
+      ],
+      "artist_ids": [
+        "2QF7jwUc5zgjSbOTYh1xV0"
+      ],
+      "album": "You Can't Spell Slaughter Without Laughter",
+      "album_id": "3OuA2gHFQ0GwXMw0FSI9Ra",
+      "album_release_date": "2008-10-07",
+      "duration_ms": 162920,
+      "isrc": "USEP40816107",
+      "spotify_url": "https://open.spotify.com/track/1YT8RiexjSXtUcLjD92N8V",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dad81a7e6d89223580ffe775",
+        "https://i.scdn.co/image/ab67616d00001e02dad81a7e6d89223580ffe775",
+        "https://i.scdn.co/image/ab67616d00004851dad81a7e6d89223580ffe775"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5aYzwxu4VLvupVhcmpseEv",
+      "type": "track",
+      "title": "Kaenbin",
+      "artists": [
+        "gulu gulu"
+      ],
+      "artist_ids": [
+        "7IS31MnxPnYaDKlFRZ3pdt"
+      ],
+      "album": "Gulu Gulu Ryuushutsu Ongen Shuu (Siren Edition)",
+      "album_id": "6IPlFl51McqyeQ0my5iVJP",
+      "album_release_date": "2020-05-05",
+      "duration_ms": 155981,
+      "isrc": "JPZ922112953",
+      "spotify_url": "https://open.spotify.com/track/5aYzwxu4VLvupVhcmpseEv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e76d6726761fb51740f1b9fb",
+        "https://i.scdn.co/image/ab67616d00001e02e76d6726761fb51740f1b9fb",
+        "https://i.scdn.co/image/ab67616d00004851e76d6726761fb51740f1b9fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "34tw3W39UdoxpSUlnWRr5u",
+      "type": "track",
+      "title": "TOUSOU",
+      "artists": [
+        "花冷え。"
+      ],
+      "artist_ids": [
+        "4N2I7VsF86h59tbsvVoB1h"
+      ],
+      "album": "来世は偉人！",
+      "album_id": "7zjt6aRii06qmD77RSBAYi",
+      "album_release_date": "2023-07-26",
+      "duration_ms": 171760,
+      "isrc": "JPU902302146",
+      "spotify_url": "https://open.spotify.com/track/34tw3W39UdoxpSUlnWRr5u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736451afb8e2e4978dbdfbb2c5",
+        "https://i.scdn.co/image/ab67616d00001e026451afb8e2e4978dbdfbb2c5",
+        "https://i.scdn.co/image/ab67616d000048516451afb8e2e4978dbdfbb2c5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1nrMuJCMxmOYoK4lZFZPr4",
+      "type": "track",
+      "title": "Do It So Good",
+      "artists": [
+        "WARGASM (UK)"
+      ],
+      "artist_ids": [
+        "1NRudBLaT84LXxfsYdFMhB"
+      ],
+      "album": "Venom",
+      "album_id": "14hhOTLyfegr6dKjfWY7XP",
+      "album_release_date": "2023-10-27",
+      "duration_ms": 202466,
+      "isrc": "USUM72309681",
+      "spotify_url": "https://open.spotify.com/track/1nrMuJCMxmOYoK4lZFZPr4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc7fd4dbf722981a39e6a022",
+        "https://i.scdn.co/image/ab67616d00001e02bc7fd4dbf722981a39e6a022",
+        "https://i.scdn.co/image/ab67616d00004851bc7fd4dbf722981a39e6a022"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0dtgVktu8xBugKuH5niib8",
+      "type": "track",
+      "title": "opening",
+      "artists": [
+        "DADAROMA"
+      ],
+      "artist_ids": [
+        "65u1WZsa68wCWFOexGZuz1"
+      ],
+      "album": "Stanczyk",
+      "album_id": "4oiqr8k2PQqjUas5rBokmM",
+      "album_release_date": "2016-06-15",
+      "duration_ms": 66000,
+      "isrc": "JPR501718341",
+      "spotify_url": "https://open.spotify.com/track/0dtgVktu8xBugKuH5niib8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b4845f9491edc4f5b8b588a6",
+        "https://i.scdn.co/image/ab67616d00001e02b4845f9491edc4f5b8b588a6",
+        "https://i.scdn.co/image/ab67616d00004851b4845f9491edc4f5b8b588a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5FxqNgIRDT64gBnRkkvwaT",
+      "type": "track",
+      "title": "Risley Circus",
+      "artists": [
+        "DADAROMA"
+      ],
+      "artist_ids": [
+        "65u1WZsa68wCWFOexGZuz1"
+      ],
+      "album": "Stanczyk",
+      "album_id": "4oiqr8k2PQqjUas5rBokmM",
+      "album_release_date": "2016-06-15",
+      "duration_ms": 257000,
+      "isrc": "JPR501718342",
+      "spotify_url": "https://open.spotify.com/track/5FxqNgIRDT64gBnRkkvwaT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b4845f9491edc4f5b8b588a6",
+        "https://i.scdn.co/image/ab67616d00001e02b4845f9491edc4f5b8b588a6",
+        "https://i.scdn.co/image/ab67616d00004851b4845f9491edc4f5b8b588a6"
+      ],
+      "local": false
+    }
+  ]
+}

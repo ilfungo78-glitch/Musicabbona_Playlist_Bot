@@ -1,0 +1,187 @@
+{
+  "spotify_id": "1Hcb4d6p4viVL3NV7MnNFf",
+  "name": "Musicabbona - 7 x 7 - 2025/08/15",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/1Hcb4d6p4viVL3NV7MnNFf",
+  "snapshot_id": "AAAACS2jDGKo5Q3QbC6s+ztUNIU9UaAt",
+  "detected_at": "2026-12-18T01:31:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "noise rock",
+    "post-metal",
+    "indie rock",
+    "metal",
+    "post-hardcore",
+    "shoegaze"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "78dq8LGJ8hMQRvC7XLrCxy",
+      "type": "track",
+      "title": "Beelzebub, the Hypocrite",
+      "artists": [
+        "EYES"
+      ],
+      "artist_ids": [
+        "6H3XsRIiUv0xVicrxWIHIJ"
+      ],
+      "album": "SPINNER",
+      "album_id": "7l2V0lw7MzwvEpwJPy8WJT",
+      "album_release_date": "2025-04-25",
+      "duration_ms": 206240,
+      "isrc": "USERN1011333",
+      "spotify_url": "https://open.spotify.com/track/78dq8LGJ8hMQRvC7XLrCxy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273355ed65448f7d63551a9af8e",
+        "https://i.scdn.co/image/ab67616d00001e02355ed65448f7d63551a9af8e",
+        "https://i.scdn.co/image/ab67616d00004851355ed65448f7d63551a9af8e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7evm7pdp8YsQpZpPrSpqEX",
+      "type": "track",
+      "title": "Jaded Mountain",
+      "artists": [
+        "Idle Heirs"
+      ],
+      "artist_ids": [
+        "7c89eE08XBPm3dnFUGi00U"
+      ],
+      "album": "Life is Violence",
+      "album_id": "0ZzKw2C6e16hOJFCzJ2qCu",
+      "album_release_date": "2025-04-11",
+      "duration_ms": 252213,
+      "isrc": "US2642558803",
+      "spotify_url": "https://open.spotify.com/track/7evm7pdp8YsQpZpPrSpqEX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273edbf65a69eef01b3fb773824",
+        "https://i.scdn.co/image/ab67616d00001e02edbf65a69eef01b3fb773824",
+        "https://i.scdn.co/image/ab67616d00004851edbf65a69eef01b3fb773824"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6sDkEEngIdIXH7COsU2PlY",
+      "type": "track",
+      "title": "A Better World",
+      "artists": [
+        "Warbringer"
+      ],
+      "artist_ids": [
+        "4UKKKGkjNWx8KTUvea66k1"
+      ],
+      "album": "Wrath And Ruin",
+      "album_id": "4eW7yVKT0yz5sYF4djXW6Q",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 225010,
+      "isrc": "ATN262424002",
+      "spotify_url": "https://open.spotify.com/track/6sDkEEngIdIXH7COsU2PlY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273335f6af8f432981fec16660b",
+        "https://i.scdn.co/image/ab67616d00001e02335f6af8f432981fec16660b",
+        "https://i.scdn.co/image/ab67616d00004851335f6af8f432981fec16660b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6KuH3nAvDE4UuIz5geUQkA",
+      "type": "track",
+      "title": "Heathen",
+      "artists": [
+        "Deafheaven"
+      ],
+      "artist_ids": [
+        "4XpPveeg7RuYS3CgLo75t9"
+      ],
+      "album": "Lonely People With Power",
+      "album_id": "5Eh3xMVdGFAUiYwuoPOzXc",
+      "album_release_date": "2025-03-28",
+      "duration_ms": 302600,
+      "isrc": "USAT22500009",
+      "spotify_url": "https://open.spotify.com/track/6KuH3nAvDE4UuIz5geUQkA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27354ea0eefe3e605132df9d28b",
+        "https://i.scdn.co/image/ab67616d00001e0254ea0eefe3e605132df9d28b",
+        "https://i.scdn.co/image/ab67616d0000485154ea0eefe3e605132df9d28b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5eZGBy3pDHdStwno1tsOTT",
+      "type": "track",
+      "title": "people person",
+      "artists": [
+        "Mclusky"
+      ],
+      "artist_ids": [
+        "3xA9AB0f4BVjsSlyQc12iE"
+      ],
+      "album": "the world is still here and so are we",
+      "album_id": "7KNMtMnDyvJhks1KnaPrOI",
+      "album_release_date": "2025-05-09",
+      "duration_ms": 199040,
+      "isrc": "QM5WW1501251",
+      "spotify_url": "https://open.spotify.com/track/5eZGBy3pDHdStwno1tsOTT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273050fb20de1c83ead2967d382",
+        "https://i.scdn.co/image/ab67616d00001e02050fb20de1c83ead2967d382",
+        "https://i.scdn.co/image/ab67616d00004851050fb20de1c83ead2967d382"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3JHV9pB45aEU8H77W7pnGe",
+      "type": "track",
+      "title": "I Am Dog Now",
+      "artists": [
+        "Chat Pile"
+      ],
+      "artist_ids": [
+        "4yRSUmhuSJ3KcIMljdh4fH"
+      ],
+      "album": "Cool World",
+      "album_id": "3k7GhMNdQ0KXGkC84qVRf2",
+      "album_release_date": "2024-10-11",
+      "duration_ms": 233035,
+      "isrc": "USA2Z2400464",
+      "spotify_url": "https://open.spotify.com/track/3JHV9pB45aEU8H77W7pnGe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27374e778c12e8bbcb1366f38cd",
+        "https://i.scdn.co/image/ab67616d00001e0274e778c12e8bbcb1366f38cd",
+        "https://i.scdn.co/image/ab67616d0000485174e778c12e8bbcb1366f38cd"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0TIMMQIErqtwCoYUNBrKeh",
+      "type": "track",
+      "title": "Yellow Dawn",
+      "artists": [
+        "Sumac"
+      ],
+      "artist_ids": [
+        "51yGpqOaCT6TlLzV3LefDV"
+      ],
+      "album": "The Healer",
+      "album_id": "6TXXYxBQI5aUkkaMzxRZuh",
+      "album_release_date": "2024-06-21",
+      "duration_ms": 769653,
+      "isrc": "USTJ22460902",
+      "spotify_url": "https://open.spotify.com/track/0TIMMQIErqtwCoYUNBrKeh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ca50b1c0725bced35a42092d",
+        "https://i.scdn.co/image/ab67616d00001e02ca50b1c0725bced35a42092d",
+        "https://i.scdn.co/image/ab67616d00004851ca50b1c0725bced35a42092d"
+      ],
+      "local": false
+    }
+  ]
+}

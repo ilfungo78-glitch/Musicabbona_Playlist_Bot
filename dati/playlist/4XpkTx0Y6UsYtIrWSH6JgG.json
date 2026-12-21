@@ -1,0 +1,535 @@
+{
+  "spotify_id": "4XpkTx0Y6UsYtIrWSH6JgG",
+  "name": "Maledetta Domenica",
+  "description": "Vecchia a chi? Ogni domenica torna una playlist già condivisa! Old but gold! Every Sunday an old playlist is back! ",
+  "spotify_url": "https://open.spotify.com/playlist/4XpkTx0Y6UsYtIrWSH6JgG",
+  "snapshot_id": "AAABTocssoKCXMra5b8ZsmeNTqk/uuMN",
+  "detected_at": "2026-12-18T00:35:34+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "jazz",
+    "afrobeat",
+    "hip hop",
+    "world",
+    "electronic",
+    "soul"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1ysQVmCHB6hEUJgwiR2E4i",
+      "type": "track",
+      "title": "Yallah!",
+      "artists": [
+        "Psyché",
+        "MERVE"
+      ],
+      "artist_ids": [
+        "3dJYYbVWTtMBsYktGL8uO5",
+        "4ws1KrcZlKF4GqR75I4qCT"
+      ],
+      "album": "Yallah!",
+      "album_id": "1Ps62lgkh6hoaCzw2vU5TC",
+      "album_release_date": "2026-02-20",
+      "duration_ms": 281781,
+      "isrc": "ITDGZ2500624",
+      "spotify_url": "https://open.spotify.com/track/1ysQVmCHB6hEUJgwiR2E4i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27306bbc94e845aacef9ff9fd49",
+        "https://i.scdn.co/image/ab67616d00001e0206bbc94e845aacef9ff9fd49",
+        "https://i.scdn.co/image/ab67616d0000485106bbc94e845aacef9ff9fd49"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3VV0qER0GuuQfbrX5MGIwe",
+      "type": "track",
+      "title": "Toi l'enfant",
+      "artists": [
+        "Lamomali",
+        "-M-",
+        "Youssoupha",
+        "Fatoumata Diawara",
+        "Toumani Diabaté",
+        "Balla Diabaté"
+      ],
+      "artist_ids": [
+        "7DxGG5hXfOSgepxXa7UqRF",
+        "6soPpJHlCtN6SY8pWlfbC6",
+        "5DW7NxqQ2875JtjuV7KMn4",
+        "4G5ZJny3HvX6Il7eHVfnNC",
+        "2nCACYdIndYchzX4bxLcTW",
+        "315I2IHM3SKeXen5SdTerA"
+      ],
+      "album": "Toi l'enfant",
+      "album_id": "6j0o5ssYcRXolqmR20Ttvv",
+      "album_release_date": "2025-11-27",
+      "duration_ms": 187910,
+      "isrc": "FR11Y2500180",
+      "spotify_url": "https://open.spotify.com/track/3VV0qER0GuuQfbrX5MGIwe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730245f7031fefe7c31e422181",
+        "https://i.scdn.co/image/ab67616d00001e020245f7031fefe7c31e422181",
+        "https://i.scdn.co/image/ab67616d000048510245f7031fefe7c31e422181"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6kJB5XHEBk2f2ORoedy8hN",
+      "type": "track",
+      "title": "Zumbe",
+      "artists": [
+        "Sisso"
+      ],
+      "artist_ids": [
+        "6BWyGUePvj6U4znsi9P5Nt"
+      ],
+      "album": "4E+",
+      "album_id": "66JS1ytD4ldLXEU6xVOWBE",
+      "album_release_date": "2025-11-07",
+      "duration_ms": 220826,
+      "isrc": "UK6822514562",
+      "spotify_url": "https://open.spotify.com/track/6kJB5XHEBk2f2ORoedy8hN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b8b0686bc6ce597a9a21c1b",
+        "https://i.scdn.co/image/ab67616d00001e025b8b0686bc6ce597a9a21c1b",
+        "https://i.scdn.co/image/ab67616d000048515b8b0686bc6ce597a9a21c1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2XeKdQEgV6zJdRAFOBVvz0",
+      "type": "track",
+      "title": "Nètsanèt",
+      "artists": [
+        "Mulatu Astatke"
+      ],
+      "artist_ids": [
+        "7HGFXtBhRq3g1Ma3nH4Rgv"
+      ],
+      "album": "Mulatu Plays Mulatu",
+      "album_id": "7p6BngLDdLeAeY38yptAjc",
+      "album_release_date": "2025-09-26",
+      "duration_ms": 495906,
+      "isrc": "DEG932501672",
+      "spotify_url": "https://open.spotify.com/track/2XeKdQEgV6zJdRAFOBVvz0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0b2f260296f37d8fbb9a0b4",
+        "https://i.scdn.co/image/ab67616d00001e02d0b2f260296f37d8fbb9a0b4",
+        "https://i.scdn.co/image/ab67616d00004851d0b2f260296f37d8fbb9a0b4"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2356DCJaegEGZ9qPTRrojb",
+      "type": "track",
+      "title": "Erghad Afewo",
+      "artists": [
+        "Tinariwen"
+      ],
+      "artist_ids": [
+        "2sf2owtFSCvz2MLfxmNdkb"
+      ],
+      "album": "Hoggar",
+      "album_id": "2gqUcbYA8djTbahHOE7hjx",
+      "album_release_date": "2026-03-13",
+      "duration_ms": 214723,
+      "isrc": "FRPH72500280",
+      "spotify_url": "https://open.spotify.com/track/2356DCJaegEGZ9qPTRrojb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273913146dab7ca0b8f3f54cf94",
+        "https://i.scdn.co/image/ab67616d00001e02913146dab7ca0b8f3f54cf94",
+        "https://i.scdn.co/image/ab67616d00004851913146dab7ca0b8f3f54cf94"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0JRBZ5RZGLhZKUoDIgaxQc",
+      "type": "track",
+      "title": "Amidinine",
+      "artists": [
+        "Bombino"
+      ],
+      "artist_ids": [
+        "7s4I6rDvTcdBDKElVbtsAN"
+      ],
+      "album": "Nomad",
+      "album_id": "6Zv8PkjigCztS7AON6ZuZe",
+      "album_release_date": "2013-01-28",
+      "duration_ms": 268640,
+      "isrc": "USNO11300001",
+      "spotify_url": "https://open.spotify.com/track/0JRBZ5RZGLhZKUoDIgaxQc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dfff3cab45c3dcf2f947b91c",
+        "https://i.scdn.co/image/ab67616d00001e02dfff3cab45c3dcf2f947b91c",
+        "https://i.scdn.co/image/ab67616d00004851dfff3cab45c3dcf2f947b91c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1y3PKZ3ZCVXLlmW9hoC7yT",
+      "type": "track",
+      "title": "Lagos Sundown",
+      "artists": [
+        "Nsikak David",
+        "Ian Ewing"
+      ],
+      "artist_ids": [
+        "68rNpsuXK5ie82VFFuJZJy",
+        "6QrRSfwkZsixVIgDRhpToh"
+      ],
+      "album": "Emem / Lagos Sundown",
+      "album_id": "0eoHel2kgJA6BjDCH0okZL",
+      "album_release_date": "2025-05-08",
+      "duration_ms": 147952,
+      "isrc": "NL1LE2503674",
+      "spotify_url": "https://open.spotify.com/track/1y3PKZ3ZCVXLlmW9hoC7yT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273230a41197f0a12a674c40a7a",
+        "https://i.scdn.co/image/ab67616d00001e02230a41197f0a12a674c40a7a",
+        "https://i.scdn.co/image/ab67616d00004851230a41197f0a12a674c40a7a"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5vZtchByWIjvrrpcpfd6gX",
+      "type": "track",
+      "title": "Dide O",
+      "artists": [
+        "Kokoroko"
+      ],
+      "artist_ids": [
+        "3u9rbdcmA6CxjxOAkjaeFr"
+      ],
+      "album": "Could We Be More",
+      "album_id": "48e8LFqiVUxumlXDIVyNYl",
+      "album_release_date": "2022-08-05",
+      "duration_ms": 251840,
+      "isrc": "GBMEF2101552",
+      "spotify_url": "https://open.spotify.com/track/5vZtchByWIjvrrpcpfd6gX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734d485d28f3c694723196c82b",
+        "https://i.scdn.co/image/ab67616d00001e024d485d28f3c694723196c82b",
+        "https://i.scdn.co/image/ab67616d000048514d485d28f3c694723196c82b"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7iYrk5G9jTqY5oG8k7Lj0B",
+      "type": "track",
+      "title": "S.M.O.",
+      "artists": [
+        "Amaarae"
+      ],
+      "artist_ids": [
+        "21UPYSRWFKwtqvSAnFnSvS"
+      ],
+      "album": "BLACK STAR",
+      "album_id": "59PktWhvg6nGZJaxW0mVVV",
+      "album_release_date": "2025-08-08",
+      "duration_ms": 270329,
+      "isrc": "USUG12504327",
+      "spotify_url": "https://open.spotify.com/track/7iYrk5G9jTqY5oG8k7Lj0B",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b5f78aa14d3dfcd7802671e",
+        "https://i.scdn.co/image/ab67616d00001e025b5f78aa14d3dfcd7802671e",
+        "https://i.scdn.co/image/ab67616d000048515b5f78aa14d3dfcd7802671e"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5VGRtavTAYIA4gWg0XHPls",
+      "type": "track",
+      "title": "COME AND FIND YOU",
+      "artists": [
+        "Sudan Archives"
+      ],
+      "artist_ids": [
+        "2MPHBxznH1fj59jbOWY38u"
+      ],
+      "album": "THE BPM",
+      "album_id": "6xuXmpSyh7WqIct3bvsSfg",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 230800,
+      "isrc": "US2S72513002",
+      "spotify_url": "https://open.spotify.com/track/5VGRtavTAYIA4gWg0XHPls",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273078b6cc632c7bb0031209802",
+        "https://i.scdn.co/image/ab67616d00001e02078b6cc632c7bb0031209802",
+        "https://i.scdn.co/image/ab67616d00004851078b6cc632c7bb0031209802"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "7rEHPbYbUnodik07x3bDle",
+      "type": "track",
+      "title": "Anyone Like You",
+      "artists": [
+        "Ibibio Sound Machine",
+        "Village Cuts"
+      ],
+      "artist_ids": [
+        "4J6CnIqPEtWYn3la2YYj2c",
+        "1a3m42fKHHR2MsiBQK3GVU"
+      ],
+      "album": "Anyone Like You",
+      "album_id": "2IS0E5zwHGGHamsYtMMcX2",
+      "album_release_date": "2025-09-24",
+      "duration_ms": 210439,
+      "isrc": "USMRG2588501",
+      "spotify_url": "https://open.spotify.com/track/7rEHPbYbUnodik07x3bDle",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738315cf7c7d306bb9b1ab3080",
+        "https://i.scdn.co/image/ab67616d00001e028315cf7c7d306bb9b1ab3080",
+        "https://i.scdn.co/image/ab67616d000048518315cf7c7d306bb9b1ab3080"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "6ezvfVGRvjd58td3BRI7HP",
+      "type": "track",
+      "title": "Chasing Shadows",
+      "artists": [
+        "Nubiyan Twist",
+        "Fatoumata Diawara"
+      ],
+      "artist_ids": [
+        "5HNkGissAKlCv88sus7rVO",
+        "4G5ZJny3HvX6Il7eHVfnNC"
+      ],
+      "album": "Chasing Shadows",
+      "album_id": "3ehJxu0Y4xuXMJyaYCpv0a",
+      "album_release_date": "2026-03-20",
+      "duration_ms": 276573,
+      "isrc": "DEG932504661",
+      "spotify_url": "https://open.spotify.com/track/6ezvfVGRvjd58td3BRI7HP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bcd9f05623f94b1a105976f8",
+        "https://i.scdn.co/image/ab67616d00001e02bcd9f05623f94b1a105976f8",
+        "https://i.scdn.co/image/ab67616d00004851bcd9f05623f94b1a105976f8"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "34ZhsFLWuq1glsOGwMnDCi",
+      "type": "track",
+      "title": "Khamsin",
+      "artists": [
+        "Kutiman",
+        "Ouzo Bazooka"
+      ],
+      "artist_ids": [
+        "0sDJfnuudhMaEmFPvALK2e",
+        "2y1Se69lBJcw9GPYEJKQVj"
+      ],
+      "album": "Haraka / Khamsin",
+      "album_id": "1RghaiZjw0Oj3Cx5YHlnaz",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 195368,
+      "isrc": "GBZG92500079",
+      "spotify_url": "https://open.spotify.com/track/34ZhsFLWuq1glsOGwMnDCi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5c7f62d2c38cf5239f70155",
+        "https://i.scdn.co/image/ab67616d00001e02b5c7f62d2c38cf5239f70155",
+        "https://i.scdn.co/image/ab67616d00004851b5c7f62d2c38cf5239f70155"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "0TcjXS0oZsDbu7AVX1jYAT",
+      "type": "track",
+      "title": "Say Yes (extended jam) (Feat. SiR, Andre Dre Harris, Charlie Bereal, Chris Dave)",
+      "artists": [
+        "Melanie Fiona",
+        "SiR",
+        "Charlie Bereal",
+        "Chris Dave"
+      ],
+      "artist_ids": [
+        "4O2YL4ygn6eTBC0w1hyWUM",
+        "3QTDHixorJelOLxoxcjqGx",
+        "2uMEr7c0zWQrtoAzebTMsa",
+        "0ty2lxzPnKWRfQd18OuAvM"
+      ],
+      "album": "Say Yes",
+      "album_id": "3KvajQirBv0q6FPpD3JNag",
+      "album_release_date": "2025-04-04",
+      "duration_ms": 414306,
+      "isrc": "QM24S2501689",
+      "spotify_url": "https://open.spotify.com/track/0TcjXS0oZsDbu7AVX1jYAT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273675196cafad421233664aabe",
+        "https://i.scdn.co/image/ab67616d00001e02675196cafad421233664aabe",
+        "https://i.scdn.co/image/ab67616d00004851675196cafad421233664aabe"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "0CNnhWCPWHJMQkIkMWKVBO",
+      "type": "track",
+      "title": "Illegal Hit - The Tallest Man on Earth Remake",
+      "artists": [
+        "Yttling Jazz",
+        "The Tallest Man On Earth"
+      ],
+      "artist_ids": [
+        "0sHY32geV56IzTbEEomMFG",
+        "2BpAc5eK7Rz5GAwSp9UYXa"
+      ],
+      "album": "Illegal Hit (The Tallest Man On Earth Remake)",
+      "album_id": "5sJd21vnBKr5sASWyNtL7D",
+      "album_release_date": "2025-06-24",
+      "duration_ms": 207116,
+      "isrc": "SE5AJ2202502",
+      "spotify_url": "https://open.spotify.com/track/0CNnhWCPWHJMQkIkMWKVBO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc862d6e59cc9550016416b8",
+        "https://i.scdn.co/image/ab67616d00001e02dc862d6e59cc9550016416b8",
+        "https://i.scdn.co/image/ab67616d00004851dc862d6e59cc9550016416b8"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6F8gNGYgUDkMmws5Wvq7ct",
+      "type": "track",
+      "title": "Tuareg",
+      "artists": [
+        "Amaka Jaji"
+      ],
+      "artist_ids": [
+        "535kEmnHREIRMz20z89379"
+      ],
+      "album": "Tuareg",
+      "album_id": "2nJFqZI9LQq4M3tMrBi76B",
+      "album_release_date": "2025-12-08",
+      "duration_ms": 155075,
+      "isrc": "QMFMG2583509",
+      "spotify_url": "https://open.spotify.com/track/6F8gNGYgUDkMmws5Wvq7ct",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27311ab5d52f34f1384d17e38a3",
+        "https://i.scdn.co/image/ab67616d00001e0211ab5d52f34f1384d17e38a3",
+        "https://i.scdn.co/image/ab67616d0000485111ab5d52f34f1384d17e38a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6LzQGdaszVI58YLZrmSDPU",
+      "type": "track",
+      "title": "Revenant du Nord",
+      "artists": [
+        "Orchestre Tout Puissant Marcel Duchamp",
+        "Frànçois & The Atlas Mountains"
+      ],
+      "artist_ids": [
+        "7L8bsKFWYTMJj9c5HIPNtR",
+        "1mHTS3stAYCszPZ2PRa8QU"
+      ],
+      "album": "Revenant du Nord",
+      "album_id": "0GDJ31tKJWzRuba176idJB",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 190341,
+      "isrc": "CHA832373601",
+      "spotify_url": "https://open.spotify.com/track/6LzQGdaszVI58YLZrmSDPU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e794677d49cf4394239c44d",
+        "https://i.scdn.co/image/ab67616d00001e029e794677d49cf4394239c44d",
+        "https://i.scdn.co/image/ab67616d000048519e794677d49cf4394239c44d"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "6DG0gzyeq9v1FdJ2xytwS2",
+      "type": "track",
+      "title": "You Are",
+      "artists": [
+        "Adeolu",
+        "Dumama",
+        "Lucina Akintaya"
+      ],
+      "artist_ids": [
+        "2ueYd5pMPcwJTjOOXibjIR",
+        "3uBcYRD2CiHrtAXRDc2zFq",
+        "1E0JnxZEBJzjg4wmC2wIMA"
+      ],
+      "album": "The In Between",
+      "album_id": "3wUbXaBd2Zi2gVSX7zYxqq",
+      "album_release_date": "2025-11-07",
+      "duration_ms": 296186,
+      "isrc": "DEZC62507489",
+      "spotify_url": "https://open.spotify.com/track/6DG0gzyeq9v1FdJ2xytwS2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a548cd3bff02c83fc5ac073b",
+        "https://i.scdn.co/image/ab67616d00001e02a548cd3bff02c83fc5ac073b",
+        "https://i.scdn.co/image/ab67616d00004851a548cd3bff02c83fc5ac073b"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "4tlvJc74uAN61eG23u5E7k",
+      "type": "track",
+      "title": "Eyes Lowered",
+      "artists": [
+        "Shabaka"
+      ],
+      "artist_ids": [
+        "6ywMpa6AmGJpV5Sbyy58Js"
+      ],
+      "album": "Eyes Lowered",
+      "album_id": "2ZoUCoXKmNTQso7YaDWrRL",
+      "album_release_date": "2026-02-04",
+      "duration_ms": 224834,
+      "isrc": "GBBPW2502339",
+      "spotify_url": "https://open.spotify.com/track/4tlvJc74uAN61eG23u5E7k",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27371e7db8b1f9ef70bb03b8702",
+        "https://i.scdn.co/image/ab67616d00001e0271e7db8b1f9ef70bb03b8702",
+        "https://i.scdn.co/image/ab67616d0000485171e7db8b1f9ef70bb03b8702"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "00xkvG7UEcRhJGZ4RwRUBI",
+      "type": "track",
+      "title": "Adamantium Chain",
+      "artists": [
+        "DJ Dremond",
+        "Planet Asia"
+      ],
+      "artist_ids": [
+        "37A7vu9zmtoZ2IVrANl3fy",
+        "7dGfoIWAb0h9eGpl3vEkVo"
+      ],
+      "album": "Detroit Institute of Art Volume 1",
+      "album_id": "3rCcGTmxI5l0hOYTEP4bOB",
+      "album_release_date": "2026-01-01",
+      "duration_ms": 189413,
+      "isrc": "QT6EZ2537347",
+      "spotify_url": "https://open.spotify.com/track/00xkvG7UEcRhJGZ4RwRUBI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360ab1409c44c2f0b787a2ebd",
+        "https://i.scdn.co/image/ab67616d00001e0260ab1409c44c2f0b787a2ebd",
+        "https://i.scdn.co/image/ab67616d0000485160ab1409c44c2f0b787a2ebd"
+      ],
+      "local": false
+    }
+  ]
+}

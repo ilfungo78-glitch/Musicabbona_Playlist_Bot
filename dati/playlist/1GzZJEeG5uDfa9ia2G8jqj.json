@@ -1,0 +1,187 @@
+{
+  "spotify_id": "1GzZJEeG5uDfa9ia2G8jqj",
+  "name": "Musicabbona - 7 x 7 - 2026 - 07*",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/1GzZJEeG5uDfa9ia2G8jqj",
+  "snapshot_id": "AAAAFPZZxTxU2hT+tCteCQYvlQBIlM6g",
+  "detected_at": "2026-12-18T00:38:28+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "alternative hip hop",
+    "art rock",
+    "baroque pop",
+    "canadian",
+    "electronic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3VGF2hT0B77GzToKwOKFFJ",
+      "type": "track",
+      "title": "Perfect Speed",
+      "artists": [
+        "13 & God"
+      ],
+      "artist_ids": [
+        "3Ll9XtFmamn11X3UgjNnpJ"
+      ],
+      "album": "13 & God",
+      "album_id": "7iW5a7X32d5VJjBB55dOVT",
+      "album_release_date": "2005-04-18",
+      "duration_ms": 216240,
+      "isrc": "DEZ750500004",
+      "spotify_url": "https://open.spotify.com/track/3VGF2hT0B77GzToKwOKFFJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c19bfffbb2185656c2ca90f7",
+        "https://i.scdn.co/image/ab67616d00001e02c19bfffbb2185656c2ca90f7",
+        "https://i.scdn.co/image/ab67616d00004851c19bfffbb2185656c2ca90f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "69Btsg31LuG7THss3RsLjP",
+      "type": "track",
+      "title": "Stone",
+      "artists": [
+        "Tarwater"
+      ],
+      "artist_ids": [
+        "3TjDnMzp8ezc6SgJ7DS9AZ"
+      ],
+      "album": "The Needle Was Travelling",
+      "album_id": "5rGg6eTcJCMZJpQr2qDSml",
+      "album_release_date": "2005-03-14",
+      "duration_ms": 228973,
+      "isrc": "DEX260505402",
+      "spotify_url": "https://open.spotify.com/track/69Btsg31LuG7THss3RsLjP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3c8636b1e1b060a9868604e",
+        "https://i.scdn.co/image/ab67616d00001e02b3c8636b1e1b060a9868604e",
+        "https://i.scdn.co/image/ab67616d00004851b3c8636b1e1b060a9868604e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7AiHjAY5baI6LMFNKsVkKl",
+      "type": "track",
+      "title": "Gnashville",
+      "artists": [
+        "WHY?"
+      ],
+      "artist_ids": [
+        "0d7aBBLFcc4dlETnae6zcH"
+      ],
+      "album": "Alopecia",
+      "album_id": "4KEYjWL4zjeEcfe861JbUi",
+      "album_release_date": "2008-03-11",
+      "duration_ms": 228749,
+      "isrc": "US4M30701908",
+      "spotify_url": "https://open.spotify.com/track/7AiHjAY5baI6LMFNKsVkKl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731c8f0577463ff13d3d5ae176",
+        "https://i.scdn.co/image/ab67616d00001e021c8f0577463ff13d3d5ae176",
+        "https://i.scdn.co/image/ab67616d000048511c8f0577463ff13d3d5ae176"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3YY4YNiagwtplaQxp6jziT",
+      "type": "track",
+      "title": "Swimmers",
+      "artists": [
+        "Broken Social Scene"
+      ],
+      "artist_ids": [
+        "7lOJ7WXyopaxri0dbOiZkd"
+      ],
+      "album": "Broken Social Scene",
+      "album_id": "3nGL4SdEzXkdDb8iVnaHD0",
+      "album_release_date": "2005-10-11",
+      "duration_ms": 175533,
+      "isrc": "CAAA10501408",
+      "spotify_url": "https://open.spotify.com/track/3YY4YNiagwtplaQxp6jziT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27368a13015026addc107f96072",
+        "https://i.scdn.co/image/ab67616d00001e0268a13015026addc107f96072",
+        "https://i.scdn.co/image/ab67616d0000485168a13015026addc107f96072"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1NKyc9M9oq83pYn3HHiYjp",
+      "type": "track",
+      "title": "Hot Dreams",
+      "artists": [
+        "Timber Timbre"
+      ],
+      "artist_ids": [
+        "7HeVXdOdMhLslVputGTZFQ"
+      ],
+      "album": "Hot Dreams",
+      "album_id": "645g7UhIlJSXm7clF3NAyS",
+      "album_release_date": "2014-11-26",
+      "duration_ms": 293213,
+      "isrc": "CAAA11308802",
+      "spotify_url": "https://open.spotify.com/track/1NKyc9M9oq83pYn3HHiYjp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e40515924c7ea6d1fc3ae1a1",
+        "https://i.scdn.co/image/ab67616d00001e02e40515924c7ea6d1fc3ae1a1",
+        "https://i.scdn.co/image/ab67616d00004851e40515924c7ea6d1fc3ae1a1"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3yqZwHUqYfJya4SmwABAsD",
+      "type": "track",
+      "title": "Little Yellow Spider",
+      "artists": [
+        "Devendra Banhart"
+      ],
+      "artist_ids": [
+        "1YZEoYFXx4AxVv13OiOPvZ"
+      ],
+      "album": "Niño Rojo",
+      "album_id": "0UnX0QGq4fkvZUku8nOP98",
+      "album_release_date": "2004-09-27",
+      "duration_ms": 220613,
+      "isrc": "GBBKS0461533",
+      "spotify_url": "https://open.spotify.com/track/3yqZwHUqYfJya4SmwABAsD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb2577c433ef090f3b31f465",
+        "https://i.scdn.co/image/ab67616d00001e02fb2577c433ef090f3b31f465",
+        "https://i.scdn.co/image/ab67616d00004851fb2577c433ef090f3b31f465"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4JuOZqQPccytj9JH5Md4fV",
+      "type": "track",
+      "title": "Aldebaran Waltz",
+      "artists": [
+        "B. Fleischmann"
+      ],
+      "artist_ids": [
+        "2iKhiHxzHrGCmFlTxCPUOl"
+      ],
+      "album": "The Humbucking Coil",
+      "album_id": "5z3wxa3ClBp3N4dsjUcpAS",
+      "album_release_date": "2006-02-10",
+      "duration_ms": 338200,
+      "isrc": "DEX260606308",
+      "spotify_url": "https://open.spotify.com/track/4JuOZqQPccytj9JH5Md4fV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c32e908854e7807f5024e814",
+        "https://i.scdn.co/image/ab67616d00001e02c32e908854e7807f5024e814",
+        "https://i.scdn.co/image/ab67616d00004851c32e908854e7807f5024e814"
+      ],
+      "local": false
+    }
+  ]
+}

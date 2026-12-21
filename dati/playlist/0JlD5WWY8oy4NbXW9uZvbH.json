@@ -1,0 +1,259 @@
+{
+  "spotify_id": "0JlD5WWY8oy4NbXW9uZvbH",
+  "name": "Deriva 054 - Nu metal pt. 1",
+  "description": "Nella seconda met&#x27;degli anni 90 si diffonde il nu metal e diventa un fenomeno di massa. A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/0JlD5WWY8oy4NbXW9uZvbH",
+  "snapshot_id": "AAAAD0X17phpGByXCivD0Ov8v7dU7K1Z",
+  "detected_at": "2026-12-21T14:26:40+00:00",
+  "type": "invariata",
+  "genres": [
+    "alternative metal",
+    "nu metal",
+    "rock",
+    "heavy metal",
+    "alternative rock",
+    "metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0xgsyoVvRFSYvV5cdtYhX1",
+      "type": "track",
+      "title": "A.D.I.D.A.S.",
+      "artists": [
+        "Korn"
+      ],
+      "artist_ids": [
+        "3RNrq3jvMZxD9ZyoOZbQOD"
+      ],
+      "album": "Life Is Peachy",
+      "album_id": "2b813fSxxzp9lcOfnLrrTH",
+      "album_release_date": "1996-10-15",
+      "duration_ms": 153606,
+      "isrc": "USSM19602502",
+      "spotify_url": "https://open.spotify.com/track/0xgsyoVvRFSYvV5cdtYhX1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273520aad97cf61c2590659e79f",
+        "https://i.scdn.co/image/ab67616d00001e02520aad97cf61c2590659e79f",
+        "https://i.scdn.co/image/ab67616d00004851520aad97cf61c2590659e79f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1158ckiB5S4cpsdYHDB9IF",
+      "type": "track",
+      "title": "My Own Summer (Shove It)",
+      "artists": [
+        "Deftones"
+      ],
+      "artist_ids": [
+        "6Ghvu1VvMGScGpOUJBAHNH"
+      ],
+      "album": "Around the Fur",
+      "album_id": "7o4UsmV37Sg5It2Eb7vHzu",
+      "album_release_date": "1997-10-27",
+      "duration_ms": 214760,
+      "isrc": "USMV29700142",
+      "spotify_url": "https://open.spotify.com/track/1158ckiB5S4cpsdYHDB9IF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730b1129853982ea17845d4eb6",
+        "https://i.scdn.co/image/ab67616d00001e020b1129853982ea17845d4eb6",
+        "https://i.scdn.co/image/ab67616d000048510b1129853982ea17845d4eb6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1TEZWG1FdjzDdercCguTwj",
+      "type": "track",
+      "title": "Nookie",
+      "artists": [
+        "Limp Bizkit"
+      ],
+      "artist_ids": [
+        "165ZgPlLkK7bf5bDoFc6Sb"
+      ],
+      "album": "Significant Other",
+      "album_id": "3HCCUaRSjHSFOe4fqE0BiP",
+      "album_release_date": "1999",
+      "duration_ms": 289560,
+      "isrc": "USIR19902308",
+      "spotify_url": "https://open.spotify.com/track/1TEZWG1FdjzDdercCguTwj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733783782de74f61e36795bf9c",
+        "https://i.scdn.co/image/ab67616d00001e023783782de74f61e36795bf9c",
+        "https://i.scdn.co/image/ab67616d000048513783782de74f61e36795bf9c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "15DLl1r2zi07Ssq5RT1yT0",
+      "type": "track",
+      "title": "Wait and Bleed",
+      "artists": [
+        "Slipknot"
+      ],
+      "artist_ids": [
+        "05fG473iIaoy82BF1aGhL8"
+      ],
+      "album": "Slipknot",
+      "album_id": "5lOFvOWAdy9G6p44noRILU",
+      "album_release_date": "1999",
+      "duration_ms": 147840,
+      "isrc": "NLA329980194",
+      "spotify_url": "https://open.spotify.com/track/15DLl1r2zi07Ssq5RT1yT0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27381e0d9617e70d75e7ae11fa6",
+        "https://i.scdn.co/image/ab67616d00001e0281e0d9617e70d75e7ae11fa6",
+        "https://i.scdn.co/image/ab67616d0000485181e0d9617e70d75e7ae11fa6"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1Ym3JWJG8HFJU2NbXavZ6a",
+      "type": "track",
+      "title": "Sugar",
+      "artists": [
+        "System Of A Down"
+      ],
+      "artist_ids": [
+        "5eAWCfyUhZtHHtBdNk56l1"
+      ],
+      "album": "System Of A Down",
+      "album_id": "4T0mAffZnPKUW2QTcSX5zG",
+      "album_release_date": "1998-06-30",
+      "duration_ms": 153800,
+      "isrc": "USSM19800759",
+      "spotify_url": "https://open.spotify.com/track/1Ym3JWJG8HFJU2NbXavZ6a",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ffffd390ca4b699c8702840e",
+        "https://i.scdn.co/image/ab67616d00001e02ffffd390ca4b699c8702840e",
+        "https://i.scdn.co/image/ab67616d00004851ffffd390ca4b699c8702840e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6O7pihLJgeqxUnG7u9oYL2",
+      "type": "track",
+      "title": "Push It",
+      "artists": [
+        "Static-X"
+      ],
+      "artist_ids": [
+        "7JDSHlDdVTo7aZKdQZ53Vf"
+      ],
+      "album": "Wisconsin Death Trip",
+      "album_id": "2WRLwr5MIIXr9gAWOOQ6J5",
+      "album_release_date": "1999",
+      "duration_ms": 154906,
+      "isrc": "USWB19800988",
+      "spotify_url": "https://open.spotify.com/track/6O7pihLJgeqxUnG7u9oYL2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730099efc7034c941135448e94",
+        "https://i.scdn.co/image/ab67616d00001e020099efc7034c941135448e94",
+        "https://i.scdn.co/image/ab67616d000048510099efc7034c941135448e94"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2PDURpMX4uUSscnrAukB7X",
+      "type": "track",
+      "title": "Ground",
+      "artists": [
+        "(Hed) P.E."
+      ],
+      "artist_ids": [
+        "0xIChbcTsuYLueN1oEsX9v"
+      ],
+      "album": "(Hed)Pe",
+      "album_id": "0jQUQHInqZjP1F9ztBvUHv",
+      "album_release_date": "1997-08-14",
+      "duration_ms": 148826,
+      "isrc": "USJI19710105",
+      "spotify_url": "https://open.spotify.com/track/2PDURpMX4uUSscnrAukB7X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e7a2a0c4928ba8f1db32054a",
+        "https://i.scdn.co/image/ab67616d00001e02e7a2a0c4928ba8f1db32054a",
+        "https://i.scdn.co/image/ab67616d00004851e7a2a0c4928ba8f1db32054a"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "6kIjOuUNGDfozCdtRyHFB9",
+      "type": "track",
+      "title": "All the Same",
+      "artists": [
+        "Orgy"
+      ],
+      "artist_ids": [
+        "4uYwLU7k03RCQSRXGtQGg0"
+      ],
+      "album": "Candyass",
+      "album_id": "5iprjaDXa5reRKpCL6L99A",
+      "album_release_date": "1998-08-18",
+      "duration_ms": 245600,
+      "isrc": "USRE19800367",
+      "spotify_url": "https://open.spotify.com/track/6kIjOuUNGDfozCdtRyHFB9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738cb1bc79fac293c0d524f71f",
+        "https://i.scdn.co/image/ab67616d00001e028cb1bc79fac293c0d524f71f",
+        "https://i.scdn.co/image/ab67616d000048518cb1bc79fac293c0d524f71f"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "1aiHmIlCiiHUTqS1CYzuTM",
+      "type": "track",
+      "title": "Loco",
+      "artists": [
+        "Coal Chamber"
+      ],
+      "artist_ids": [
+        "69k6uTSZMPLpSnhmLCiKxQ"
+      ],
+      "album": "Coal Chamber",
+      "album_id": "7FsGGAksuLOCvI2ivXh4Jd",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 254693,
+      "isrc": "NLA329780033",
+      "spotify_url": "https://open.spotify.com/track/1aiHmIlCiiHUTqS1CYzuTM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b12e99e9beda019b4f01d430",
+        "https://i.scdn.co/image/ab67616d00001e02b12e99e9beda019b4f01d430",
+        "https://i.scdn.co/image/ab67616d00004851b12e99e9beda019b4f01d430"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5dOA0yswTUbMiiPCTQfnsx",
+      "type": "track",
+      "title": "Bleed",
+      "artists": [
+        "Soulfly"
+      ],
+      "artist_ids": [
+        "6159IBm5gLPwG4BcJXseXc"
+      ],
+      "album": "Soulfly",
+      "album_id": "5cAwcJxr5mVnuA7TLAYPTc",
+      "album_release_date": "1998-04-13",
+      "duration_ms": 246733,
+      "isrc": "NLA329880110",
+      "spotify_url": "https://open.spotify.com/track/5dOA0yswTUbMiiPCTQfnsx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d6bb031354ab0e635de7fdd5",
+        "https://i.scdn.co/image/ab67616d00001e02d6bb031354ab0e635de7fdd5",
+        "https://i.scdn.co/image/ab67616d00004851d6bb031354ab0e635de7fdd5"
+      ],
+      "local": false
+    }
+  ]
+}

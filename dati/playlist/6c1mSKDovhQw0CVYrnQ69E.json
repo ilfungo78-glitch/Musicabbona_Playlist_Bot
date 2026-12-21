@@ -1,0 +1,191 @@
+{
+  "spotify_id": "6c1mSKDovhQw0CVYrnQ69E",
+  "name": "Musicabbona - 7 x 7 - 2026 - 33",
+  "description": "A cura di Alberto Musco",
+  "spotify_url": "https://open.spotify.com/playlist/6c1mSKDovhQw0CVYrnQ69E",
+  "snapshot_id": "AAAABD3nQ/g7DRHRnixB5brFTxUCbvkn",
+  "detected_at": "2026-12-18T00:26:26+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "dream pop",
+    "electronic",
+    "electronica",
+    "shoegaze",
+    "alternative"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6Po7CQyfeMIZbTVTSBGYVO",
+      "type": "track",
+      "title": "Get Back",
+      "artists": [
+        "Cinnamon Gum"
+      ],
+      "artist_ids": [
+        "7IHYKEfIucsNRkp6ge657X"
+      ],
+      "album": "Get Back",
+      "album_id": "4NiTq6OW1zYoRwhzXA1AsQ",
+      "album_release_date": "2023-08-16",
+      "duration_ms": 245428,
+      "isrc": "PL72E2300056",
+      "spotify_url": "https://open.spotify.com/track/6Po7CQyfeMIZbTVTSBGYVO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27382dd5f9dc267abcb58f83e11",
+        "https://i.scdn.co/image/ab67616d00001e0282dd5f9dc267abcb58f83e11",
+        "https://i.scdn.co/image/ab67616d0000485182dd5f9dc267abcb58f83e11"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "41i7Aw3EC3pXwjMpeOpJKr",
+      "type": "track",
+      "title": "22:12",
+      "artists": [
+        "Vero"
+      ],
+      "artist_ids": [
+        "2LsDmxmf4PpOYXeHYOuWKD"
+      ],
+      "album": "Unsoothing Interior",
+      "album_id": "4WIX4RtxUHyabvxb2ti3yy",
+      "album_release_date": "2022-05-06",
+      "duration_ms": 210532,
+      "isrc": "SE49G2200505",
+      "spotify_url": "https://open.spotify.com/track/41i7Aw3EC3pXwjMpeOpJKr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273baaa8587e18c07e4fc1f798b",
+        "https://i.scdn.co/image/ab67616d00001e02baaa8587e18c07e4fc1f798b",
+        "https://i.scdn.co/image/ab67616d00004851baaa8587e18c07e4fc1f798b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4PCOZeCLR4p8cvVBuGgfhm",
+      "type": "track",
+      "title": "Champion",
+      "artists": [
+        "Warpaint"
+      ],
+      "artist_ids": [
+        "3AmgGrYHXqgbmZ2yKoIVzO"
+      ],
+      "album": "Radiate Like This",
+      "album_id": "480jVncbNknTjPUAvxp8or",
+      "album_release_date": "2022-05-06",
+      "duration_ms": 279293,
+      "isrc": "GB2DY2100879",
+      "spotify_url": "https://open.spotify.com/track/4PCOZeCLR4p8cvVBuGgfhm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b27e2ceb292083c6cd6bcc90",
+        "https://i.scdn.co/image/ab67616d00001e02b27e2ceb292083c6cd6bcc90",
+        "https://i.scdn.co/image/ab67616d00004851b27e2ceb292083c6cd6bcc90"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2ZKkGDjImEoTafrLyZHjlp",
+      "type": "track",
+      "title": "Blankenship",
+      "artists": [
+        "DIIV"
+      ],
+      "artist_ids": [
+        "4OrizGCKhOrW6iDDJHN9xd"
+      ],
+      "album": "Deceiver",
+      "album_id": "5FFuado5azIt5lxMLQjCPS",
+      "album_release_date": "2019-10-04",
+      "duration_ms": 236746,
+      "isrc": "QMMZN1901888",
+      "spotify_url": "https://open.spotify.com/track/2ZKkGDjImEoTafrLyZHjlp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27382aac46e7d91275cd27a19c7",
+        "https://i.scdn.co/image/ab67616d00001e0282aac46e7d91275cd27a19c7",
+        "https://i.scdn.co/image/ab67616d0000485182aac46e7d91275cd27a19c7"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "71dMjqJ8UJV700zYs5YZCh",
+      "type": "track",
+      "title": "Super Breath",
+      "artists": [
+        "Karen O",
+        "Danger Mouse"
+      ],
+      "artist_ids": [
+        "6emHCSoB4tJxTVXakbrpPz",
+        "2dBj3prW7gP9bCCOIQeDUf"
+      ],
+      "album": "Super Breath",
+      "album_id": "6Ab1VSoMD5fvlagOW2QDOJ",
+      "album_release_date": "2024-07-24",
+      "duration_ms": 211800,
+      "isrc": "QMB622409101",
+      "spotify_url": "https://open.spotify.com/track/71dMjqJ8UJV700zYs5YZCh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dfb915a5dd0f6f8dbfb867c4",
+        "https://i.scdn.co/image/ab67616d00001e02dfb915a5dd0f6f8dbfb867c4",
+        "https://i.scdn.co/image/ab67616d00004851dfb915a5dd0f6f8dbfb867c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7iTUExUsDjfg74CoW4V1S6",
+      "type": "track",
+      "title": "Full Sight",
+      "artists": [
+        "Arbes"
+      ],
+      "artist_ids": [
+        "4EJsm8GVADYCXpKNNrFjtu"
+      ],
+      "album": "Counterways",
+      "album_id": "1YrslnRsWj0Q17me3odDuf",
+      "album_release_date": "2024-11-01",
+      "duration_ms": 180069,
+      "isrc": "USA2B2403602",
+      "spotify_url": "https://open.spotify.com/track/7iTUExUsDjfg74CoW4V1S6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337a11e567cd0c87850d94a15",
+        "https://i.scdn.co/image/ab67616d00001e0237a11e567cd0c87850d94a15",
+        "https://i.scdn.co/image/ab67616d0000485137a11e567cd0c87850d94a15"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7yRkE0wVTHChE8KqErKXqx",
+      "type": "track",
+      "title": "No More Kissing In The Rain",
+      "artists": [
+        "trentemøller",
+        "Lisbet Fritze"
+      ],
+      "artist_ids": [
+        "4O71i7ke5iIBX6RNSFoZbS",
+        "6ImgDd6PSpdu3uOGoTaGod"
+      ],
+      "album": "No More Kissing In The Rain",
+      "album_id": "0j1gPMzYNJU1nygP6NCdyy",
+      "album_release_date": "2022-01-14",
+      "duration_ms": 259642,
+      "isrc": "DEL022270002",
+      "spotify_url": "https://open.spotify.com/track/7yRkE0wVTHChE8KqErKXqx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273be1e2dfd315bf7ea1e835189",
+        "https://i.scdn.co/image/ab67616d00001e02be1e2dfd315bf7ea1e835189",
+        "https://i.scdn.co/image/ab67616d00004851be1e2dfd315bf7ea1e835189"
+      ],
+      "local": false
+    }
+  ]
+}

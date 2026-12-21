@@ -1,0 +1,191 @@
+{
+  "spotify_id": "3ktAIEzdVVtni2HHNgOEeI",
+  "name": "7 x 7",
+  "description": "Ogni lunedì 7 canzoni scelte da uno di voi! Every monday 7 new songs! Playlist natalizia a cura di Tadd Euro. Ultimo aggiornamento 21 dicembre",
+  "spotify_url": "https://open.spotify.com/playlist/3ktAIEzdVVtni2HHNgOEeI",
+  "snapshot_id": "AAABt8nDRY1rfVuVM0bF7KWhLTG7Xu0K",
+  "detected_at": "2026-12-21T14:29:39+00:00",
+  "type": "modificata",
+  "genres": [
+    "pop rock",
+    "italian",
+    "rock",
+    "singer-songwriter",
+    "bebop",
+    "folk rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3SX9ahF5uHWzzVB7RHOvzi",
+      "type": "track",
+      "title": "Canzone per Natale",
+      "artists": [
+        "Morgan"
+      ],
+      "artist_ids": [
+        "6RUY9TXdPIoeOExtd9twr0"
+      ],
+      "album": "Canzoni Dell'Appartamento",
+      "album_id": "4XbtTCgviO0ez2bVeQAOV3",
+      "album_release_date": "2003-05-06",
+      "duration_ms": 188546,
+      "isrc": "ITM000300169",
+      "spotify_url": "https://open.spotify.com/track/3SX9ahF5uHWzzVB7RHOvzi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00001e02c9f7fc97fc2794c5d15e22a3",
+        "https://i.scdn.co/image/ab67616d00004851c9f7fc97fc2794c5d15e22a3"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0O6miCIqoviyvtvYIMvAr0",
+      "type": "track",
+      "title": "Canzone Di Natale",
+      "artists": [
+        "The Zen Circus"
+      ],
+      "artist_ids": [
+        "7nrxF1ilcwJNHofGUfsC84"
+      ],
+      "album": "Andate Tutti Affanculo",
+      "album_id": "7pRRlzKW7dzUWzBDMuOqNz",
+      "album_release_date": "2009-09-11",
+      "duration_ms": 414026,
+      "isrc": "ITP840900360",
+      "spotify_url": "https://open.spotify.com/track/0O6miCIqoviyvtvYIMvAr0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d1b14bf9b3723361c030770",
+        "https://i.scdn.co/image/ab67616d00001e025d1b14bf9b3723361c030770",
+        "https://i.scdn.co/image/ab67616d000048515d1b14bf9b3723361c030770"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2hfybiF8Nl9Tlx5PPM1xgv",
+      "type": "track",
+      "title": "E Così Viene Natale",
+      "artists": [
+        "Adelmo E I Suoi Sorapis"
+      ],
+      "artist_ids": [
+        "1l6UJRjvTTC0USh427p3is"
+      ],
+      "album": "Waltzer D'Un Blues",
+      "album_id": "47Jx8eLB8nqw0iQWQfMWbN",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 274373,
+      "isrc": "IT7009302480",
+      "spotify_url": "https://open.spotify.com/track/2hfybiF8Nl9Tlx5PPM1xgv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f00580d3ff3ec41f7587f884",
+        "https://i.scdn.co/image/ab67616d00001e02f00580d3ff3ec41f7587f884",
+        "https://i.scdn.co/image/ab67616d00004851f00580d3ff3ec41f7587f884"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6Y5YBiOAieEs1JOYpSivwb",
+      "type": "track",
+      "title": "O è Natale tutti i giorni... (feat. Jovanotti) - Live",
+      "artists": [
+        "Luca Carboni",
+        "Jovanotti"
+      ],
+      "artist_ids": [
+        "1wmD3O9TEeshZVuFVgpm0g",
+        "7tmMPdOmFvdRvbj2aWoiRi"
+      ],
+      "album": "Diario Carboni",
+      "album_id": "2XZZ7BHbWNrB0LrVhy41tA",
+      "album_release_date": "1993-08-25",
+      "duration_ms": 273666,
+      "isrc": "ITB009300215",
+      "spotify_url": "https://open.spotify.com/track/6Y5YBiOAieEs1JOYpSivwb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734aea1f8f23c49bad39f02aec",
+        "https://i.scdn.co/image/ab67616d00001e024aea1f8f23c49bad39f02aec",
+        "https://i.scdn.co/image/ab67616d000048514aea1f8f23c49bad39f02aec"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6J3YhqaJ5F0OzORCqMGx9d",
+      "type": "track",
+      "title": "Far Natale",
+      "artists": [
+        "Renato Zero",
+        "The Citizens of Halloween"
+      ],
+      "artist_ids": [
+        "7i7EQonx0GrqoKiNQL4gFO",
+        "164hs3x1Tsp3FgJWNHee1r"
+      ],
+      "album": "Tim Burton's Nightmare Before Christmas (Colonna Sonora Originale)",
+      "album_id": "6cS8pF3uD5k8FPNzoYF4xW",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 238133,
+      "isrc": "USWD10629941",
+      "spotify_url": "https://open.spotify.com/track/6J3YhqaJ5F0OzORCqMGx9d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db1da529accfd3a10b382359",
+        "https://i.scdn.co/image/ab67616d00001e02db1da529accfd3a10b382359",
+        "https://i.scdn.co/image/ab67616d00004851db1da529accfd3a10b382359"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4xM4ctOb3WswWUQzutFh1P",
+      "type": "track",
+      "title": "Natale",
+      "artists": [
+        "Francesco De Gregori"
+      ],
+      "artist_ids": [
+        "16FJYC4FqKhZXiXIzMI4ul"
+      ],
+      "album": "De Gregori",
+      "album_id": "7lXs5nwf9uayxVnjDqB16J",
+      "album_release_date": "1978",
+      "duration_ms": 155466,
+      "isrc": "ITB007701008",
+      "spotify_url": "https://open.spotify.com/track/4xM4ctOb3WswWUQzutFh1P",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736cfdda9f2290b2781c5fce0a",
+        "https://i.scdn.co/image/ab67616d00001e026cfdda9f2290b2781c5fce0a",
+        "https://i.scdn.co/image/ab67616d000048516cfdda9f2290b2781c5fce0a"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4bIN2VG8jw7nIhz6dfqInh",
+      "type": "track",
+      "title": "Natale allo zenzero",
+      "artists": [
+        "Elio e le Storie Tese"
+      ],
+      "artist_ids": [
+        "61r4cE4aoOD50wPNhQ5fF7"
+      ],
+      "album": "Baffo Natale Compilation (Le canzoni di Natale di Radio Deejay)",
+      "album_id": "67CCckd3SRaZZLJFBYnL74",
+      "album_release_date": "2005-11-01",
+      "duration_ms": 271213,
+      "isrc": "ITD750500112",
+      "spotify_url": "https://open.spotify.com/track/4bIN2VG8jw7nIhz6dfqInh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f2f20b828c6651d88b4f9c1",
+        "https://i.scdn.co/image/ab67616d00001e029f2f20b828c6651d88b4f9c1",
+        "https://i.scdn.co/image/ab67616d000048519f2f20b828c6651d88b4f9c1"
+      ],
+      "local": false
+    }
+  ]
+}

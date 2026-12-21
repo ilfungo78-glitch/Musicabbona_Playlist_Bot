@@ -1,0 +1,511 @@
+{
+  "spotify_id": "4n7ecw6fUAkO7mqDL9QrUQ",
+  "name": "Musicabbona 28 - Visioni reali e immaginari",
+  "description": "Musica di colonne sonore e per colonne sonore per film e serie che esistono o che potrebbero esistere in un&#x27;altra dimensione",
+  "spotify_url": "https://open.spotify.com/playlist/4n7ecw6fUAkO7mqDL9QrUQ",
+  "snapshot_id": "AAAAGiFnLlUprVUoL8U2qTFFUML4AmM5",
+  "detected_at": "2026-12-18T01:02:14+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "ambient",
+    "film score",
+    "rock",
+    "soundtrack",
+    "american",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "71QotBDZjz3QDAlDgPYx81",
+      "type": "track",
+      "title": "Tuyo (Narcos Theme) - Extended Version",
+      "artists": [
+        "Rodrigo Amarante"
+      ],
+      "artist_ids": [
+        "0UOrkpzPED604dKzxgfJqg"
+      ],
+      "album": "Narcos: Mexico (A Netflix Original Series Soundtrack) [Music from Seasons 1, 2 & 3]",
+      "album_id": "6PXykdrBslwy6ZT28NmVXf",
+      "album_release_date": "2021-11-05",
+      "duration_ms": 151565,
+      "isrc": "FR3X61800160",
+      "spotify_url": "https://open.spotify.com/track/71QotBDZjz3QDAlDgPYx81",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4ec99877f0a9376e1d720c4",
+        "https://i.scdn.co/image/ab67616d00001e02f4ec99877f0a9376e1d720c4",
+        "https://i.scdn.co/image/ab67616d00004851f4ec99877f0a9376e1d720c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7DzACU9AmDdLyDNXsDB5kw",
+      "type": "track",
+      "title": "Enfant",
+      "artists": [
+        "El Michels Affair",
+        "The Shacks"
+      ],
+      "artist_ids": [
+        "0cLrgpG3pW4MX4nD8h6qCc",
+        "6vqxTQz5ZOfRSQZWfes7mR"
+      ],
+      "album": "Adult Themes",
+      "album_id": "2btMPVa8QYYO6japUqGsZl",
+      "album_release_date": "2020-05-08",
+      "duration_ms": 219319,
+      "isrc": "QZ2L61900223",
+      "spotify_url": "https://open.spotify.com/track/7DzACU9AmDdLyDNXsDB5kw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eaa4ae3ebd2a2b0d88c83094",
+        "https://i.scdn.co/image/ab67616d00001e02eaa4ae3ebd2a2b0d88c83094",
+        "https://i.scdn.co/image/ab67616d00004851eaa4ae3ebd2a2b0d88c83094"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0NcIwzy4uTUQyI3yPbrB4n",
+      "type": "track",
+      "title": "Ain’t Right",
+      "artists": [
+        "Brian Witzig"
+      ],
+      "artist_ids": [
+        "3oBPMxyL6Od10WiDyo52jW"
+      ],
+      "album": "The Iron Horse",
+      "album_id": "66nCugmvkVxexWCmrpXVzV",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 208053,
+      "isrc": "ushm90819832",
+      "spotify_url": "https://open.spotify.com/track/0NcIwzy4uTUQyI3yPbrB4n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737941755e4187b1bd1e18f666",
+        "https://i.scdn.co/image/ab67616d00001e027941755e4187b1bd1e18f666",
+        "https://i.scdn.co/image/ab67616d000048517941755e4187b1bd1e18f666"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1q1T0TbFO2fWkDmgCKwTB0",
+      "type": "track",
+      "title": "Epiphany",
+      "artists": [
+        "Trent Reznor and Atticus Ross"
+      ],
+      "artist_ids": [
+        "6cadOIa5DTh6a5mGo5r4bh"
+      ],
+      "album": "Soul (Original Motion Picture Soundtrack)",
+      "album_id": "2ffRAIZdlGEwnYE5ytIw88",
+      "album_release_date": "2020-12-18",
+      "duration_ms": 228000,
+      "isrc": "USWD12097257",
+      "spotify_url": "https://open.spotify.com/track/1q1T0TbFO2fWkDmgCKwTB0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27359efcae1eace11fdafb683ea",
+        "https://i.scdn.co/image/ab67616d00001e0259efcae1eace11fdafb683ea",
+        "https://i.scdn.co/image/ab67616d0000485159efcae1eace11fdafb683ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3URJgfxqFyuO9FDRl3y0Vt",
+      "type": "track",
+      "title": "Birdslingers",
+      "artists": [
+        "Emile Mosseri"
+      ],
+      "artist_ids": [
+        "0BNz24TKUn8Ov1ApFkLzA1"
+      ],
+      "album": "Minari (Original Motion Picture Soundtrack)",
+      "album_id": "73YA428yr1quWSDEVuJXe5",
+      "album_release_date": "2021-02-12",
+      "duration_ms": 112682,
+      "isrc": "USQX92005314",
+      "spotify_url": "https://open.spotify.com/track/3URJgfxqFyuO9FDRl3y0Vt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c4636d33993e7e56e69c8034",
+        "https://i.scdn.co/image/ab67616d00001e02c4636d33993e7e56e69c8034",
+        "https://i.scdn.co/image/ab67616d00004851c4636d33993e7e56e69c8034"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7ye6zwgiJQB0U4biNzuk1M",
+      "type": "track",
+      "title": "Stan Lee",
+      "artists": [
+        "Calibro 35",
+        "Illa J"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi",
+        "72zigmOdJbIsz0iIRhCBvp"
+      ],
+      "album": "Stan Lee",
+      "album_id": "0KR5m14HOemyuKuf1lShst",
+      "album_release_date": "2019-11-22",
+      "duration_ms": 213436,
+      "isrc": "ITG581900065",
+      "spotify_url": "https://open.spotify.com/track/7ye6zwgiJQB0U4biNzuk1M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737a72baffbaf823ff545bc537",
+        "https://i.scdn.co/image/ab67616d00001e027a72baffbaf823ff545bc537",
+        "https://i.scdn.co/image/ab67616d000048517a72baffbaf823ff545bc537"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2CXlLWr3zhDkAo6cioPTTE",
+      "type": "track",
+      "title": "Main Title / Set Fight With Chuck Norris - From \"Game Of Death\"",
+      "artists": [
+        "John Barry"
+      ],
+      "artist_ids": [
+        "7ctAOUlIAs7yuMODWE2Fyz"
+      ],
+      "album": "Game of Death / Night Games",
+      "album_id": "4MDeyTN17jLWF2d1cM3EBQ",
+      "album_release_date": "1979-01-01",
+      "duration_ms": 224893,
+      "isrc": "GBAJC0304283",
+      "spotify_url": "https://open.spotify.com/track/2CXlLWr3zhDkAo6cioPTTE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273af05356335e7cb60fb484b05",
+        "https://i.scdn.co/image/ab67616d00001e02af05356335e7cb60fb484b05",
+        "https://i.scdn.co/image/ab67616d00004851af05356335e7cb60fb484b05"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "72bpseQy3hiwU2MB4RNhEf",
+      "type": "track",
+      "title": "Florence sur les Champs-Élysées - Bande originale du film \"Ascenseur pour l'échafaud\"",
+      "artists": [
+        "Miles Davis"
+      ],
+      "artist_ids": [
+        "0kbYTNQb4Pb1rPbbaF0pT4"
+      ],
+      "album": "Ascenseur pour l'échafaud",
+      "album_id": "0aoOdlpGLfNCUFhQu7UIs2",
+      "album_release_date": "1958-01-29",
+      "duration_ms": 172026,
+      "isrc": "FRZ035700190",
+      "spotify_url": "https://open.spotify.com/track/72bpseQy3hiwU2MB4RNhEf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d8e4b5eb0aa2a22188fef7e",
+        "https://i.scdn.co/image/ab67616d00001e023d8e4b5eb0aa2a22188fef7e",
+        "https://i.scdn.co/image/ab67616d000048513d8e4b5eb0aa2a22188fef7e"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "5RifMofIAcFQQFUpUv1orr",
+      "type": "track",
+      "title": "Mercy of Man",
+      "artists": [
+        "Robert Levon Been",
+        "S.G. Goodman"
+      ],
+      "artist_ids": [
+        "3OpTyLrufIBKlMjCFABNGE",
+        "7hzn6FoCsEaUNPnPn7TJWd"
+      ],
+      "album": "Original Songs From The Card Counter",
+      "album_id": "4P2Vh1Fqe7cOlQQKCsMPYW",
+      "album_release_date": "2021-09-10",
+      "duration_ms": 299199,
+      "isrc": "GBPVV2003774",
+      "spotify_url": "https://open.spotify.com/track/5RifMofIAcFQQFUpUv1orr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f5c50919416eaea83f0886cb",
+        "https://i.scdn.co/image/ab67616d00001e02f5c50919416eaea83f0886cb",
+        "https://i.scdn.co/image/ab67616d00004851f5c50919416eaea83f0886cb"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2NyznXOpcN9vy7tOgOxV8I",
+      "type": "track",
+      "title": "The Nowhere Inn",
+      "artists": [
+        "St. Vincent"
+      ],
+      "artist_ids": [
+        "7bcbShaqKdcyjnmv4Ix8j6"
+      ],
+      "album": "The Nowhere Inn",
+      "album_id": "1jfLCbkowa2O8Wq52mo61d",
+      "album_release_date": "2021-09-17",
+      "duration_ms": 269374,
+      "isrc": "USC4R2109023",
+      "spotify_url": "https://open.spotify.com/track/2NyznXOpcN9vy7tOgOxV8I",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d2b5525387936acd3561ae15",
+        "https://i.scdn.co/image/ab67616d00001e02d2b5525387936acd3561ae15",
+        "https://i.scdn.co/image/ab67616d00004851d2b5525387936acd3561ae15"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0uvN3n007N6nwTFJVG01yz",
+      "type": "track",
+      "title": "Summer",
+      "artists": [
+        "Explosions In The Sky"
+      ],
+      "artist_ids": [
+        "1uQWmt1OhuHGRKmZ2ZcL6p"
+      ],
+      "album": "Big Bend (An Original Soundtrack for Public Television)",
+      "album_id": "7w3BcToSqLYL2z3HOgMWwv",
+      "album_release_date": "2021-10-01",
+      "duration_ms": 193724,
+      "isrc": "USY6C2136909",
+      "spotify_url": "https://open.spotify.com/track/0uvN3n007N6nwTFJVG01yz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27348ff6bea7f9c65b2a4d258d9",
+        "https://i.scdn.co/image/ab67616d00001e0248ff6bea7f9c65b2a4d258d9",
+        "https://i.scdn.co/image/ab67616d0000485148ff6bea7f9c65b2a4d258d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1m9AByDH4oBDz7XEm0yVjx",
+      "type": "track",
+      "title": "Phantom Thread I",
+      "artists": [
+        "Jonny Greenwood"
+      ],
+      "artist_ids": [
+        "0z9s3P5vCzKcUBSxgBDyLU"
+      ],
+      "album": "Phantom Thread (Original Motion Picture Soundtrack)",
+      "album_id": "5WyVg6gJ9kCPkZs4zhIrDz",
+      "album_release_date": "2018-01-12",
+      "duration_ms": 215666,
+      "isrc": "USNO11700810",
+      "spotify_url": "https://open.spotify.com/track/1m9AByDH4oBDz7XEm0yVjx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735eabe9b8d4e28e2ef3c183b8",
+        "https://i.scdn.co/image/ab67616d00001e025eabe9b8d4e28e2ef3c183b8",
+        "https://i.scdn.co/image/ab67616d000048515eabe9b8d4e28e2ef3c183b8"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "7FO7BolIZsl1o8DDSjeOph",
+      "type": "track",
+      "title": "Twin Peaks Theme - Instrumental",
+      "artists": [
+        "Angelo Badalamenti"
+      ],
+      "artist_ids": [
+        "3Eeb1U0VJTDaFpBHV4DmHl"
+      ],
+      "album": "Soundtrack From Twin Peaks",
+      "album_id": "6iGX2bbzKEocRY0HzdQ9zX",
+      "album_release_date": "1990-09-07",
+      "duration_ms": 310013,
+      "isrc": "USWB10102633",
+      "spotify_url": "https://open.spotify.com/track/7FO7BolIZsl1o8DDSjeOph",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730fe62e9afb4ae8f52a241d33",
+        "https://i.scdn.co/image/ab67616d00001e020fe62e9afb4ae8f52a241d33",
+        "https://i.scdn.co/image/ab67616d000048510fe62e9afb4ae8f52a241d33"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1YnG3gjBw2uW5Icsh0NfLp",
+      "type": "track",
+      "title": "La classe operaia va in paradiso",
+      "artists": [
+        "Calibro 35"
+      ],
+      "artist_ids": [
+        "7ueDbhgpZaiUxEbiHnwezi"
+      ],
+      "album": "Scacco al Maestro - Volume 1",
+      "album_id": "73A7oJSKkh6gTjlWi3MvtQ",
+      "album_release_date": "2022-06-10",
+      "duration_ms": 292586,
+      "isrc": "ITXMC2200007",
+      "spotify_url": "https://open.spotify.com/track/1YnG3gjBw2uW5Icsh0NfLp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a68699c6a81ea1012985f41f",
+        "https://i.scdn.co/image/ab67616d00001e02a68699c6a81ea1012985f41f",
+        "https://i.scdn.co/image/ab67616d00004851a68699c6a81ea1012985f41f"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "25NGVOOz3PyqusUtBzQ9Bi",
+      "type": "track",
+      "title": "Il Regno Animale",
+      "artists": [
+        "Andrea Laszlo De Simone"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh"
+      ],
+      "album": "Le Règne Animal (Original Motion Picture Soundtrack)",
+      "album_id": "1UXPYC4Gq15opDZg5RfsxC",
+      "album_release_date": "2023-10-04",
+      "duration_ms": 317013,
+      "isrc": "IT3GN2300075",
+      "spotify_url": "https://open.spotify.com/track/25NGVOOz3PyqusUtBzQ9Bi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732448addf067c563e720ac405",
+        "https://i.scdn.co/image/ab67616d00001e022448addf067c563e720ac405",
+        "https://i.scdn.co/image/ab67616d000048512448addf067c563e720ac405"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "0tdZbCUN57uLhTPMjfQz1f",
+      "type": "track",
+      "title": "Night",
+      "artists": [
+        "John Carpenter"
+      ],
+      "artist_ids": [
+        "0hxQtmgWiPtEsDPeIuKxXq"
+      ],
+      "album": "Lost Themes",
+      "album_id": "0RvpicJFMbX7pNWFG6MCe9",
+      "album_release_date": "2015-02-03",
+      "duration_ms": 218000,
+      "isrc": "US5NR1512309",
+      "spotify_url": "https://open.spotify.com/track/0tdZbCUN57uLhTPMjfQz1f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27300ed9d07b28d329b5ab8fde3",
+        "https://i.scdn.co/image/ab67616d00001e0200ed9d07b28d329b5ab8fde3",
+        "https://i.scdn.co/image/ab67616d0000485100ed9d07b28d329b5ab8fde3"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "7kWwu95MPfNXeDs233yApw",
+      "type": "track",
+      "title": "We Are Not Alone",
+      "artists": [
+        "Nick Cave",
+        "Warren Ellis"
+      ],
+      "artist_ids": [
+        "1RM5gp0RFfjpJhCYFPB30p",
+        "0A8tch4LePxVn1Cn60wGXu"
+      ],
+      "album": "We Are Not Alone (Original Soundtrack)",
+      "album_id": "69VoIIxP47f7WjWzDB84rp",
+      "album_release_date": "2021-11-23",
+      "duration_ms": 205417,
+      "isrc": "UKFGV1800094",
+      "spotify_url": "https://open.spotify.com/track/7kWwu95MPfNXeDs233yApw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d84cf46f5ca6a59c6583cbbd",
+        "https://i.scdn.co/image/ab67616d00001e02d84cf46f5ca6a59c6583cbbd",
+        "https://i.scdn.co/image/ab67616d00004851d84cf46f5ca6a59c6583cbbd"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3h3BZKFgpxsRQtGHAUXVhi",
+      "type": "track",
+      "title": "25 Years",
+      "artists": [
+        "Jonny Greenwood"
+      ],
+      "artist_ids": [
+        "0z9s3P5vCzKcUBSxgBDyLU"
+      ],
+      "album": "The Power Of The Dog (Soundtrack From The Netflix Film)",
+      "album_id": "7kUiGIsDstdzjUAFNrdr7V",
+      "album_release_date": "2021-11-17",
+      "duration_ms": 137266,
+      "isrc": "QZ8BZ2100867",
+      "spotify_url": "https://open.spotify.com/track/3h3BZKFgpxsRQtGHAUXVhi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bea3cfc1cea7f49ce214bd97",
+        "https://i.scdn.co/image/ab67616d00001e02bea3cfc1cea7f49ce214bd97",
+        "https://i.scdn.co/image/ab67616d00004851bea3cfc1cea7f49ce214bd97"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6ySBoarZ4rdfZDZ60rAlVK",
+      "type": "track",
+      "title": "Going Back",
+      "artists": [
+        "Gustavo Santaolalla",
+        "Kevin Kiner"
+      ],
+      "artist_ids": [
+        "4W3fa7tiXGVXl3KilbACqt",
+        "6krMKleBJfXYPdCP5q3ypW"
+      ],
+      "album": "Narcos: Mexico (A Netflix Original Series Soundtrack) [Music from Seasons 1, 2 & 3]",
+      "album_id": "6PXykdrBslwy6ZT28NmVXf",
+      "album_release_date": "2021-11-05",
+      "duration_ms": 214199,
+      "isrc": "FR3X62122009",
+      "spotify_url": "https://open.spotify.com/track/6ySBoarZ4rdfZDZ60rAlVK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4ec99877f0a9376e1d720c4",
+        "https://i.scdn.co/image/ab67616d00001e02f4ec99877f0a9376e1d720c4",
+        "https://i.scdn.co/image/ab67616d00004851f4ec99877f0a9376e1d720c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "4KidXCRm2csmG8qUodGSrc",
+      "type": "track",
+      "title": "Uoon I",
+      "artists": [
+        "Alva Noto",
+        "Ryuichi Sakamoto"
+      ],
+      "artist_ids": [
+        "1zrqDVuh55auIRthalFdXp",
+        "1tcgfoMTT1szjUeaikxRjA"
+      ],
+      "album": "Vrioon (Remaster)",
+      "album_id": "0lOSYgPHmfmI2ZERGeNK6G",
+      "album_release_date": "2002-12-01",
+      "duration_ms": 830786,
+      "isrc": "UK6821719483",
+      "spotify_url": "https://open.spotify.com/track/4KidXCRm2csmG8qUodGSrc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f03dd07d44ae3ede2c51175",
+        "https://i.scdn.co/image/ab67616d00001e029f03dd07d44ae3ede2c51175",
+        "https://i.scdn.co/image/ab67616d000048519f03dd07d44ae3ede2c51175"
+      ],
+      "local": false
+    }
+  ]
+}

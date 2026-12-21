@@ -1,0 +1,189 @@
+{
+  "spotify_id": "52J9sl44RoOCb0Nss5Mcdy",
+  "name": "Musicabbona - 7 x 7 - 2025/06/06",
+  "description": "A cura di Benny Recupero",
+  "spotify_url": "https://open.spotify.com/playlist/52J9sl44RoOCb0Nss5Mcdy",
+  "snapshot_id": "AAAAF0sySFGGcJBZuIM+LDVhV4A4a0eA",
+  "detected_at": "2026-12-18T01:31:07+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "alternative rock",
+    "pop",
+    "_private tag 1",
+    "alternative metal",
+    "art punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3mMu6i9bjGRseU82xYxo3f",
+      "type": "track",
+      "title": "Knucklehead",
+      "artists": [
+        "Wakrat"
+      ],
+      "artist_ids": [
+        "4eFoGtgbBn1nKDR0ALFzbN"
+      ],
+      "album": "Wakrat",
+      "album_id": "7a0CZHduP4ayhQuoyRkCZe",
+      "album_release_date": "2016-11-08",
+      "duration_ms": 181668,
+      "isrc": "GBBPB1606204",
+      "spotify_url": "https://open.spotify.com/track/3mMu6i9bjGRseU82xYxo3f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a4b7d3200bd51b49e9375004",
+        "https://i.scdn.co/image/ab67616d00001e02a4b7d3200bd51b49e9375004",
+        "https://i.scdn.co/image/ab67616d00004851a4b7d3200bd51b49e9375004"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5E2x25wZ4XgaUDJWMkM5xk",
+      "type": "track",
+      "title": "Wanna Don't Wanna",
+      "artists": [
+        "Reignwolf"
+      ],
+      "artist_ids": [
+        "66YGDwn22fjphzqGCSIbbK"
+      ],
+      "album": "Hear Me Out",
+      "album_id": "1o3mBvR4q2JFIR8EAzgjIs",
+      "album_release_date": "2019-03-01",
+      "duration_ms": 151154,
+      "isrc": "TCADU1879728",
+      "spotify_url": "https://open.spotify.com/track/5E2x25wZ4XgaUDJWMkM5xk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aaac981d65e87acff3d75e4b",
+        "https://i.scdn.co/image/ab67616d00001e02aaac981d65e87acff3d75e4b",
+        "https://i.scdn.co/image/ab67616d00004851aaac981d65e87acff3d75e4b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0mXDySw7m2OXK6Wd9hc9Js",
+      "type": "track",
+      "title": "I'm Scum",
+      "artists": [
+        "IDLES"
+      ],
+      "artist_ids": [
+        "75mafsNqNE1WSEVxIKuY5C"
+      ],
+      "album": "Joy as an Act of Resistance.",
+      "album_id": "2JLMlrYV74wjlOqgsm2hfX",
+      "album_release_date": "2018-08-31",
+      "duration_ms": 189976,
+      "isrc": "USBQU1800053",
+      "spotify_url": "https://open.spotify.com/track/0mXDySw7m2OXK6Wd9hc9Js",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f247f4e8334b745fc2dd080f",
+        "https://i.scdn.co/image/ab67616d00001e02f247f4e8334b745fc2dd080f",
+        "https://i.scdn.co/image/ab67616d00004851f247f4e8334b745fc2dd080f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "563SeC5GtWm7uWfVZBwRQu",
+      "type": "track",
+      "title": "Blood Moon",
+      "artists": [
+        "Two Fingers",
+        "Muadeep"
+      ],
+      "artist_ids": [
+        "2AminfyJLRagEeHO6H6bCS",
+        "4qHnmeK70n1w0eCt7xWzOw"
+      ],
+      "album": "CRONOS",
+      "album_id": "6lvmN815RQAZZmMfBZc6OZ",
+      "album_release_date": "2023-06-16",
+      "duration_ms": 226985,
+      "isrc": "US25X2200534",
+      "spotify_url": "https://open.spotify.com/track/563SeC5GtWm7uWfVZBwRQu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef7000979378578b071a10c4",
+        "https://i.scdn.co/image/ab67616d00001e02ef7000979378578b071a10c4",
+        "https://i.scdn.co/image/ab67616d00004851ef7000979378578b071a10c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5P9kSXsPkzbMP2D5UnjAfZ",
+      "type": "track",
+      "title": "Kodokunohatsumei",
+      "artists": [
+        "toe"
+      ],
+      "artist_ids": [
+        "0rpKM0MniNkXM1SLSglYUZ"
+      ],
+      "album": "The Book About My Idle Plot On A Vague Anxiety",
+      "album_id": "7Flt7ilAKp0t2gRzdnwQvn",
+      "album_release_date": "2012-06-20",
+      "duration_ms": 203506,
+      "isrc": "JPZ921205333",
+      "spotify_url": "https://open.spotify.com/track/5P9kSXsPkzbMP2D5UnjAfZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732cbaa0de871a75159ad427db",
+        "https://i.scdn.co/image/ab67616d00001e022cbaa0de871a75159ad427db",
+        "https://i.scdn.co/image/ab67616d000048512cbaa0de871a75159ad427db"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6nDd89Jt4V0YpwwYMJM2fz",
+      "type": "track",
+      "title": "Aria - Original Live Recording",
+      "artists": [
+        "Placebo"
+      ],
+      "artist_ids": [
+        "6RZUqkomCmb8zCRqc9eznB"
+      ],
+      "album": "Jazz Middelheim Compilation by DJ Grazzhoppa (Volume 1) [Original Live Recordings]",
+      "album_id": "0cQBgcPaAoV5JhWzv3TFwU",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 534320,
+      "isrc": "BEA032500019",
+      "spotify_url": "https://open.spotify.com/track/6nDd89Jt4V0YpwwYMJM2fz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b901523f3e4a7d36d7910a5",
+        "https://i.scdn.co/image/ab67616d00001e023b901523f3e4a7d36d7910a5",
+        "https://i.scdn.co/image/ab67616d000048513b901523f3e4a7d36d7910a5"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "74QFE8gOfR77K7vBl4jXKO",
+      "type": "track",
+      "title": "Perspectives",
+      "artists": [
+        "Phlocalyst"
+      ],
+      "artist_ids": [
+        "5xJ9q1lHwa8AShRof94oIt"
+      ],
+      "album": "Perspectives",
+      "album_id": "6W4qMz6KcnOWkHlKa2yIeu",
+      "album_release_date": "2025-05-02",
+      "duration_ms": 137931,
+      "isrc": "CH7812533435",
+      "spotify_url": "https://open.spotify.com/track/74QFE8gOfR77K7vBl4jXKO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c8fe831453c7f832385b2f67",
+        "https://i.scdn.co/image/ab67616d00001e02c8fe831453c7f832385b2f67",
+        "https://i.scdn.co/image/ab67616d00004851c8fe831453c7f832385b2f67"
+      ],
+      "local": false
+    }
+  ]
+}

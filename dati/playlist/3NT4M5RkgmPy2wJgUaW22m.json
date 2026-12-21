@@ -1,0 +1,139 @@
+{
+  "spotify_id": "3NT4M5RkgmPy2wJgUaW22m",
+  "name": "Deriva 030",
+  "description": "A cura di Maurizio Calabrò ",
+  "spotify_url": "https://open.spotify.com/playlist/3NT4M5RkgmPy2wJgUaW22m",
+  "snapshot_id": "AAAAB+I7i5s4nFPNEE5qEguGmZGi0FcG",
+  "detected_at": "2026-12-18T01:44:47+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "death metal",
+    "heavy metal",
+    "metal",
+    "thrash metal",
+    "alternative metal",
+    "black metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7qSu4epWLdTxzuoROTUyPR",
+      "type": "track",
+      "title": "Department S",
+      "artists": [
+        "Geezer Butler"
+      ],
+      "artist_ids": [
+        "3Ezdddx6OeiOX7xLtfG48W"
+      ],
+      "album": "Black Science",
+      "album_id": "2GPAXFDSuxSFwCzfAjitdf",
+      "album_release_date": "1997-04-14",
+      "duration_ms": 285640,
+      "isrc": "USTV19700265",
+      "spotify_url": "https://open.spotify.com/track/7qSu4epWLdTxzuoROTUyPR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bfb0b8bec07910cb6710834c",
+        "https://i.scdn.co/image/ab67616d00001e02bfb0b8bec07910cb6710834c",
+        "https://i.scdn.co/image/ab67616d00004851bfb0b8bec07910cb6710834c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4s2D5YHqkqVz3ZQZF2Tsjf",
+      "type": "track",
+      "title": "Bruja Encabronada",
+      "artists": [
+        "Brujeria"
+      ],
+      "artist_ids": [
+        "1VV61UepOgsPiOjljK6mBY"
+      ],
+      "album": "Esto Es Brujeria",
+      "album_id": "0iDZaOJrkg4YiLS6gPT1sC",
+      "album_release_date": "2023-09-15",
+      "duration_ms": 167506,
+      "isrc": "DED832200908",
+      "spotify_url": "https://open.spotify.com/track/4s2D5YHqkqVz3ZQZF2Tsjf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3f7e69609949434a8b4de3c",
+        "https://i.scdn.co/image/ab67616d00001e02c3f7e69609949434a8b4de3c",
+        "https://i.scdn.co/image/ab67616d00004851c3f7e69609949434a8b4de3c"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4daiij7moxbS0ukt1qfcD1",
+      "type": "track",
+      "title": "Church's Black Book",
+      "artists": [
+        "Necrodeath"
+      ],
+      "artist_ids": [
+        "73n8NYaqRf2oJBuK7lWq0O"
+      ],
+      "album": "Black As Pitch",
+      "album_id": "7JRR5VHoruVArG1ndr4Plt",
+      "album_release_date": "2001-11-27",
+      "duration_ms": 487600,
+      "isrc": "USA371569479",
+      "spotify_url": "https://open.spotify.com/track/4daiij7moxbS0ukt1qfcD1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273570f0a9886044406269d8583",
+        "https://i.scdn.co/image/ab67616d00001e02570f0a9886044406269d8583",
+        "https://i.scdn.co/image/ab67616d00004851570f0a9886044406269d8583"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5V5KAzQMtO15HVNlVr6eKL",
+      "type": "track",
+      "title": "Il mondo nuovo",
+      "artists": [
+        "Angeli"
+      ],
+      "artist_ids": [
+        "70L0vGmsO8LaGoGGDbH3De"
+      ],
+      "album": "Voglio di più",
+      "album_id": "3P928AJ3BXZJ9Awp4itjRg",
+      "album_release_date": "2021-05-03",
+      "duration_ms": 222000,
+      "isrc": "ITS742101799",
+      "spotify_url": "https://open.spotify.com/track/5V5KAzQMtO15HVNlVr6eKL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737476c63b12704efb29d88797",
+        "https://i.scdn.co/image/ab67616d00001e027476c63b12704efb29d88797",
+        "https://i.scdn.co/image/ab67616d000048517476c63b12704efb29d88797"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5q6B0DoWZDo3aeeQizokyw",
+      "type": "track",
+      "title": "Refuse / Resist - 2017 Remaster",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Chaos A.D. (Expanded Edition)",
+      "album_id": "60LFzhHpvxJxZSvpvSa3u1",
+      "album_release_date": "1993-10-19",
+      "duration_ms": 199080,
+      "isrc": "USRH11701930",
+      "spotify_url": "https://open.spotify.com/track/5q6B0DoWZDo3aeeQizokyw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730bab08e67b3856cf9a35be9e",
+        "https://i.scdn.co/image/ab67616d00001e020bab08e67b3856cf9a35be9e",
+        "https://i.scdn.co/image/ab67616d000048510bab08e67b3856cf9a35be9e"
+      ],
+      "local": false
+    }
+  ]
+}

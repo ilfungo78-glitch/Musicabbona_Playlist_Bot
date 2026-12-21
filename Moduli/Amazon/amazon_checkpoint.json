@@ -1,0 +1,507 @@
+{
+  "version": 2,
+  "operation_mode": "create",
+  "spotify_playlist_id": "4PwmiVJ0tWywAxtGTtABVC",
+  "spotify_playlist_name": "Musicabbona 50 -Omaggio ad  Ice One",
+  "amazon_playlist_name": "Musicabbona 50 -Omaggio ad  Ice One",
+  "amazon_playlist_url": "https://music.amazon.it/user-playlists/0cac267c-ae7c-4310-a7d7-4770efc57c9e",
+  "source_tracks": [
+    {
+      "key": "0I0BaWFU6pA2LlbVaWadyB",
+      "title": "Funkadelico (feat. Piotta) - Remastered",
+      "artists": [
+        "Ice One",
+        "Piotta"
+      ],
+      "spotify_id": "0I0BaWFU6pA2LlbVaWadyB"
+    },
+    {
+      "key": "6GM4NfQs7uEPUnP9kQqLrC",
+      "title": "Giorno dopo giorno - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "spotify_id": "6GM4NfQs7uEPUnP9kQqLrC"
+    },
+    {
+      "key": "0ekMehNXQgeMJXfCPrlTTf",
+      "title": "Quelli che benpensano (feat. Riccardo Sinigallia)",
+      "artists": [
+        "Frankie hi-nrg mc",
+        "Riccardo Sinigallia"
+      ],
+      "spotify_id": "0ekMehNXQgeMJXfCPrlTTf"
+    },
+    {
+      "key": "134Ntz0aFWx3ddGBNV09Ks",
+      "title": "Solo Hardcore",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "spotify_id": "134Ntz0aFWx3ddGBNV09Ks"
+    },
+    {
+      "key": "4Brnuh4tUX3Odk3rYAH3aC",
+      "title": "Scienza Doppia H",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "spotify_id": "4Brnuh4tUX3Odk3rYAH3aC"
+    },
+    {
+      "key": "67ji7LkdMAbEMMEg0Peh9B",
+      "title": "Va tutto bene",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "spotify_id": "67ji7LkdMAbEMMEg0Peh9B"
+    },
+    {
+      "key": "28b1fureP8KTnJi0fP0XaD",
+      "title": "Tutto qua (feat. Francesco Paura, Danno & Dj Argento)",
+      "artists": [
+        "Ice One",
+        "Don Diegoh",
+        "Francesco Paura",
+        "Danno",
+        "DJ Argento"
+      ],
+      "spotify_id": "28b1fureP8KTnJi0fP0XaD"
+    },
+    {
+      "key": "5sQHBnkfUdm3z4dieHsqtD",
+      "title": "TOM WAITS",
+      "artists": [
+        "Danno",
+        "Dj Craim",
+        "Ice One"
+      ],
+      "spotify_id": "5sQHBnkfUdm3z4dieHsqtD"
+    },
+    {
+      "key": "0kUIDbs13DhRat52hnZTgb",
+      "title": "Se non sai chi sono",
+      "artists": [
+        "CAL-ICE",
+        "Cal",
+        "Ice One"
+      ],
+      "spotify_id": "0kUIDbs13DhRat52hnZTgb"
+    },
+    {
+      "key": "7eCmjvZdRkstCbUJnw6eLf",
+      "title": "Minestrone alla segatura",
+      "artists": [
+        "Ice One"
+      ],
+      "spotify_id": "7eCmjvZdRkstCbUJnw6eLf"
+    },
+    {
+      "key": "7E8kT1apmeZiQe8JmUysWa",
+      "title": "B-boy maniaco - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "spotify_id": "7E8kT1apmeZiQe8JmUysWa"
+    },
+    {
+      "key": "3RoqLs6Yg8BZmPQY5V3RhQ",
+      "title": "Il cielo su Roma",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "spotify_id": "3RoqLs6Yg8BZmPQY5V3RhQ"
+    },
+    {
+      "key": "184ofEQWPKBPyci7jEVycd",
+      "title": "Shamballà",
+      "artists": [
+        "Ice One",
+        "Lo"
+      ],
+      "spotify_id": "184ofEQWPKBPyci7jEVycd"
+    },
+    {
+      "key": "01mhmE87WUuWGKCDdCgjQk",
+      "title": "Positive Vibes",
+      "artists": [
+        "DJ Sensei"
+      ],
+      "spotify_id": "01mhmE87WUuWGKCDdCgjQk"
+    },
+    {
+      "key": "6qTKxKvjVRuKZZaJ2CJOtI",
+      "title": "Power to the People",
+      "artists": [
+        "Power MC's"
+      ],
+      "spotify_id": "6qTKxKvjVRuKZZaJ2CJOtI"
+    },
+    {
+      "key": "1cD4Xo6h4SuDLt5SIFWKuQ",
+      "title": "Io sono quello che suono - Remastered",
+      "artists": [
+        "Ice One"
+      ],
+      "spotify_id": "1cD4Xo6h4SuDLt5SIFWKuQ"
+    },
+    {
+      "key": "4dTStKxAU1KLRhDfshXjyX",
+      "title": "Ciao Ciao",
+      "artists": [
+        "Colle Der Fomento",
+        "Piotta",
+        "Kaos"
+      ],
+      "spotify_id": "4dTStKxAU1KLRhDfshXjyX"
+    }
+  ],
+  "tracks": {
+    "0I0BaWFU6pA2LlbVaWadyB": {
+      "status": "matched",
+      "spotify": {
+        "position": 1,
+        "title": "Funkadelico (feat. Piotta) - Remastered",
+        "artists": [
+          "Ice One",
+          "Piotta"
+        ],
+        "spotify_id": "0I0BaWFU6pA2LlbVaWadyB"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Funkadelico (feat. Piotta) (Remastered)",
+        "artista": "Ice One",
+        "testo": "Brano Funkadelico (feat. Piotta) (Remastered) di Ice One da B-boy maniaco (Remastered) su Amazon Music",
+        "id": "B07V2WGSD1",
+        "url": "https://music.amazon.it/tracks/B07V2WGSD1"
+      },
+      "sync_status": "added_verified"
+    },
+    "6GM4NfQs7uEPUnP9kQqLrC": {
+      "status": "matched",
+      "spotify": {
+        "position": 2,
+        "title": "Giorno dopo giorno - Remastered",
+        "artists": [
+          "Ice One"
+        ],
+        "spotify_id": "6GM4NfQs7uEPUnP9kQqLrC"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Giorno dopo giorno (Remastered)",
+        "artista": "Ice One",
+        "testo": "Brano Giorno dopo giorno (Remastered) di Ice One da B-boy maniaco (Remastered) su Amazon Music",
+        "id": "B07V95FFWV",
+        "url": "https://music.amazon.it/tracks/B07V95FFWV"
+      },
+      "sync_status": "added_verified"
+    },
+    "0ekMehNXQgeMJXfCPrlTTf": {
+      "status": "matched",
+      "spotify": {
+        "position": 3,
+        "title": "Quelli che benpensano (feat. Riccardo Sinigallia)",
+        "artists": [
+          "Frankie hi-nrg mc",
+          "Riccardo Sinigallia"
+        ],
+        "spotify_id": "0ekMehNXQgeMJXfCPrlTTf"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Quelli che benpensano",
+        "artista": "Frankie hi-nrg mc",
+        "testo": "Brano Quelli che benpensano di Frankie hi-nrg mc da La morte dei miracoli su Amazon Music",
+        "id": "B01ENSTWJY",
+        "url": "https://music.amazon.it/tracks/B01ENSTWJY"
+      },
+      "sync_status": "added_verified"
+    },
+    "134Ntz0aFWx3ddGBNV09Ks": {
+      "status": "matched",
+      "spotify": {
+        "position": 4,
+        "title": "Solo Hardcore",
+        "artists": [
+          "Colle Der Fomento"
+        ],
+        "spotify_id": "134Ntz0aFWx3ddGBNV09Ks"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Solo Hardcore",
+        "artista": "Colle Der Fomento",
+        "testo": "Brano Solo Hardcore di Colle Der Fomento da Odio Pieno su Amazon Music",
+        "id": "B07TS6H5FM",
+        "url": "https://music.amazon.it/tracks/B07TS6H5FM"
+      },
+      "sync_status": "added_verified"
+    },
+    "4Brnuh4tUX3Odk3rYAH3aC": {
+      "status": "matched",
+      "spotify": {
+        "position": 5,
+        "title": "Scienza Doppia H",
+        "artists": [
+          "Colle Der Fomento"
+        ],
+        "spotify_id": "4Brnuh4tUX3Odk3rYAH3aC"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Scienza Doppia H",
+        "artista": "Colle Der Fomento",
+        "testo": "Brano Scienza Doppia H di Colle Der Fomento da Scienza Doppia H su Amazon Music",
+        "id": "B07TXGFDH1",
+        "url": "https://music.amazon.it/tracks/B07TXGFDH1"
+      },
+      "sync_status": "added_verified"
+    },
+    "67ji7LkdMAbEMMEg0Peh9B": {
+      "status": "matched",
+      "spotify": {
+        "position": 6,
+        "title": "Va tutto bene",
+        "artists": [
+          "Assalti Frontali"
+        ],
+        "spotify_id": "67ji7LkdMAbEMMEg0Peh9B"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Va tutto bene",
+        "artista": "Assalti Frontali",
+        "testo": "Va tutto bene\nAssalti Frontali\nVa tutto bene",
+        "id": "B01M627109",
+        "url": "https://music.amazon.it/tracks/B01M627109?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "28b1fureP8KTnJi0fP0XaD": {
+      "status": "matched",
+      "spotify": {
+        "position": 7,
+        "title": "Tutto qua (feat. Francesco Paura, Danno & Dj Argento)",
+        "artists": [
+          "Ice One",
+          "Don Diegoh",
+          "Francesco Paura",
+          "Danno",
+          "DJ Argento"
+        ],
+        "spotify_id": "28b1fureP8KTnJi0fP0XaD"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Tutto qua (feat. Francesco Paura, Danno & Dj Argento) [Explicit]",
+        "artista": "Ice One",
+        "testo": "Brano Tutto qua (feat. Francesco Paura, Danno & Dj Argento) [Explicit] di Ice One da Latte & Sangue [Explicit] su Amazon Music",
+        "id": "B016800G9K",
+        "url": "https://music.amazon.it/tracks/B016800G9K"
+      },
+      "sync_status": "added_verified"
+    },
+    "5sQHBnkfUdm3z4dieHsqtD": {
+      "status": "matched",
+      "spotify": {
+        "position": 8,
+        "title": "TOM WAITS",
+        "artists": [
+          "Danno",
+          "Dj Craim",
+          "Ice One"
+        ],
+        "spotify_id": "5sQHBnkfUdm3z4dieHsqtD"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "TOM WAITS",
+        "artista": "Danno, DJ Craim & Ice One",
+        "testo": "TOM WAITS\nDanno, DJ Craim & Ice One\nTOM WAITS",
+        "id": "B0GHZNP2SD",
+        "url": "https://music.amazon.it/tracks/B0GHZNP2SD?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "0kUIDbs13DhRat52hnZTgb": {
+      "status": "matched",
+      "spotify": {
+        "position": 9,
+        "title": "Se non sai chi sono",
+        "artists": [
+          "CAL-ICE",
+          "Cal",
+          "Ice One"
+        ],
+        "spotify_id": "0kUIDbs13DhRat52hnZTgb"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Se non sai chi sono",
+        "artista": "CAL-ICE, Cal & Ice One",
+        "testo": "Se non sai chi sono\nCAL-ICE, Cal & Ice One\nSe non sai chi sono",
+        "id": "B07V4YT11Q",
+        "url": "https://music.amazon.it/tracks/B07V4YT11Q?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "7eCmjvZdRkstCbUJnw6eLf": {
+      "status": "matched",
+      "spotify": {
+        "position": 10,
+        "title": "Minestrone alla segatura",
+        "artists": [
+          "Ice One"
+        ],
+        "spotify_id": "7eCmjvZdRkstCbUJnw6eLf"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Minestrone alla segatura",
+        "artista": "Ice One",
+        "testo": "Minestrone alla segatura\nIce One\nMinestrone alla segatura",
+        "id": "B0B5G4JBFL",
+        "url": "https://music.amazon.it/tracks/B0B5G4JBFL?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "7E8kT1apmeZiQe8JmUysWa": {
+      "status": "matched",
+      "spotify": {
+        "position": 11,
+        "title": "B-boy maniaco - Remastered",
+        "artists": [
+          "Ice One"
+        ],
+        "spotify_id": "7E8kT1apmeZiQe8JmUysWa"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "B-boy maniaco (Remastered)",
+        "artista": "Ice One",
+        "testo": "Brano B-boy maniaco (Remastered) di Ice One da B-boy maniaco (Remastered) su Amazon Music",
+        "id": "B07V41BHX5",
+        "url": "https://music.amazon.it/tracks/B07V41BHX5"
+      },
+      "sync_status": "added_verified"
+    },
+    "3RoqLs6Yg8BZmPQY5V3RhQ": {
+      "status": "matched",
+      "spotify": {
+        "position": 12,
+        "title": "Il cielo su Roma",
+        "artists": [
+          "Colle Der Fomento"
+        ],
+        "spotify_id": "3RoqLs6Yg8BZmPQY5V3RhQ"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Il cielo su Roma",
+        "artista": "Colle Der Fomento",
+        "testo": "Brano Il cielo su Roma di Colle Der Fomento da Hip Hop Motel su Amazon Music",
+        "id": "B0761MWTJ2",
+        "url": "https://music.amazon.it/tracks/B0761MWTJ2"
+      },
+      "sync_status": "added_verified"
+    },
+    "184ofEQWPKBPyci7jEVycd": {
+      "status": "matched",
+      "spotify": {
+        "position": 13,
+        "title": "Shamballà",
+        "artists": [
+          "Ice One",
+          "Lo"
+        ],
+        "spotify_id": "184ofEQWPKBPyci7jEVycd"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Shamballà",
+        "artista": "Ice One [feat. Lo ]",
+        "testo": "Shamballà\nIce One [feat. Lo ]\nShamballà",
+        "id": "B0F1MQNYKZ",
+        "url": "https://music.amazon.it/tracks/B0F1MQNYKZ?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "01mhmE87WUuWGKCDdCgjQk": {
+      "status": "matched",
+      "spotify": {
+        "position": 14,
+        "title": "Positive Vibes",
+        "artists": [
+          "DJ Sensei"
+        ],
+        "spotify_id": "01mhmE87WUuWGKCDdCgjQk"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Positive Vibes",
+        "artista": "DJ Sensei",
+        "testo": "Positive Vibes\nDJ Sensei\nPositive Vibes",
+        "id": "B07W4LHRFS",
+        "url": "https://music.amazon.it/tracks/B07W4LHRFS?do=play"
+      },
+      "sync_status": "added_verified"
+    },
+    "6qTKxKvjVRuKZZaJ2CJOtI": {
+      "status": "skipped",
+      "spotify": {
+        "position": 15,
+        "title": "Power to the People",
+        "artists": [
+          "Power MC's"
+        ],
+        "spotify_id": "6qTKxKvjVRuKZZaJ2CJOtI"
+      }
+    },
+    "1cD4Xo6h4SuDLt5SIFWKuQ": {
+      "status": "matched",
+      "spotify": {
+        "position": 16,
+        "title": "Io sono quello che suono - Remastered",
+        "artists": [
+          "Ice One"
+        ],
+        "spotify_id": "1cD4Xo6h4SuDLt5SIFWKuQ"
+      },
+      "amazon": {
+        "indice": -1,
+        "titolo": "Io sono quello che suono (Remastered)",
+        "artista": "Ice One",
+        "testo": "Brano Io sono quello che suono (Remastered) di Ice One da B-boy maniaco (Remastered) su Amazon Music",
+        "id": "B07V2WHK6J",
+        "url": "https://music.amazon.it/tracks/B07V2WHK6J"
+      },
+      "sync_status": "added_verified"
+    },
+    "4dTStKxAU1KLRhDfshXjyX": {
+      "status": "matched",
+      "spotify": {
+        "position": 17,
+        "title": "Ciao Ciao",
+        "artists": [
+          "Colle Der Fomento",
+          "Piotta",
+          "Kaos"
+        ],
+        "spotify_id": "4dTStKxAU1KLRhDfshXjyX"
+      },
+      "amazon": {
+        "indice": 0,
+        "titolo": "Ciao Ciao",
+        "artista": "Colle Der Fomento, Piotta & Kaos",
+        "testo": "Ciao Ciao\nColle Der Fomento, Piotta & Kaos\nCiao Ciao",
+        "id": "B07TXCJB3J",
+        "url": "https://music.amazon.it/tracks/B07TXCJB3J?do=play"
+      },
+      "sync_status": "added_verified"
+    }
+  },
+  "phase": "completed",
+  "removed_count": 0
+}

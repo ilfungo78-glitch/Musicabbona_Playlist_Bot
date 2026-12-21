@@ -1,0 +1,189 @@
+{
+  "spotify_id": "7FZtY8bKRTJXuG5mUUSQCB",
+  "name": "Musicabbona - 7 x 7 - 2026 - 58",
+  "description": "A cura di Angela Caprino ",
+  "spotify_url": "https://open.spotify.com/playlist/7FZtY8bKRTJXuG5mUUSQCB",
+  "snapshot_id": "AAAAClkfOyd0LaYsQbPcGLn7Bi45aaoC",
+  "detected_at": "2026-12-18T00:16:56+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "alternative rock",
+    "folk",
+    "folk rock",
+    "indie pop",
+    "new wave"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7o0tmKFif5ITWrJinKtz41",
+      "type": "track",
+      "title": "Anima",
+      "artists": [
+        "Brusco",
+        "Inna Cantina"
+      ],
+      "artist_ids": [
+        "0JiM9pPztubs4BdPqaqWn7",
+        "2tB2XiyVFNfMpKbA45egQR"
+      ],
+      "album": "Anima",
+      "album_id": "41Vz3CqHrdEOd4y7GMEObZ",
+      "album_release_date": "2026-02-13",
+      "duration_ms": 196000,
+      "isrc": "ITPNL2600440",
+      "spotify_url": "https://open.spotify.com/track/7o0tmKFif5ITWrJinKtz41",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb0f0604c824e86e4b3575e7",
+        "https://i.scdn.co/image/ab67616d00001e02fb0f0604c824e86e4b3575e7",
+        "https://i.scdn.co/image/ab67616d00004851fb0f0604c824e86e4b3575e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6tQqL3oM3w4zPnJJD2gxg8",
+      "type": "track",
+      "title": "Come mi guardi tu",
+      "artists": [
+        "Tre Allegri Ragazzi Morti"
+      ],
+      "artist_ids": [
+        "6jKqcDpxUSl4gbjgc97L22"
+      ],
+      "album": "Nel giardino dei fantasmi",
+      "album_id": "4jsqqH3LzIGkeWg4P50c2H",
+      "album_release_date": "2012-12-04",
+      "duration_ms": 151293,
+      "isrc": "ITP841200108",
+      "spotify_url": "https://open.spotify.com/track/6tQqL3oM3w4zPnJJD2gxg8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e98047f7d2260e003c486d3",
+        "https://i.scdn.co/image/ab67616d00001e021e98047f7d2260e003c486d3",
+        "https://i.scdn.co/image/ab67616d000048511e98047f7d2260e003c486d3"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5YFTXVQrrwNjykm9xMKdJK",
+      "type": "track",
+      "title": "Trataré",
+      "artists": [
+        "Laura Itandehui"
+      ],
+      "artist_ids": [
+        "3uxDXFazxpQa87VTMJAdcK"
+      ],
+      "album": "Laura Itandehui",
+      "album_id": "4LS3jrPzt2givh5P1n98Ot",
+      "album_release_date": "2021-07-16",
+      "duration_ms": 290250,
+      "isrc": "TCAFO2184308",
+      "spotify_url": "https://open.spotify.com/track/5YFTXVQrrwNjykm9xMKdJK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337a8d1100e16a893df9aa396",
+        "https://i.scdn.co/image/ab67616d00001e0237a8d1100e16a893df9aa396",
+        "https://i.scdn.co/image/ab67616d0000485137a8d1100e16a893df9aa396"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1qvvGpa8xH0u7sdwUSU7Ll",
+      "type": "track",
+      "title": "Les enrayés",
+      "artists": [
+        "Rue Froide"
+      ],
+      "artist_ids": [
+        "6OF4lWA2nAA97ZcoxZ6XTn"
+      ],
+      "album": "Les Représailles",
+      "album_id": "1iTokBteZ5R7TzdeNATfTn",
+      "album_release_date": "2023-05-16",
+      "duration_ms": 223000,
+      "isrc": "FR9W12323343",
+      "spotify_url": "https://open.spotify.com/track/1qvvGpa8xH0u7sdwUSU7Ll",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328aaab4bc289220098a6f524",
+        "https://i.scdn.co/image/ab67616d00001e0228aaab4bc289220098a6f524",
+        "https://i.scdn.co/image/ab67616d0000485128aaab4bc289220098a6f524"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7LYnXk8ZiwQd5zyut3gL6i",
+      "type": "track",
+      "title": "La vie de bohème",
+      "artists": [
+        "L'Homme Parle"
+      ],
+      "artist_ids": [
+        "6846uh2slLXTh8OGdmrwLc"
+      ],
+      "album": "En avant !",
+      "album_id": "2pY8ZcxHrQ1uXchJnN1Mrt",
+      "album_release_date": "2013-09-22",
+      "duration_ms": 211773,
+      "isrc": "FRPAZ1200340",
+      "spotify_url": "https://open.spotify.com/track/7LYnXk8ZiwQd5zyut3gL6i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dc989f50e085d7703f345602",
+        "https://i.scdn.co/image/ab67616d00001e02dc989f50e085d7703f345602",
+        "https://i.scdn.co/image/ab67616d00004851dc989f50e085d7703f345602"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7mmRqd6Z0Nytqrmm28wslU",
+      "type": "track",
+      "title": "Non sostare (senza di te)",
+      "artists": [
+        "La rappresentante di lista"
+      ],
+      "artist_ids": [
+        "0YmQyGKpZgGSDxsC8iEGQU"
+      ],
+      "album": "(Per la) via di casa",
+      "album_id": "2Me77w3QRclHDegoPTU2MF",
+      "album_release_date": "2014-03-06",
+      "duration_ms": 216000,
+      "isrc": "ITT741400012",
+      "spotify_url": "https://open.spotify.com/track/7mmRqd6Z0Nytqrmm28wslU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c320ae00d567341eaf5e529f",
+        "https://i.scdn.co/image/ab67616d00001e02c320ae00d567341eaf5e529f",
+        "https://i.scdn.co/image/ab67616d00004851c320ae00d567341eaf5e529f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0ZbjCVUrsLkqQL9GyEG1s8",
+      "type": "track",
+      "title": "El Invento",
+      "artists": [
+        "José González"
+      ],
+      "artist_ids": [
+        "6xrCU6zdcSTsG2hLrojpmI"
+      ],
+      "album": "Local Valley (Deluxe)",
+      "album_id": "6Q25NMKz8KgHefaahejQjx",
+      "album_release_date": "2023-04-21",
+      "duration_ms": 153413,
+      "isrc": "SEVVX2100101",
+      "spotify_url": "https://open.spotify.com/track/0ZbjCVUrsLkqQL9GyEG1s8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ccf8c6666a613a086bd48146",
+        "https://i.scdn.co/image/ab67616d00001e02ccf8c6666a613a086bd48146",
+        "https://i.scdn.co/image/ab67616d00004851ccf8c6666a613a086bd48146"
+      ],
+      "local": false
+    }
+  ]
+}

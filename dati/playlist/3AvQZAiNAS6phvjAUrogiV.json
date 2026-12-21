@@ -1,0 +1,191 @@
+{
+  "spotify_id": "3AvQZAiNAS6phvjAUrogiV",
+  "name": "Musicabbona - 7 x 7 - 2025/04/04",
+  "description": "A cura di Nico Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/3AvQZAiNAS6phvjAUrogiV",
+  "snapshot_id": "AAAAC/jjzo1Dp1T+EjqGH04bzH+3CVt5",
+  "detected_at": "2026-12-18T01:37:43+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "pop",
+    "alternative rock",
+    "boom bap",
+    "cairobi",
+    "chillwave"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1nHCgvMscCKhQt5finJKaW",
+      "type": "track",
+      "title": "uomini contro insetti",
+      "artists": [
+        "Giorgio Poi"
+      ],
+      "artist_ids": [
+        "422Vo1v0NaW7ZVU8EwvhKW"
+      ],
+      "album": "uomini contro insetti",
+      "album_id": "1hWIJhQHmnJWB3rmpX9vpD",
+      "album_release_date": "2025-03-14",
+      "duration_ms": 272934,
+      "isrc": "ITLGE2500035",
+      "spotify_url": "https://open.spotify.com/track/1nHCgvMscCKhQt5finJKaW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737a7fc97fdece91de461bd967",
+        "https://i.scdn.co/image/ab67616d00001e027a7fc97fdece91de461bd967",
+        "https://i.scdn.co/image/ab67616d000048517a7fc97fdece91de461bd967"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1a30Dlhk3uEgnUZqLV0XGh",
+      "type": "track",
+      "title": "Le Départ",
+      "artists": [
+        "Adrien Soleiman"
+      ],
+      "artist_ids": [
+        "2EYdJknyuZSMB61Nx1ru7e"
+      ],
+      "album": "BelleJazzClub (Vol. 1)",
+      "album_id": "0pOsp9Xw18DuMNOcvgl8c4",
+      "album_release_date": "2025-02-07",
+      "duration_ms": 189512,
+      "isrc": "FRZ132428008",
+      "spotify_url": "https://open.spotify.com/track/1a30Dlhk3uEgnUZqLV0XGh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273618231e70cfa7fc822f8fe34",
+        "https://i.scdn.co/image/ab67616d00001e02618231e70cfa7fc822f8fe34",
+        "https://i.scdn.co/image/ab67616d00004851618231e70cfa7fc822f8fe34"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5Kpe4Saf87kgndpuIZF2Gj",
+      "type": "track",
+      "title": "La sola concreta realtà",
+      "artists": [
+        "Tre Allegri Ragazzi Morti"
+      ],
+      "artist_ids": [
+        "6jKqcDpxUSl4gbjgc97L22"
+      ],
+      "album": "Garage Pordenone",
+      "album_id": "2YsXkYTQUjxNhR4XcU386t",
+      "album_release_date": "2024-04-12",
+      "duration_ms": 184613,
+      "isrc": "ITP842400027",
+      "spotify_url": "https://open.spotify.com/track/5Kpe4Saf87kgndpuIZF2Gj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733017aa7b340e821129352d00",
+        "https://i.scdn.co/image/ab67616d00001e023017aa7b340e821129352d00",
+        "https://i.scdn.co/image/ab67616d000048513017aa7b340e821129352d00"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1OVHo3HiEfPBkDoJ5dBpba",
+      "type": "track",
+      "title": "Rise - Or:la remix",
+      "artists": [
+        "Kelly Lee Owens",
+        "Or:la"
+      ],
+      "artist_ids": [
+        "5eitAUlYmlha3LLWg7aBn5",
+        "2HMcYonnetvTrEXnwIvchf"
+      ],
+      "album": "Rise (Or:la remix)",
+      "album_id": "4FVyMmhPwLLCHhHXsdHQsk",
+      "album_release_date": "2025-03-28",
+      "duration_ms": 296810,
+      "isrc": "GBK3W2503335",
+      "spotify_url": "https://open.spotify.com/track/1OVHo3HiEfPBkDoJ5dBpba",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735aa18d5a463eef208ce5eab9",
+        "https://i.scdn.co/image/ab67616d00001e025aa18d5a463eef208ce5eab9",
+        "https://i.scdn.co/image/ab67616d000048515aa18d5a463eef208ce5eab9"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "14siwDD1osf77j5kwQnlQ4",
+      "type": "track",
+      "title": "FACTOTUM",
+      "artists": [
+        "Marracash"
+      ],
+      "artist_ids": [
+        "5AZuEF0feCXMkUCwQiQlW7"
+      ],
+      "album": "È FINITA LA PACE",
+      "album_id": "6nyZbMYKNZyhaFx559HpQo",
+      "album_release_date": "2024-12-13",
+      "duration_ms": 225087,
+      "isrc": "ITUM72401374",
+      "spotify_url": "https://open.spotify.com/track/14siwDD1osf77j5kwQnlQ4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273210484981a7d3ec04f5958b0",
+        "https://i.scdn.co/image/ab67616d00001e02210484981a7d3ec04f5958b0",
+        "https://i.scdn.co/image/ab67616d00004851210484981a7d3ec04f5958b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5ExnPohf7VvltswNWXH9iD",
+      "type": "track",
+      "title": "Calici di gemme",
+      "artists": [
+        "Pufuleti",
+        "Fed Nance"
+      ],
+      "artist_ids": [
+        "3M4DsAM4T4bZ9uDwVoAb8A",
+        "2aeZ4vysvCWfhqaHHLWzdm"
+      ],
+      "album": "Gotico Romanzo",
+      "album_id": "3DS8jzLQI1pkMOqLRg1fNT",
+      "album_release_date": "2024-06-28",
+      "duration_ms": 131054,
+      "isrc": "CH7812412622",
+      "spotify_url": "https://open.spotify.com/track/5ExnPohf7VvltswNWXH9iD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cdd91c2e5ec9b2b27c6c62a9",
+        "https://i.scdn.co/image/ab67616d00001e02cdd91c2e5ec9b2b27c6c62a9",
+        "https://i.scdn.co/image/ab67616d00004851cdd91c2e5ec9b2b27c6c62a9"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7JRmuCHeEYGGdJFy2gp9Oi",
+      "type": "track",
+      "title": "Cubby",
+      "artists": [
+        "Moin"
+      ],
+      "artist_ids": [
+        "3HKbW1X4Aj2RZU6ruh3a0e"
+      ],
+      "album": "You Never End",
+      "album_id": "06IJJi2iZOfJvHWFM8lRI9",
+      "album_release_date": "2024-10-25",
+      "duration_ms": 257986,
+      "isrc": "DEG932403666",
+      "spotify_url": "https://open.spotify.com/track/7JRmuCHeEYGGdJFy2gp9Oi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273822a502e7f27dcd6eb8d6c4d",
+        "https://i.scdn.co/image/ab67616d00001e02822a502e7f27dcd6eb8d6c4d",
+        "https://i.scdn.co/image/ab67616d00004851822a502e7f27dcd6eb8d6c4d"
+      ],
+      "local": false
+    }
+  ]
+}

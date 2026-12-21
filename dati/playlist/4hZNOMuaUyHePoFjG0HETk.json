@@ -1,0 +1,775 @@
+{
+  "spotify_id": "4hZNOMuaUyHePoFjG0HETk",
+  "name": "Musicabbona 21 - cover",
+  "description": "E&#x27; tempo di cover...",
+  "spotify_url": "https://open.spotify.com/playlist/4hZNOMuaUyHePoFjG0HETk",
+  "snapshot_id": "AAAAKXDkgeOxE53Db8MVYg8R6eHifbuY",
+  "detected_at": "2026-12-18T01:14:04+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "rock",
+    "indie rock",
+    "italian",
+    "singer-songwriter",
+    "alternative metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "28cnXtME493VX9NOw9cIUh",
+      "type": "track",
+      "title": "Hurt",
+      "artists": [
+        "Johnny Cash"
+      ],
+      "artist_ids": [
+        "6kACVPfCOnqzgfEF5ryl0x"
+      ],
+      "album": "American IV: The Man Comes Around",
+      "album_id": "2BlL4Gv2DLPu8p58Wcmlm9",
+      "album_release_date": "2002-01-01",
+      "duration_ms": 216533,
+      "isrc": "USDJ20200650",
+      "spotify_url": "https://open.spotify.com/track/28cnXtME493VX9NOw9cIUh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f4f62da3d811b6501a69ffa",
+        "https://i.scdn.co/image/ab67616d00001e026f4f62da3d811b6501a69ffa",
+        "https://i.scdn.co/image/ab67616d000048516f4f62da3d811b6501a69ffa"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2imJxwTYexlKrx67MIur3H",
+      "type": "track",
+      "title": "Bullet the Blue Sky",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Roorback",
+      "album_id": "1SyZDnh71TiX8SX4oWxV1P",
+      "album_release_date": "2003-05-12",
+      "duration_ms": 274866,
+      "isrc": "DEA450302000",
+      "spotify_url": "https://open.spotify.com/track/2imJxwTYexlKrx67MIur3H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355a0dfc2da8980e3c86a3835",
+        "https://i.scdn.co/image/ab67616d00001e0255a0dfc2da8980e3c86a3835",
+        "https://i.scdn.co/image/ab67616d0000485155a0dfc2da8980e3c86a3835"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "15VRO9CQwMpbqUYA7e6Hwg",
+      "type": "track",
+      "title": "The Man Who Sold The World - Live",
+      "artists": [
+        "Nirvana"
+      ],
+      "artist_ids": [
+        "6olE6TJLqED3rqDCT0FyPh"
+      ],
+      "album": "MTV Unplugged In New York",
+      "album_id": "1To7kv722A8SpZF789MZy7",
+      "album_release_date": "1994-11-01",
+      "duration_ms": 261093,
+      "isrc": "USGF19972704",
+      "spotify_url": "https://open.spotify.com/track/15VRO9CQwMpbqUYA7e6Hwg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27336c5417732e53e23cb219246",
+        "https://i.scdn.co/image/ab67616d00001e0236c5417732e53e23cb219246",
+        "https://i.scdn.co/image/ab67616d0000485136c5417732e53e23cb219246"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "57jNlMob42pJrsKGorpdiY",
+      "type": "track",
+      "title": "Stone Cold Crazy",
+      "artists": [
+        "Metallica"
+      ],
+      "artist_ids": [
+        "2ye2Wgw4gimLv2eAKyk1NB"
+      ],
+      "album": "Garage Inc.",
+      "album_id": "0vshXZYhBkbIoqxyC2fXcF",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 137706,
+      "isrc": "GBAMC9000001",
+      "spotify_url": "https://open.spotify.com/track/57jNlMob42pJrsKGorpdiY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27375e6375e11550746705a9645",
+        "https://i.scdn.co/image/ab67616d00001e0275e6375e11550746705a9645",
+        "https://i.scdn.co/image/ab67616d0000485175e6375e11550746705a9645"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4LF6t8X2xhI8ll7wW8h9hK",
+      "type": "track",
+      "title": "Un anno d' amore",
+      "artists": [
+        "AFA (Acid Folk Alleanza)"
+      ],
+      "artist_ids": [
+        "5ftDMFvLB67mT0CTiT0wBH"
+      ],
+      "album": "Fumana Mandala",
+      "album_id": "1KVaX9F2zosZGrAiNgGUhY",
+      "album_release_date": "1994",
+      "duration_ms": 237506,
+      "isrc": "ITP912116104",
+      "spotify_url": "https://open.spotify.com/track/4LF6t8X2xhI8ll7wW8h9hK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358c3e2313236a7a4c72ff8b5",
+        "https://i.scdn.co/image/ab67616d00001e0258c3e2313236a7a4c72ff8b5",
+        "https://i.scdn.co/image/ab67616d0000485158c3e2313236a7a4c72ff8b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "34tYgJ1vX0sRpjm4teNWVe",
+      "type": "track",
+      "title": "Imagine",
+      "artists": [
+        "A Perfect Circle"
+      ],
+      "artist_ids": [
+        "4DFhHyjvGYa9wxdHUjtDkc"
+      ],
+      "album": "eMOTIVe",
+      "album_id": "2UAin9VEGxiZRfe9Q7SKg4",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 288000,
+      "isrc": "USVI20400534",
+      "spotify_url": "https://open.spotify.com/track/34tYgJ1vX0sRpjm4teNWVe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b899c5d781cdb8bd0788b27f",
+        "https://i.scdn.co/image/ab67616d00001e02b899c5d781cdb8bd0788b27f",
+        "https://i.scdn.co/image/ab67616d00004851b899c5d781cdb8bd0788b27f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5XkXDlephcRzXRa28QKi2A",
+      "type": "track",
+      "title": "Solo tu (feat. La Pina, Otierre)",
+      "artists": [
+        "Antonella Ruggiero",
+        "La Pina",
+        "Otierre"
+      ],
+      "artist_ids": [
+        "7xELwlmfwkTUMKJNSxN5To",
+        "4rYRulP5rzQM1rzPXkW4Um",
+        "7jjy5J6t0Yz7RnvqBSpkeQ"
+      ],
+      "album": "Registrazioni moderne",
+      "album_id": "3vcRCwOvA3vh1p3g3XaVme",
+      "album_release_date": "1997-01-01",
+      "duration_ms": 262893,
+      "isrc": "ITC850300042",
+      "spotify_url": "https://open.spotify.com/track/5XkXDlephcRzXRa28QKi2A",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273491453ae02f2de551602c5f0",
+        "https://i.scdn.co/image/ab67616d00001e02491453ae02f2de551602c5f0",
+        "https://i.scdn.co/image/ab67616d00004851491453ae02f2de551602c5f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "67rN4zyjVmZAjTVJYP2Rpy",
+      "type": "track",
+      "title": "Astronomy Domine",
+      "artists": [
+        "Voivod"
+      ],
+      "artist_ids": [
+        "0lFiKrJUofJpnrAJnMsnQ3"
+      ],
+      "album": "The Best of Voivod",
+      "album_id": "1ojQZnuPTfQQifvr4pWPVo",
+      "album_release_date": "1992-01-01",
+      "duration_ms": 330306,
+      "isrc": "GBAJE8900166",
+      "spotify_url": "https://open.spotify.com/track/67rN4zyjVmZAjTVJYP2Rpy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce54790b2f5bb5906a0da161",
+        "https://i.scdn.co/image/ab67616d00001e02ce54790b2f5bb5906a0da161",
+        "https://i.scdn.co/image/ab67616d00004851ce54790b2f5bb5906a0da161"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "30crliFrvglmOxm81twQGH",
+      "type": "track",
+      "title": "... e la luna bussò - Live a Firenze",
+      "artists": [
+        "La rappresentante di lista"
+      ],
+      "artist_ids": [
+        "0YmQyGKpZgGSDxsC8iEGQU"
+      ],
+      "album": "Bu Bu Sad (Deluxe Version)",
+      "album_id": "23U5iiJGddYXRRznyr62lL",
+      "album_release_date": "2018-01-12",
+      "duration_ms": 295226,
+      "isrc": "ITT741700199",
+      "spotify_url": "https://open.spotify.com/track/30crliFrvglmOxm81twQGH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a8ef1bc986b6fe85598715a",
+        "https://i.scdn.co/image/ab67616d00001e028a8ef1bc986b6fe85598715a",
+        "https://i.scdn.co/image/ab67616d000048518a8ef1bc986b6fe85598715a"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6KQk6Ls0VfCJZVF8PWfMb4",
+      "type": "track",
+      "title": "Ciucculatina d' 'a ferrovia",
+      "artists": [
+        "Almamegretta"
+      ],
+      "artist_ids": [
+        "7qE9giF76uQ8UcFwlZhiP6"
+      ],
+      "album": "Ennenne",
+      "album_id": "0Rjx2QrtCjHA7iKur5yD3X",
+      "album_release_date": "2016-05-06",
+      "duration_ms": 246548,
+      "isrc": "ITL061600002",
+      "spotify_url": "https://open.spotify.com/track/6KQk6Ls0VfCJZVF8PWfMb4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27360d847df9b387c2b29dfb938",
+        "https://i.scdn.co/image/ab67616d00001e0260d847df9b387c2b29dfb938",
+        "https://i.scdn.co/image/ab67616d0000485160d847df9b387c2b29dfb938"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "0Q7Rnv5tjcdUSoEexhLiKR",
+      "type": "track",
+      "title": "Purple Haze",
+      "artists": [
+        "Casino Royale"
+      ],
+      "artist_ids": [
+        "1OavCVgu5jGDNw4YVNkfgK"
+      ],
+      "album": "Dainamaita",
+      "album_id": "7bm0U8AypRzeM5a8zY8CY3",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 231040,
+      "isrc": "IT7009300990",
+      "spotify_url": "https://open.spotify.com/track/0Q7Rnv5tjcdUSoEexhLiKR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5adb3991035bf13ceff128c",
+        "https://i.scdn.co/image/ab67616d00001e02c5adb3991035bf13ceff128c",
+        "https://i.scdn.co/image/ab67616d00004851c5adb3991035bf13ceff128c"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3eCt53HhMSlZ4GsLDsXLtj",
+      "type": "track",
+      "title": "What a Wonderful World",
+      "artists": [
+        "Nick Cave",
+        "Shane MacGowan"
+      ],
+      "artist_ids": [
+        "1RM5gp0RFfjpJhCYFPB30p",
+        "68lZHeroea1NAuEDsfBUjv"
+      ],
+      "album": "What a Wonderful World",
+      "album_id": "3rA0AgA7xCbNj4c7NWU5EH",
+      "album_release_date": "1992",
+      "duration_ms": 183040,
+      "isrc": "GBAJH0403108",
+      "spotify_url": "https://open.spotify.com/track/3eCt53HhMSlZ4GsLDsXLtj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307318f472910f6d30cda8f30",
+        "https://i.scdn.co/image/ab67616d00001e0207318f472910f6d30cda8f30",
+        "https://i.scdn.co/image/ab67616d0000485107318f472910f6d30cda8f30"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0lsvwpbPqT4RgXWyKq0SAz",
+      "type": "track",
+      "title": "Mio Fratello È Figlio Unico - 1995 Version",
+      "artists": [
+        "Afterhours"
+      ],
+      "artist_ids": [
+        "4LAGemASxODFta2tWSAucy"
+      ],
+      "album": "Germi",
+      "album_id": "6POJyzqyo63wvI8P8Wnr8h",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 249685,
+      "isrc": "ITC530400248",
+      "spotify_url": "https://open.spotify.com/track/0lsvwpbPqT4RgXWyKq0SAz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef2872d70e42669a1e5f2182",
+        "https://i.scdn.co/image/ab67616d00001e02ef2872d70e42669a1e5f2182",
+        "https://i.scdn.co/image/ab67616d00004851ef2872d70e42669a1e5f2182"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "6gKfzxltPiixAmKJXYwOC2",
+      "type": "track",
+      "title": "Suprema",
+      "artists": [
+        "Edda"
+      ],
+      "artist_ids": [
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "In orbita",
+      "album_id": "4OSnZOd8fmFwkqPWaF8mFt",
+      "album_release_date": "2010-09-11",
+      "duration_ms": 192280,
+      "isrc": "ITR141000501",
+      "spotify_url": "https://open.spotify.com/track/6gKfzxltPiixAmKJXYwOC2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734fea1f2dffa000e322229373",
+        "https://i.scdn.co/image/ab67616d00001e024fea1f2dffa000e322229373",
+        "https://i.scdn.co/image/ab67616d000048514fea1f2dffa000e322229373"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2YrwSskWmpYuS8ql61M13K",
+      "type": "track",
+      "title": "New York",
+      "artists": [
+        "Cat Power"
+      ],
+      "artist_ids": [
+        "6G7OerKc3eBO9sVkRNopFC"
+      ],
+      "album": "Jukebox",
+      "album_id": "4bg645KAAKGJKBYLSPxD5u",
+      "album_release_date": "2008-01-21",
+      "duration_ms": 121106,
+      "isrc": "USMTD0875401",
+      "spotify_url": "https://open.spotify.com/track/2YrwSskWmpYuS8ql61M13K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a465dbc8f9f6cfaf44ee5121",
+        "https://i.scdn.co/image/ab67616d00001e02a465dbc8f9f6cfaf44ee5121",
+        "https://i.scdn.co/image/ab67616d00004851a465dbc8f9f6cfaf44ee5121"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "2jgMUfcjg368jyyfe52QNU",
+      "type": "track",
+      "title": "L'Avvelenata",
+      "artists": [
+        "Luca Carboni"
+      ],
+      "artist_ids": [
+        "1wmD3O9TEeshZVuFVgpm0g"
+      ],
+      "album": "Musiche Ribelli",
+      "album_id": "60qdKorxTfIoJcvMspV6Qx",
+      "album_release_date": "2009-01-19",
+      "duration_ms": 312613,
+      "isrc": "ITB000800563",
+      "spotify_url": "https://open.spotify.com/track/2jgMUfcjg368jyyfe52QNU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a294dab2dd5b0fd589fcf3af",
+        "https://i.scdn.co/image/ab67616d00001e02a294dab2dd5b0fd589fcf3af",
+        "https://i.scdn.co/image/ab67616d00004851a294dab2dd5b0fd589fcf3af"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "4cODEKlEQNZ37uTxa8fPf0",
+      "type": "track",
+      "title": "Annarella",
+      "artists": [
+        "La Crus"
+      ],
+      "artist_ids": [
+        "2PIRpZUtTmB8NrUia24LS1"
+      ],
+      "album": "Crocevia",
+      "album_id": "76sG0xzD4YJ17uHmzj8q0H",
+      "album_release_date": "2001-01-20",
+      "duration_ms": 262960,
+      "isrc": "ITQ000100071",
+      "spotify_url": "https://open.spotify.com/track/4cODEKlEQNZ37uTxa8fPf0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273075b36bab8cf0216b3d78618",
+        "https://i.scdn.co/image/ab67616d00001e02075b36bab8cf0216b3d78618",
+        "https://i.scdn.co/image/ab67616d00004851075b36bab8cf0216b3d78618"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "4jEHT9DFLLIUydNMhOyRJH",
+      "type": "track",
+      "title": "Ricominciamo",
+      "artists": [
+        "Après La Classe"
+      ],
+      "artist_ids": [
+        "6ajCRFex2sP3I71JIHxwSZ"
+      ],
+      "album": "Apres la Classe",
+      "album_id": "3qALww00lpufeMEcN52Kf1",
+      "album_release_date": "2013-12-16",
+      "duration_ms": 196205,
+      "isrc": "ITE010208185",
+      "spotify_url": "https://open.spotify.com/track/4jEHT9DFLLIUydNMhOyRJH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734596ecd4d1da80d10f3cb98f",
+        "https://i.scdn.co/image/ab67616d00001e024596ecd4d1da80d10f3cb98f",
+        "https://i.scdn.co/image/ab67616d000048514596ecd4d1da80d10f3cb98f"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3qVMtCTsmeSUiXuhrTPweZ",
+      "type": "track",
+      "title": "Tremarella",
+      "artists": [
+        "Persiana Jones"
+      ],
+      "artist_ids": [
+        "6zHAXTwmXvfEtYQoewnfSJ"
+      ],
+      "album": "Puerto hurraco",
+      "album_id": "7wXHGLSCYy566j7revG6R0",
+      "album_release_date": "1999-04-10",
+      "duration_ms": 161226,
+      "isrc": "FR6V80703032",
+      "spotify_url": "https://open.spotify.com/track/3qVMtCTsmeSUiXuhrTPweZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c861226684dfa81348faa263",
+        "https://i.scdn.co/image/ab67616d00001e02c861226684dfa81348faa263",
+        "https://i.scdn.co/image/ab67616d00004851c861226684dfa81348faa263"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6oxFvSO7tdiXui5RfvDFz0",
+      "type": "track",
+      "title": "Fortunello - Live",
+      "artists": [
+        "Tre Allegri Ragazzi Morti"
+      ],
+      "artist_ids": [
+        "6jKqcDpxUSl4gbjgc97L22"
+      ],
+      "album": "Piccolo intervento a vivo",
+      "album_id": "2Gl08xi6O01oorZQtVJdGT",
+      "album_release_date": "1997-05-12",
+      "duration_ms": 139706,
+      "isrc": "ITB009900477",
+      "spotify_url": "https://open.spotify.com/track/6oxFvSO7tdiXui5RfvDFz0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27349e980498cd7d9bd9799470a",
+        "https://i.scdn.co/image/ab67616d00001e0249e980498cd7d9bd9799470a",
+        "https://i.scdn.co/image/ab67616d0000485149e980498cd7d9bd9799470a"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "6HiBxzZw9Bwi36iZzNBMwB",
+      "type": "track",
+      "title": "Close to Me",
+      "artists": [
+        "The Get Up Kids"
+      ],
+      "artist_ids": [
+        "54Bjxn26WsjfslQbNVtSCm"
+      ],
+      "album": "Eudora",
+      "album_id": "57igukfQsNVctm8u1QQSm6",
+      "album_release_date": "2001",
+      "duration_ms": 204506,
+      "isrc": "USVR90335704",
+      "spotify_url": "https://open.spotify.com/track/6HiBxzZw9Bwi36iZzNBMwB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b01112bb8632b3248d8d466",
+        "https://i.scdn.co/image/ab67616d00001e021b01112bb8632b3248d8d466",
+        "https://i.scdn.co/image/ab67616d000048511b01112bb8632b3248d8d466"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "2zHjTE7Kk2aTJuOEtvG03M",
+      "type": "track",
+      "title": "Magic Moments",
+      "artists": [
+        "Snuff"
+      ],
+      "artist_ids": [
+        "39Yw8FPJXDJyf5L4vK7TD3"
+      ],
+      "album": "Potatoes and Melons Wholesale Prices Straight from the Lock Up",
+      "album_id": "4kpyvtSLaC2SbBmtJPYIXw",
+      "album_release_date": "1997",
+      "duration_ms": 138626,
+      "isrc": "USFW40455608",
+      "spotify_url": "https://open.spotify.com/track/2zHjTE7Kk2aTJuOEtvG03M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e88d247ae2736b909330b6ea",
+        "https://i.scdn.co/image/ab67616d00001e02e88d247ae2736b909330b6ea",
+        "https://i.scdn.co/image/ab67616d00004851e88d247ae2736b909330b6ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "0PVFwPyQb7DcMJddjqfBzS",
+      "type": "track",
+      "title": "Mondo di uomini",
+      "artists": [
+        "Lucio Dalla",
+        "Gli Idoli"
+      ],
+      "artist_ids": [
+        "25MkkfEousyfp2eyh38FUl",
+        "4PBLJt7GLFFprBSAlQvs3X"
+      ],
+      "album": "1999",
+      "album_id": "20mozbRTKAIMLJGj0VInmw",
+      "album_release_date": "1966-09-18",
+      "duration_ms": 179384,
+      "isrc": "ITB006600795",
+      "spotify_url": "https://open.spotify.com/track/0PVFwPyQb7DcMJddjqfBzS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a7a1dfcfe3ff17d48e35491e",
+        "https://i.scdn.co/image/ab67616d00001e02a7a1dfcfe3ff17d48e35491e",
+        "https://i.scdn.co/image/ab67616d00004851a7a1dfcfe3ff17d48e35491e"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "2GmGhlswu1o7UaV5ZSnJs2",
+      "type": "track",
+      "title": "Almeno tu nell'universo",
+      "artists": [
+        "Vieri Mura"
+      ],
+      "artist_ids": [
+        "3Ywlz2xGupf3tXgLB9oJTL"
+      ],
+      "album": "Almeno tu nell'universo",
+      "album_id": "5764B8wXohvQ454au4LH7x",
+      "album_release_date": "2021-06-03",
+      "duration_ms": 279756,
+      "isrc": "ITFBO2100132",
+      "spotify_url": "https://open.spotify.com/track/2GmGhlswu1o7UaV5ZSnJs2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b05d99dc315e4d3d0310cbb",
+        "https://i.scdn.co/image/ab67616d00001e021b05d99dc315e4d3d0310cbb",
+        "https://i.scdn.co/image/ab67616d000048511b05d99dc315e4d3d0310cbb"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "52wSefLBab5sNljbYjDpdJ",
+      "type": "track",
+      "title": "Sad But True",
+      "artists": [
+        "St. Vincent"
+      ],
+      "artist_ids": [
+        "7bcbShaqKdcyjnmv4Ix8j6"
+      ],
+      "album": "Sad But True",
+      "album_id": "2vBkKankElc4Di5CNlkina",
+      "album_release_date": "2021-06-29",
+      "duration_ms": 252453,
+      "isrc": "QMKHM2100012",
+      "spotify_url": "https://open.spotify.com/track/52wSefLBab5sNljbYjDpdJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27310ddd0f78dc18f2b6c6af33a",
+        "https://i.scdn.co/image/ab67616d00001e0210ddd0f78dc18f2b6c6af33a",
+        "https://i.scdn.co/image/ab67616d0000485110ddd0f78dc18f2b6c6af33a"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "4C6cXiGG6tmbT6f7c5LeG4",
+      "type": "track",
+      "title": "Un Giorno Dopo L'altro",
+      "artists": [
+        "Steven Brown"
+      ],
+      "artist_ids": [
+        "2szO9JwHaj3hOnNVTUdqXL"
+      ],
+      "album": "Brown Plays Tenco",
+      "album_id": "6nA1xKcVZaUsgYZRxLlnph",
+      "album_release_date": "1988",
+      "duration_ms": 195506,
+      "isrc": "GBHBR0402737",
+      "spotify_url": "https://open.spotify.com/track/4C6cXiGG6tmbT6f7c5LeG4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273332f2585a766769ff938434e",
+        "https://i.scdn.co/image/ab67616d00001e02332f2585a766769ff938434e",
+        "https://i.scdn.co/image/ab67616d00004851332f2585a766769ff938434e"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "7G0QHQz1uQc9GottVWvLEq",
+      "type": "track",
+      "title": "Nella mia ora di libertà (feat. Mauro Pagani)",
+      "artists": [
+        "Giovanni Truppi",
+        "Vinicio Capossela",
+        "Mauro Pagani"
+      ],
+      "artist_ids": [
+        "6qSYb2AiQlXlAoa50vLx5m",
+        "6FlxhoUGATC40TALMesaFM",
+        "3Otp9pyjCc9InSF7uDCGIG"
+      ],
+      "album": "Nella mia ora di libertà (feat. Mauro Pagani)",
+      "album_id": "0NTAHUFfFM1gjCKc2ZiiBD",
+      "album_release_date": "2022-03-25",
+      "duration_ms": 286310,
+      "isrc": "ITUM72200436",
+      "spotify_url": "https://open.spotify.com/track/7G0QHQz1uQc9GottVWvLEq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a734f22f4a0fc8c092029e4a",
+        "https://i.scdn.co/image/ab67616d00001e02a734f22f4a0fc8c092029e4a",
+        "https://i.scdn.co/image/ab67616d00004851a734f22f4a0fc8c092029e4a"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "7nc4ACL9JICNzgDb0xRSAI",
+      "type": "track",
+      "title": "Lieve",
+      "artists": [
+        "C.S.I."
+      ],
+      "artist_ids": [
+        "64AqIy8bl79mftwUhh6TOh"
+      ],
+      "album": "In Quiete",
+      "album_id": "04ffKD80RJCjVl9lXFMeTG",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 254906,
+      "isrc": "IT7009405520",
+      "spotify_url": "https://open.spotify.com/track/7nc4ACL9JICNzgDb0xRSAI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d84897ba0f160121c27b702b",
+        "https://i.scdn.co/image/ab67616d00001e02d84897ba0f160121c27b702b",
+        "https://i.scdn.co/image/ab67616d00004851d84897ba0f160121c27b702b"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "2vCnEuoc65PXAdx33Y7syW",
+      "type": "track",
+      "title": "War Pigs",
+      "artists": [
+        "Faith No More"
+      ],
+      "artist_ids": [
+        "6GbCJZrI318Ybm8mY36Of5"
+      ],
+      "album": "The Real Thing",
+      "album_id": "6LEP3L94jnkqjOxYJWPRP0",
+      "album_release_date": "1989",
+      "duration_ms": 465933,
+      "isrc": "GBANC8900011",
+      "spotify_url": "https://open.spotify.com/track/2vCnEuoc65PXAdx33Y7syW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e1a41002936068fc845d3518",
+        "https://i.scdn.co/image/ab67616d00001e02e1a41002936068fc845d3518",
+        "https://i.scdn.co/image/ab67616d00004851e1a41002936068fc845d3518"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "5arVt2Wg0zbiWwAOZef2Nl",
+      "type": "track",
+      "title": "Higher Ground - Remastered 2003",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ],
+      "artist_ids": [
+        "0L8ExT028jH3ddEcZwqJJ5"
+      ],
+      "album": "Mother's Milk",
+      "album_id": "1oOkcBu5bgkUzZTvKD1m8z",
+      "album_release_date": "1989-08-16",
+      "duration_ms": 202053,
+      "isrc": "USEM30200310",
+      "spotify_url": "https://open.spotify.com/track/5arVt2Wg0zbiWwAOZef2Nl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379ac84696fa8624e97684d27",
+        "https://i.scdn.co/image/ab67616d00001e0279ac84696fa8624e97684d27",
+        "https://i.scdn.co/image/ab67616d0000485179ac84696fa8624e97684d27"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "4BUZp1Eh00MfKNzQEHzZhE",
+      "type": "track",
+      "title": "Sfida Segreta",
+      "artists": [
+        "Deda"
+      ],
+      "artist_ids": [
+        "4KN711o3mFp6SBoV6ApRmG"
+      ],
+      "album": "Il Campo Dei Miracoli (Selected Beats From The Playground)",
+      "album_id": "5YR99PB6EFGjzr2CeYaMMK",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 99397,
+      "isrc": "CBEYJ2569521",
+      "spotify_url": "https://open.spotify.com/track/4BUZp1Eh00MfKNzQEHzZhE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e148108c46a814979cd34c2e",
+        "https://i.scdn.co/image/ab67616d00001e02e148108c46a814979cd34c2e",
+        "https://i.scdn.co/image/ab67616d00004851e148108c46a814979cd34c2e"
+      ],
+      "local": false
+    }
+  ]
+}

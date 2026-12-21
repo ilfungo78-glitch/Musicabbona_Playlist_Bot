@@ -1,0 +1,141 @@
+{
+  "spotify_id": "4BaFYmPksJFbbuJUBHTZRv",
+  "name": "Deriva 020",
+  "description": "A cura di Ambrogio Isgrò",
+  "spotify_url": "https://open.spotify.com/playlist/4BaFYmPksJFbbuJUBHTZRv",
+  "snapshot_id": "AAAABw90rncdqkv1dSOKteTK9rWNlKWm",
+  "detected_at": "2026-12-18T01:48:45+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "black metal",
+    "metal",
+    "symphonic black metal",
+    "avant-garde metal",
+    "blackgaze",
+    "death metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0W63vJMtG7Q9V51GuOfnVx",
+      "type": "track",
+      "title": "To Feel Something",
+      "artists": [
+        "Converge"
+      ],
+      "artist_ids": [
+        "7kHzfxMLtVHHb523s43rY1"
+      ],
+      "album": "Love Is Not Enough",
+      "album_id": "1ZiHuZUECf9saUhmv8vYxm",
+      "album_release_date": "2026-02-13",
+      "duration_ms": 118830,
+      "isrc": "USEP42542004",
+      "spotify_url": "https://open.spotify.com/track/0W63vJMtG7Q9V51GuOfnVx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734576b3c0d15b1200011f1dea",
+        "https://i.scdn.co/image/ab67616d00001e024576b3c0d15b1200011f1dea",
+        "https://i.scdn.co/image/ab67616d000048514576b3c0d15b1200011f1dea"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "29Uss2uPm7lOeKzoLyQXQ6",
+      "type": "track",
+      "title": "The Fever Mask",
+      "artists": [
+        "At The Gates"
+      ],
+      "artist_ids": [
+        "6YXarbjg36ODFPez0PnOlD"
+      ],
+      "album": "The Fever Mask",
+      "album_id": "1Yi8lPwz7yfCwiZdjI29UE",
+      "album_release_date": "2026-02-20",
+      "duration_ms": 192586,
+      "isrc": "GBDHC2555401",
+      "spotify_url": "https://open.spotify.com/track/29Uss2uPm7lOeKzoLyQXQ6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c1272a7e0647958947d9e0c7",
+        "https://i.scdn.co/image/ab67616d00001e02c1272a7e0647958947d9e0c7",
+        "https://i.scdn.co/image/ab67616d00004851c1272a7e0647958947d9e0c7"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6jktDn8FWSACeZg6AVRgnQ",
+      "type": "track",
+      "title": "Förnyelse i Tre Akter",
+      "artists": [
+        "...And Oceans"
+      ],
+      "artist_ids": [
+        "0rWmH68lIyVOGYhhvayFzu"
+      ],
+      "album": "Förnyelse i Tre Akter",
+      "album_id": "4rbF1bPFqfVxLUlCwK81eC",
+      "album_release_date": "2025-04-24",
+      "duration_ms": 306986,
+      "isrc": "FR33T2485402",
+      "spotify_url": "https://open.spotify.com/track/6jktDn8FWSACeZg6AVRgnQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273efe90a7439a4846b2eb995b3",
+        "https://i.scdn.co/image/ab67616d00001e02efe90a7439a4846b2eb995b3",
+        "https://i.scdn.co/image/ab67616d00004851efe90a7439a4846b2eb995b3"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3iFrdRxudq9yD029Q9XOat",
+      "type": "track",
+      "title": "My Garden",
+      "artists": [
+        "Agriculture"
+      ],
+      "artist_ids": [
+        "23Skjj6LyKEVkNIUFrLBUY"
+      ],
+      "album": "The Spiritual Sound",
+      "album_id": "4HxzA7GFGtbcLiCNNd4AmZ",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 312786,
+      "isrc": "USA2Z2500533",
+      "spotify_url": "https://open.spotify.com/track/3iFrdRxudq9yD029Q9XOat",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d38a0a224bfdbf456ce443d",
+        "https://i.scdn.co/image/ab67616d00001e025d38a0a224bfdbf456ce443d",
+        "https://i.scdn.co/image/ab67616d000048515d38a0a224bfdbf456ce443d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1VcnUZSZeZQ3xN6xcFPCs7",
+      "type": "track",
+      "title": "まもなくみんないなくなる",
+      "artists": [
+        "Shining",
+        "Sigh"
+      ],
+      "artist_ids": [
+        "7wqTItc5qEyIwWw5ksN1Ya",
+        "4VUguuy2qoVGDMwH1tL7Qr"
+      ],
+      "album": "まもなくみんないなくなる",
+      "album_id": "4zTdvbDgMLmY5W3Bpqlr2O",
+      "album_release_date": "2025-11-21",
+      "duration_ms": 600930,
+      "isrc": "QMFMF2591247",
+      "spotify_url": "https://open.spotify.com/track/1VcnUZSZeZQ3xN6xcFPCs7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734008a5ea547afd7705e04fc4",
+        "https://i.scdn.co/image/ab67616d00001e024008a5ea547afd7705e04fc4",
+        "https://i.scdn.co/image/ab67616d000048514008a5ea547afd7705e04fc4"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "spotify_id": "1UFUz6QTazwKTRznMJdlQy",
+  "name": "Deriva 046",
+  "description": "Playlist dedicata ai Sepultura post Max Cavalera, selezione a cura di Ambrogio Isgrò. ",
+  "spotify_url": "https://open.spotify.com/playlist/1UFUz6QTazwKTRznMJdlQy",
+  "snapshot_id": "AAAAP7INIdVytI1iIn0gXvETdcmfUQkg",
+  "detected_at": "2026-12-18T01:40:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative metal",
+    "death metal",
+    "groove metal",
+    "heavy metal",
+    "metal",
+    "thrash metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4sNPIf8I1vk8f6zB0NwUAz",
+      "type": "track",
+      "title": "All Souls Rising",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "The Cloud Of Unknowing",
+      "album_id": "0WFz9rFwPbjU8omow6P8yQ",
+      "album_release_date": "2026-04-24",
+      "duration_ms": 215680,
+      "isrc": "QMEU31920136",
+      "spotify_url": "https://open.spotify.com/track/4sNPIf8I1vk8f6zB0NwUAz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c40cd9b3962e37d72567ce5",
+        "https://i.scdn.co/image/ab67616d00001e020c40cd9b3962e37d72567ce5",
+        "https://i.scdn.co/image/ab67616d000048510c40cd9b3962e37d72567ce5"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3cjccNgVshEnpi9IhGeupg",
+      "type": "track",
+      "title": "Agony of Defeat",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Quadra",
+      "album_id": "0tcLKzf5Rudm66ApoNKpGm",
+      "album_release_date": "2020-02-07",
+      "duration_ms": 351765,
+      "isrc": "QMEU31920134",
+      "spotify_url": "https://open.spotify.com/track/3cjccNgVshEnpi9IhGeupg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cad6c6ae7cae0397e13a8a34",
+        "https://i.scdn.co/image/ab67616d00001e02cad6c6ae7cae0397e13a8a34",
+        "https://i.scdn.co/image/ab67616d00004851cad6c6ae7cae0397e13a8a34"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0vA5x2ZUDUJJTdVrRwN0x1",
+      "type": "track",
+      "title": "Phantom Self",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Machine Messiah",
+      "album_id": "2gS1k06FUlRRmi86OvUYi2",
+      "album_release_date": "2017-01-13",
+      "duration_ms": 330173,
+      "isrc": "DED831601370",
+      "spotify_url": "https://open.spotify.com/track/0vA5x2ZUDUJJTdVrRwN0x1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27386ebe7b17e3b886805790415",
+        "https://i.scdn.co/image/ab67616d00001e0286ebe7b17e3b886805790415",
+        "https://i.scdn.co/image/ab67616d0000485186ebe7b17e3b886805790415"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4gD6xBV4oAdiRKDfcDbfQS",
+      "type": "track",
+      "title": "Grief",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "The Mediator Between Head and Hands Must Be the Heart",
+      "album_id": "1Ca4KUdT9FA0eDfw7QeqPj",
+      "album_release_date": "2013-10-25",
+      "duration_ms": 334960,
+      "isrc": "DED831300527",
+      "spotify_url": "https://open.spotify.com/track/4gD6xBV4oAdiRKDfcDbfQS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735312eefc3de49111a5e1662a",
+        "https://i.scdn.co/image/ab67616d00001e025312eefc3de49111a5e1662a",
+        "https://i.scdn.co/image/ab67616d000048515312eefc3de49111a5e1662a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6CwJ320RWVmnWvSvqztwFJ",
+      "type": "track",
+      "title": "Kairos",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Kairos",
+      "album_id": "1zZ2mFxHHq3JRtW6Mzuhht",
+      "album_release_date": "2011-06-24",
+      "duration_ms": 214666,
+      "isrc": "DED831100240",
+      "spotify_url": "https://open.spotify.com/track/6CwJ320RWVmnWvSvqztwFJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e45315590609aff23517aa3",
+        "https://i.scdn.co/image/ab67616d00001e025e45315590609aff23517aa3",
+        "https://i.scdn.co/image/ab67616d000048515e45315590609aff23517aa3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0S1iQ41X1CJoU7TnKUL2MI",
+      "type": "track",
+      "title": "We've Lost You! - 2021 Remaster",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "A-Lex (2021 Remaster)",
+      "album_id": "0m51obRBsmlIzG5chjTX4Y",
+      "album_release_date": "2009-01-23",
+      "duration_ms": 253986,
+      "isrc": "GB5KW2100678",
+      "spotify_url": "https://open.spotify.com/track/0S1iQ41X1CJoU7TnKUL2MI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733373597cf319563299b723ee",
+        "https://i.scdn.co/image/ab67616d00001e023373597cf319563299b723ee",
+        "https://i.scdn.co/image/ab67616d000048513373597cf319563299b723ee"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "78Cpj0wVqM2Q0mIKCmHPU3",
+      "type": "track",
+      "title": "Ostia - 2021 Remaster",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Dante XXI (2021 Remaster)",
+      "album_id": "7rX8txeF5YyFsCbDvUxU3R",
+      "album_release_date": "2006-03-14",
+      "duration_ms": 186586,
+      "isrc": "GB5KW2100667",
+      "spotify_url": "https://open.spotify.com/track/78Cpj0wVqM2Q0mIKCmHPU3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa2aa20171610b9bf70ff60b",
+        "https://i.scdn.co/image/ab67616d00001e02fa2aa20171610b9bf70ff60b",
+        "https://i.scdn.co/image/ab67616d00004851fa2aa20171610b9bf70ff60b"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3RqaM4G2ZRi6YVr7PuzAwr",
+      "type": "track",
+      "title": "Apes of God",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Roorback",
+      "album_id": "1SyZDnh71TiX8SX4oWxV1P",
+      "album_release_date": "2003-05-12",
+      "duration_ms": 216000,
+      "isrc": "DEA450301840",
+      "spotify_url": "https://open.spotify.com/track/3RqaM4G2ZRi6YVr7PuzAwr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355a0dfc2da8980e3c86a3835",
+        "https://i.scdn.co/image/ab67616d00001e0255a0dfc2da8980e3c86a3835",
+        "https://i.scdn.co/image/ab67616d0000485155a0dfc2da8980e3c86a3835"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "1eK4HatSHryxj4hPE4mhyV",
+      "type": "track",
+      "title": "Sepulnation",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Nation",
+      "album_id": "3YSTmmDb34Ste29AZxDnEo",
+      "album_release_date": "2001-03-20",
+      "duration_ms": 260360,
+      "isrc": "NLA320019352",
+      "spotify_url": "https://open.spotify.com/track/1eK4HatSHryxj4hPE4mhyV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d9079463b5b08ea4eb74a13a",
+        "https://i.scdn.co/image/ab67616d00001e02d9079463b5b08ea4eb74a13a",
+        "https://i.scdn.co/image/ab67616d00004851d9079463b5b08ea4eb74a13a"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "3AgqjhnDYXTuvTjmNuPDb3",
+      "type": "track",
+      "title": "Kamaitachi",
+      "artists": [
+        "Sepultura"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4"
+      ],
+      "album": "Against",
+      "album_id": "5FPGRBTLFa58YLTKhTzSrT",
+      "album_release_date": "1998-10-06",
+      "duration_ms": 183266,
+      "isrc": "NLA329880448",
+      "spotify_url": "https://open.spotify.com/track/3AgqjhnDYXTuvTjmNuPDb3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dd3ecfe9911397496ce6f54",
+        "https://i.scdn.co/image/ab67616d00001e020dd3ecfe9911397496ce6f54",
+        "https://i.scdn.co/image/ab67616d000048510dd3ecfe9911397496ce6f54"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2Fc08mbvOuu07DuXpnFWDv",
+      "type": "track",
+      "title": "Ratamahatta",
+      "artists": [
+        "Sepultura",
+        "Charles Gavin",
+        "João Barone"
+      ],
+      "artist_ids": [
+        "6JW8wliOEwaDZ231ZY7cf4",
+        "3h3XhbyVcHvXLvHUmb0LWC",
+        "5LBuIMCdplU77Inba9Woiv"
+      ],
+      "album": "Sepulquarta",
+      "album_id": "3p9xh35Qupdic1CREgJUIz",
+      "album_release_date": "2021-08-13",
+      "duration_ms": 252981,
+      "isrc": "QMEU32101381",
+      "spotify_url": "https://open.spotify.com/track/2Fc08mbvOuu07DuXpnFWDv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730deee5bb285f26bf9a738a84",
+        "https://i.scdn.co/image/ab67616d00001e020deee5bb285f26bf9a738a84",
+        "https://i.scdn.co/image/ab67616d000048510deee5bb285f26bf9a738a84"
+      ],
+      "local": false
+    }
+  ]
+}

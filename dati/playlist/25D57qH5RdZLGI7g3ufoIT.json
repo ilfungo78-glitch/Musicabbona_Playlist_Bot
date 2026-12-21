@@ -1,0 +1,187 @@
+{
+  "spotify_id": "25D57qH5RdZLGI7g3ufoIT",
+  "name": "Musicabbona - 7 x 7 - 2025/11/14",
+  "description": "&quot;Si sta&quot; a cura di Nico Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/25D57qH5RdZLGI7g3ufoIT",
+  "snapshot_id": "AAAAC/1UrJDsg/QZdpY4qzqV6VNMS+QH",
+  "detected_at": "2026-12-18T01:16:46+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "rock",
+    "2020s",
+    "alternative hip hop",
+    "alternative rock",
+    "chamber pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1stoCuMxnyX9ITVze7RJvS",
+      "type": "track",
+      "title": "ko pausa",
+      "artists": [
+        "okgiorgio"
+      ],
+      "artist_ids": [
+        "3SAZh4k4iDPFngB60QKpxg"
+      ],
+      "album": "ko mixtape",
+      "album_id": "77sTewe6uhw0100rEFzEXl",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 119780,
+      "isrc": "QMFMF2523439",
+      "spotify_url": "https://open.spotify.com/track/1stoCuMxnyX9ITVze7RJvS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736765383df2b44fbba12ac47b",
+        "https://i.scdn.co/image/ab67616d00001e026765383df2b44fbba12ac47b",
+        "https://i.scdn.co/image/ab67616d000048516765383df2b44fbba12ac47b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "43qayJ9asLy7VPfLa0T9HB",
+      "type": "track",
+      "title": "Blight",
+      "artists": [
+        "The Antlers"
+      ],
+      "artist_ids": [
+        "5o8Wylae9k23IEJMIiwd8s"
+      ],
+      "album": "Blight",
+      "album_id": "3EB2zptsOWsdosVJ8e5qeF",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 310811,
+      "isrc": "GBKZV2500077",
+      "spotify_url": "https://open.spotify.com/track/43qayJ9asLy7VPfLa0T9HB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738b613f9a2578fad1dcce2871",
+        "https://i.scdn.co/image/ab67616d00001e028b613f9a2578fad1dcce2871",
+        "https://i.scdn.co/image/ab67616d000048518b613f9a2578fad1dcce2871"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0GJWABusDjCzEJ2mIVFCo3",
+      "type": "track",
+      "title": "Vertigini",
+      "artists": [
+        "Glauco"
+      ],
+      "artist_ids": [
+        "6zRPngg8Akh7YyNy18Pkm4"
+      ],
+      "album": "Gimmy Glauco",
+      "album_id": "6z9veasf20bXNzg65YHgsi",
+      "album_release_date": "2025-08-08",
+      "duration_ms": 163035,
+      "isrc": "GX5MY2512055",
+      "spotify_url": "https://open.spotify.com/track/0GJWABusDjCzEJ2mIVFCo3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e589a5ceb24b2090f1e3596a",
+        "https://i.scdn.co/image/ab67616d00001e02e589a5ceb24b2090f1e3596a",
+        "https://i.scdn.co/image/ab67616d00004851e589a5ceb24b2090f1e3596a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5C51DnKQWq5S1UP0rXQFNv",
+      "type": "track",
+      "title": "Planando sui raggi del sole",
+      "artists": [
+        "Andrea Laszlo De Simone"
+      ],
+      "artist_ids": [
+        "2InNZR52CaeutuA8BjbfSh"
+      ],
+      "album": "Una lunghissima ombra",
+      "album_id": "53VuM2XxkSpzalMQqmM7Jb",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 350000,
+      "isrc": "IT3GN2500094",
+      "spotify_url": "https://open.spotify.com/track/5C51DnKQWq5S1UP0rXQFNv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27333a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d00001e0233a391d19dae66d5f308e59b",
+        "https://i.scdn.co/image/ab67616d0000485133a391d19dae66d5f308e59b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2JvJESgCo3H8Efr8BjKK6h",
+      "type": "track",
+      "title": "Read My Mind",
+      "artists": [
+        "Other Lives"
+      ],
+      "artist_ids": [
+        "3bw0A7x5AgdJsK20ai5iS6"
+      ],
+      "album": "Volume V",
+      "album_id": "58aZ6oGgzF3bK68wCY8x9H",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 201266,
+      "isrc": "GBENL2504368",
+      "spotify_url": "https://open.spotify.com/track/2JvJESgCo3H8Efr8BjKK6h",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e0207444823bb09acb7efc19",
+        "https://i.scdn.co/image/ab67616d00001e02e0207444823bb09acb7efc19",
+        "https://i.scdn.co/image/ab67616d00004851e0207444823bb09acb7efc19"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0DCfl6gFLxauvEqniEUWZC",
+      "type": "track",
+      "title": "Come la musica elettronica",
+      "artists": [
+        "Caparezza"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB"
+      ],
+      "album": "Orbit Orbit",
+      "album_id": "2qtPd2WzqpICxTS6FfMgPp",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 254088,
+      "isrc": "ITDV92500240",
+      "spotify_url": "https://open.spotify.com/track/0DCfl6gFLxauvEqniEUWZC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f0aa33b2b0177eceaa9716b",
+        "https://i.scdn.co/image/ab67616d00001e029f0aa33b2b0177eceaa9716b",
+        "https://i.scdn.co/image/ab67616d000048519f0aa33b2b0177eceaa9716b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6MrLkXsMmHaYt680fhJUAq",
+      "type": "track",
+      "title": "12 to 12",
+      "artists": [
+        "sombr"
+      ],
+      "artist_ids": [
+        "4G9NDjRyZFDlJKMRL8hx3S"
+      ],
+      "album": "12 to 12",
+      "album_id": "2TrTb21wiXbwQohvN1UfFV",
+      "album_release_date": "2025-07-24",
+      "duration_ms": 242903,
+      "isrc": "USWB12502453",
+      "spotify_url": "https://open.spotify.com/track/6MrLkXsMmHaYt680fhJUAq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e3665d175bd9aadb15b08b2",
+        "https://i.scdn.co/image/ab67616d00001e026e3665d175bd9aadb15b08b2",
+        "https://i.scdn.co/image/ab67616d000048516e3665d175bd9aadb15b08b2"
+      ],
+      "local": false
+    }
+  ]
+}

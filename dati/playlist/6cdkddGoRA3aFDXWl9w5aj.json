@@ -1,0 +1,519 @@
+{
+  "spotify_id": "6cdkddGoRA3aFDXWl9w5aj",
+  "name": "Musicabbona 31 - Together as one",
+  "description": "tra collaborazioni e duetti un emozionante viaggio lungo venti canzoni",
+  "spotify_url": "https://open.spotify.com/playlist/6cdkddGoRA3aFDXWl9w5aj",
+  "snapshot_id": "AAAAG2BCk2BFvdA21hX4QgC53fUMgPvg",
+  "detected_at": "2026-12-18T00:57:35+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "soul",
+    "jazz",
+    "alternative hip hop",
+    "funk",
+    "hardcore hip hop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "667uaTTEGzwDzldU3OzIWG",
+      "type": "track",
+      "title": "Stay High - Childish Gambino Version",
+      "artists": [
+        "Brittany Howard",
+        "Childish Gambino"
+      ],
+      "artist_ids": [
+        "4XquDVA8pkg5Lx91No1JxB",
+        "73sIBHcqh3Z3NyqHKZ7FOL"
+      ],
+      "album": "Jaime (Reimagined)",
+      "album_id": "0Zb9BWon9b81qDEWNR5gci",
+      "album_release_date": "2021-07-23",
+      "duration_ms": 218400,
+      "isrc": "USATO2000423",
+      "spotify_url": "https://open.spotify.com/track/667uaTTEGzwDzldU3OzIWG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a2dd0b620a9a4b5294a1d806",
+        "https://i.scdn.co/image/ab67616d00001e02a2dd0b620a9a4b5294a1d806",
+        "https://i.scdn.co/image/ab67616d00004851a2dd0b620a9a4b5294a1d806"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3uOIoS7lOvzQAtbbyttHp6",
+      "type": "track",
+      "title": "BUZZCUT (feat. Danny Brown)",
+      "artists": [
+        "BROCKHAMPTON",
+        "Danny Brown"
+      ],
+      "artist_ids": [
+        "1Bl6wpkWCQ4KVgnASpvzzA",
+        "7aA592KWirLsnfb5ulGWvU"
+      ],
+      "album": "BUZZCUT (feat. Danny Brown)",
+      "album_id": "71qxIkZvfyFGQKUe9YA0ry",
+      "album_release_date": "2021-03-25",
+      "duration_ms": 201160,
+      "isrc": "USRC12100215",
+      "spotify_url": "https://open.spotify.com/track/3uOIoS7lOvzQAtbbyttHp6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a6c21e1a419c40ce6e09698a",
+        "https://i.scdn.co/image/ab67616d00001e02a6c21e1a419c40ce6e09698a",
+        "https://i.scdn.co/image/ab67616d00004851a6c21e1a419c40ce6e09698a"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0ec1k9ODxRMBUCOYCTzkgO",
+      "type": "track",
+      "title": "Friolento",
+      "artists": [
+        "Caribombo",
+        "Shak Shakembo"
+      ],
+      "artist_ids": [
+        "5gQQkw5e0fwjSvvDh9hT2Z",
+        "5LesXG3Nkz644rRjLY1lhc"
+      ],
+      "album": "Camaleon",
+      "album_id": "4RJnhSWDkaJHUNq59GPdbp",
+      "album_release_date": "2020-04-14",
+      "duration_ms": 242600,
+      "isrc": "DEVU52017599",
+      "spotify_url": "https://open.spotify.com/track/0ec1k9ODxRMBUCOYCTzkgO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273740986b461fc9514df155b9e",
+        "https://i.scdn.co/image/ab67616d00001e02740986b461fc9514df155b9e",
+        "https://i.scdn.co/image/ab67616d00004851740986b461fc9514df155b9e"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3zarz3eCEfaLShsHmL9nGG",
+      "type": "track",
+      "title": "Satellite feat. Meg",
+      "artists": [
+        "Colapesce",
+        "Meg"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf",
+        "1BiM5FlZ6Plf0HjIG3DEWt"
+      ],
+      "album": "Un meraviglioso declino (Deluxe Edition)",
+      "album_id": "4HH18eZsouxeMrrwieUo0l",
+      "album_release_date": "2013-02-26",
+      "duration_ms": 202866,
+      "isrc": "IT0501332202",
+      "spotify_url": "https://open.spotify.com/track/3zarz3eCEfaLShsHmL9nGG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d00001e021665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d000048511665d1315f6cf693575e6720"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0ynGFMSVarYf7uHFYfL5tX",
+      "type": "track",
+      "title": "Nudge It",
+      "artists": [
+        "Sleaford Mods",
+        "Amy Taylor"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh",
+        "40PFUFiyNzfhg8U0IhCybp"
+      ],
+      "album": "Spare Ribs",
+      "album_id": "1w857brUeHQfcPpjCd3wHQ",
+      "album_release_date": "2021-01-15",
+      "duration_ms": 223400,
+      "isrc": "GBCVZ2000174",
+      "spotify_url": "https://open.spotify.com/track/0ynGFMSVarYf7uHFYfL5tX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db2886371572fd951c241649",
+        "https://i.scdn.co/image/ab67616d00001e02db2886371572fd951c241649",
+        "https://i.scdn.co/image/ab67616d00004851db2886371572fd951c241649"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6rGi0GY8EYym1dZOFpa69f",
+      "type": "track",
+      "title": "Gat Damn",
+      "artists": [
+        "Freddie Gibbs",
+        "Madlib"
+      ],
+      "artist_ids": [
+        "0Y4inQK6OespitzD6ijMwb",
+        "5LhTec3c7dcqBvpLRWbMcf"
+      ],
+      "album": "Bandana",
+      "album_id": "31KbO7WnDp2AjPdmRTJzdf",
+      "album_release_date": "2019-06-28",
+      "duration_ms": 170232,
+      "isrc": "USRC11901153",
+      "spotify_url": "https://open.spotify.com/track/6rGi0GY8EYym1dZOFpa69f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738d479573710dcbce5414d548",
+        "https://i.scdn.co/image/ab67616d00001e028d479573710dcbce5414d548",
+        "https://i.scdn.co/image/ab67616d000048518d479573710dcbce5414d548"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "60GM1mA58L7SYD1bLQXBho",
+      "type": "track",
+      "title": "Woman",
+      "artists": [
+        "Little Simz",
+        "Cleo Sol"
+      ],
+      "artist_ids": [
+        "6eXZu6O7nAUA5z6vLV8NKI",
+        "3ETLPQkcEd7z4k3IbZmXMq"
+      ],
+      "album": "Sometimes I Might Be Introvert",
+      "album_id": "4nOym5RKE8Opauf3rMxPAW",
+      "album_release_date": "2021-09-03",
+      "duration_ms": 269413,
+      "isrc": "GBWWP2106837",
+      "spotify_url": "https://open.spotify.com/track/60GM1mA58L7SYD1bLQXBho",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aede85ed28c2237a33b63dba",
+        "https://i.scdn.co/image/ab67616d00001e02aede85ed28c2237a33b63dba",
+        "https://i.scdn.co/image/ab67616d00004851aede85ed28c2237a33b63dba"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5Jue6vup8nHUgXFUGMk478",
+      "type": "track",
+      "title": "JUGGERNAUT (feat. Lil Uzi Vert & Pharrell Williams)",
+      "artists": [
+        "Tyler, The Creator",
+        "Lil Uzi Vert",
+        "Pharrell Williams"
+      ],
+      "artist_ids": [
+        "4V8LLVI7PbaPR0K2TGSxFF",
+        "4O15NlyKLIASxsJ0PrXPfz",
+        "2RdwBSPQiwcmiDo9kixcl8"
+      ],
+      "album": "CALL ME IF YOU GET LOST: The Estate Sale",
+      "album_id": "1GG6U2SSJPHO6XsFiBzxYv",
+      "album_release_date": "2023-03-31",
+      "duration_ms": 146419,
+      "isrc": "USQX92102142",
+      "spotify_url": "https://open.spotify.com/track/5Jue6vup8nHUgXFUGMk478",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aa95a399fd30fbb4f6f59fca",
+        "https://i.scdn.co/image/ab67616d00001e02aa95a399fd30fbb4f6f59fca",
+        "https://i.scdn.co/image/ab67616d00004851aa95a399fd30fbb4f6f59fca"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "4JVER89n5fe1LvgBrrpvrH",
+      "type": "track",
+      "title": "Urban Driftwood",
+      "artists": [
+        "Yasmin Williams",
+        "Amadou Kouyate"
+      ],
+      "artist_ids": [
+        "4j8CsPzssbM8TCjSvgnmSs",
+        "1WLB9ei0uFv9aDdnE2LXpg"
+      ],
+      "album": "Urban Driftwood",
+      "album_id": "65a7yUVNDttPR2ioJOgyok",
+      "album_release_date": "2021-01-29",
+      "duration_ms": 301560,
+      "isrc": "USA2Z2001836",
+      "spotify_url": "https://open.spotify.com/track/4JVER89n5fe1LvgBrrpvrH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732536574e701d92fa7eaa39e6",
+        "https://i.scdn.co/image/ab67616d00001e022536574e701d92fa7eaa39e6",
+        "https://i.scdn.co/image/ab67616d000048512536574e701d92fa7eaa39e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6Ilo1kJGInHslPg9fxa5YR",
+      "type": "track",
+      "title": "Lost Angels",
+      "artists": [
+        "Apollo Brown",
+        "Stalley"
+      ],
+      "artist_ids": [
+        "151BUVKmiB9rHDjIkgbeVE",
+        "1wUmdemiR9Dxw8A2el365A"
+      ],
+      "album": "Blacklight",
+      "album_id": "6izzgQRiqy9B9IP1SVx7VV",
+      "album_release_date": "2021-11-19",
+      "duration_ms": 224965,
+      "isrc": "QMDA62179585",
+      "spotify_url": "https://open.spotify.com/track/6Ilo1kJGInHslPg9fxa5YR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273351a48af0f31ee3f6c9cad69",
+        "https://i.scdn.co/image/ab67616d00001e02351a48af0f31ee3f6c9cad69",
+        "https://i.scdn.co/image/ab67616d00004851351a48af0f31ee3f6c9cad69"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "5Q6fSycd2p3Vc1TOombvFZ",
+      "type": "track",
+      "title": "Midnight Marauders",
+      "artists": [
+        "Joe Dukie",
+        "DJ Fitchie"
+      ],
+      "artist_ids": [
+        "1stlWvYSCm3sSEIzdKBSeY",
+        "5QBkXWu4B5tM1JAvE7qpYe"
+      ],
+      "album": "Earwork.02",
+      "album_id": "2cBWxJuRCFcJdzJ0BGs79I",
+      "album_release_date": "2003-05-01",
+      "duration_ms": 433520,
+      "isrc": "NZCA00300001",
+      "spotify_url": "https://open.spotify.com/track/5Q6fSycd2p3Vc1TOombvFZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27381ce84da458fa7d0ef3a0365",
+        "https://i.scdn.co/image/ab67616d00001e0281ce84da458fa7d0ef3a0365",
+        "https://i.scdn.co/image/ab67616d0000485181ce84da458fa7d0ef3a0365"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5O6AHhA2SPulvGnOgWpw2X",
+      "type": "track",
+      "title": "Limited By Jelly",
+      "artists": [
+        "Blurry the Explorer",
+        "Kalmia Traver"
+      ],
+      "artist_ids": [
+        "47y6KkEW7fejR3TC55s5y6",
+        "5MXPahuzPwRyM16xNJeST2"
+      ],
+      "album": "Blurry The Explorer",
+      "album_id": "767I6dsxJhEZfSwEP9Mdo7",
+      "album_release_date": "2021-06-18",
+      "duration_ms": 328333,
+      "isrc": "USA2P2117042",
+      "spotify_url": "https://open.spotify.com/track/5O6AHhA2SPulvGnOgWpw2X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a7314716eea4eb0a456db56",
+        "https://i.scdn.co/image/ab67616d00001e029a7314716eea4eb0a456db56",
+        "https://i.scdn.co/image/ab67616d000048519a7314716eea4eb0a456db56"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1OiEdS4FTTJlMMplNKHomb",
+      "type": "track",
+      "title": "Que Bailen",
+      "artists": [
+        "El Remolón",
+        "Pol Nada"
+      ],
+      "artist_ids": [
+        "2ubr2Ri0ue6a0XHFWLJyaR",
+        "1Dts5QEWhfTgrZvDBEdNUH"
+      ],
+      "album": "Asimetrico",
+      "album_id": "0MlR0D5QnF9PLS7wQjHXit",
+      "album_release_date": "2021-08-06",
+      "duration_ms": 314009,
+      "isrc": "US83Z2304824",
+      "spotify_url": "https://open.spotify.com/track/1OiEdS4FTTJlMMplNKHomb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb033759885b8354fc6e0bab",
+        "https://i.scdn.co/image/ab67616d00001e02eb033759885b8354fc6e0bab",
+        "https://i.scdn.co/image/ab67616d00004851eb033759885b8354fc6e0bab"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1IWPFWXG5XL6dlEr1R1H5g",
+      "type": "track",
+      "title": "JE ‘O TTENG E T’O DDÒNG'",
+      "artists": [
+        "Bawrut",
+        "LIBERATO"
+      ],
+      "artist_ids": [
+        "15naE0RS2asDfn93USLJqV",
+        "4X89u81dkCXBSGo8i2DhMW"
+      ],
+      "album": "JE ‘O TTENG E T’O DDÒNG'",
+      "album_id": "2AtVTsvpf8RlHVgqbbyhMB",
+      "album_release_date": "2021-07-27",
+      "duration_ms": 286153,
+      "isrc": "UKF342100058",
+      "spotify_url": "https://open.spotify.com/track/1IWPFWXG5XL6dlEr1R1H5g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739b78881f847c444088707581",
+        "https://i.scdn.co/image/ab67616d00001e029b78881f847c444088707581",
+        "https://i.scdn.co/image/ab67616d000048519b78881f847c444088707581"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2HvXg97tkRpDoVAxyoQVpr",
+      "type": "track",
+      "title": "Tanta Gente - ‏‏‎ ‎Original Mix",
+      "artists": [
+        "Pellegrino",
+        "Zodyaco"
+      ],
+      "artist_ids": [
+        "7vCQ7NQVgCumcAWj8aaVow",
+        "33PuaySauEdkTeCaa3bOB1"
+      ],
+      "album": "Morphé",
+      "album_id": "1upn88OBMmU8jz9eeO5zD1",
+      "album_release_date": "2020-10-19",
+      "duration_ms": 295622,
+      "isrc": "GBLV62003456",
+      "spotify_url": "https://open.spotify.com/track/2HvXg97tkRpDoVAxyoQVpr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27309c16052e2d2be86e4c952cf",
+        "https://i.scdn.co/image/ab67616d00001e0209c16052e2d2be86e4c952cf",
+        "https://i.scdn.co/image/ab67616d0000485109c16052e2d2be86e4c952cf"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "0boozKkWRdwMfZiFf9kDP0",
+      "type": "track",
+      "title": "Echoes",
+      "artists": [
+        "Godblesscomputers",
+        "Montoya"
+      ],
+      "artist_ids": [
+        "3RReFwkOnOSrIkk826uxJT",
+        "52pEvBJxxzBacaaxVOSyxa"
+      ],
+      "album": "The Island",
+      "album_id": "5Wwp4BwxOYhgBNyw9f1xJ1",
+      "album_release_date": "2020-12-04",
+      "duration_ms": 215773,
+      "isrc": "ITP842000014",
+      "spotify_url": "https://open.spotify.com/track/0boozKkWRdwMfZiFf9kDP0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732781dca91e2920b4326a1125",
+        "https://i.scdn.co/image/ab67616d00001e022781dca91e2920b4326a1125",
+        "https://i.scdn.co/image/ab67616d000048512781dca91e2920b4326a1125"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "1gE7p3b4J8p4ivOCR2CO0Y",
+      "type": "track",
+      "title": "Marechià",
+      "artists": [
+        "Nu Genea",
+        "Célia Kameni"
+      ],
+      "artist_ids": [
+        "77J3V0V7sEOf5ifCDBSNaJ",
+        "7dSwsPGp84lyzlAvuqQhLt"
+      ],
+      "album": "Marechià",
+      "album_id": "2VWCyefmIWJn1trgychc0W",
+      "album_release_date": "2021-07-09",
+      "duration_ms": 264929,
+      "isrc": "ITB262100900",
+      "spotify_url": "https://open.spotify.com/track/1gE7p3b4J8p4ivOCR2CO0Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a04f320152fcbd5dad2e8905",
+        "https://i.scdn.co/image/ab67616d00001e02a04f320152fcbd5dad2e8905",
+        "https://i.scdn.co/image/ab67616d00004851a04f320152fcbd5dad2e8905"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "48M0Aqatda6bunEzVMfdAi",
+      "type": "track",
+      "title": "Apocalíptico",
+      "artists": [
+        "Azymuth",
+        "Adrian Younge",
+        "Ali Shaheed Muhammad"
+      ],
+      "artist_ids": [
+        "5lYcr7Yue9FUB7MJDBtTJx",
+        "4aMeIY7MkJoZg7O91cmDDd",
+        "6adBZwsyxZuWDoty0Tg0lt"
+      ],
+      "album": "Azymuth JID004",
+      "album_id": "5m7sOqaQsW4xG6Rw7lNq7u",
+      "album_release_date": "2020-10-23",
+      "duration_ms": 569798,
+      "isrc": "QM9K31201461",
+      "spotify_url": "https://open.spotify.com/track/48M0Aqatda6bunEzVMfdAi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e278755455a1046061caa11c",
+        "https://i.scdn.co/image/ab67616d00001e02e278755455a1046061caa11c",
+        "https://i.scdn.co/image/ab67616d00004851e278755455a1046061caa11c"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "0wYfLaRO4mV6HF9frkHkw1",
+      "type": "track",
+      "title": "All Over The World",
+      "artists": [
+        "Declaime",
+        "Madlib",
+        "MED"
+      ],
+      "artist_ids": [
+        "0IWhrIU65vvKiggTlWKDZw",
+        "5LhTec3c7dcqBvpLRWbMcf",
+        "36zSkwftotDHslP3KUQpew"
+      ],
+      "album": "In the Beginning Vol. 1",
+      "album_id": "7FCoTfXjWPThwFSxtLS0L0",
+      "album_release_date": "2021-07-02",
+      "duration_ms": 174530,
+      "isrc": "US6680917974",
+      "spotify_url": "https://open.spotify.com/track/0wYfLaRO4mV6HF9frkHkw1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273326ec5df01e3ae46a634dc0a",
+        "https://i.scdn.co/image/ab67616d00001e02326ec5df01e3ae46a634dc0a",
+        "https://i.scdn.co/image/ab67616d00004851326ec5df01e3ae46a634dc0a"
+      ],
+      "local": false
+    }
+  ]
+}

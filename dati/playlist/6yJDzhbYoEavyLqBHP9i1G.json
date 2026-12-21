@@ -1,0 +1,186 @@
+{
+  "spotify_id": "6yJDzhbYoEavyLqBHP9i1G",
+  "name": "Musicabbona - 7 x 7 - 2026 - 44*",
+  "description": "A cura di Salvo Maio aka Miscela Sonica ",
+  "spotify_url": "https://open.spotify.com/playlist/6yJDzhbYoEavyLqBHP9i1G",
+  "snapshot_id": "AAAADlmFI473mXSW8TkNGUSwvhcjQ9Zi",
+  "detected_at": "2026-12-17T23:56:39+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "alternative rock",
+    "singer-songwriter"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3KkQXbjvdlQIqtNpV9TYFS",
+      "type": "track",
+      "title": "Dio delle zecche",
+      "artists": [
+        "Massimo Volume"
+      ],
+      "artist_ids": [
+        "24GE8PrrmxG6XocV1UQPmP"
+      ],
+      "album": "Aspettando i barbari",
+      "album_id": "1qY2Hes0eXpmbV82whZP4t",
+      "album_release_date": "2013-10-01",
+      "duration_ms": 235013,
+      "isrc": "ITP841300051",
+      "spotify_url": "https://open.spotify.com/track/3KkQXbjvdlQIqtNpV9TYFS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb720eb3f240f1e7e72a6e28",
+        "https://i.scdn.co/image/ab67616d00001e02bb720eb3f240f1e7e72a6e28",
+        "https://i.scdn.co/image/ab67616d00004851bb720eb3f240f1e7e72a6e28"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1A1GLqI3TEjEvqjTkiXsIF",
+      "type": "track",
+      "title": "Piccola storia ultras",
+      "artists": [
+        "Offlaga Disco Pax"
+      ],
+      "artist_ids": [
+        "7vml5svtVh2qBJxrzMHnps"
+      ],
+      "album": "Gioco di Società",
+      "album_id": "5WKHN3I7Zf4DE2XF240gxE",
+      "album_release_date": "2012-03-06",
+      "duration_ms": 286253,
+      "isrc": "IT0501600486",
+      "spotify_url": "https://open.spotify.com/track/1A1GLqI3TEjEvqjTkiXsIF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f9b06e0425e8e6280cdb695",
+        "https://i.scdn.co/image/ab67616d00001e026f9b06e0425e8e6280cdb695",
+        "https://i.scdn.co/image/ab67616d000048516f9b06e0425e8e6280cdb695"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0CC1HUOagGpYwC0G4OdEMC",
+      "type": "track",
+      "title": "Good morning, mr. Monroe!",
+      "artists": [
+        "Paolo Benvegnù"
+      ],
+      "artist_ids": [
+        "0CR0OfX747W6bUsIoRNdPg"
+      ],
+      "album": "Hermann",
+      "album_id": "0Fp1squj0dmiIJ69BMSUyj",
+      "album_release_date": "2011-02-18",
+      "duration_ms": 219846,
+      "isrc": "ITB071100009",
+      "spotify_url": "https://open.spotify.com/track/0CC1HUOagGpYwC0G4OdEMC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27383011bca48c2724ee8f0fc4f",
+        "https://i.scdn.co/image/ab67616d00001e0283011bca48c2724ee8f0fc4f",
+        "https://i.scdn.co/image/ab67616d0000485183011bca48c2724ee8f0fc4f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "21vISDLXTYWd8pWsgw0dfl",
+      "type": "track",
+      "title": "Paga la vita",
+      "artists": [
+        "Umberto Maria Giardini"
+      ],
+      "artist_ids": [
+        "1jUnq1j9h7jwhefWzS8r95"
+      ],
+      "album": "Olimpo diverso",
+      "album_id": "3C45cvjvQBZrXMFc9czTlI",
+      "album_release_date": "2025-11-21",
+      "duration_ms": 323850,
+      "isrc": "ITP842500158",
+      "spotify_url": "https://open.spotify.com/track/21vISDLXTYWd8pWsgw0dfl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730886afa51e391c18acdee466",
+        "https://i.scdn.co/image/ab67616d00001e020886afa51e391c18acdee466",
+        "https://i.scdn.co/image/ab67616d000048510886afa51e391c18acdee466"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4XvEGJVGZLyjQ2Gc7rXrYP",
+      "type": "track",
+      "title": "Innocuo sogno di rivolta",
+      "artists": [
+        "Dino Fumaretto"
+      ],
+      "artist_ids": [
+        "3DPMgYtihg4USOuCCiyRiJ"
+      ],
+      "album": "Coma",
+      "album_id": "59ZeqyTmY6r0BXMjWKcHUY",
+      "album_release_date": "2019-03-01",
+      "duration_ms": 134785,
+      "isrc": "QM4TW1945807",
+      "spotify_url": "https://open.spotify.com/track/4XvEGJVGZLyjQ2Gc7rXrYP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c50aa4435acc0aeb64d82537",
+        "https://i.scdn.co/image/ab67616d00001e02c50aa4435acc0aeb64d82537",
+        "https://i.scdn.co/image/ab67616d00004851c50aa4435acc0aeb64d82537"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6gJ1vP1RaoFOlDr3IBp6Ze",
+      "type": "track",
+      "title": "La canzone di Tom",
+      "artists": [
+        "Il Teatro Degli Orrori"
+      ],
+      "artist_ids": [
+        "0yytxwS39QiLpI9GM7cOuL"
+      ],
+      "album": "Dell'impero delle tenebre",
+      "album_id": "5IBEyZ9B96cfpck2GjTyjB",
+      "album_release_date": "2007-04-30",
+      "duration_ms": 307333,
+      "isrc": "FR6V80709760",
+      "spotify_url": "https://open.spotify.com/track/6gJ1vP1RaoFOlDr3IBp6Ze",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273564c7096485b009323c2fc02",
+        "https://i.scdn.co/image/ab67616d00001e02564c7096485b009323c2fc02",
+        "https://i.scdn.co/image/ab67616d00004851564c7096485b009323c2fc02"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3ftB53UcnpLMGy4wJOnJzb",
+      "type": "track",
+      "title": "La prossima liberazione",
+      "artists": [
+        "Flavio Giurato",
+        "Nicola Distaso"
+      ],
+      "artist_ids": [
+        "443KXEmYfRbNAvvxNDEEt6",
+        "3KNZGt9WJDPnbhHCgYHdpQ"
+      ],
+      "album": "Il Console Generale",
+      "album_id": "0YOK4u7cHffzVorb5zxOUj",
+      "album_release_date": "2026-01-16",
+      "duration_ms": 290186,
+      "isrc": "ITJ3S2400019",
+      "spotify_url": "https://open.spotify.com/track/3ftB53UcnpLMGy4wJOnJzb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7c69160bd9b5739e1818abb",
+        "https://i.scdn.co/image/ab67616d00001e02d7c69160bd9b5739e1818abb",
+        "https://i.scdn.co/image/ab67616d00004851d7c69160bd9b5739e1818abb"
+      ],
+      "local": false
+    }
+  ]
+}

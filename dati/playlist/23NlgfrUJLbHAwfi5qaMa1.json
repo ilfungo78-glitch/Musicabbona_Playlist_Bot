@@ -1,0 +1,193 @@
+{
+  "spotify_id": "23NlgfrUJLbHAwfi5qaMa1",
+  "name": "Musicabbona - 7 x 7 - 2026 - 51*",
+  "description": "A cura di Marco Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/23NlgfrUJLbHAwfi5qaMa1",
+  "snapshot_id": "AAAACkRjTVL+7yM2/HbNVt3TPWNLq/ef",
+  "detected_at": "2026-12-17T23:53:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "dance-pop",
+    "electronic",
+    "electropop",
+    "hip hop",
+    "alternative pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "44KWbTVZev3SWdv1t5UoYE",
+      "type": "track",
+      "title": "How Much Is Weed?",
+      "artists": [
+        "Dominic Fike"
+      ],
+      "artist_ids": [
+        "6USv9qhCn6zfxlBQIYJ9qs"
+      ],
+      "album": "Sunburn",
+      "album_id": "2T7LuxZRr6SQMgABLtoYTH",
+      "album_release_date": "2023-07-07",
+      "duration_ms": 125055,
+      "isrc": "USQX92301809",
+      "spotify_url": "https://open.spotify.com/track/44KWbTVZev3SWdv1t5UoYE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b26c1b56d89c1416d21db60",
+        "https://i.scdn.co/image/ab67616d00001e025b26c1b56d89c1416d21db60",
+        "https://i.scdn.co/image/ab67616d000048515b26c1b56d89c1416d21db60"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0H8M7R0K5UN4H2v19PDUIJ",
+      "type": "track",
+      "title": "Tranki",
+      "artists": [
+        "Skrillex",
+        "Tracey",
+        "TAICHU",
+        "ANITA B QUEEN"
+      ],
+      "artist_ids": [
+        "5he5w2lnU9x7JFhnwcekXX",
+        "46JnIrUyPdpvYFPpPgRFSb",
+        "3ou3XMRNmyDSy6gnC1bSgN",
+        "2YcZup1n6AW4BxoikeUswf"
+      ],
+      "album": "SOMA",
+      "album_id": "4vSNQ69cqRe2WgsdPXH3mv",
+      "album_release_date": "2026-06-05",
+      "duration_ms": 198200,
+      "isrc": "USAT22603847",
+      "spotify_url": "https://open.spotify.com/track/0H8M7R0K5UN4H2v19PDUIJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4d40a252848a83d49e0ff1b",
+        "https://i.scdn.co/image/ab67616d00001e02f4d40a252848a83d49e0ff1b",
+        "https://i.scdn.co/image/ab67616d00004851f4d40a252848a83d49e0ff1b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7v3rmoy5jcn4h5UqwQyCM3",
+      "type": "track",
+      "title": "Ginseng Strip 2002",
+      "artists": [
+        "Yung Lean"
+      ],
+      "artist_ids": [
+        "67lytN32YpUxiSeWlKfHJ3"
+      ],
+      "album": "Lavender",
+      "album_id": "3xG021y87AUy0wWIlWvGw4",
+      "album_release_date": "2013-08-16",
+      "duration_ms": 153999,
+      "isrc": "SEY491300006",
+      "spotify_url": "https://open.spotify.com/track/7v3rmoy5jcn4h5UqwQyCM3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273581915272a4ffd12551c0202",
+        "https://i.scdn.co/image/ab67616d00001e02581915272a4ffd12551c0202",
+        "https://i.scdn.co/image/ab67616d00004851581915272a4ffd12551c0202"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "04WxFTgT3bEvX1WOYzT5Ky",
+      "type": "track",
+      "title": "Cowboys Don’t Cry",
+      "artists": [
+        "Oliver Tree"
+      ],
+      "artist_ids": [
+        "6TLwD7HPWuiOzvXEa3oCNe"
+      ],
+      "album": "Cowboy Tears",
+      "album_id": "1ETtnOFdO0JSOy0SRLAmTC",
+      "album_release_date": "2022-02-16",
+      "duration_ms": 189969,
+      "isrc": "USAT22107445",
+      "spotify_url": "https://open.spotify.com/track/04WxFTgT3bEvX1WOYzT5Ky",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc0e6a9f16bbc9e6788f583e",
+        "https://i.scdn.co/image/ab67616d00001e02bc0e6a9f16bbc9e6788f583e",
+        "https://i.scdn.co/image/ab67616d00004851bc0e6a9f16bbc9e6788f583e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5OoRmdDfAiDztSwrhe7wuE",
+      "type": "track",
+      "title": "Liberian Girl - 2012 Remastered Version",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "artist_ids": [
+        "3fMbdgg4jU18AjLCKBhRSm"
+      ],
+      "album": "Bad 25th Anniversary",
+      "album_id": "24TAupSNVWSAHL0R7n71vm",
+      "album_release_date": "2012-09-18",
+      "duration_ms": 232801,
+      "isrc": "USSM11204983",
+      "spotify_url": "https://open.spotify.com/track/5OoRmdDfAiDztSwrhe7wuE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273605223665713cdf285ee0c81",
+        "https://i.scdn.co/image/ab67616d00001e02605223665713cdf285ee0c81",
+        "https://i.scdn.co/image/ab67616d00004851605223665713cdf285ee0c81"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7klepDKxQWb1nr2x0yZjWp",
+      "type": "track",
+      "title": "Onde sulla riva",
+      "artists": [
+        "Armando Trovajoli"
+      ],
+      "artist_ids": [
+        "5PHOUKyz1tjA3vaDPIIVE0"
+      ],
+      "album": "Come, quando, perchè - How, When and with Whom (Original Motion Picture Soundtrack) [Remastered]",
+      "album_id": "0EYpkvTSucRzXGcJbjNZ0L",
+      "album_release_date": "2007",
+      "duration_ms": 103573,
+      "isrc": "ITD811274504",
+      "spotify_url": "https://open.spotify.com/track/7klepDKxQWb1nr2x0yZjWp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb4197c6d2fd9e1aa0e9289a",
+        "https://i.scdn.co/image/ab67616d00001e02eb4197c6d2fd9e1aa0e9289a",
+        "https://i.scdn.co/image/ab67616d00004851eb4197c6d2fd9e1aa0e9289a"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6u6jq8vu2FHHGvyioqutcu",
+      "type": "track",
+      "title": "Il nulla",
+      "artists": [
+        "Baustelle"
+      ],
+      "artist_ids": [
+        "02G0wSA5mAINnHX3nTCaHi"
+      ],
+      "album": "La malavita",
+      "album_id": "6GFgZCJi4TL0xW5m40ZzbQ",
+      "album_release_date": "2005-10-21",
+      "duration_ms": 280346,
+      "isrc": "ITR000500091",
+      "spotify_url": "https://open.spotify.com/track/6u6jq8vu2FHHGvyioqutcu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732dca2eecff738631f4fa2c98",
+        "https://i.scdn.co/image/ab67616d00001e022dca2eecff738631f4fa2c98",
+        "https://i.scdn.co/image/ab67616d000048512dca2eecff738631f4fa2c98"
+      ],
+      "local": false
+    }
+  ]
+}

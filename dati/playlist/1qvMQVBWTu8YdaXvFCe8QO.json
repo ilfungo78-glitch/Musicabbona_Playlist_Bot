@@ -1,0 +1,184 @@
+{
+  "spotify_id": "1qvMQVBWTu8YdaXvFCe8QO",
+  "name": "Musicabbona - 7 x 7 - 2025/07/04",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/1qvMQVBWTu8YdaXvFCe8QO",
+  "snapshot_id": "AAAAD5gfoQiKLmChamqYpxCG5qyTgZFP",
+  "detected_at": "2026-12-18T01:31:56+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "italian",
+    "pop",
+    "singer-songwriter"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7a67j4h835ysdItKG6XoWs",
+      "type": "track",
+      "title": "Bellissima",
+      "artists": [
+        "Edda"
+      ],
+      "artist_ids": [
+        "0qi7WoeTNK5h4UkIamBiiL"
+      ],
+      "album": "Stavolta come mi ammazzerai?",
+      "album_id": "7MSH6HQPAUUVnpTREpZBIq",
+      "album_release_date": "2014-10-27",
+      "duration_ms": 198160,
+      "isrc": "ITR141401305",
+      "spotify_url": "https://open.spotify.com/track/7a67j4h835ysdItKG6XoWs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739d17f08b6fd4b1c2524461d2",
+        "https://i.scdn.co/image/ab67616d00001e029d17f08b6fd4b1c2524461d2",
+        "https://i.scdn.co/image/ab67616d000048519d17f08b6fd4b1c2524461d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4AYndKToFiRcKRR9FO29VC",
+      "type": "track",
+      "title": "A volte le cose vanno in una direzione opposta a quella che pensavi",
+      "artists": [
+        "Umberto Maria Giardini"
+      ],
+      "artist_ids": [
+        "1jUnq1j9h7jwhefWzS8r95"
+      ],
+      "album": "Futuro proximo",
+      "album_id": "2VkScSysMP1vdg5ukbElIF",
+      "album_release_date": "2017-02-03",
+      "duration_ms": 231973,
+      "isrc": "ITP841700014",
+      "spotify_url": "https://open.spotify.com/track/4AYndKToFiRcKRR9FO29VC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731485b813af9263ab3a45a291",
+        "https://i.scdn.co/image/ab67616d00001e021485b813af9263ab3a45a291",
+        "https://i.scdn.co/image/ab67616d000048511485b813af9263ab3a45a291"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2ABsrJRZ5H7OqIrSwftZJm",
+      "type": "track",
+      "title": "Fuori Piove",
+      "artists": [
+        "Alessandro Fiori"
+      ],
+      "artist_ids": [
+        "2rgu7gEF6GdReKyvdb0qF8"
+      ],
+      "album": "Attento A Me Stesso",
+      "album_id": "2tjH1k0EAayQuPRfcJe4Ih",
+      "album_release_date": "2010-05-16",
+      "duration_ms": 209813,
+      "isrc": "ITC251000020",
+      "spotify_url": "https://open.spotify.com/track/2ABsrJRZ5H7OqIrSwftZJm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27339769807df22173292a9d883",
+        "https://i.scdn.co/image/ab67616d00001e0239769807df22173292a9d883",
+        "https://i.scdn.co/image/ab67616d0000485139769807df22173292a9d883"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2QHfGFmw3jga1k2TWpnsmB",
+      "type": "track",
+      "title": "Bogotà",
+      "artists": [
+        "Colapesce"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf"
+      ],
+      "album": "Un meraviglioso declino",
+      "album_id": "0mx6pfETMp3ppUReLXFotH",
+      "album_release_date": "2012-01-30",
+      "duration_ms": 297386,
+      "isrc": "IT0501231913",
+      "spotify_url": "https://open.spotify.com/track/2QHfGFmw3jga1k2TWpnsmB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e7598f7d30224608183f01fb",
+        "https://i.scdn.co/image/ab67616d00001e02e7598f7d30224608183f01fb",
+        "https://i.scdn.co/image/ab67616d00004851e7598f7d30224608183f01fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "63MpTEM2Gb5MsEqkw5FFsz",
+      "type": "track",
+      "title": "Radiografie",
+      "artists": [
+        "FLUXUS"
+      ],
+      "artist_ids": [
+        "08dojXR9TzKuchLxqMs5Uz"
+      ],
+      "album": "Fluxus",
+      "album_id": "4NInwb37Z46uR3AVlPV3RD",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 238173,
+      "isrc": "ITT742200213",
+      "spotify_url": "https://open.spotify.com/track/63MpTEM2Gb5MsEqkw5FFsz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e914e00a045595d62bcc6f5",
+        "https://i.scdn.co/image/ab67616d00001e025e914e00a045595d62bcc6f5",
+        "https://i.scdn.co/image/ab67616d000048515e914e00a045595d62bcc6f5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7wfEFhKB7bJK2IFMSfgcA5",
+      "type": "track",
+      "title": "Asciuga le mie lacrime",
+      "artists": [
+        "Nada"
+      ],
+      "artist_ids": [
+        "37x1MqNXlCtuLLYSXYX7jA"
+      ],
+      "album": "Tutto l'amore che mi manca",
+      "album_id": "5ypAWCCNpG1rbC7reeXWES",
+      "album_release_date": "2004",
+      "duration_ms": 268186,
+      "isrc": "FR6V80408282",
+      "spotify_url": "https://open.spotify.com/track/7wfEFhKB7bJK2IFMSfgcA5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739fc4042c790e0e8c1212bf26",
+        "https://i.scdn.co/image/ab67616d00001e029fc4042c790e0e8c1212bf26",
+        "https://i.scdn.co/image/ab67616d000048519fc4042c790e0e8c1212bf26"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2mB1ZFm117zrpABkyYAv2W",
+      "type": "track",
+      "title": "Goodbye Planet Earth",
+      "artists": [
+        "Paolo Benvegnù"
+      ],
+      "artist_ids": [
+        "0CR0OfX747W6bUsIoRNdPg"
+      ],
+      "album": "H3+",
+      "album_id": "1iezkvjL6az8Mpjpc3y1FV",
+      "album_release_date": "2017-03-03",
+      "duration_ms": 265333,
+      "isrc": "ITCV31704803",
+      "spotify_url": "https://open.spotify.com/track/2mB1ZFm117zrpABkyYAv2W",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273562d7830b1b519418b0bf9ef",
+        "https://i.scdn.co/image/ab67616d00001e02562d7830b1b519418b0bf9ef",
+        "https://i.scdn.co/image/ab67616d00004851562d7830b1b519418b0bf9ef"
+      ],
+      "local": false
+    }
+  ]
+}

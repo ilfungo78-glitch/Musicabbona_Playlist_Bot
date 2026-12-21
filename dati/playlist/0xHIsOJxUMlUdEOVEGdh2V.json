@@ -1,0 +1,195 @@
+{
+  "spotify_id": "0xHIsOJxUMlUdEOVEGdh2V",
+  "name": "Musicabbona - 7 x 7 - 2026 - 03*",
+  "description": "A cura di &quot;Barfly&quot; Alessandro",
+  "spotify_url": "https://open.spotify.com/playlist/0xHIsOJxUMlUdEOVEGdh2V",
+  "snapshot_id": "AAAABLB17vljH1alyqjojmy3XLZj06cp",
+  "detected_at": "2026-12-18T00:44:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "dance",
+    "idm",
+    "_dl sample packs",
+    "club",
+    "downtempo"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2QmirK7LYagb9mUzwBTdJO",
+      "type": "track",
+      "title": "Psyops",
+      "artists": [
+        "Otik"
+      ],
+      "artist_ids": [
+        "6yvENIf7GmNwYnspB8UCpB"
+      ],
+      "album": "Psyops",
+      "album_id": "6tVZV3ASrlRI2EZHVOt4Jm",
+      "album_release_date": "2022-06-22",
+      "duration_ms": 282500,
+      "isrc": "GBKQU2244230",
+      "spotify_url": "https://open.spotify.com/track/2QmirK7LYagb9mUzwBTdJO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bdc80fecc0146bcba6da750f",
+        "https://i.scdn.co/image/ab67616d00001e02bdc80fecc0146bcba6da750f",
+        "https://i.scdn.co/image/ab67616d00004851bdc80fecc0146bcba6da750f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6UqZGPmUv9OUibCZbqYubL",
+      "type": "track",
+      "title": "LOVE YOUR ENEMIES",
+      "artists": [
+        "SHERELLE",
+        "Cameo Blush"
+      ],
+      "artist_ids": [
+        "2TFDQkQ7LahhuwL9p7R6MO",
+        "2Lx2CAHHQ2IC1iXjS6Y70v"
+      ],
+      "album": "WITH A VENGEANCE",
+      "album_id": "2ZZyA2JIJ49RcwIHpu4mjK",
+      "album_release_date": "2025-04-09",
+      "duration_ms": 316500,
+      "isrc": "QZSYP2523782",
+      "spotify_url": "https://open.spotify.com/track/6UqZGPmUv9OUibCZbqYubL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c44c821b432537461e2a1e6",
+        "https://i.scdn.co/image/ab67616d00001e024c44c821b432537461e2a1e6",
+        "https://i.scdn.co/image/ab67616d000048514c44c821b432537461e2a1e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3RN6IMCkcJr44Xm7tdWWaK",
+      "type": "track",
+      "title": "Places",
+      "artists": [
+        "Shlohmo"
+      ],
+      "artist_ids": [
+        "6y80I9YZi4DOpbaSUlL725"
+      ],
+      "album": "Bad Vibes",
+      "album_id": "5KRR8tyAUT6bcMOsCfM2Lh",
+      "album_release_date": "2011-08-09",
+      "duration_ms": 302210,
+      "isrc": "US25X1083118",
+      "spotify_url": "https://open.spotify.com/track/3RN6IMCkcJr44Xm7tdWWaK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736d6169daf495b06ef29a69bd",
+        "https://i.scdn.co/image/ab67616d00001e026d6169daf495b06ef29a69bd",
+        "https://i.scdn.co/image/ab67616d000048516d6169daf495b06ef29a69bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4ATCbm812f17MVbx7Cb3rk",
+      "type": "track",
+      "title": "toss a coin",
+      "artists": [
+        "Palpal",
+        "Cxldaf",
+        "lucygray"
+      ],
+      "artist_ids": [
+        "4llOAdDmG96HtasQlWC6nb",
+        "2SAKglF2F0Wb3G2xd9ddfS",
+        "1LIIJsUl0fGlhLHwAWjrJI"
+      ],
+      "album": "timelines",
+      "album_id": "02IWITCIpWE4jtbPmm4U2P",
+      "album_release_date": "2023-05-19",
+      "duration_ms": 105038,
+      "isrc": "SE5752338898",
+      "spotify_url": "https://open.spotify.com/track/4ATCbm812f17MVbx7Cb3rk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27390cd5438cd4ecbfdc60b67ce",
+        "https://i.scdn.co/image/ab67616d00001e0290cd5438cd4ecbfdc60b67ce",
+        "https://i.scdn.co/image/ab67616d0000485190cd5438cd4ecbfdc60b67ce"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4UV1aekV3mXiKqJewTgGRo",
+      "type": "track",
+      "title": "We All Knew (From \"Euphoria: Season 1\" Soundtrack)",
+      "artists": [
+        "Labrinth"
+      ],
+      "artist_ids": [
+        "2feDdbD5araYcm6JhFHHw7"
+      ],
+      "album": "Euphoria (Original Score from the HBO Series)",
+      "album_id": "788r22Bhr3IHLTNPy8pZea",
+      "album_release_date": "2019-10-04",
+      "duration_ms": 181162,
+      "isrc": "USQX91902503",
+      "spotify_url": "https://open.spotify.com/track/4UV1aekV3mXiKqJewTgGRo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389c39ba1acdf33ed7acd3867",
+        "https://i.scdn.co/image/ab67616d00001e0289c39ba1acdf33ed7acd3867",
+        "https://i.scdn.co/image/ab67616d0000485189c39ba1acdf33ed7acd3867"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "333BOKb6oQlc0Lhy3AIi6o",
+      "type": "track",
+      "title": "Changing States",
+      "artists": [
+        "Matmos"
+      ],
+      "artist_ids": [
+        "0xBkYJzwFzcIYev4fOkvk0"
+      ],
+      "album": "Changing States",
+      "album_id": "3dzENCP7DkJUXKlpCHKamC",
+      "album_release_date": "2025-04-17",
+      "duration_ms": 254142,
+      "isrc": "USTJ22563203",
+      "spotify_url": "https://open.spotify.com/track/333BOKb6oQlc0Lhy3AIi6o",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342ab9a2311120824ac5cd9ad",
+        "https://i.scdn.co/image/ab67616d00001e0242ab9a2311120824ac5cd9ad",
+        "https://i.scdn.co/image/ab67616d0000485142ab9a2311120824ac5cd9ad"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1JMXsCGh66I0DEsEeZuQLR",
+      "type": "track",
+      "title": "real bodies",
+      "artists": [
+        "dj galen",
+        "galen tipton"
+      ],
+      "artist_ids": [
+        "18ZA3vytlUTwnjKxjohr3g",
+        "4yk43MhqPWsrrzoRyoMZhv"
+      ],
+      "album": "the Death of Music",
+      "album_id": "4JW88P1E2DhKPnI7Xpd8Ld",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 170812,
+      "isrc": "QZWV32584644",
+      "spotify_url": "https://open.spotify.com/track/1JMXsCGh66I0DEsEeZuQLR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337c900a8292c017eef910b82",
+        "https://i.scdn.co/image/ab67616d00001e0237c900a8292c017eef910b82",
+        "https://i.scdn.co/image/ab67616d0000485137c900a8292c017eef910b82"
+      ],
+      "local": false
+    }
+  ]
+}

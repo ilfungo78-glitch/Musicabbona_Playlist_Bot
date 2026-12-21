@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2ToBeqDnjMFwdeuLAhOOYv",
+  "name": "Musicabbona - 7 x 7 - 2026 - 43",
+  "description": "A cura di Angela Caprino ",
+  "spotify_url": "https://open.spotify.com/playlist/2ToBeqDnjMFwdeuLAhOOYv",
+  "snapshot_id": "AAAACs9naLS3PXQrh4Wuttvh/jpLroLB",
+  "detected_at": "2026-12-18T00:20:47+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "indie rock",
+    "alternative",
+    "anti-folk",
+    "blue-eyed soul",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2g3bJEBzmrb8S3bEWKBHzp",
+      "type": "track",
+      "title": "Lungomare",
+      "artists": [
+        "René Aubry"
+      ],
+      "artist_ids": [
+        "1dyZDfHcTtUJjx0DFBcOvc"
+      ],
+      "album": "Plaisirs d'amour",
+      "album_id": "4qOpd4VHIeXU8W2yAay4XL",
+      "album_release_date": "1998-10-09",
+      "duration_ms": 138932,
+      "isrc": "FRY029800013",
+      "spotify_url": "https://open.spotify.com/track/2g3bJEBzmrb8S3bEWKBHzp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736219cb49fe3b85a56c416e5e",
+        "https://i.scdn.co/image/ab67616d00001e026219cb49fe3b85a56c416e5e",
+        "https://i.scdn.co/image/ab67616d000048516219cb49fe3b85a56c416e5e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "72f8rrWu5ZyTkowUCUs1y9",
+      "type": "track",
+      "title": "Martedì",
+      "artists": [
+        "HAMBURGO"
+      ],
+      "artist_ids": [
+        "7rEBJhnCtbpVOXacgihVdd"
+      ],
+      "album": "Martedì",
+      "album_id": "7g29SAK7M8QbO52uWqIpbi",
+      "album_release_date": "2025-05-23",
+      "duration_ms": 199567,
+      "isrc": "ITF7C2500009",
+      "spotify_url": "https://open.spotify.com/track/72f8rrWu5ZyTkowUCUs1y9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e653b99a2739baf43afefb8",
+        "https://i.scdn.co/image/ab67616d00001e026e653b99a2739baf43afefb8",
+        "https://i.scdn.co/image/ab67616d000048516e653b99a2739baf43afefb8"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "73A76Jx0tfdxN7zqqtE32m",
+      "type": "track",
+      "title": "Everything Is Turning Around",
+      "artists": [
+        "The Vickers"
+      ],
+      "artist_ids": [
+        "3sQB1ZU1GBJQdwROje8GMh"
+      ],
+      "album": "Keep Clear",
+      "album_id": "2Nu75RWEg7baV7mUPBEU0p",
+      "album_release_date": "2009-02-13",
+      "duration_ms": 171520,
+      "isrc": "FR6V80537296",
+      "spotify_url": "https://open.spotify.com/track/73A76Jx0tfdxN7zqqtE32m",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27334b592db359cfe7cfaa64726",
+        "https://i.scdn.co/image/ab67616d00001e0234b592db359cfe7cfaa64726",
+        "https://i.scdn.co/image/ab67616d0000485134b592db359cfe7cfaa64726"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7v9nORTyLxsAc0NnUlku0c",
+      "type": "track",
+      "title": "Railroad",
+      "artists": [
+        "The Zutons"
+      ],
+      "artist_ids": [
+        "2qV7axHq9Jk7QqFcB3f05A"
+      ],
+      "album": "Who Killed The Zutons?",
+      "album_id": "0EAvEtr7fMd70XgVnKYW0j",
+      "album_release_date": "2004",
+      "duration_ms": 217573,
+      "isrc": "GBETG0400006",
+      "spotify_url": "https://open.spotify.com/track/7v9nORTyLxsAc0NnUlku0c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731f1d0bcb3bad2b094b3a1108",
+        "https://i.scdn.co/image/ab67616d00001e021f1d0bcb3bad2b094b3a1108",
+        "https://i.scdn.co/image/ab67616d000048511f1d0bcb3bad2b094b3a1108"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2MeeJPLDQT48ArwIs4jnqK",
+      "type": "track",
+      "title": "Stai attento",
+      "artists": [
+        "Emanuele Colandrea"
+      ],
+      "artist_ids": [
+        "03Lql7gZZXAyhmh2JaJKLc"
+      ],
+      "album": "Due",
+      "album_id": "0Vgnthv8xClFSnbXyGDyDT",
+      "album_release_date": "2025-11-21",
+      "duration_ms": 257332,
+      "isrc": "ITQ712500201",
+      "spotify_url": "https://open.spotify.com/track/2MeeJPLDQT48ArwIs4jnqK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731aa9ef5dc46dcf10c141c2b7",
+        "https://i.scdn.co/image/ab67616d00001e021aa9ef5dc46dcf10c141c2b7",
+        "https://i.scdn.co/image/ab67616d000048511aa9ef5dc46dcf10c141c2b7"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "11iyA3gUuW05PD0XzRy16E",
+      "type": "track",
+      "title": "Calvados",
+      "artists": [
+        "Peter Doherty"
+      ],
+      "artist_ids": [
+        "0ikiOZC4SDG6OrgHLESydg"
+      ],
+      "album": "Felt Better Alive",
+      "album_id": "5KVY3RaGohPTrWv9iLaQUL",
+      "album_release_date": "2025-05-16",
+      "duration_ms": 168853,
+      "isrc": "NLRD52422104",
+      "spotify_url": "https://open.spotify.com/track/11iyA3gUuW05PD0XzRy16E",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b3c0730cec27322631853e0e",
+        "https://i.scdn.co/image/ab67616d00001e02b3c0730cec27322631853e0e",
+        "https://i.scdn.co/image/ab67616d00004851b3c0730cec27322631853e0e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2BOUrjXoRIo2YHVAyZyXVX",
+      "type": "track",
+      "title": "Colors",
+      "artists": [
+        "Beck"
+      ],
+      "artist_ids": [
+        "3vbKDsSS70ZX9D2OcvbZmS"
+      ],
+      "album": "Colors",
+      "album_id": "6BOQkxcHspMoRWEwEexf4l",
+      "album_release_date": "2017-10-13",
+      "duration_ms": 261741,
+      "isrc": "US3841700001",
+      "spotify_url": "https://open.spotify.com/track/2BOUrjXoRIo2YHVAyZyXVX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385c5d4eeba7c22b3df57e054",
+        "https://i.scdn.co/image/ab67616d00001e0285c5d4eeba7c22b3df57e054",
+        "https://i.scdn.co/image/ab67616d0000485185c5d4eeba7c22b3df57e054"
+      ],
+      "local": false
+    }
+  ]
+}

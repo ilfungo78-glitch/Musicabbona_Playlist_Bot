@@ -1,0 +1,197 @@
+{
+  "spotify_id": "1U2DjyTWLe7DMc5LHfuwBr",
+  "name": "Musicabbona - 7 x 7 - 2026 - 36",
+  "description": "A cura di Salvo Bonaceto",
+  "spotify_url": "https://open.spotify.com/playlist/1U2DjyTWLe7DMc5LHfuwBr",
+  "snapshot_id": "AAAADOKiXt/IR9HhLCZaV9h2pUaSdFz4",
+  "detected_at": "2026-12-18T00:16:37+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "electronic",
+    "trance",
+    "alternative metal",
+    "ambient",
+    "celtic punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1gbQ4rpCcl1ZGmjWh7qek8",
+      "type": "track",
+      "title": "60 Hz II",
+      "artists": [
+        "DJ Shocca",
+        "Mistaman",
+        "Ghemon",
+        "Stokka",
+        "Frank Siciliano",
+        "Madbuddy"
+      ],
+      "artist_ids": [
+        "10qaAJjsY1PMDwPnNwHKMz",
+        "58NmlBgLNN4d5gMVfnZT3Q",
+        "4xgOj3GP5I1do9ip0MQkLa",
+        "4J7IDFi8WMrs8WpGnh8geP",
+        "139jT21pngPk9iHp4dlno3",
+        "1tBJtWHAbcvZF9qfGwLp1J"
+      ],
+      "album": "60 Hz II",
+      "album_id": "5dizu3zJPc4fhPMjarEhIM",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 278426,
+      "isrc": "ITB002500455",
+      "spotify_url": "https://open.spotify.com/track/1gbQ4rpCcl1ZGmjWh7qek8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735e68a64ccc38b642dcb0753b",
+        "https://i.scdn.co/image/ab67616d00001e025e68a64ccc38b642dcb0753b",
+        "https://i.scdn.co/image/ab67616d000048515e68a64ccc38b642dcb0753b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0joSgWCovQgJnEIMaLm96h",
+      "type": "track",
+      "title": "In Linea - Remastered 2021",
+      "artists": [
+        "Neffa"
+      ],
+      "artist_ids": [
+        "54dqxLAclwu0QSaTwCyCaF"
+      ],
+      "album": "Neffa E I Messaggeri Della Dopa (Remastered 2021)",
+      "album_id": "3l2WnzMd3rByRRvFqI8UX2",
+      "album_release_date": "1996",
+      "duration_ms": 281466,
+      "isrc": "ITUM72100219",
+      "spotify_url": "https://open.spotify.com/track/0joSgWCovQgJnEIMaLm96h",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732ee98c3766a55acc90528c18",
+        "https://i.scdn.co/image/ab67616d00001e022ee98c3766a55acc90528c18",
+        "https://i.scdn.co/image/ab67616d000048512ee98c3766a55acc90528c18"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2QqiZzHPlamNDSO0mJoqt6",
+      "type": "track",
+      "title": "Per La Vita",
+      "artists": [
+        "Kaos"
+      ],
+      "artist_ids": [
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "Fastidio",
+      "album_id": "4CkC4KUaYSNmzwJOnVJyx0",
+      "album_release_date": "1995-12-10",
+      "duration_ms": 352200,
+      "isrc": "TCABL1391697",
+      "spotify_url": "https://open.spotify.com/track/2QqiZzHPlamNDSO0mJoqt6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f44a9659ce5e8cf7862f855a",
+        "https://i.scdn.co/image/ab67616d00001e02f44a9659ce5e8cf7862f855a",
+        "https://i.scdn.co/image/ab67616d00004851f44a9659ce5e8cf7862f855a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4xdHI4eFNst0vTZuuKrWjr",
+      "type": "track",
+      "title": "Black Hole Sun",
+      "artists": [
+        "Soundgarden"
+      ],
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "album": "Superunknown (20th Anniversary)",
+      "album_id": "4K8bxkPDa5HENw0TK7WxJh",
+      "album_release_date": "1994-03-09",
+      "duration_ms": 318586,
+      "isrc": "USAM19400007",
+      "spotify_url": "https://open.spotify.com/track/4xdHI4eFNst0vTZuuKrWjr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735124ed45a94033830b320500",
+        "https://i.scdn.co/image/ab67616d00001e025124ed45a94033830b320500",
+        "https://i.scdn.co/image/ab67616d000048515124ed45a94033830b320500"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "21lwDJtzbGDJ92lCQs6AQX",
+      "type": "track",
+      "title": "I Cento Passi",
+      "artists": [
+        "Modena City Ramblers"
+      ],
+      "artist_ids": [
+        "7H0A1BVbpyDdSmYWRulh4I"
+      ],
+      "album": "Viva la Vida, Muera la Muerte!",
+      "album_id": "0mGWSUQZe969GRB3XhDSEY",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 263600,
+      "isrc": "IT7000300414",
+      "spotify_url": "https://open.spotify.com/track/21lwDJtzbGDJ92lCQs6AQX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731af856b7bafd8de8772d4cf8",
+        "https://i.scdn.co/image/ab67616d00001e021af856b7bafd8de8772d4cf8",
+        "https://i.scdn.co/image/ab67616d000048511af856b7bafd8de8772d4cf8"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5Q1WrsTDRJQXKlqLUo8YkG",
+      "type": "track",
+      "title": "Mea Culpa",
+      "artists": [
+        "Enigma"
+      ],
+      "artist_ids": [
+        "3DmG65yHQsMms7WAvrZOdt"
+      ],
+      "album": "MCMXC a.D.",
+      "album_id": "2PkstTUo2zJbgatbT2JkTU",
+      "album_release_date": "1990",
+      "duration_ms": 301333,
+      "isrc": "DEG129000054",
+      "spotify_url": "https://open.spotify.com/track/5Q1WrsTDRJQXKlqLUo8YkG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c7aed2bbf5698336b43ee46f",
+        "https://i.scdn.co/image/ab67616d00001e02c7aed2bbf5698336b43ee46f",
+        "https://i.scdn.co/image/ab67616d00004851c7aed2bbf5698336b43ee46f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3xXBsjrbG1xQIm1xv1cKOt",
+      "type": "track",
+      "title": "One More Light",
+      "artists": [
+        "Linkin Park"
+      ],
+      "artist_ids": [
+        "6XyY86QOPPrYVGvF9ch6wz"
+      ],
+      "album": "One More Light",
+      "album_id": "5Eevxp2BCbWq25ZdiXRwYd",
+      "album_release_date": "2017-05-19",
+      "duration_ms": 255066,
+      "isrc": "USWB11700225",
+      "spotify_url": "https://open.spotify.com/track/3xXBsjrbG1xQIm1xv1cKOt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273145e1cf12538f5666511237d",
+        "https://i.scdn.co/image/ab67616d00001e02145e1cf12538f5666511237d",
+        "https://i.scdn.co/image/ab67616d00004851145e1cf12538f5666511237d"
+      ],
+      "local": false
+    }
+  ]
+}

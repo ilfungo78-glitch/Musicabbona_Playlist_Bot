@@ -1,0 +1,145 @@
+{
+  "spotify_id": "3a0lfYL3UDuRZ5FeV8jURk",
+  "name": "Deriva 036",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/3a0lfYL3UDuRZ5FeV8jURk",
+  "snapshot_id": "AAAACQuOg3uLDu3Jv1yk41zyxe/NBXhp",
+  "detected_at": "2026-12-18T01:42:36+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "black metal",
+    "atmospheric black metal",
+    "avant-garde metal",
+    "death metal",
+    "dissonant death metal",
+    "heavy metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1JL9xewx5GiYPKwQoJ1b1D",
+      "type": "track",
+      "title": "Когда молод был",
+      "artists": [
+        "MINUALA"
+      ],
+      "artist_ids": [
+        "5AhN3cikCXyZMwhw3drxd9"
+      ],
+      "album": "Откровение",
+      "album_id": "3slopcUdJthwJvbnZBGZW8",
+      "album_release_date": "2025-12-22",
+      "duration_ms": 163835,
+      "isrc": "QZW9L2553065",
+      "spotify_url": "https://open.spotify.com/track/1JL9xewx5GiYPKwQoJ1b1D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ce42c9bc1d9b0df4192a6f6",
+        "https://i.scdn.co/image/ab67616d00001e026ce42c9bc1d9b0df4192a6f6",
+        "https://i.scdn.co/image/ab67616d000048516ce42c9bc1d9b0df4192a6f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0Sz438FIxcHWA2k4bhXOvh",
+      "type": "track",
+      "title": "Aux bras des vagues & des vomissures",
+      "artists": [
+        "Miserere Luminis"
+      ],
+      "artist_ids": [
+        "7fxVlkmfbp6OkSfBRnyMW3"
+      ],
+      "album": "Aux bras des vagues & des vomissures",
+      "album_id": "0bjUmYTrIPKH1igMHjoo24",
+      "album_release_date": "2026-02-06",
+      "duration_ms": 580522,
+      "isrc": "FXQ732500044",
+      "spotify_url": "https://open.spotify.com/track/0Sz438FIxcHWA2k4bhXOvh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273799804f2bdc9bf2c5ac29898",
+        "https://i.scdn.co/image/ab67616d00001e02799804f2bdc9bf2c5ac29898",
+        "https://i.scdn.co/image/ab67616d00004851799804f2bdc9bf2c5ac29898"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2iQNzvxwbCbkr7LqOZ9zvD",
+      "type": "track",
+      "title": "Pleasuredome (feat. Dave Lombardo & Tomas Haake)",
+      "artists": [
+        "Imperial Triumphant",
+        "Dave Lombardo",
+        "Tomas Haake"
+      ],
+      "artist_ids": [
+        "5zvMklMSTgoGUS9Un5domO",
+        "1OW9EXz8lzkvtX2tfnUI9r",
+        "7HwuG5omnxx1PZ9cLIOecH"
+      ],
+      "album": "Pleasuredome (feat. Dave Lombardo & Tomas Haake)",
+      "album_id": "5muSjPBF3dRs6RrlebH5yx",
+      "album_release_date": "2025-02-12",
+      "duration_ms": 335893,
+      "isrc": "GBDHC2550708",
+      "spotify_url": "https://open.spotify.com/track/2iQNzvxwbCbkr7LqOZ9zvD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273328e8bbb6d009830413a68bc",
+        "https://i.scdn.co/image/ab67616d00001e02328e8bbb6d009830413a68bc",
+        "https://i.scdn.co/image/ab67616d00004851328e8bbb6d009830413a68bc"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "777ytuKHp6qogDmsYP4hrv",
+      "type": "track",
+      "title": "Mnemonic VI",
+      "artists": [
+        "Mizmor"
+      ],
+      "artist_ids": [
+        "655AEE6ifgDJ3TYkhHdP48"
+      ],
+      "album": "Mnemonic VI",
+      "album_id": "1VnfJ8AeWgKxNs1I5imTxC",
+      "album_release_date": "2025-06-12",
+      "duration_ms": 258937,
+      "isrc": "USN682533406",
+      "spotify_url": "https://open.spotify.com/track/777ytuKHp6qogDmsYP4hrv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dbc267341673088673f010f3",
+        "https://i.scdn.co/image/ab67616d00001e02dbc267341673088673f010f3",
+        "https://i.scdn.co/image/ab67616d00004851dbc267341673088673f010f3"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "29QLRd7jKpRwuysi4ypPZ7",
+      "type": "track",
+      "title": "Ti Inan Paw-Pawkan",
+      "artists": [
+        "Mawiza",
+        "Joe Duplantier"
+      ],
+      "artist_ids": [
+        "4oJP24bXA2fbdVmNGNmCtt",
+        "5ontlynPlYFoSkQ04R33TF"
+      ],
+      "album": "Ti Inan Paw-Pawkan",
+      "album_id": "5AREBAoT8KXZHtegzuoso9",
+      "album_release_date": "2025-07-07",
+      "duration_ms": 281608,
+      "isrc": "FR33T2586109",
+      "spotify_url": "https://open.spotify.com/track/29QLRd7jKpRwuysi4ypPZ7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e0974d122bacf49267bc91c4",
+        "https://i.scdn.co/image/ab67616d00001e02e0974d122bacf49267bc91c4",
+        "https://i.scdn.co/image/ab67616d00004851e0974d122bacf49267bc91c4"
+      ],
+      "local": false
+    }
+  ]
+}

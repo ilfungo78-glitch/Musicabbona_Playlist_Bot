@@ -1,0 +1,8 @@
+{
+  "access_token": "ya29.a0AehfTOnWAWr6CEbhhgARXwdrUQV8P32wA9YmRtnFXF-eDzMaxfsK39Nfp5Y1WFcql5qnhC_X8Dh5qdTYWjwI_QfFixiDvLaY5BzhvnTzR1KWADwDkpdDqijKPz_TWjEIWj810k0-IVKAbHMYmHlM0fbiI21rDFkTw4y6TwQwMNtZUje0frvVykBC64a9ZkQTlwyF4r-ZcAaCgYKAXkSARMSFQHGX2MiPd_cZCfyI4Uoit1B5uDXdg0209",
+  "expires_in": 3599,
+  "refresh_token": "1//03ua-7W0L0in8CgYIARAAGAMSNwF-L9IrOIjMeQgIfXnFCAP_SakdUd_4T5OxJk7dnSX_mMajQI0Q02bGq3ABSc_TazBf6w5uskY",
+  "scope": "https://www.googleapis.com/auth/youtube.readonly",
+  "token_type": "Bearer",
+  "expires_at": 1796642727
+}

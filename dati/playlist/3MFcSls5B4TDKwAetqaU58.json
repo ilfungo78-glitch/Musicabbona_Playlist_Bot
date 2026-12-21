@@ -1,0 +1,193 @@
+{
+  "spotify_id": "3MFcSls5B4TDKwAetqaU58",
+  "name": "Musicabbona - 7 x 7 - 2025/02/28",
+  "description": "7 brani per i 7 giorni della settimana. un format breve per tenervi compagnia ogni settimana, ogni volta a cura di un selezionatore diverso. Selezione di questa settimana a cura di Ambrogio Isgrò",
+  "spotify_url": "https://open.spotify.com/playlist/3MFcSls5B4TDKwAetqaU58",
+  "snapshot_id": "AAAADMws5Oof1M0NaGwWJ8GQPVKCzpAV",
+  "detected_at": "2026-12-18T01:15:03+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "experimental",
+    "uk",
+    "afrobeat",
+    "afrobeats",
+    "alternative",
+    "alternative r&b"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6xTHApbdtb0GZEHqpKe2MU",
+      "type": "track",
+      "title": "Flood",
+      "artists": [
+        "Little Simz",
+        "Obongjayar",
+        "Moonchild Sanelly"
+      ],
+      "artist_ids": [
+        "6eXZu6O7nAUA5z6vLV8NKI",
+        "6l7R1jntPahGxwJt7Tky8h",
+        "6aDX1jzNVAI9enlQzW0Pgw"
+      ],
+      "album": "Flood",
+      "album_id": "2W71nSL9RnbhRvnlwDlmT1",
+      "album_release_date": "2025-02-26",
+      "duration_ms": 167544,
+      "isrc": "QM4TW2517490",
+      "spotify_url": "https://open.spotify.com/track/6xTHApbdtb0GZEHqpKe2MU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273237e866eb66b4be3081a5433",
+        "https://i.scdn.co/image/ab67616d00001e02237e866eb66b4be3081a5433",
+        "https://i.scdn.co/image/ab67616d00004851237e866eb66b4be3081a5433"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0xFHnQK9wKmpkDdqKtgOt5",
+      "type": "track",
+      "title": "Maitri",
+      "artists": [
+        "Godblesscomputers"
+      ],
+      "artist_ids": [
+        "3RReFwkOnOSrIkk826uxJT"
+      ],
+      "album": "Maitri",
+      "album_id": "2q2KMPcrknWvv81MReT6mX",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 177391,
+      "isrc": "FR9Z62500020",
+      "spotify_url": "https://open.spotify.com/track/0xFHnQK9wKmpkDdqKtgOt5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731cd43d8430d7149596d09a5d",
+        "https://i.scdn.co/image/ab67616d00001e021cd43d8430d7149596d09a5d",
+        "https://i.scdn.co/image/ab67616d000048511cd43d8430d7149596d09a5d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2ilgl65BaqwPaMItCHMywI",
+      "type": "track",
+      "title": "Inospitale",
+      "artists": [
+        "Gazebo Penguins"
+      ],
+      "artist_ids": [
+        "7w6Xdr6KK4A4g9OySnUOUN"
+      ],
+      "album": "Inospitale",
+      "album_id": "0nXmQcpqFurbPsQa0BMKal",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 170374,
+      "isrc": "ITYBK2500005",
+      "spotify_url": "https://open.spotify.com/track/2ilgl65BaqwPaMItCHMywI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739515fc828d69f49439d2c805",
+        "https://i.scdn.co/image/ab67616d00001e029515fc828d69f49439d2c805",
+        "https://i.scdn.co/image/ab67616d000048519515fc828d69f49439d2c805"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1dnou2LA1vOfvmtnX4BLK3",
+      "type": "track",
+      "title": "Though My Eyes Go To Sleep, My Heart Does Not Forget You",
+      "artists": [
+        "Yazz Ahmed"
+      ],
+      "artist_ids": [
+        "1srvW9AP2k4GLhS3hlC3IN"
+      ],
+      "album": "A Paradise In The Hold",
+      "album_id": "3UHpYF4WdoHZkCD4fSz6ig",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 515249,
+      "isrc": "GB5EM2402094",
+      "spotify_url": "https://open.spotify.com/track/1dnou2LA1vOfvmtnX4BLK3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3ba8f553a727bec7b3bd208",
+        "https://i.scdn.co/image/ab67616d00001e02c3ba8f553a727bec7b3bd208",
+        "https://i.scdn.co/image/ab67616d00004851c3ba8f553a727bec7b3bd208"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6Pybpebp3ZkiiobLx3F7f5",
+      "type": "track",
+      "title": "Holding on to Nothing",
+      "artists": [
+        "Venamoris",
+        "Dave Lombardo"
+      ],
+      "artist_ids": [
+        "4GFSsEAhmyfGlTlXqyoCiW",
+        "1OW9EXz8lzkvtX2tfnUI9r"
+      ],
+      "album": "To Cross or To Burn",
+      "album_id": "26lLnrxwB3VAHLzZtAWsq3",
+      "album_release_date": "2025-02-28",
+      "duration_ms": 190080,
+      "isrc": "QM5WW1501233",
+      "spotify_url": "https://open.spotify.com/track/6Pybpebp3ZkiiobLx3F7f5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ffca7fe774fa5a7dc3641412",
+        "https://i.scdn.co/image/ab67616d00001e02ffca7fe774fa5a7dc3641412",
+        "https://i.scdn.co/image/ab67616d00004851ffca7fe774fa5a7dc3641412"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2bPm2KgdHwttB2ZRdL0jdZ",
+      "type": "track",
+      "title": "Cheers",
+      "artists": [
+        "Skunk Anansie"
+      ],
+      "artist_ids": [
+        "5HlXA01kcjssYDT7EoqUJF"
+      ],
+      "album": "Cheers",
+      "album_id": "34r9RSSfxVG5pDXbfcuE8u",
+      "album_release_date": "2025-02-26",
+      "duration_ms": 206559,
+      "isrc": "ITG272500322",
+      "spotify_url": "https://open.spotify.com/track/2bPm2KgdHwttB2ZRdL0jdZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273715518b8eb17000ee79050b3",
+        "https://i.scdn.co/image/ab67616d00001e02715518b8eb17000ee79050b3",
+        "https://i.scdn.co/image/ab67616d00004851715518b8eb17000ee79050b3"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1EkxfGivWsIwCJTdz359xl",
+      "type": "track",
+      "title": "To be a rose",
+      "artists": [
+        "Jenny Hval"
+      ],
+      "artist_ids": [
+        "5eerVxtb9lY9p6D7m89Bs7"
+      ],
+      "album": "To be a rose",
+      "album_id": "5gaZk8C7T3dkC8hVn8Wvs3",
+      "album_release_date": "2025-02-25",
+      "duration_ms": 233189,
+      "isrc": "GBAFL2400552",
+      "spotify_url": "https://open.spotify.com/track/1EkxfGivWsIwCJTdz359xl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b04f88805b17ea69a4ef7339",
+        "https://i.scdn.co/image/ab67616d00001e02b04f88805b17ea69a4ef7339",
+        "https://i.scdn.co/image/ab67616d00004851b04f88805b17ea69a4ef7339"
+      ],
+      "local": false
+    }
+  ]
+}

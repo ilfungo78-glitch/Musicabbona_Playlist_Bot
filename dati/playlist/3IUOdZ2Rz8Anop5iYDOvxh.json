@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3IUOdZ2Rz8Anop5iYDOvxh",
+  "name": "Musicabbona - 7 x 7 - 2025/04/25",
+  "description": "A cura di Fabrizio Scibilia",
+  "spotify_url": "https://open.spotify.com/playlist/3IUOdZ2Rz8Anop5iYDOvxh",
+  "snapshot_id": "AAAACRtNJqD6dbUc9Jvnz4CaJ5L9P16S",
+  "detected_at": "2026-12-18T01:35:16+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-punk",
+    "art rock",
+    "gothic rock",
+    "new wave",
+    "pop rock",
+    "rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4XwOpoXV6162mMEDm4x7n3",
+      "type": "track",
+      "title": "No Tears",
+      "artists": [
+        "Tuxedomoon"
+      ],
+      "artist_ids": [
+        "4zn0m3hBUQVl6Nf36Sb0A6"
+      ],
+      "album": "Desire / No Tears",
+      "album_id": "6kWTgzLCvWrcf9PmDlFGcR",
+      "album_release_date": "1978-01-01",
+      "duration_ms": 339866,
+      "isrc": "BEG207800010",
+      "spotify_url": "https://open.spotify.com/track/4XwOpoXV6162mMEDm4x7n3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307ac90529ac448ff6eb2e0fa",
+        "https://i.scdn.co/image/ab67616d00001e0207ac90529ac448ff6eb2e0fa",
+        "https://i.scdn.co/image/ab67616d0000485107ac90529ac448ff6eb2e0fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1wyVyr8OhYsC9l0WgPPbh8",
+      "type": "track",
+      "title": "Bela Lugosi's Dead (Official Version)",
+      "artists": [
+        "Bauhaus"
+      ],
+      "artist_ids": [
+        "5N5tQ9Dx1h8Od7aRmGj7Fi"
+      ],
+      "album": "The Bela Session",
+      "album_id": "5NhiaFlFGgymG2rDNqAcm1",
+      "album_release_date": "2018-11-23",
+      "duration_ms": 576703,
+      "isrc": "QMHG41850001",
+      "spotify_url": "https://open.spotify.com/track/1wyVyr8OhYsC9l0WgPPbh8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273103ae0ca582754dd2505a6b7",
+        "https://i.scdn.co/image/ab67616d00001e02103ae0ca582754dd2505a6b7",
+        "https://i.scdn.co/image/ab67616d00004851103ae0ca582754dd2505a6b7"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4nx3Q0PkgAidzGCmt96iH9",
+      "type": "track",
+      "title": "Girl U Want",
+      "artists": [
+        "DEVO"
+      ],
+      "artist_ids": [
+        "0UKfenbZb15sqhfPC6zbt3"
+      ],
+      "album": "Hot Potatoes: The Best Of Devo",
+      "album_id": "3M6AApAIzeyVTR52EqjIRE",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 177173,
+      "isrc": "GBAAA8000464",
+      "spotify_url": "https://open.spotify.com/track/4nx3Q0PkgAidzGCmt96iH9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273680b88694485676fa33368d4",
+        "https://i.scdn.co/image/ab67616d00001e02680b88694485676fa33368d4",
+        "https://i.scdn.co/image/ab67616d00004851680b88694485676fa33368d4"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6jLmHKaHW6Cy37Gp5eTD3i",
+      "type": "track",
+      "title": "Israel",
+      "artists": [
+        "Siouxsie and the Banshees"
+      ],
+      "artist_ids": [
+        "1n65zfwYIj5kKEtNgxUlWb"
+      ],
+      "album": "The Best Of...",
+      "album_id": "7AfRVBG3Kgmo9TkX4pChPX",
+      "album_release_date": "2002-11-12",
+      "duration_ms": 293586,
+      "isrc": "GBAKW8101062",
+      "spotify_url": "https://open.spotify.com/track/6jLmHKaHW6Cy37Gp5eTD3i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738b094bbf9f89ec2f7a9a6524",
+        "https://i.scdn.co/image/ab67616d00001e028b094bbf9f89ec2f7a9a6524",
+        "https://i.scdn.co/image/ab67616d000048518b094bbf9f89ec2f7a9a6524"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1KKuoYESWoUGsau6YYoEMl",
+      "type": "track",
+      "title": "only shallow",
+      "artists": [
+        "my bloody valentine"
+      ],
+      "artist_ids": [
+        "3G3Gdm0ZRAOxLrbyjfhii5"
+      ],
+      "album": "loveless",
+      "album_id": "3USQKOw0se5pBNEndu82Rb",
+      "album_release_date": "1991-11-04",
+      "duration_ms": 256680,
+      "isrc": "GBCEL2000150",
+      "spotify_url": "https://open.spotify.com/track/1KKuoYESWoUGsau6YYoEMl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
+        "https://i.scdn.co/image/ab67616d00001e02c3e9c9fed4906712461a35ac",
+        "https://i.scdn.co/image/ab67616d00004851c3e9c9fed4906712461a35ac"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "65euzegUp4McfXBsygxDwi",
+      "type": "track",
+      "title": "Private Idaho",
+      "artists": [
+        "The B-52's"
+      ],
+      "artist_ids": [
+        "3gdbcIdNypBsYNu3iiCjtN"
+      ],
+      "album": "Wild Planet",
+      "album_id": "2ONa8B1QHj5gqF9Axgc86E",
+      "album_release_date": "1980-08-27",
+      "duration_ms": 216685,
+      "isrc": "USUM72401307",
+      "spotify_url": "https://open.spotify.com/track/65euzegUp4McfXBsygxDwi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b9eea0e06af794e07ad1df52",
+        "https://i.scdn.co/image/ab67616d00001e02b9eea0e06af794e07ad1df52",
+        "https://i.scdn.co/image/ab67616d00004851b9eea0e06af794e07ad1df52"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "49wHCjiu34kM3VRgumQ1tJ",
+      "type": "track",
+      "title": "Echo Beach",
+      "artists": [
+        "Martha and the Muffins"
+      ],
+      "artist_ids": [
+        "5nWbdgU2jcFSbrPV7EAoLK"
+      ],
+      "album": "Metro Music",
+      "album_id": "3XyR0jp0zJGjhLJjnltNaX",
+      "album_release_date": "1980",
+      "duration_ms": 219866,
+      "isrc": "GBAAA0201040",
+      "spotify_url": "https://open.spotify.com/track/49wHCjiu34kM3VRgumQ1tJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd3348ae92842123457bffbf",
+        "https://i.scdn.co/image/ab67616d00001e02dd3348ae92842123457bffbf",
+        "https://i.scdn.co/image/ab67616d00004851dd3348ae92842123457bffbf"
+      ],
+      "local": false
+    }
+  ]
+}

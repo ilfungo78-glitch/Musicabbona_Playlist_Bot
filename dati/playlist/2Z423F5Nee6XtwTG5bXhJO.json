@@ -1,0 +1,189 @@
+{
+  "spotify_id": "2Z423F5Nee6XtwTG5bXhJO",
+  "name": "Musicabbona - 7 x 7 - 2026 - 04",
+  "description": "A cura di Antonio Mamì",
+  "spotify_url": "https://open.spotify.com/playlist/2Z423F5Nee6XtwTG5bXhJO",
+  "snapshot_id": "AAAADMRoJE/i7/xnHkpIApG5khdKVMVO",
+  "detected_at": "2026-12-18T00:45:31+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "post-rock",
+    "electronic",
+    "experimental",
+    "indie rock",
+    "ambient",
+    "ambient pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "43PfCbHzMOtXMsi1tWVTmZ",
+      "type": "track",
+      "title": "Standards and Practices",
+      "artists": [
+        "Large"
+      ],
+      "artist_ids": [
+        "2kdVNNa0nVzWCSisGU3tMx"
+      ],
+      "album": "Standards and Practices",
+      "album_id": "4xqTrdGA9FbqsROunCaz19",
+      "album_release_date": "2025-08-22",
+      "duration_ms": 195181,
+      "isrc": "QZWDW2578116",
+      "spotify_url": "https://open.spotify.com/track/43PfCbHzMOtXMsi1tWVTmZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273039e0d8e4f60301e600f9164",
+        "https://i.scdn.co/image/ab67616d00001e02039e0d8e4f60301e600f9164",
+        "https://i.scdn.co/image/ab67616d00004851039e0d8e4f60301e600f9164"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1vCfhPrzOU3YlO3Mt1xKK8",
+      "type": "track",
+      "title": "Shoots",
+      "artists": [
+        "acloudyskye"
+      ],
+      "artist_ids": [
+        "5OeSHuvHTS9qUgAUTt3GIR"
+      ],
+      "album": "This Won't Be The Last Time",
+      "album_id": "6CmScv5hArK4EaQUCLwNu5",
+      "album_release_date": "2025-02-14",
+      "duration_ms": 249000,
+      "isrc": "QZDA82549481",
+      "spotify_url": "https://open.spotify.com/track/1vCfhPrzOU3YlO3Mt1xKK8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737501f8eebcade4957c1cb758",
+        "https://i.scdn.co/image/ab67616d00001e027501f8eebcade4957c1cb758",
+        "https://i.scdn.co/image/ab67616d000048517501f8eebcade4957c1cb758"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1De66xUavye2fNqhCwtgyo",
+      "type": "track",
+      "title": "Lullaby",
+      "artists": [
+        "Low"
+      ],
+      "artist_ids": [
+        "0wz0jO9anccPzH04N7FLBH"
+      ],
+      "album": "I Could Live In Hope",
+      "album_id": "61dByu8oBt4qdym9Rkz39w",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 589106,
+      "isrc": "USCN39400033",
+      "spotify_url": "https://open.spotify.com/track/1De66xUavye2fNqhCwtgyo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738b7a5660aeb00a285ca66ffe",
+        "https://i.scdn.co/image/ab67616d00001e028b7a5660aeb00a285ca66ffe",
+        "https://i.scdn.co/image/ab67616d000048518b7a5660aeb00a285ca66ffe"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5i5ccebv08JExyUxHcMVak",
+      "type": "track",
+      "title": "pale blue afternoon",
+      "artists": [
+        "Mo Dotti"
+      ],
+      "artist_ids": [
+        "6tHrCJnt1azxhOFzIhf4mN"
+      ],
+      "album": "opaque",
+      "album_id": "3qt2aiRlVVkOnjJKPIqhiH",
+      "album_release_date": "2024-09-20",
+      "duration_ms": 268093,
+      "isrc": "QZTBB2497413",
+      "spotify_url": "https://open.spotify.com/track/5i5ccebv08JExyUxHcMVak",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27378becee8f8fee46fa1c49afc",
+        "https://i.scdn.co/image/ab67616d00001e0278becee8f8fee46fa1c49afc",
+        "https://i.scdn.co/image/ab67616d0000485178becee8f8fee46fa1c49afc"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1DmFIGB8xaKngl3Ypj0rfK",
+      "type": "track",
+      "title": "Between Two Points",
+      "artists": [
+        "The Montgolfier Brothers"
+      ],
+      "artist_ids": [
+        "4NtHMtuiLsnzlv2xJz36HZ"
+      ],
+      "album": "Think Once More - A Journey With...",
+      "album_id": "1yuYWJrU9VYT4yN9zYmqkl",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 361453,
+      "isrc": "GBMJG1511474",
+      "spotify_url": "https://open.spotify.com/track/1DmFIGB8xaKngl3Ypj0rfK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e97f9f32994db2e997327e0",
+        "https://i.scdn.co/image/ab67616d00001e029e97f9f32994db2e997327e0",
+        "https://i.scdn.co/image/ab67616d000048519e97f9f32994db2e997327e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "25a6bw8ifoJispZ5NdV9yr",
+      "type": "track",
+      "title": "HATEFUL [FEAT. SIERRA VEINS]",
+      "artists": [
+        "HEALTH",
+        "SIERRA VEINS"
+      ],
+      "artist_ids": [
+        "6FfjnGXMhxSsJTuGLWBDth",
+        "7zx5Um40vqELG9joJelSPb"
+      ],
+      "album": "RAT WARS ULTRA EDITION",
+      "album_id": "1YgdGBECp0uqqLvYSlflsS",
+      "album_release_date": "2024-10-17",
+      "duration_ms": 248273,
+      "isrc": "USC4R2332818",
+      "spotify_url": "https://open.spotify.com/track/25a6bw8ifoJispZ5NdV9yr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f3237769cf7b22d3d4ceaf4f",
+        "https://i.scdn.co/image/ab67616d00001e02f3237769cf7b22d3d4ceaf4f",
+        "https://i.scdn.co/image/ab67616d00004851f3237769cf7b22d3d4ceaf4f"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2m2nyQtuu7BIsGo6nPPYtM",
+      "type": "track",
+      "title": "Instants",
+      "artists": [
+        "Skúli Sverrisson"
+      ],
+      "artist_ids": [
+        "78kBVKyMQy7r9mEul6sXoh"
+      ],
+      "album": "Sería II",
+      "album_id": "0m7wFViFP7uJh6UzL6YmDz",
+      "album_release_date": "2010-01-01",
+      "duration_ms": 150466,
+      "isrc": "ISV441004103",
+      "spotify_url": "https://open.spotify.com/track/2m2nyQtuu7BIsGo6nPPYtM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e1dec6bf62f1ad6bb31e2d0",
+        "https://i.scdn.co/image/ab67616d00001e029e1dec6bf62f1ad6bb31e2d0",
+        "https://i.scdn.co/image/ab67616d000048519e1dec6bf62f1ad6bb31e2d0"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "spotify_id": "51tif7cN4iZNnMZeZhELsV",
+  "name": "Deriva 007",
+  "description": "A cura di Il Rimanente",
+  "spotify_url": "https://open.spotify.com/playlist/51tif7cN4iZNnMZeZhELsV",
+  "snapshot_id": "AAAACIL1FnkIVVX1rwLI5HA0A1E5Vbh6",
+  "detected_at": "2026-12-18T01:51:04+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "experimental",
+    "hardcore punk",
+    "post-hardcore",
+    "avant-garde",
+    "avant-garde black metal",
+    "black metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1HRNu7zw9FzluWDjugJYLZ",
+      "type": "track",
+      "title": "Hindsight",
+      "artists": [
+        "Disembarked"
+      ],
+      "artist_ids": [
+        "0H67StCz0u2Y8ef6PCWVdt"
+      ],
+      "album": "Nothing's Wrong Here",
+      "album_id": "7MZevKZxus5YbomOktIhqM",
+      "album_release_date": "2014-12-11",
+      "duration_ms": 194478,
+      "isrc": "SEYOK1429118",
+      "spotify_url": "https://open.spotify.com/track/1HRNu7zw9FzluWDjugJYLZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fbab9957d43b028f45f131b6",
+        "https://i.scdn.co/image/ab67616d00001e02fbab9957d43b028f45f131b6",
+        "https://i.scdn.co/image/ab67616d00004851fbab9957d43b028f45f131b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6J32xiOovVyimwJwscyXgo",
+      "type": "track",
+      "title": "Warm Blood Rush",
+      "artists": [
+        "Defeater"
+      ],
+      "artist_ids": [
+        "1L3hqVCHSL1Ajy3m0z1bAT"
+      ],
+      "album": "Empty Days & Sleepless Nights",
+      "album_id": "6Wfhy2LoEXTkExSKoUCrFb",
+      "album_release_date": "2011-03-08",
+      "duration_ms": 148253,
+      "isrc": "US2Y71114401",
+      "spotify_url": "https://open.spotify.com/track/6J32xiOovVyimwJwscyXgo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a337565bda0b20c303d4486",
+        "https://i.scdn.co/image/ab67616d00001e028a337565bda0b20c303d4486",
+        "https://i.scdn.co/image/ab67616d000048518a337565bda0b20c303d4486"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2bsWN2M7iUeDZQMotGFu2S",
+      "type": "track",
+      "title": "Scar",
+      "artists": [
+        "Melt-Banana"
+      ],
+      "artist_ids": [
+        "1aDpQ3bo57IlYWmsG5sdlp"
+      ],
+      "album": "3+5",
+      "album_id": "52VPtuSATLBFMamM8F9JXY",
+      "album_release_date": "2024-08-23",
+      "duration_ms": 207386,
+      "isrc": "US36X2401105",
+      "spotify_url": "https://open.spotify.com/track/2bsWN2M7iUeDZQMotGFu2S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d779eaea34feb63c718e6678",
+        "https://i.scdn.co/image/ab67616d00001e02d779eaea34feb63c718e6678",
+        "https://i.scdn.co/image/ab67616d00004851d779eaea34feb63c718e6678"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1xM2Q93hIhRPkIt2zPW1ej",
+      "type": "track",
+      "title": "One Twenty Two",
+      "artists": [
+        "Botch"
+      ],
+      "artist_ids": [
+        "4kRYDoAbgDL7nqeqZhJlA3"
+      ],
+      "album": "One Twenty Two",
+      "album_id": "64EVN5thLQ6etNvVKSt7Qi",
+      "album_release_date": "2022-08-24",
+      "duration_ms": 136291,
+      "isrc": "USA2P2234586",
+      "spotify_url": "https://open.spotify.com/track/1xM2Q93hIhRPkIt2zPW1ej",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27369407812f05fe5d2405e777d",
+        "https://i.scdn.co/image/ab67616d00001e0269407812f05fe5d2405e777d",
+        "https://i.scdn.co/image/ab67616d0000485169407812f05fe5d2405e777d"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1QhDkwVGep5ew1cxW6BGLd",
+      "type": "track",
+      "title": "VIRGINITY",
+      "artists": [
+        "Liturgy"
+      ],
+      "artist_ids": [
+        "5PIuMlRY9PSLUSFzs6lQu1"
+      ],
+      "album": "H.A.Q.Q.",
+      "album_id": "4a2XdKkEDVvfniwTu8pSMb",
+      "album_release_date": "2019-11-12",
+      "duration_ms": 227000,
+      "isrc": "US2391900469",
+      "spotify_url": "https://open.spotify.com/track/1QhDkwVGep5ew1cxW6BGLd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27383272082dc7ff099f823d1a5",
+        "https://i.scdn.co/image/ab67616d00001e0283272082dc7ff099f823d1a5",
+        "https://i.scdn.co/image/ab67616d0000485183272082dc7ff099f823d1a5"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "spotify_id": "1rbawjOHuSu92IXtSELXhr",
+  "name": "Musicabbona - 7 x 7 - 2026 - 35* - \"Dark & Bright\" ",
+  "description": "A cura di Fabrizio Scibilia ",
+  "spotify_url": "https://open.spotify.com/playlist/1rbawjOHuSu92IXtSELXhr",
+  "snapshot_id": "AAAADVAHvDbsuqi6e7Vq/qtDNqwMw0g2",
+  "detected_at": "2026-12-18T00:15:22+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "neo-psychedelia",
+    "world music",
+    "britpop",
+    "coldwave",
+    "dark wave",
+    "ethnic"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6AzJ8TGU7A9DuCy3eNO9P6",
+      "type": "track",
+      "title": "Introspective",
+      "artists": [
+        "Elektrokohle"
+      ],
+      "artist_ids": [
+        "0VYlnHsalQPeZtNOClIldp"
+      ],
+      "album": "Kalt Wie Du Bist",
+      "album_id": "0yauw9iz43P4tt4AfnQFMk",
+      "album_release_date": "2025-02-01",
+      "duration_ms": 175274,
+      "isrc": "USCGH2557526",
+      "spotify_url": "https://open.spotify.com/track/6AzJ8TGU7A9DuCy3eNO9P6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273698e98b71098dcbb175cc52a",
+        "https://i.scdn.co/image/ab67616d00001e02698e98b71098dcbb175cc52a",
+        "https://i.scdn.co/image/ab67616d00004851698e98b71098dcbb175cc52a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3HHmBACDNU863h1YWFpWQO",
+      "type": "track",
+      "title": "The Last Thing",
+      "artists": [
+        "Lebanon Hanover"
+      ],
+      "artist_ids": [
+        "6w8h2uD28BEdg7bX4k3Lh7"
+      ],
+      "album": "Sci-Fi Sky",
+      "album_id": "75I9xcMRmgbV8z7wCnWlyq",
+      "album_release_date": "2020-10-20",
+      "duration_ms": 330373,
+      "isrc": "TCAEZ2033687",
+      "spotify_url": "https://open.spotify.com/track/3HHmBACDNU863h1YWFpWQO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a011cfa0adc819d925cfc69f",
+        "https://i.scdn.co/image/ab67616d00001e02a011cfa0adc819d925cfc69f",
+        "https://i.scdn.co/image/ab67616d00004851a011cfa0adc819d925cfc69f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1T4TSL2UaYjauerxFyPal0",
+      "type": "track",
+      "title": "Throw Yourself to the Sword",
+      "artists": [
+        "Die Spitz"
+      ],
+      "artist_ids": [
+        "0zfZmpHTu0MlkkNr5KHeXE"
+      ],
+      "album": "Something To Consume",
+      "album_id": "0FdOJumn3KGRDwCoLTt8CY",
+      "album_release_date": "2025-09-12",
+      "duration_ms": 160163,
+      "isrc": "US3JJ2501234",
+      "spotify_url": "https://open.spotify.com/track/1T4TSL2UaYjauerxFyPal0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eb669b77bb18a94ab93134c9",
+        "https://i.scdn.co/image/ab67616d00001e02eb669b77bb18a94ab93134c9",
+        "https://i.scdn.co/image/ab67616d00004851eb669b77bb18a94ab93134c9"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2CWsTZRHy24PwrtQSPfXCn",
+      "type": "track",
+      "title": "Khayal",
+      "artists": [
+        "Kazdoura"
+      ],
+      "artist_ids": [
+        "7zm6lF98wKwyohB2zFetum"
+      ],
+      "album": "Ghoyoum",
+      "album_id": "1ClZnjc27poFIrvyGscC0y",
+      "album_release_date": "2025-03-15",
+      "duration_ms": 206187,
+      "isrc": "USUYG1578033",
+      "spotify_url": "https://open.spotify.com/track/2CWsTZRHy24PwrtQSPfXCn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27385e6ea92faaa988d303e3185",
+        "https://i.scdn.co/image/ab67616d00001e0285e6ea92faaa988d303e3185",
+        "https://i.scdn.co/image/ab67616d0000485185e6ea92faaa988d303e3185"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0q7DE3r9JHIueSop6gVsn9",
+      "type": "track",
+      "title": "Saraiman",
+      "artists": [
+        "Ladaniva"
+      ],
+      "artist_ids": [
+        "6nt7tWnBx4NqnXKO6vEByU"
+      ],
+      "album": "Ladaniva (Postcards)",
+      "album_id": "4qLnlzCFssFbmgjtYRWNMQ",
+      "album_release_date": "2024-06-14",
+      "duration_ms": 252442,
+      "isrc": "FR9W12421052",
+      "spotify_url": "https://open.spotify.com/track/0q7DE3r9JHIueSop6gVsn9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27393e9da90366a582d0bdd74bf",
+        "https://i.scdn.co/image/ab67616d00001e0293e9da90366a582d0bdd74bf",
+        "https://i.scdn.co/image/ab67616d0000485193e9da90366a582d0bdd74bf"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0iiB9CYptXO5Fz728LHHsQ",
+      "type": "track",
+      "title": "Mahal",
+      "artists": [
+        "Glass Beams"
+      ],
+      "artist_ids": [
+        "1LTFJvVvRw7ghAyThxYmnF"
+      ],
+      "album": "Mahal",
+      "album_id": "65vbRZn1cqkjyjMtlsbDGT",
+      "album_release_date": "2024-02-20",
+      "duration_ms": 201339,
+      "isrc": "GBCFB2300882",
+      "spotify_url": "https://open.spotify.com/track/0iiB9CYptXO5Fz728LHHsQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b006f089af4d18d351f06c60",
+        "https://i.scdn.co/image/ab67616d00001e02b006f089af4d18d351f06c60",
+        "https://i.scdn.co/image/ab67616d00004851b006f089af4d18d351f06c60"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "08bnQ31TXHNL0HA4oyG33d",
+      "type": "track",
+      "title": "Govinda",
+      "artists": [
+        "Kula Shaker"
+      ],
+      "artist_ids": [
+        "6bGcpvHbRHg8s0wiNyIZK1"
+      ],
+      "album": "K",
+      "album_id": "29l6MzHPuJ0KrMDRiM7u56",
+      "album_release_date": "1996-06-10",
+      "duration_ms": 297226,
+      "isrc": "GBBBN9601012",
+      "spotify_url": "https://open.spotify.com/track/08bnQ31TXHNL0HA4oyG33d",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27327891cf7dba9db065cbb2784",
+        "https://i.scdn.co/image/ab67616d00001e0227891cf7dba9db065cbb2784",
+        "https://i.scdn.co/image/ab67616d0000485127891cf7dba9db065cbb2784"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "2gGLHjvC1Dds13r6aPkEOv",
+      "type": "track",
+      "title": "Lunario di settembre",
+      "artists": [
+        "Ivano Fossati"
+      ],
+      "artist_ids": [
+        "7rDiwu1XRduWVZqDYrQf9Y"
+      ],
+      "album": "Discanto",
+      "album_id": "4RY8vGJtJMFAyI5EwHhwxG",
+      "album_release_date": "1990-09-07",
+      "duration_ms": 375600,
+      "isrc": "ITM000102298",
+      "spotify_url": "https://open.spotify.com/track/2gGLHjvC1Dds13r6aPkEOv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fee0b3a356c1465cf3679762",
+        "https://i.scdn.co/image/ab67616d00001e02fee0b3a356c1465cf3679762",
+        "https://i.scdn.co/image/ab67616d00004851fee0b3a356c1465cf3679762"
+      ],
+      "local": false
+    }
+  ]
+}

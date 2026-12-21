@@ -1,0 +1,139 @@
+{
+  "spotify_id": "2v5BuLnMt3C0wYuKorXRdC",
+  "name": "Deriva 041",
+  "description": "A cura de Il Rimanente ",
+  "spotify_url": "https://open.spotify.com/playlist/2v5BuLnMt3C0wYuKorXRdC",
+  "snapshot_id": "AAAAByuJ0yY01X6m19Au3O+QzsWT8Fhe",
+  "detected_at": "2026-12-18T01:52:06+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "experimental",
+    "metalcore",
+    "fusion",
+    "grindcore",
+    "hardcore punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "544Ptp7zIMQ1F6qkQBEIgf",
+      "type": "track",
+      "title": "Set Fire to the Face on Fire",
+      "artists": [
+        "The Blood Brothers"
+      ],
+      "artist_ids": [
+        "2nNyMDW51EHYbBXu3lFbLR"
+      ],
+      "album": "Young Machetes (Bonus Track Version)",
+      "album_id": "0zpZ1eqa0511ir5kNZriB5",
+      "album_release_date": "2006",
+      "duration_ms": 139680,
+      "isrc": "US2CS0600743",
+      "spotify_url": "https://open.spotify.com/track/544Ptp7zIMQ1F6qkQBEIgf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0502ebb0215f9eb5167321e",
+        "https://i.scdn.co/image/ab67616d00001e02d0502ebb0215f9eb5167321e",
+        "https://i.scdn.co/image/ab67616d00004851d0502ebb0215f9eb5167321e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7IAhA69npi169jBq2pMA69",
+      "type": "track",
+      "title": "Murder",
+      "artists": [
+        "Horse The Band"
+      ],
+      "artist_ids": [
+        "5YUQk45IjdzzQ49G1Txzkk"
+      ],
+      "album": "A Natural Death",
+      "album_id": "1X9D1Ejl7eWenW4gcaJj86",
+      "album_release_date": "2007-08-07",
+      "duration_ms": 254053,
+      "isrc": "USKO10700861",
+      "spotify_url": "https://open.spotify.com/track/7IAhA69npi169jBq2pMA69",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731adfec59283ab38a3da842f5",
+        "https://i.scdn.co/image/ab67616d00001e021adfec59283ab38a3da842f5",
+        "https://i.scdn.co/image/ab67616d000048511adfec59283ab38a3da842f5"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7kULcSEnHGbUtG2aodfauY",
+      "type": "track",
+      "title": "Me vs the Incredible Hulk",
+      "artists": [
+        "Inferno Sci-Fi Grind'n'roll"
+      ],
+      "artist_ids": [
+        "70sBmA3hqWjQYVSJiJljUx"
+      ],
+      "album": "Inferno Sci-Fi Grind'n'roll",
+      "album_id": "06CI6SO4azqZaJh6KixmUX",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 168920,
+      "isrc": "usdy42050402",
+      "spotify_url": "https://open.spotify.com/track/7kULcSEnHGbUtG2aodfauY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1b63361b00f96c7af85da34",
+        "https://i.scdn.co/image/ab67616d00001e02d1b63361b00f96c7af85da34",
+        "https://i.scdn.co/image/ab67616d00004851d1b63361b00f96c7af85da34"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5FEzmtjTcab3m3PpAsXxcl",
+      "type": "track",
+      "title": "Balam =^..^= Says IPv09082024 Strawberry Head",
+      "artists": [
+        "Fire-Toolz"
+      ],
+      "artist_ids": [
+        "7nJawFIm90c4jAQFLabc1o"
+      ],
+      "album": "Lavender Networks",
+      "album_id": "5XI42zcVeFYvwpdfoQ0JIY",
+      "album_release_date": "2026-05-08",
+      "duration_ms": 200579,
+      "isrc": "GBBPW2602494",
+      "spotify_url": "https://open.spotify.com/track/5FEzmtjTcab3m3PpAsXxcl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736a78d8381753fc0b066db328",
+        "https://i.scdn.co/image/ab67616d00001e026a78d8381753fc0b066db328",
+        "https://i.scdn.co/image/ab67616d000048516a78d8381753fc0b066db328"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2H4YNihH3uHOWCWePVdSpg",
+      "type": "track",
+      "title": "I'm About to Go X X Y up Circle on Yo Ass",
+      "artists": [
+        "BRANTRON"
+      ],
+      "artist_ids": [
+        "4HxfXUBqqVuwKkyduZi1HY"
+      ],
+      "album": "I'm About to Go X X Y up Circle on Yo Ass",
+      "album_id": "0aid2BFPCSFiYuxmOIKDNn",
+      "album_release_date": "2026-03-26",
+      "duration_ms": 182728,
+      "isrc": "QT6622663427",
+      "spotify_url": "https://open.spotify.com/track/2H4YNihH3uHOWCWePVdSpg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eca35ecb2c2a616662ecfc26",
+        "https://i.scdn.co/image/ab67616d00001e02eca35ecb2c2a616662ecfc26",
+        "https://i.scdn.co/image/ab67616d00004851eca35ecb2c2a616662ecfc26"
+      ],
+      "local": false
+    }
+  ]
+}

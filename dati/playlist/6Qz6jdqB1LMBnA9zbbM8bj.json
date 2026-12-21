@@ -1,0 +1,879 @@
+{
+  "spotify_id": "6Qz6jdqB1LMBnA9zbbM8bj",
+  "name": "Musicabbona 48 - Hip-hop italiano - Gli anni zero",
+  "description": "Gli anni &#x27;00 dell&#x27; hip hop italiano, crisi e rinnovamento, dalle battles alle major. ",
+  "spotify_url": "https://open.spotify.com/playlist/6Qz6jdqB1LMBnA9zbbM8bj",
+  "snapshot_id": "AAAAT5TcPFLAsNy8H5z2Ztz7u73r9JST",
+  "detected_at": "2026-12-17T23:37:07+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "alternative hip hop",
+    "italian",
+    "rap",
+    "conscious hip hop",
+    "european rap"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "19QzdkcucqucOyltqNSkyn",
+      "type": "track",
+      "title": "Lotta Armata",
+      "artists": [
+        "Gente Guasta"
+      ],
+      "artist_ids": [
+        "2q1tXN8jtjAL6odgG7qKHK"
+      ],
+      "album": "La Grande Truffa del Rap",
+      "album_id": "5wAcf9gJ7WTLA90SQ1HS0t",
+      "album_release_date": "2000-01-23",
+      "duration_ms": 297986,
+      "isrc": "QZTBD2339378",
+      "spotify_url": "https://open.spotify.com/track/19QzdkcucqucOyltqNSkyn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732e07af291e5d61d1b3d99153",
+        "https://i.scdn.co/image/ab67616d00001e022e07af291e5d61d1b3d99153",
+        "https://i.scdn.co/image/ab67616d000048512e07af291e5d61d1b3d99153"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5XVeGanl0Jp3ncTl09qO3L",
+      "type": "track",
+      "title": "Se Non Dai Il Meglio - Versione Originale",
+      "artists": [
+        "Fabri Fibra"
+      ],
+      "artist_ids": [
+        "7u710e44HW3K7A5eTnRqHC"
+      ],
+      "album": "Turbe Giovanili (20° Anniversario / Versione Originale)",
+      "album_id": "3hRmyygPn18tg20HXGcYBu",
+      "album_release_date": "2002-02-10",
+      "duration_ms": 270120,
+      "isrc": "ITUM72200206",
+      "spotify_url": "https://open.spotify.com/track/5XVeGanl0Jp3ncTl09qO3L",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e43d005cebb594d91f9cc596",
+        "https://i.scdn.co/image/ab67616d00001e02e43d005cebb594d91f9cc596",
+        "https://i.scdn.co/image/ab67616d00004851e43d005cebb594d91f9cc596"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6EeQdG2ZlQAEYACOSqZjbD",
+      "type": "track",
+      "title": "La stanza dei fantasmi - Remix 2k4 (2004 Remaster)",
+      "artists": [
+        "Club Dogo"
+      ],
+      "artist_ids": [
+        "4dyfAiJCbl7jS1GHOCdiJv"
+      ],
+      "album": "MI Fist (2004 Remaster)",
+      "album_id": "3n8JIxfsx4FCzKpROvlXp0",
+      "album_release_date": "2003-01-03",
+      "duration_ms": 248903,
+      "isrc": "ITC941200227",
+      "spotify_url": "https://open.spotify.com/track/6EeQdG2ZlQAEYACOSqZjbD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730455ec3550a463353668bce8",
+        "https://i.scdn.co/image/ab67616d00001e020455ec3550a463353668bce8",
+        "https://i.scdn.co/image/ab67616d000048510455ec3550a463353668bce8"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4vC1W1wmDxUtcqG5GsPSRK",
+      "type": "track",
+      "title": "Disegni nella mente",
+      "artists": [
+        "La Crème"
+      ],
+      "artist_ids": [
+        "4aYVHIbCQ3TV25w41GWhfu"
+      ],
+      "album": "L'Alba",
+      "album_id": "4SkVt42q2f0zBYIc1nn4LK",
+      "album_release_date": "2003-03-06",
+      "duration_ms": 304560,
+      "isrc": "ITIWE2100211",
+      "spotify_url": "https://open.spotify.com/track/4vC1W1wmDxUtcqG5GsPSRK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a9240c13cb887be9b69d0911",
+        "https://i.scdn.co/image/ab67616d00001e02a9240c13cb887be9b69d0911",
+        "https://i.scdn.co/image/ab67616d00004851a9240c13cb887be9b69d0911"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6bTK1l0b3oL7tM6lk9vEhw",
+      "type": "track",
+      "title": "Nessuna Razza",
+      "artists": [
+        "Caparezza"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB"
+      ],
+      "album": "Verità Supposte",
+      "album_id": "4xUNQ14qrJ61Kl0rUNHLxr",
+      "album_release_date": "2003-01-01",
+      "duration_ms": 249693,
+      "isrc": "ITD000300027",
+      "spotify_url": "https://open.spotify.com/track/6bTK1l0b3oL7tM6lk9vEhw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c85972ca9440da9e14010f5c",
+        "https://i.scdn.co/image/ab67616d00001e02c85972ca9440da9e14010f5c",
+        "https://i.scdn.co/image/ab67616d00004851c85972ca9440da9e14010f5c"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7qSnHX24rFfnNqxRLT8Gr0",
+      "type": "track",
+      "title": "Le guardie i pompieri e l'ambulanza",
+      "artists": [
+        "Cor Veleno"
+      ],
+      "artist_ids": [
+        "2OFhu1uXhK8gutkt7QcF2R"
+      ],
+      "album": "Heavy Metal",
+      "album_id": "1vw8sbkCqUAyXJfEFSGI6f",
+      "album_release_date": "2004",
+      "duration_ms": 224920,
+      "isrc": "ITC890400019",
+      "spotify_url": "https://open.spotify.com/track/7qSnHX24rFfnNqxRLT8Gr0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9eae0ee4931b3a1b9b59248",
+        "https://i.scdn.co/image/ab67616d00001e02f9eae0ee4931b3a1b9b59248",
+        "https://i.scdn.co/image/ab67616d00004851f9eae0ee4931b3a1b9b59248"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0hWJaPJwQOldYuuGfcqBgD",
+      "type": "track",
+      "title": "Ghettoblaster (feat. DJ Double S)",
+      "artists": [
+        "DJ Shocca",
+        "Stokka",
+        "Madbuddy",
+        "Dj Double S"
+      ],
+      "artist_ids": [
+        "10qaAJjsY1PMDwPnNwHKMz",
+        "4J7IDFi8WMrs8WpGnh8geP",
+        "1tBJtWHAbcvZF9qfGwLp1J",
+        "6dtsFkULezFnergRkRlQv0"
+      ],
+      "album": "60Hz",
+      "album_id": "3KQwNJg8LJTJ4ES4OmAblt",
+      "album_release_date": "2004-01-07",
+      "duration_ms": 311000,
+      "isrc": "ITC940400128",
+      "spotify_url": "https://open.spotify.com/track/0hWJaPJwQOldYuuGfcqBgD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8d077cf2ddcd5f7f29678d2",
+        "https://i.scdn.co/image/ab67616d00001e02a8d077cf2ddcd5f7f29678d2",
+        "https://i.scdn.co/image/ab67616d00004851a8d077cf2ddcd5f7f29678d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "1G2xRWY7kGkEr6ryHF3K30",
+      "type": "track",
+      "title": "Sognando di dormire",
+      "artists": [
+        "DJ Gruff"
+      ],
+      "artist_ids": [
+        "6CaMYv7NbgNHh8npP6rzdi"
+      ],
+      "album": "Frikkettonism",
+      "album_id": "7eUo1RTuzoU8eKqYWRGC2l",
+      "album_release_date": "2004",
+      "duration_ms": 297613,
+      "isrc": "ITQRX2100004",
+      "spotify_url": "https://open.spotify.com/track/1G2xRWY7kGkEr6ryHF3K30",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b5c61cf05844ae82fed7424e",
+        "https://i.scdn.co/image/ab67616d00001e02b5c61cf05844ae82fed7424e",
+        "https://i.scdn.co/image/ab67616d00004851b5c61cf05844ae82fed7424e"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "5ilgoTpPiuUzTO8IxOZeFm",
+      "type": "track",
+      "title": "Sempre Grezzo",
+      "artists": [
+        "DJ Shocca",
+        "Primo"
+      ],
+      "artist_ids": [
+        "10qaAJjsY1PMDwPnNwHKMz",
+        "1CO6gl6tx1Ter4PZKKE2NT"
+      ],
+      "album": "60Hz",
+      "album_id": "3KQwNJg8LJTJ4ES4OmAblt",
+      "album_release_date": "2004-01-07",
+      "duration_ms": 213506,
+      "isrc": "ITC940400013",
+      "spotify_url": "https://open.spotify.com/track/5ilgoTpPiuUzTO8IxOZeFm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8d077cf2ddcd5f7f29678d2",
+        "https://i.scdn.co/image/ab67616d00001e02a8d077cf2ddcd5f7f29678d2",
+        "https://i.scdn.co/image/ab67616d00004851a8d077cf2ddcd5f7f29678d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "17470c6nMq91vHhaRYsZb5",
+      "type": "track",
+      "title": "Un cannone me lo merito",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Hsl",
+      "album_id": "1nfBlooT0iwqq6IlUz599H",
+      "album_release_date": "2004-06-10",
+      "duration_ms": 266826,
+      "isrc": "ITBR61200028",
+      "spotify_url": "https://open.spotify.com/track/17470c6nMq91vHhaRYsZb5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00001e02f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00004851f4bb170a1adf2254c357655f"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3aQ23uaZwfpXquirFDBqfh",
+      "type": "track",
+      "title": "Cartoline dall'inferno",
+      "artists": [
+        "Turi"
+      ],
+      "artist_ids": [
+        "3g1lYR9Y4xwS9tNHAS6iIU"
+      ],
+      "album": "L'amico degli amici",
+      "album_id": "5gHM99UnHDm0Pfg7BVGBI6",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 289706,
+      "isrc": "ITC890400086",
+      "spotify_url": "https://open.spotify.com/track/3aQ23uaZwfpXquirFDBqfh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f64d9c2021bf30448bebc9a0",
+        "https://i.scdn.co/image/ab67616d00001e02f64d9c2021bf30448bebc9a0",
+        "https://i.scdn.co/image/ab67616d00004851f64d9c2021bf30448bebc9a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7uN0ZR5OBkGS1IMMn8TSO3",
+      "type": "track",
+      "title": "Problemi",
+      "artists": [
+        "Zero Plastica"
+      ],
+      "artist_ids": [
+        "2MqE9p5jMSx4PlkBq5DHTX"
+      ],
+      "album": "Zero Plastica",
+      "album_id": "5HjSE84W8hvGPmnkYBgXMM",
+      "album_release_date": "2005-03-02",
+      "duration_ms": 222533,
+      "isrc": "QZFYY2100981",
+      "spotify_url": "https://open.spotify.com/track/7uN0ZR5OBkGS1IMMn8TSO3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273004e93f43f07f27017d53be9",
+        "https://i.scdn.co/image/ab67616d00001e02004e93f43f07f27017d53be9",
+        "https://i.scdn.co/image/ab67616d00004851004e93f43f07f27017d53be9"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "54UCwYSW7voYP7lHgmbfTD",
+      "type": "track",
+      "title": "Roma 2000 International",
+      "artists": [
+        "Piotta"
+      ],
+      "artist_ids": [
+        "1BOlQSV8XJgH0adrCt1wUx"
+      ],
+      "album": "Incompatibile 2 (Grande Prova!)",
+      "album_id": "2a9fayUWWZNcdFGXfnzl4v",
+      "album_release_date": "2004-01-01",
+      "duration_ms": 242920,
+      "isrc": "ITC899900007",
+      "spotify_url": "https://open.spotify.com/track/54UCwYSW7voYP7lHgmbfTD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c147b92caeb8287c99ac621d",
+        "https://i.scdn.co/image/ab67616d00001e02c147b92caeb8287c99ac621d",
+        "https://i.scdn.co/image/ab67616d00004851c147b92caeb8287c99ac621d"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5khuGU1HRwVXqKxqwq8esd",
+      "type": "track",
+      "title": "Bologna By Night 2004",
+      "artists": [
+        "Inoki"
+      ],
+      "artist_ids": [
+        "0nKxW51VOD6px2uMM4ehfF"
+      ],
+      "album": "Fabiano detto Inoki",
+      "album_id": "19dM4Pt4jFNdXiwjQG3ZK8",
+      "album_release_date": "2005-10-19",
+      "duration_ms": 254240,
+      "isrc": "ITJ690500009",
+      "spotify_url": "https://open.spotify.com/track/5khuGU1HRwVXqKxqwq8esd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27336ca80280353e109885a04a6",
+        "https://i.scdn.co/image/ab67616d00001e0236ca80280353e109885a04a6",
+        "https://i.scdn.co/image/ab67616d0000485136ca80280353e109885a04a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "7hHEOFUfqZWgHPJatRiwzS",
+      "type": "track",
+      "title": "Spyware",
+      "artists": [
+        "Zampa",
+        "Jack The Smoker",
+        "Ape"
+      ],
+      "artist_ids": [
+        "74hjtVEnADkw2SwqBuP2T8",
+        "0vZAzVAFQL1gKLBPfnXMaS",
+        "5jHrsaNkl9n2qBGYXGiCFM"
+      ],
+      "album": "Il Suono Per Resistere",
+      "album_id": "1gjjW2zXCPgvtVfxoKsadr",
+      "album_release_date": "2006-02-14",
+      "duration_ms": 204906,
+      "isrc": "ITC940600070",
+      "spotify_url": "https://open.spotify.com/track/7hHEOFUfqZWgHPJatRiwzS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e074252bdd38e7ce7f939243",
+        "https://i.scdn.co/image/ab67616d00001e02e074252bdd38e7ce7f939243",
+        "https://i.scdn.co/image/ab67616d00004851e074252bdd38e7ce7f939243"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "0SbPMAgqOh6hi0xLa5gD8C",
+      "type": "track",
+      "title": "Int 'o rione",
+      "artists": [
+        "Cosang"
+      ],
+      "artist_ids": [
+        "2WBEFXMgZrMWQzZvxXmpGu"
+      ],
+      "album": "Chi more pe'mme",
+      "album_id": "5MBHrsqGDt3aEMPvTcuvHt",
+      "album_release_date": "2005-06-01",
+      "duration_ms": 267893,
+      "isrc": "USJ3V0820168",
+      "spotify_url": "https://open.spotify.com/track/0SbPMAgqOh6hi0xLa5gD8C",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa77d7de61a37200d9b07180",
+        "https://i.scdn.co/image/ab67616d00001e02fa77d7de61a37200d9b07180",
+        "https://i.scdn.co/image/ab67616d00004851fa77d7de61a37200d9b07180"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "64lAuSz0vPFFK4IAFlENnU",
+      "type": "track",
+      "title": "Verano Zombie",
+      "artists": [
+        "Noyz Narcos",
+        "Gemello"
+      ],
+      "artist_ids": [
+        "49UAapOfpOg1ZOU4xf2NgY",
+        "3GNq6JwYWh8B2xujy6ub04"
+      ],
+      "album": "Non Dormire",
+      "album_id": "0JI15mziWe7eKoM7nt8vsX",
+      "album_release_date": "2005-01-01",
+      "duration_ms": 242906,
+      "isrc": "ITDF61777026",
+      "spotify_url": "https://open.spotify.com/track/64lAuSz0vPFFK4IAFlENnU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273705ba1fa297f6176e3491285",
+        "https://i.scdn.co/image/ab67616d00001e02705ba1fa297f6176e3491285",
+        "https://i.scdn.co/image/ab67616d00004851705ba1fa297f6176e3491285"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "2X6W0Y0FeAhT7HU20iSXwy",
+      "type": "track",
+      "title": "Piombo & fango",
+      "artists": [
+        "Mr. Phil",
+        "Danno",
+        "Lord Bean",
+        "Dj Double S"
+      ],
+      "artist_ids": [
+        "2mNbwJhZ2OcPkmVC5cq61V",
+        "1p3PtfvP25EJoUawmfPvUQ",
+        "0cGbVTBBkJtorHIizldPZU",
+        "6dtsFkULezFnergRkRlQv0"
+      ],
+      "album": "Guerra fra poveri",
+      "album_id": "4zOunfgjcbRsITq6aek64C",
+      "album_release_date": "2006-11-17",
+      "duration_ms": 309466,
+      "isrc": "ITC940600489",
+      "spotify_url": "https://open.spotify.com/track/2X6W0Y0FeAhT7HU20iSXwy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731ff9c5995d7d6c240bdb42b9",
+        "https://i.scdn.co/image/ab67616d00001e021ff9c5995d7d6c240bdb42b9",
+        "https://i.scdn.co/image/ab67616d000048511ff9c5995d7d6c240bdb42b9"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "3yk5kUVAfXprpWh082Q2Bo",
+      "type": "track",
+      "title": "Giovani artisti",
+      "artists": [
+        "Rancore"
+      ],
+      "artist_ids": [
+        "5DkmrXKeWgDS86KKEw45o6"
+      ],
+      "album": "Seguime / Remind 2006",
+      "album_id": "03LVsJ5P9ons0W1HDSJY4a",
+      "album_release_date": "2016-06-10",
+      "duration_ms": 222249,
+      "isrc": "ITHSH1600005",
+      "spotify_url": "https://open.spotify.com/track/3yk5kUVAfXprpWh082Q2Bo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5ab79141898081274989b8a",
+        "https://i.scdn.co/image/ab67616d00001e02c5ab79141898081274989b8a",
+        "https://i.scdn.co/image/ab67616d00004851c5ab79141898081274989b8a"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6vPXxHePwd9DzpchqKCnZZ",
+      "type": "track",
+      "title": "Pregiudizi universali",
+      "artists": [
+        "Clementino",
+        "Chief"
+      ],
+      "artist_ids": [
+        "0ba6wsfB7G2rhdHMebCdO3",
+        "6ACyNjY4S7gBFxB4fcmJEQ"
+      ],
+      "album": "Napoli Manicomio",
+      "album_id": "3yp2hmyZmrpOTNwiTwcI9o",
+      "album_release_date": "2006-08-09",
+      "duration_ms": 208893,
+      "isrc": "ITQ900800031",
+      "spotify_url": "https://open.spotify.com/track/6vPXxHePwd9DzpchqKCnZZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732ee8e3ca0f6995dec96b26d1",
+        "https://i.scdn.co/image/ab67616d00001e022ee8e3ca0f6995dec96b26d1",
+        "https://i.scdn.co/image/ab67616d000048512ee8e3ca0f6995dec96b26d1"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "13Xckcuw0bUlY2skp5uMlJ",
+      "type": "track",
+      "title": "Piu' Forte Delle Bombe",
+      "artists": [
+        "Colle Der Fomento"
+      ],
+      "artist_ids": [
+        "7582dstv99hhZhryUNCn3u"
+      ],
+      "album": "Anima E Ghiaccio",
+      "album_id": "0MuaUaCx8qQ9JSQTrNwZ0Y",
+      "album_release_date": "2012-02-01",
+      "duration_ms": 258853,
+      "isrc": "TCABD1239868",
+      "spotify_url": "https://open.spotify.com/track/13Xckcuw0bUlY2skp5uMlJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738acacc6a57af4d88528793d3",
+        "https://i.scdn.co/image/ab67616d00001e028acacc6a57af4d88528793d3",
+        "https://i.scdn.co/image/ab67616d000048518acacc6a57af4d88528793d3"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "0yZ9WoUIoq6lzxc75nPwjb",
+      "type": "track",
+      "title": "Il mio paese se ne frega",
+      "artists": [
+        "Inoki"
+      ],
+      "artist_ids": [
+        "0nKxW51VOD6px2uMM4ehfF"
+      ],
+      "album": "Nobiltà di strada",
+      "album_id": "7e0HfChuqisdczwAnYWarO",
+      "album_release_date": "2007-02-16",
+      "duration_ms": 224399,
+      "isrc": "ITR000700004",
+      "spotify_url": "https://open.spotify.com/track/0yZ9WoUIoq6lzxc75nPwjb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273aa99990c1c780972178cee85",
+        "https://i.scdn.co/image/ab67616d00001e02aa99990c1c780972178cee85",
+        "https://i.scdn.co/image/ab67616d00004851aa99990c1c780972178cee85"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "4Ryd87vZpqwDXPJhZlTj7c",
+      "type": "track",
+      "title": "1",
+      "artists": [
+        "Kaos"
+      ],
+      "artist_ids": [
+        "0eQhM2KCPj2YtYQVJ3Vw1r"
+      ],
+      "album": "kARMA",
+      "album_id": "3VmRhUOBG3IMpXpcNndZ5Z",
+      "album_release_date": "2007-10-11",
+      "duration_ms": 241200,
+      "isrc": "TCABL1394490",
+      "spotify_url": "https://open.spotify.com/track/4Ryd87vZpqwDXPJhZlTj7c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eef5760d10683f4c760f30b6",
+        "https://i.scdn.co/image/ab67616d00001e02eef5760d10683f4c760f30b6",
+        "https://i.scdn.co/image/ab67616d00004851eef5760d10683f4c760f30b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "61XJIjrOkTpfNhsEj7lEY7",
+      "type": "track",
+      "title": "Mappe della libertà",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Un'intesa perfetta",
+      "album_id": "5H6RIYtiFG3lsK5bb9i0De",
+      "album_release_date": "2008-06-06",
+      "duration_ms": 256333,
+      "isrc": "ITBR61200015",
+      "spotify_url": "https://open.spotify.com/track/61XJIjrOkTpfNhsEj7lEY7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d035599dbb97be8444ccf29d",
+        "https://i.scdn.co/image/ab67616d00001e02d035599dbb97be8444ccf29d",
+        "https://i.scdn.co/image/ab67616d00004851d035599dbb97be8444ccf29d"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "1dr1bfauQ8WkWovy7WFjZ2",
+      "type": "track",
+      "title": "Abiura Di Me",
+      "artists": [
+        "Caparezza"
+      ],
+      "artist_ids": [
+        "4l0PmbNvFq3m5JaUuAPbcB"
+      ],
+      "album": "Le Dimensioni Del Mio Caos",
+      "album_id": "5OZ8PKJMSSWmmYz2YsHBMB",
+      "album_release_date": "2008-01-01",
+      "duration_ms": 251413,
+      "isrc": "ITD000800209",
+      "spotify_url": "https://open.spotify.com/track/1dr1bfauQ8WkWovy7WFjZ2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27364dce8596ce227e6bd6c2e80",
+        "https://i.scdn.co/image/ab67616d00001e0264dce8596ce227e6bd6c2e80",
+        "https://i.scdn.co/image/ab67616d0000485164dce8596ce227e6bd6c2e80"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "6hSgRyq30cBEQvWeNvFYSq",
+      "type": "track",
+      "title": "Tra la noia e il valzer",
+      "artists": [
+        "Dargen D'Amico"
+      ],
+      "artist_ids": [
+        "7muPB2GhV0sEg2K1Fgj0Xm"
+      ],
+      "album": "Di vizi di forma virtù",
+      "album_id": "1nL50vpMlnJ4cjKzufjslp",
+      "album_release_date": "2008-06-13",
+      "duration_ms": 189950,
+      "isrc": "ITQ850800003",
+      "spotify_url": "https://open.spotify.com/track/6hSgRyq30cBEQvWeNvFYSq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27366fefaefb6507cbd2b93869d",
+        "https://i.scdn.co/image/ab67616d00001e0266fefaefb6507cbd2b93869d",
+        "https://i.scdn.co/image/ab67616d0000485166fefaefb6507cbd2b93869d"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "6BECzarLEXJ4nbzJjQ3avX",
+      "type": "track",
+      "title": "Indo Sound",
+      "artists": [
+        "S.O.S. CLIQUE",
+        "Shula",
+        "Willie Peyote",
+        "Kavah"
+      ],
+      "artist_ids": [
+        "1Af096hutt22klWvPGhFiL",
+        "0PZwRo9qkj06a88do5jCOx",
+        "00CsjN69YCczmdW0bDKaCC",
+        "4Kr6F4mOd03KdST9bujSDB"
+      ],
+      "album": "L'Erbavoglio",
+      "album_id": "1w9tRiUcl1vfsh7MYQFh3N",
+      "album_release_date": "2008-09-27",
+      "duration_ms": 175666,
+      "isrc": "ITCP81800073",
+      "spotify_url": "https://open.spotify.com/track/6BECzarLEXJ4nbzJjQ3avX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ec5f5bdab6998a2725ce8d56",
+        "https://i.scdn.co/image/ab67616d00001e02ec5f5bdab6998a2725ce8d56",
+        "https://i.scdn.co/image/ab67616d00004851ec5f5bdab6998a2725ce8d56"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "549Uwe3SteMyDEwysQyeEX",
+      "type": "track",
+      "title": "Capeesh",
+      "artists": [
+        "Turi"
+      ],
+      "artist_ids": [
+        "3g1lYR9Y4xwS9tNHAS6iIU"
+      ],
+      "album": "Lealtà e rispetto",
+      "album_id": "1iOIFjcKd1RGjRFwkcKxz2",
+      "album_release_date": "2009",
+      "duration_ms": 247506,
+      "isrc": "ITC890900085",
+      "spotify_url": "https://open.spotify.com/track/549Uwe3SteMyDEwysQyeEX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb942f50a1fe4fec5d64399a",
+        "https://i.scdn.co/image/ab67616d00001e02cb942f50a1fe4fec5d64399a",
+        "https://i.scdn.co/image/ab67616d00004851cb942f50a1fe4fec5d64399a"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "0H7Ye0nyzdwHTUQG4WZ5tb",
+      "type": "track",
+      "title": "Cattive notizie",
+      "artists": [
+        "Brokenspeakers",
+        "Coez",
+        "Lucci"
+      ],
+      "artist_ids": [
+        "4Ttq7tTGmx28IM7sN0nEMa",
+        "5dXlc7MnpaTeUIsHLVe3n4",
+        "4faw6pXCi38LUMTw7xSxGJ"
+      ],
+      "album": "L'album",
+      "album_id": "6ieUGLLsZnQAFLEfssDXjK",
+      "album_release_date": "2009-02-13",
+      "duration_ms": 293480,
+      "isrc": "ES71G2227897",
+      "spotify_url": "https://open.spotify.com/track/0H7Ye0nyzdwHTUQG4WZ5tb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318ba3e7a0616d13cc826b33f",
+        "https://i.scdn.co/image/ab67616d00001e0218ba3e7a0616d13cc826b33f",
+        "https://i.scdn.co/image/ab67616d0000485118ba3e7a0616d13cc826b33f"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "7z4ba11xxwMrxrqWxsx5Uu",
+      "type": "track",
+      "title": "Tecnica ed equilibrio pt.1",
+      "artists": [
+        "Murubutu",
+        "Dj T-Robb",
+        "Fresh Frinetti",
+        "Malosmokie's"
+      ],
+      "artist_ids": [
+        "1UAY1hWd5x69hPVXMXIeri",
+        "7i6slx3sQPgatQLaI5wajW",
+        "6F1BHAnIxZlj4Z83zLofdf",
+        "4Q9GnhRh6HZpEb4mK9r5TX"
+      ],
+      "album": "Il giovane Mariani e altri racconti",
+      "album_id": "0SAhAsGsiRc5DnY9IYeSVO",
+      "album_release_date": "2009",
+      "duration_ms": 278106,
+      "isrc": "ITI021300339",
+      "spotify_url": "https://open.spotify.com/track/7z4ba11xxwMrxrqWxsx5Uu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a2b75db6491491119431be6",
+        "https://i.scdn.co/image/ab67616d00001e023a2b75db6491491119431be6",
+        "https://i.scdn.co/image/ab67616d000048513a2b75db6491491119431be6"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "6eNNGmUceTPtRjF3mPsh5G",
+      "type": "track",
+      "title": "Mumento d'onestà",
+      "artists": [
+        "Cosang"
+      ],
+      "artist_ids": [
+        "2WBEFXMgZrMWQzZvxXmpGu"
+      ],
+      "album": "Vita bona",
+      "album_id": "0dzCyDqy3dTwfYkNflwTXL",
+      "album_release_date": "2009-11-06",
+      "duration_ms": 428986,
+      "isrc": "ITX281800045",
+      "spotify_url": "https://open.spotify.com/track/6eNNGmUceTPtRjF3mPsh5G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e97720ba73c1ba5eaf2ecbbb",
+        "https://i.scdn.co/image/ab67616d00001e02e97720ba73c1ba5eaf2ecbbb",
+        "https://i.scdn.co/image/ab67616d00004851e97720ba73c1ba5eaf2ecbbb"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "5doeYMPjHWJz0B0uWpBCGz",
+      "type": "track",
+      "title": "Rotta per causa di Egon",
+      "artists": [
+        "Eterea Post Bong Band",
+        "Uochi Toki"
+      ],
+      "artist_ids": [
+        "5dnpDLx4E74m628liShmSJ",
+        "0GLNkaDvRpNqcvEgUXPLDt"
+      ],
+      "album": "La Chiave Del 20",
+      "album_id": "5Z4CFwQQ7wCGl7Zm0Dj7gS",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 225226,
+      "isrc": "USV291397341",
+      "spotify_url": "https://open.spotify.com/track/5doeYMPjHWJz0B0uWpBCGz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c47c7058f94e6ee5b28df518",
+        "https://i.scdn.co/image/ab67616d00001e02c47c7058f94e6ee5b28df518",
+        "https://i.scdn.co/image/ab67616d00004851c47c7058f94e6ee5b28df518"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "1h0MKtDcHMGeWAyJAba7wy",
+      "type": "track",
+      "title": "Meglio Tenersi i Dubbi",
+      "artists": [
+        "Ghemon",
+        "The Love 4Tet",
+        "Hyst"
+      ],
+      "artist_ids": [
+        "4xgOj3GP5I1do9ip0MQkLa",
+        "6mCPXAGnKIL37dmYvVCmpQ",
+        "69TId5uzfvwO2DkFfWM9sL"
+      ],
+      "album": "E poi, all'improvviso, impazzire",
+      "album_id": "14l2RyEUjDT7LSkmsVnQug",
+      "album_release_date": "2009-03-06",
+      "duration_ms": 197040,
+      "isrc": "ITZA81400152",
+      "spotify_url": "https://open.spotify.com/track/1h0MKtDcHMGeWAyJAba7wy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737c292ae164e423c5a87f1fdf",
+        "https://i.scdn.co/image/ab67616d00001e027c292ae164e423c5a87f1fdf",
+        "https://i.scdn.co/image/ab67616d000048517c292ae164e423c5a87f1fdf"
+      ],
+      "local": false
+    },
+    {
+      "position": 34,
+      "spotify_id": "2RQxkhSsjlAAb9uGpGSXwb",
+      "type": "track",
+      "title": "VENDETTA",
+      "artists": [
+        "Ensi"
+      ],
+      "artist_ids": [
+        "6dKdNHGdsBvEeNDxXV8AMP"
+      ],
+      "album": "VENDETTA",
+      "album_id": "3yLn8cMI4OZXzauJrcUTF8",
+      "album_release_date": "2008-09-22",
+      "duration_ms": 260765,
+      "isrc": "ITSFT2400018",
+      "spotify_url": "https://open.spotify.com/track/2RQxkhSsjlAAb9uGpGSXwb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e12a59eef9a1894af7c15ee",
+        "https://i.scdn.co/image/ab67616d00001e021e12a59eef9a1894af7c15ee",
+        "https://i.scdn.co/image/ab67616d000048511e12a59eef9a1894af7c15ee"
+      ],
+      "local": false
+    }
+  ]
+}

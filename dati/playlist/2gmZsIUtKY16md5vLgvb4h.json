@@ -1,0 +1,573 @@
+{
+  "spotify_id": "2gmZsIUtKY16md5vLgvb4h",
+  "name": "Musicabbona 26 - Steve Albini",
+  "description": "Il mondo musicale di uno dei più grandi produttori della storia",
+  "spotify_url": "https://open.spotify.com/playlist/2gmZsIUtKY16md5vLgvb4h",
+  "snapshot_id": "AAAALyfeDLPxqi/jlFQ1gTelGsFRVMbq",
+  "detected_at": "2026-12-18T01:06:46+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "indie rock",
+    "rock",
+    "alternative rock",
+    "american",
+    "post-rock",
+    "experimental rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5G1XBd1TzBerSaBSNmjrNK",
+      "type": "track",
+      "title": "Nan Ding",
+      "artists": [
+        "Slint"
+      ],
+      "artist_ids": [
+        "4IwOItqRhsIoRuD5HP4vyC"
+      ],
+      "album": "Tweez",
+      "album_id": "4NxYyugSdspmYp8aEGMqTP",
+      "album_release_date": "1989-01-01",
+      "duration_ms": 107666,
+      "isrc": "USTG39313802",
+      "spotify_url": "https://open.spotify.com/track/5G1XBd1TzBerSaBSNmjrNK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27366896e04a421b615c38b9c34",
+        "https://i.scdn.co/image/ab67616d00001e0266896e04a421b615c38b9c34",
+        "https://i.scdn.co/image/ab67616d0000485166896e04a421b615c38b9c34"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5G2g1EbEtFSMkMbAnhl7FV",
+      "type": "track",
+      "title": "Gigantic - 2007 Remaster",
+      "artists": [
+        "Pixies"
+      ],
+      "artist_ids": [
+        "6zvul52xwTWzilBZl6BUbT"
+      ],
+      "album": "Surfer Rosa (2007 Remaster)",
+      "album_id": "50j4Wm1b9hLpSpPIA39Vp9",
+      "album_release_date": "1988-03-21",
+      "duration_ms": 235706,
+      "isrc": "GBAFL0700143",
+      "spotify_url": "https://open.spotify.com/track/5G2g1EbEtFSMkMbAnhl7FV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738aa545a0ea869940cce358b5",
+        "https://i.scdn.co/image/ab67616d00001e028aa545a0ea869940cce358b5",
+        "https://i.scdn.co/image/ab67616d000048518aa545a0ea869940cce358b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2tVMNPTbICJLm80kJP95aJ",
+      "type": "track",
+      "title": "Missed",
+      "artists": [
+        "PJ Harvey"
+      ],
+      "artist_ids": [
+        "12VaqyEhgwDRuFfEqbnrpz"
+      ],
+      "album": "Rid Of Me",
+      "album_id": "2fDJpBJhtloxzUENHlU9JB",
+      "album_release_date": "1993-01-01",
+      "duration_ms": 265173,
+      "isrc": "GBAAN9300093",
+      "spotify_url": "https://open.spotify.com/track/2tVMNPTbICJLm80kJP95aJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735950e19534bed4e25b6048f1",
+        "https://i.scdn.co/image/ab67616d00001e025950e19534bed4e25b6048f1",
+        "https://i.scdn.co/image/ab67616d000048515950e19534bed4e25b6048f1"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5gRcv46AMTrosmTOqrOV3Q",
+      "type": "track",
+      "title": "Dumb",
+      "artists": [
+        "Nirvana"
+      ],
+      "artist_ids": [
+        "6olE6TJLqED3rqDCT0FyPh"
+      ],
+      "album": "In Utero",
+      "album_id": "7wOOA7l306K8HfBKfPoafr",
+      "album_release_date": "1993-09-21",
+      "duration_ms": 151893,
+      "isrc": "USGF19960706",
+      "spotify_url": "https://open.spotify.com/track/5gRcv46AMTrosmTOqrOV3Q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
+        "https://i.scdn.co/image/ab67616d00001e02c4f52ef8782f0e8ede4c1aaf",
+        "https://i.scdn.co/image/ab67616d00004851c4f52ef8782f0e8ede4c1aaf"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7xNH5k9TmUiAQ8GFBNvJDS",
+      "type": "track",
+      "title": "Monkey Trick",
+      "artists": [
+        "The Jesus Lizard"
+      ],
+      "artist_ids": [
+        "6r26MaDr8bqNALjXgYPXMa"
+      ],
+      "album": "Goat (Remaster / Reissue)",
+      "album_id": "7uweroXf5R6hWxC1kDXJg3",
+      "album_release_date": "1991",
+      "duration_ms": 258359,
+      "isrc": "USTG30946805",
+      "spotify_url": "https://open.spotify.com/track/7xNH5k9TmUiAQ8GFBNvJDS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27331797d4a2082d8077e1e38df",
+        "https://i.scdn.co/image/ab67616d00001e0231797d4a2082d8077e1e38df",
+        "https://i.scdn.co/image/ab67616d0000485131797d4a2082d8077e1e38df"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0z25tUQgEI4cIyNZ1TgWig",
+      "type": "track",
+      "title": "Unsung",
+      "artists": [
+        "Helmet"
+      ],
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "album": "Meantime",
+      "album_id": "0U7asaf4jS8EORTjHEWNcJ",
+      "album_release_date": "1992-01-01",
+      "duration_ms": 236400,
+      "isrc": "USIR19200544",
+      "spotify_url": "https://open.spotify.com/track/0z25tUQgEI4cIyNZ1TgWig",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27393e84f299b0c963cc8d8acca",
+        "https://i.scdn.co/image/ab67616d00001e0293e84f299b0c963cc8d8acca",
+        "https://i.scdn.co/image/ab67616d0000485193e84f299b0c963cc8d8acca"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4blLcXJuOok3VWSTeNbkrJ",
+      "type": "track",
+      "title": "Seed Toss",
+      "artists": [
+        "Superchunk"
+      ],
+      "artist_ids": [
+        "7lmde7T1WJPFwv1eR6melP"
+      ],
+      "album": "No Pocky for Kitty (Remastered)",
+      "album_id": "3cfogdZNlsnkNHfyFBVSBN",
+      "album_release_date": "1991-10-30",
+      "duration_ms": 179413,
+      "isrc": "USMRG1016502",
+      "spotify_url": "https://open.spotify.com/track/4blLcXJuOok3VWSTeNbkrJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27345dee3f0981c66fcbbeca1d8",
+        "https://i.scdn.co/image/ab67616d00001e0245dee3f0981c66fcbbeca1d8",
+        "https://i.scdn.co/image/ab67616d0000485145dee3f0981c66fcbbeca1d8"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "46FYpg3x9gpugj5xb38V0r",
+      "type": "track",
+      "title": "Nico and His Cats",
+      "artists": [
+        "Uzeda"
+      ],
+      "artist_ids": [
+        "1k98AIGp4WNciHn7DNB9a8"
+      ],
+      "album": "Different Section Wires",
+      "album_id": "2MjumIJ1u9zsdf2AboJ7tY",
+      "album_release_date": "1998-04-21",
+      "duration_ms": 174266,
+      "isrc": "USTG39818601",
+      "spotify_url": "https://open.spotify.com/track/46FYpg3x9gpugj5xb38V0r",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db5eca286499675fa9077d3a",
+        "https://i.scdn.co/image/ab67616d00001e02db5eca286499675fa9077d3a",
+        "https://i.scdn.co/image/ab67616d00004851db5eca286499675fa9077d3a"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "36UJuhXTcXeYLEb2UrdrMC",
+      "type": "track",
+      "title": "Dinosaur Act",
+      "artists": [
+        "Low"
+      ],
+      "artist_ids": [
+        "0wz0jO9anccPzH04N7FLBH"
+      ],
+      "album": "Things We Lost in the Fire",
+      "album_id": "3YWmAFuOtr9YIDdqJ2Gius",
+      "album_release_date": "2001-01-22",
+      "duration_ms": 253013,
+      "isrc": "USI4R0401880",
+      "spotify_url": "https://open.spotify.com/track/36UJuhXTcXeYLEb2UrdrMC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b55352581f8eeade34f70f6b",
+        "https://i.scdn.co/image/ab67616d00001e02b55352581f8eeade34f70f6b",
+        "https://i.scdn.co/image/ab67616d00004851b55352581f8eeade34f70f6b"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "2DwhMMFsaUscv4yTWpN6xB",
+      "type": "track",
+      "title": "09-15-00 (cont.)",
+      "artists": [
+        "Godspeed You! Black Emperor"
+      ],
+      "artist_ids": [
+        "4svpOyfmQKuWpHLjgy4cdK"
+      ],
+      "album": "Yanqui U.X.O.",
+      "album_id": "0XKw8i6Hlz6oV9moQcjjR5",
+      "album_release_date": "2002-11-04",
+      "duration_ms": 376680,
+      "isrc": "CACQ20702402",
+      "spotify_url": "https://open.spotify.com/track/2DwhMMFsaUscv4yTWpN6xB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fb10088b7880773f6d93f88b",
+        "https://i.scdn.co/image/ab67616d00001e02fb10088b7880773f6d93f88b",
+        "https://i.scdn.co/image/ab67616d00004851fb10088b7880773f6d93f88b"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "419866Kw7x0sduXi263gHm",
+      "type": "track",
+      "title": "No River to Take Me Home",
+      "artists": [
+        "Neurosis"
+      ],
+      "artist_ids": [
+        "1KHydwFySZY3YcWyo2q2dF"
+      ],
+      "album": "The Eye of Every Storm",
+      "album_id": "7hQOYyeg2J1n93TkR1EZgJ",
+      "album_release_date": "2004-06-29",
+      "duration_ms": 523373,
+      "isrc": "US4JA0400033",
+      "spotify_url": "https://open.spotify.com/track/419866Kw7x0sduXi263gHm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308dbe1ba60449c3bfecb633c",
+        "https://i.scdn.co/image/ab67616d00001e0208dbe1ba60449c3bfecb633c",
+        "https://i.scdn.co/image/ab67616d0000485108dbe1ba60449c3bfecb633c"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1SBzuJg3mAJnmYrR8k45Pf",
+      "type": "track",
+      "title": "She Said",
+      "artists": [
+        "The Jon Spencer Blues Explosion"
+      ],
+      "artist_ids": [
+        "2NOhotupwYbKRNJF7LMDPG"
+      ],
+      "album": "Plastic Fang",
+      "album_id": "0moGqohhmzHI4yOwqFlZ6j",
+      "album_release_date": "2002-04-09",
+      "duration_ms": 257640,
+      "isrc": "USMTD0254202",
+      "spotify_url": "https://open.spotify.com/track/1SBzuJg3mAJnmYrR8k45Pf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27388c2d8f00f88c96d6eea83b6",
+        "https://i.scdn.co/image/ab67616d00001e0288c2d8f00f88c96d6eea83b6",
+        "https://i.scdn.co/image/ab67616d0000485188c2d8f00f88c96d6eea83b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0y2DyTS7hhrR9j5LAgTldO",
+      "type": "track",
+      "title": "I've Been Riding With the Ghost",
+      "artists": [
+        "Songs: Ohia",
+        "Jason Molina"
+      ],
+      "artist_ids": [
+        "3uQ5cxFHxXddqPL58egs1z",
+        "4tBNwdhdWAXGzzaPTp9dRE"
+      ],
+      "album": "Magnolia Electric Co. (Deluxe Edition)",
+      "album_id": "5MqGZZtQ36zsETrTK2uy04",
+      "album_release_date": "2003-03-04",
+      "duration_ms": 200560,
+      "isrc": "US38W1330002",
+      "spotify_url": "https://open.spotify.com/track/0y2DyTS7hhrR9j5LAgTldO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389b54a2385458cbe68bc35c6",
+        "https://i.scdn.co/image/ab67616d00001e0289b54a2385458cbe68bc35c6",
+        "https://i.scdn.co/image/ab67616d0000485189b54a2385458cbe68bc35c6"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1KdwPeY1WRWQGHCmRJTveb",
+      "type": "track",
+      "title": "Cannonball",
+      "artists": [
+        "The Breeders"
+      ],
+      "artist_ids": [
+        "1xgFexIwrf2QjbU0buCNnp"
+      ],
+      "album": "Last Splash",
+      "album_id": "57F44c0MTziVzHPEuJtH9A",
+      "album_release_date": "1993-08-30",
+      "duration_ms": 213693,
+      "isrc": "GBAFL9300109",
+      "spotify_url": "https://open.spotify.com/track/1KdwPeY1WRWQGHCmRJTveb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fbf772eed6abce36ddf9233c",
+        "https://i.scdn.co/image/ab67616d00001e02fbf772eed6abce36ddf9233c",
+        "https://i.scdn.co/image/ab67616d00004851fbf772eed6abce36ddf9233c"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "4hNDjZgETQs9rgt1gGSrTe",
+      "type": "track",
+      "title": "I Never Liked You",
+      "artists": [
+        "Don Caballero"
+      ],
+      "artist_ids": [
+        "30h1cDhDvSG9RZlfBHmt9C"
+      ],
+      "album": "American Don",
+      "album_id": "3y1aPtqR1BkUXAaOUoDCRo",
+      "album_release_date": "2000-10-03",
+      "duration_ms": 299720,
+      "isrc": "USTG30021806",
+      "spotify_url": "https://open.spotify.com/track/4hNDjZgETQs9rgt1gGSrTe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f9b4e9505b68872ac7f70d38",
+        "https://i.scdn.co/image/ab67616d00001e02f9b4e9505b68872ac7f70d38",
+        "https://i.scdn.co/image/ab67616d00004851f9b4e9505b68872ac7f70d38"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "7ziHC51M3TgGkdLcbheUR6",
+      "type": "track",
+      "title": "Talk About The Blues",
+      "artists": [
+        "The Jon Spencer Blues Explosion"
+      ],
+      "artist_ids": [
+        "2NOhotupwYbKRNJF7LMDPG"
+      ],
+      "album": "Acme (Deluxe)",
+      "album_id": "07Yp3D8QFu2hD9J7xjHpre",
+      "album_release_date": "2010-07-15",
+      "duration_ms": 238400,
+      "isrc": "USSE91032012",
+      "spotify_url": "https://open.spotify.com/track/7ziHC51M3TgGkdLcbheUR6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6db3f9799873dd8a67ec6e0",
+        "https://i.scdn.co/image/ab67616d00001e02f6db3f9799873dd8a67ec6e0",
+        "https://i.scdn.co/image/ab67616d00004851f6db3f9799873dd8a67ec6e0"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "3jeL6rPZHKUUSVfqFIcS5p",
+      "type": "track",
+      "title": "Plastic Bottle Kid",
+      "artists": [
+        "Haymarket Riot"
+      ],
+      "artist_ids": [
+        "044X163dwA4BcTsnFWHFs2"
+      ],
+      "album": "Mog",
+      "album_id": "5ZnSYTB5KT27nBO7vroSn7",
+      "album_release_date": "2006",
+      "duration_ms": 203586,
+      "isrc": "US2Y30700421",
+      "spotify_url": "https://open.spotify.com/track/3jeL6rPZHKUUSVfqFIcS5p",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a2752a55083d34add00f0234",
+        "https://i.scdn.co/image/ab67616d00001e02a2752a55083d34add00f0234",
+        "https://i.scdn.co/image/ab67616d00004851a2752a55083d34add00f0234"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3q2e5D6NGrfh9Mx7WlrnHq",
+      "type": "track",
+      "title": "Start Wearing Purple",
+      "artists": [
+        "Gogol Bordello"
+      ],
+      "artist_ids": [
+        "2SVw939fwuqSobLjF8u78b"
+      ],
+      "album": "Gypsy Punks: Underdog World Strike",
+      "album_id": "13wK6cU29pZjFs0zz2Ajbh",
+      "album_release_date": "2005-08-23",
+      "duration_ms": 222506,
+      "isrc": "USA6G0527109",
+      "spotify_url": "https://open.spotify.com/track/3q2e5D6NGrfh9Mx7WlrnHq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273084e281ef2cf2c60d87e3dd3",
+        "https://i.scdn.co/image/ab67616d00001e02084e281ef2cf2c60d87e3dd3",
+        "https://i.scdn.co/image/ab67616d00004851084e281ef2cf2c60d87e3dd3"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "5cEBXl7tt93DCpdK1902Fj",
+      "type": "track",
+      "title": "Mere Your Pathetique Light",
+      "artists": [
+        "MONO"
+      ],
+      "artist_ids": [
+        "53LVoipNTQ4lvUSJ61XKU3"
+      ],
+      "album": "Walking Cloud and Deep Red Sky, Flag Fluttered and the Sun Shined",
+      "album_id": "40cgn8CvvCmxsK6JTTLZSV",
+      "album_release_date": "2004-04-14",
+      "duration_ms": 396026,
+      "isrc": "USY6C0406802",
+      "spotify_url": "https://open.spotify.com/track/5cEBXl7tt93DCpdK1902Fj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a0ae91045e4c06d244d850d0",
+        "https://i.scdn.co/image/ab67616d00001e02a0ae91045e4c06d244d850d0",
+        "https://i.scdn.co/image/ab67616d00004851a0ae91045e4c06d244d850d0"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "70YPJKSRKtk4ohJCpHhW8W",
+      "type": "track",
+      "title": "A Dog's Life",
+      "artists": [
+        "Nina Nastasia"
+      ],
+      "artist_ids": [
+        "1llUGXhBESnmaCxpBV4zwe"
+      ],
+      "album": "Dogs",
+      "album_id": "3u120xby9SdKZBeOAriz57",
+      "album_release_date": "2000-01-01",
+      "duration_ms": 165840,
+      "isrc": "USTG30424605",
+      "spotify_url": "https://open.spotify.com/track/70YPJKSRKtk4ohJCpHhW8W",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27314c3981f66fbe800a970561d",
+        "https://i.scdn.co/image/ab67616d00001e0214c3981f66fbe800a970561d",
+        "https://i.scdn.co/image/ab67616d0000485114c3981f66fbe800a970561d"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "3HGJ3lLCgYsLdyCCzSOIi5",
+      "type": "track",
+      "title": "Treat the New Guy Right",
+      "artists": [
+        "Silkworm"
+      ],
+      "artist_ids": [
+        "3SpA64SUzDeu1Q4MztoGw3"
+      ],
+      "album": "Lifestyle",
+      "album_id": "30PGMY3bKFf9PMFlvHiYIa",
+      "album_release_date": "2000-08-08",
+      "duration_ms": 163017,
+      "isrc": "USTG30020903",
+      "spotify_url": "https://open.spotify.com/track/3HGJ3lLCgYsLdyCCzSOIi5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733cac4bf298c543cf2e3ece86",
+        "https://i.scdn.co/image/ab67616d00001e023cac4bf298c543cf2e3ece86",
+        "https://i.scdn.co/image/ab67616d000048513cac4bf298c543cf2e3ece86"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "2AWX62o9b6BiDfS7p4D52G",
+      "type": "track",
+      "title": "Solar Anus",
+      "artists": [
+        "Zu"
+      ],
+      "artist_ids": [
+        "5S2qz9t9m2OSBtSLZz4tMx"
+      ],
+      "album": "Igneo",
+      "album_id": "2KNcWUWYgGQ9OAviX604p9",
+      "album_release_date": "2006-06-13",
+      "duration_ms": 231440,
+      "isrc": "USA2B0600222",
+      "spotify_url": "https://open.spotify.com/track/2AWX62o9b6BiDfS7p4D52G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a28710f76c39d5bc3d7ea1e7",
+        "https://i.scdn.co/image/ab67616d00001e02a28710f76c39d5bc3d7ea1e7",
+        "https://i.scdn.co/image/ab67616d00004851a28710f76c39d5bc3d7ea1e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "24jWKZE0j30z3LlnzArFf2",
+      "type": "track",
+      "title": "Frost (C)",
+      "artists": [
+        "sunn O)))"
+      ],
+      "artist_ids": [
+        "2e7hYqRjL82c1nIoREHc4J"
+      ],
+      "album": "Pyroclasts",
+      "album_id": "7qBdr5VAmWMSJ7dij0mV3f",
+      "album_release_date": "2019-10-25",
+      "duration_ms": 656933,
+      "isrc": "USZPA0901823",
+      "spotify_url": "https://open.spotify.com/track/24jWKZE0j30z3LlnzArFf2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318df22b8b6738fd4106890ec",
+        "https://i.scdn.co/image/ab67616d00001e0218df22b8b6738fd4106890ec",
+        "https://i.scdn.co/image/ab67616d0000485118df22b8b6738fd4106890ec"
+      ],
+      "local": false
+    }
+  ]
+}

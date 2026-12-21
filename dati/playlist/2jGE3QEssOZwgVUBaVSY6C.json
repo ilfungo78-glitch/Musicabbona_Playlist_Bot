@@ -1,0 +1,91 @@
+{
+  "spotify_id": "2jGE3QEssOZwgVUBaVSY6C",
+  "name": "Deriva 019",
+  "description": "A cura di HC Lux. Mancano Radar - Nighttime Deception e Stalker Hardcore - Minimalista. Playlist completa su Youtube",
+  "spotify_url": "https://open.spotify.com/playlist/2jGE3QEssOZwgVUBaVSY6C",
+  "snapshot_id": "AAAAC3MQ5vWvMIoJWuNdnnfINTrR66jH",
+  "detected_at": "2026-12-18T01:48:51+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "doom",
+    "post-metal",
+    "alternative",
+    "alternative metal",
+    "chaotic hardcore",
+    "experimental"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0sY5FpIGmuu9nOvhPkoG6V",
+      "type": "track",
+      "title": "Kubrick Stare",
+      "artists": [
+        "Stray From The Path"
+      ],
+      "artist_ids": [
+        "5tGG1slV9pkcydU5eQSIvm"
+      ],
+      "album": "Clockworked",
+      "album_id": "2o9l5zN6SgYLCmL5dcsDfv",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 198453,
+      "isrc": "DED832400740",
+      "spotify_url": "https://open.spotify.com/track/0sY5FpIGmuu9nOvhPkoG6V",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a30fad2fed75673e65a14085",
+        "https://i.scdn.co/image/ab67616d00001e02a30fad2fed75673e65a14085",
+        "https://i.scdn.co/image/ab67616d00004851a30fad2fed75673e65a14085"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5tJC6nSGjCNTKwuih6QXjh",
+      "type": "track",
+      "title": "The Alarmist",
+      "artists": [
+        "Tangled Thoughts of Leaving"
+      ],
+      "artist_ids": [
+        "7aCP1CFpLZgENCypyffjuI"
+      ],
+      "album": "Dread Sessions - Vol. 1",
+      "album_id": "0SmSVl1a2zvtJXlsZWrXq3",
+      "album_release_date": "2020-07-10",
+      "duration_ms": 532733,
+      "isrc": "AUE142000004",
+      "spotify_url": "https://open.spotify.com/track/5tJC6nSGjCNTKwuih6QXjh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e75940e047dde967994d4a44",
+        "https://i.scdn.co/image/ab67616d00001e02e75940e047dde967994d4a44",
+        "https://i.scdn.co/image/ab67616d00004851e75940e047dde967994d4a44"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5wmJSdMA34wvFi0LjiTl3U",
+      "type": "track",
+      "title": "Start with a Heartbeat",
+      "artists": [
+        "Abraham"
+      ],
+      "artist_ids": [
+        "7w9LYhrm2Sw5G2xW0SPDm7"
+      ],
+      "album": "The Serpent, The Prophet & The Whore",
+      "album_id": "6wxiSvIYztxe3ADmL8hc3x",
+      "album_release_date": "2012",
+      "duration_ms": 254463,
+      "isrc": "DEKE51201532",
+      "spotify_url": "https://open.spotify.com/track/5wmJSdMA34wvFi0LjiTl3U",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea1bf86576dfae560b4b2c00",
+        "https://i.scdn.co/image/ab67616d00001e02ea1bf86576dfae560b4b2c00",
+        "https://i.scdn.co/image/ab67616d00004851ea1bf86576dfae560b4b2c00"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "spotify_id": "0ca1zsqQk0DCFx1glTJE5V",
+  "name": "Musicabbona - 7 x 7 - 2026 - 56 - Cantautori 2.0",
+  "description": "A cura di Tadd Euro",
+  "spotify_url": "https://open.spotify.com/playlist/0ca1zsqQk0DCFx1glTJE5V",
+  "snapshot_id": "AAAACZ+RThLtaxOLjlw7S/UlVMERNFmf",
+  "detected_at": "2026-12-17T23:45:20+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "cantautorato",
+    "italian",
+    "songwriting"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6kAyAeTujv9xCciuSyrJwz",
+      "type": "track",
+      "title": "Guardia '82",
+      "artists": [
+        "Brunori Sas"
+      ],
+      "artist_ids": [
+        "2p2SZoUTvT4dbL2xXXJXwy"
+      ],
+      "album": "Vol. 1",
+      "album_id": "4GXXJYFv5OGW9hg8yQr3BC",
+      "album_release_date": "2009-06-19",
+      "duration_ms": 268798,
+      "isrc": "ITY481102006",
+      "spotify_url": "https://open.spotify.com/track/6kAyAeTujv9xCciuSyrJwz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b40a0bc52c9348484fd8044",
+        "https://i.scdn.co/image/ab67616d00001e026b40a0bc52c9348484fd8044",
+        "https://i.scdn.co/image/ab67616d000048516b40a0bc52c9348484fd8044"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3QsJFJDceauSCyMdomzdpp",
+      "type": "track",
+      "title": "Threesome",
+      "artists": [
+        "Canova"
+      ],
+      "artist_ids": [
+        "6hXgWI0ytDb0PsrYTwNtfd"
+      ],
+      "album": "Threesome",
+      "album_id": "5Yvb0TuL8ElqlIKLuS0tsz",
+      "album_release_date": "2017-05-26",
+      "duration_ms": 211486,
+      "isrc": "IT8U11700101",
+      "spotify_url": "https://open.spotify.com/track/3QsJFJDceauSCyMdomzdpp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27367a518f2479953643e333b82",
+        "https://i.scdn.co/image/ab67616d00001e0267a518f2479953643e333b82",
+        "https://i.scdn.co/image/ab67616d0000485167a518f2479953643e333b82"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6UlBiUnRtb4P33U7BWl66N",
+      "type": "track",
+      "title": "Zucchero filato",
+      "artists": [
+        "Gazzelle"
+      ],
+      "artist_ids": [
+        "7KFOc3T4Xo8DVZt4PWw2qN"
+      ],
+      "album": "Superbattito",
+      "album_id": "3tyC8cXSXLDj6MtMceKh1c",
+      "album_release_date": "2017-03-03",
+      "duration_ms": 195373,
+      "isrc": "IT8U11701703",
+      "spotify_url": "https://open.spotify.com/track/6UlBiUnRtb4P33U7BWl66N",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273388553ca5fa3fdaabb13d5be",
+        "https://i.scdn.co/image/ab67616d00001e02388553ca5fa3fdaabb13d5be",
+        "https://i.scdn.co/image/ab67616d00004851388553ca5fa3fdaabb13d5be"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3ZE4tvto9zxJj4QaXJ2tvD",
+      "type": "track",
+      "title": "Prima Di Andare Via",
+      "artists": [
+        "Riccardo Sinigallia"
+      ],
+      "artist_ids": [
+        "43wEeBstQu4lBC5V6oRdNG"
+      ],
+      "album": "Per Tutti",
+      "album_id": "2YSj9Q21e7PaiNJtrWXcua",
+      "album_release_date": "2014-02-20",
+      "duration_ms": 230506,
+      "isrc": "ITZ041400007",
+      "spotify_url": "https://open.spotify.com/track/3ZE4tvto9zxJj4QaXJ2tvD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d57da70cdc83247add72aa75",
+        "https://i.scdn.co/image/ab67616d00001e02d57da70cdc83247add72aa75",
+        "https://i.scdn.co/image/ab67616d00004851d57da70cdc83247add72aa75"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7f0WpuJYfGbCIxz2XHOliI",
+      "type": "track",
+      "title": "Buon appetito",
+      "artists": [
+        "Dente"
+      ],
+      "artist_ids": [
+        "7uGQOfydy4DpqrM8XhyIdt"
+      ],
+      "album": "L'amore non è bello",
+      "album_id": "322waMAUtD8oVnHqqp78D1",
+      "album_release_date": "2009",
+      "duration_ms": 235053,
+      "isrc": "ITI830900005",
+      "spotify_url": "https://open.spotify.com/track/7f0WpuJYfGbCIxz2XHOliI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27387c525df4781b50655899a14",
+        "https://i.scdn.co/image/ab67616d00001e0287c525df4781b50655899a14",
+        "https://i.scdn.co/image/ab67616d0000485187c525df4781b50655899a14"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7uSxhSMOmLtzaNWgWUUB7c",
+      "type": "track",
+      "title": "Sono ancora qui",
+      "artists": [
+        "Leo Pari"
+      ],
+      "artist_ids": [
+        "4UJoP20YISE92ophh9ivIa"
+      ],
+      "album": "Rèsina",
+      "album_id": "5PQQC99kEIIGJyZkHDR1kU",
+      "album_release_date": "2011-11-11",
+      "duration_ms": 234973,
+      "isrc": "USA371473479",
+      "spotify_url": "https://open.spotify.com/track/7uSxhSMOmLtzaNWgWUUB7c",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735f1d4fc1cb6805b134ad8274",
+        "https://i.scdn.co/image/ab67616d00001e025f1d4fc1cb6805b134ad8274",
+        "https://i.scdn.co/image/ab67616d000048515f1d4fc1cb6805b134ad8274"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0O6miCIqoviyvtvYIMvAr0",
+      "type": "track",
+      "title": "Canzone Di Natale",
+      "artists": [
+        "The Zen Circus"
+      ],
+      "artist_ids": [
+        "7nrxF1ilcwJNHofGUfsC84"
+      ],
+      "album": "Andate Tutti Affanculo",
+      "album_id": "7pRRlzKW7dzUWzBDMuOqNz",
+      "album_release_date": "2009-09-11",
+      "duration_ms": 414026,
+      "isrc": "ITP840900360",
+      "spotify_url": "https://open.spotify.com/track/0O6miCIqoviyvtvYIMvAr0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d1b14bf9b3723361c030770",
+        "https://i.scdn.co/image/ab67616d00001e025d1b14bf9b3723361c030770",
+        "https://i.scdn.co/image/ab67616d000048515d1b14bf9b3723361c030770"
+      ],
+      "local": false
+    }
+  ]
+}

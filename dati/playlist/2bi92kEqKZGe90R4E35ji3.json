@@ -1,0 +1,389 @@
+{
+  "spotify_id": "2bi92kEqKZGe90R4E35ji3",
+  "name": "Deriva Extra 03 - Justin Pearson",
+  "description": "La terza Deriva Extra è una playlist realizzata da Justin Pearson (The Locust) piena di chicche noise e hardcore-punk ",
+  "spotify_url": "https://open.spotify.com/playlist/2bi92kEqKZGe90R4E35ji3",
+  "snapshot_id": "AAAAA8nnTPr6Y2PykNQ+7y1etXoJv5vq",
+  "detected_at": "2026-12-17T23:50:05+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "punk",
+    "experimental rock",
+    "noise rock",
+    "classic pop and rock",
+    "electronic",
+    "hardcore punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3M8vFN3bobrQAAhlhEGn9J",
+      "type": "track",
+      "title": "Cybergod",
+      "artists": [
+        "Nausea"
+      ],
+      "artist_ids": [
+        "2ppBcpxOqehpLJuJQIRnKM"
+      ],
+      "album": "The Punk Terrorist Anthology Vol. 1",
+      "album_id": "5elWv25uzk6dBO60u14NyA",
+      "album_release_date": "1992-01-25",
+      "duration_ms": 249533,
+      "isrc": "USTC90968820",
+      "spotify_url": "https://open.spotify.com/track/3M8vFN3bobrQAAhlhEGn9J",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f26882788e45a821aaab1d73",
+        "https://i.scdn.co/image/ab67616d00001e02f26882788e45a821aaab1d73",
+        "https://i.scdn.co/image/ab67616d00004851f26882788e45a821aaab1d73"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7swOUfnSikJnEzG8aPZp4U",
+      "type": "track",
+      "title": "Sound of Kuduro",
+      "artists": [
+        "Buraka Som Sistema",
+        "Znobia",
+        "M.I.A.",
+        "Saborosa",
+        "Puto Prata"
+      ],
+      "artist_ids": [
+        "6zUiRChNyL3HEezOd1Wjam",
+        "59T9GhH9HO18MwCnL7DBgP",
+        "0QJIPDAEDILuo8AIq3pMuU",
+        "2B33RXrtrqHvTZvEgWlHrm",
+        "7nJFMR8IMackfWsYqSkXLP"
+      ],
+      "album": "Black Diamond",
+      "album_id": "3X6A6IN9bpsXfMpB3Nqy7w",
+      "album_release_date": "2008-09-29",
+      "duration_ms": 213626,
+      "isrc": "PTSM10800034",
+      "spotify_url": "https://open.spotify.com/track/7swOUfnSikJnEzG8aPZp4U",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27327c7d3ce096a0dd151bb4c04",
+        "https://i.scdn.co/image/ab67616d00001e0227c7d3ce096a0dd151bb4c04",
+        "https://i.scdn.co/image/ab67616d0000485127c7d3ce096a0dd151bb4c04"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0IsazXcwK7MqWjKFDv26PI",
+      "type": "track",
+      "title": "Bullshit",
+      "artists": [
+        "Ssion",
+        "Mark Southerland"
+      ],
+      "artist_ids": [
+        "4XbiPPlbv4ush1isus6Daj",
+        "4Kf74NmN2ahotzmw5UH8fq"
+      ],
+      "album": "Fools Gold",
+      "album_id": "5Jbt5TerqDkuKfC5IXL0lD",
+      "album_release_date": "2004-02-11",
+      "duration_ms": 182746,
+      "isrc": "USDT80800143",
+      "spotify_url": "https://open.spotify.com/track/0IsazXcwK7MqWjKFDv26PI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27342ffd30d87bc271134b0e680",
+        "https://i.scdn.co/image/ab67616d00001e0242ffd30d87bc271134b0e680",
+        "https://i.scdn.co/image/ab67616d0000485142ffd30d87bc271134b0e680"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3KTjBTK9GzuVp0D3mgIsbd",
+      "type": "track",
+      "title": "Let Down",
+      "artists": [
+        "Chain Of Strength"
+      ],
+      "artist_ids": [
+        "1zLeNHq4M54hoXRnm6n9tM"
+      ],
+      "album": "The One Thing That Still Holds True",
+      "album_id": "0hnswSr8phfJBcDFWl7e2K",
+      "album_release_date": "1995",
+      "duration_ms": 104373,
+      "isrc": "USB4U0400295",
+      "spotify_url": "https://open.spotify.com/track/3KTjBTK9GzuVp0D3mgIsbd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735178c59f10e84711c4c83ffd",
+        "https://i.scdn.co/image/ab67616d00001e025178c59f10e84711c4c83ffd",
+        "https://i.scdn.co/image/ab67616d000048515178c59f10e84711c4c83ffd"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1c0FkvHUj8iNTWTQGC1n9z",
+      "type": "track",
+      "title": "Ape in Love",
+      "artists": [
+        "Doomsday Student"
+      ],
+      "artist_ids": [
+        "1swUkSBoGUpSWwwkXsIeII"
+      ],
+      "album": "A Jumper's Handbook",
+      "album_id": "1X4dJ8SwMwbjoQtjRPbvnv",
+      "album_release_date": "2011",
+      "duration_ms": 150600,
+      "isrc": "QMFMG1532175",
+      "spotify_url": "https://open.spotify.com/track/1c0FkvHUj8iNTWTQGC1n9z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27383d88d88e0a6e194f6bb2184",
+        "https://i.scdn.co/image/ab67616d00001e0283d88d88e0a6e194f6bb2184",
+        "https://i.scdn.co/image/ab67616d0000485183d88d88e0a6e194f6bb2184"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4u5zJthNXioEY8pZ67BKFx",
+      "type": "track",
+      "title": "Every Day Is a Child With Teeth",
+      "artists": [
+        "Liars"
+      ],
+      "artist_ids": [
+        "2z78AlkdwE2Ghj9EB50M6z"
+      ],
+      "album": "Fins to Make Us More Fish-Like",
+      "album_id": "6X0VkAoq8humEXOisGhHcm",
+      "album_release_date": "2002-11-04",
+      "duration_ms": 174373,
+      "isrc": "GBAJH0200165",
+      "spotify_url": "https://open.spotify.com/track/4u5zJthNXioEY8pZ67BKFx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27377b38a95dfdba88abe14abeb",
+        "https://i.scdn.co/image/ab67616d00001e0277b38a95dfdba88abe14abeb",
+        "https://i.scdn.co/image/ab67616d0000485177b38a95dfdba88abe14abeb"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4tcJU9bnC0IMFislvv825V",
+      "type": "track",
+      "title": "Hell's Around The Next Corner",
+      "artists": [
+        "Battalion Of Saints"
+      ],
+      "artist_ids": [
+        "1zE9xbshPJ0DfrT8jx3RlB"
+      ],
+      "album": "Death-R-Us",
+      "album_id": "2aRp4jYkaiad6gUN4rMUse",
+      "album_release_date": "1995-08-22",
+      "duration_ms": 150133,
+      "isrc": "USX5G9510301",
+      "spotify_url": "https://open.spotify.com/track/4tcJU9bnC0IMFislvv825V",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b382438ac683c651b91dc9cc",
+        "https://i.scdn.co/image/ab67616d00001e02b382438ac683c651b91dc9cc",
+        "https://i.scdn.co/image/ab67616d00004851b382438ac683c651b91dc9cc"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "78Hzw8mVgJmsMV3q1FpNmK",
+      "type": "track",
+      "title": "13 Monsters",
+      "artists": [
+        "Lightning Bolt"
+      ],
+      "artist_ids": [
+        "2og3FOCLYXT9H7IYE6QPUq"
+      ],
+      "album": "Ride The Skies",
+      "album_id": "4GjiBOFfJjI4POyIkV9aJR",
+      "album_release_date": "1999",
+      "duration_ms": 168840,
+      "isrc": "USTJ21949903",
+      "spotify_url": "https://open.spotify.com/track/78Hzw8mVgJmsMV3q1FpNmK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27379baae486e3d182cb8a813e7",
+        "https://i.scdn.co/image/ab67616d00001e0279baae486e3d182cb8a813e7",
+        "https://i.scdn.co/image/ab67616d0000485179baae486e3d182cb8a813e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "01qRtHoHogRz9Eldkjn9Mq",
+      "type": "track",
+      "title": "Fuck Off",
+      "artists": [
+        "The Frogs"
+      ],
+      "artist_ids": [
+        "6oKwhpxFeDeanFE9bC2b8g"
+      ],
+      "album": "Hopscotch Lollipop Sunday Surprise",
+      "album_id": "2AwGOnBaNy8gn97OEJh90p",
+      "album_release_date": "2001",
+      "duration_ms": 127746,
+      "isrc": "ushm80933716",
+      "spotify_url": "https://open.spotify.com/track/01qRtHoHogRz9Eldkjn9Mq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b7a76ed8e77b383be70fcc28",
+        "https://i.scdn.co/image/ab67616d00001e02b7a76ed8e77b383be70fcc28",
+        "https://i.scdn.co/image/ab67616d00004851b7a76ed8e77b383be70fcc28"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "21WSSbYsQQfRWto4KDkri1",
+      "type": "track",
+      "title": "Stubble On The Chin Of A Vicious Brute",
+      "artists": [
+        "Men's Recovery Project"
+      ],
+      "artist_ids": [
+        "253wqfdadVzYO61eljKx5h"
+      ],
+      "album": "The Very Best Of",
+      "album_id": "4bWmrV5TKks3iuFm4vmKwe",
+      "album_release_date": "2009-05-01",
+      "duration_ms": 134640,
+      "isrc": "USKRS0502603",
+      "spotify_url": "https://open.spotify.com/track/21WSSbYsQQfRWto4KDkri1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730066585dc00cddea45317722",
+        "https://i.scdn.co/image/ab67616d00001e020066585dc00cddea45317722",
+        "https://i.scdn.co/image/ab67616d000048510066585dc00cddea45317722"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "4WfgVZwOQaiKZZ798SNlWK",
+      "type": "track",
+      "title": "New Aryans",
+      "artists": [
+        "Reagan Youth"
+      ],
+      "artist_ids": [
+        "5105k1OIV9BdhuB3rxtHYb"
+      ],
+      "album": "A Collection of Pop Classics",
+      "album_id": "3sLKWvosxuEgY4lHkdSDcJ",
+      "album_release_date": "1994-07-01",
+      "duration_ms": 77373,
+      "isrc": "QM6XS1901996",
+      "spotify_url": "https://open.spotify.com/track/4WfgVZwOQaiKZZ798SNlWK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27325b456c94ba4d1f12973e179",
+        "https://i.scdn.co/image/ab67616d00001e0225b456c94ba4d1f12973e179",
+        "https://i.scdn.co/image/ab67616d0000485125b456c94ba4d1f12973e179"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1O4grnBf9EGtaxxmGfeFqB",
+      "type": "track",
+      "title": "A Was for Anarchy",
+      "artists": [
+        "The Monorchid"
+      ],
+      "artist_ids": [
+        "314Xoo3vw8Wk6D51n7Ud78"
+      ],
+      "album": "Who Put Out the Fire?",
+      "album_id": "1MaFXrGMKUVd9DP0zC9vjD",
+      "album_release_date": "1998-06-30",
+      "duration_ms": 161373,
+      "isrc": "USTG39819009",
+      "spotify_url": "https://open.spotify.com/track/1O4grnBf9EGtaxxmGfeFqB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27302e8f58581be187cc8347c13",
+        "https://i.scdn.co/image/ab67616d00001e0202e8f58581be187cc8347c13",
+        "https://i.scdn.co/image/ab67616d0000485102e8f58581be187cc8347c13"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "1d6KgYeKjMTsVYUTQpDdGf",
+      "type": "track",
+      "title": "Nuclear Funeral",
+      "artists": [
+        "D.I."
+      ],
+      "artist_ids": [
+        "5oasYcG0IyAwjap9t3MWW0"
+      ],
+      "album": "Team Goon",
+      "album_id": "4xknN2ZxRyrRMO10aTq9Gi",
+      "album_release_date": "1987-01-01",
+      "duration_ms": 135999,
+      "isrc": "USA371145084",
+      "spotify_url": "https://open.spotify.com/track/1d6KgYeKjMTsVYUTQpDdGf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337a6298ef9a685a36e28bddb",
+        "https://i.scdn.co/image/ab67616d00001e0237a6298ef9a685a36e28bddb",
+        "https://i.scdn.co/image/ab67616d0000485137a6298ef9a685a36e28bddb"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "7D4yOkBDXM9BVnEidQnqu0",
+      "type": "track",
+      "title": "If The Kids Are United",
+      "artists": [
+        "Sham 69"
+      ],
+      "artist_ids": [
+        "6zT1pRlsrr211UohEL7tj1"
+      ],
+      "album": "If The Kids Are United: The Best Of",
+      "album_id": "3lclctoTuExrb3F3dEaxn3",
+      "album_release_date": "2008-12-04",
+      "duration_ms": 217306,
+      "isrc": "GBBLY7800045",
+      "spotify_url": "https://open.spotify.com/track/7D4yOkBDXM9BVnEidQnqu0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736cfe24bd5d6f92c0a0dcb2e7",
+        "https://i.scdn.co/image/ab67616d00001e026cfe24bd5d6f92c0a0dcb2e7",
+        "https://i.scdn.co/image/ab67616d000048516cfe24bd5d6f92c0a0dcb2e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "33YoLZwvisR9RWjiITEICz",
+      "type": "track",
+      "title": "Nausea",
+      "artists": [
+        "Blatz"
+      ],
+      "artist_ids": [
+        "5bx7v1DMgbRXF8pwupxwsJ"
+      ],
+      "album": "The Shit Split Double",
+      "album_id": "3lpCD7WRsdLNMqXwiEJpMI",
+      "album_release_date": "1994",
+      "duration_ms": 224226,
+      "isrc": "USP6F0810016",
+      "spotify_url": "https://open.spotify.com/track/33YoLZwvisR9RWjiITEICz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739c49d7bd7bff6a7f290ff7a6",
+        "https://i.scdn.co/image/ab67616d00001e029c49d7bd7bff6a7f290ff7a6",
+        "https://i.scdn.co/image/ab67616d000048519c49d7bd7bff6a7f290ff7a6"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "spotify_id": "0KOzRzqnScNU6sUrIclbre",
+  "name": "Musicabbona - 7 x 7 - 2026 - 70",
+  "description": "A cura di Angela Caprino ",
+  "spotify_url": "https://open.spotify.com/playlist/0KOzRzqnScNU6sUrIclbre",
+  "snapshot_id": "AAAAC0CpapFssW1+5PR/1RraX+6WRN1q",
+  "detected_at": "2026-12-17T23:28:04+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "chanson française",
+    "singer-songwriter",
+    "female vocals",
+    "folk pop",
+    "art pop",
+    "avant-garde"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6kSprzsgjnrWBkPQwziTHm",
+      "type": "track",
+      "title": "les séquoias",
+      "artists": [
+        "Pomme"
+      ],
+      "artist_ids": [
+        "6e3pZKXUxrPfnUPJ960Hd9"
+      ],
+      "album": "les failles cachées",
+      "album_id": "2kz6FGzMkZUyGZPywlkcOu",
+      "album_release_date": "2020-02-13",
+      "duration_ms": 193880,
+      "isrc": "FRUM71900923",
+      "spotify_url": "https://open.spotify.com/track/6kSprzsgjnrWBkPQwziTHm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737a3b9ad74b9ac0d0167f07a7",
+        "https://i.scdn.co/image/ab67616d00001e027a3b9ad74b9ac0d0167f07a7",
+        "https://i.scdn.co/image/ab67616d000048517a3b9ad74b9ac0d0167f07a7"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4UMZbcLubBbdJsnRVuHQzZ",
+      "type": "track",
+      "title": "La Terre",
+      "artists": [
+        "Camille"
+      ],
+      "artist_ids": [
+        "0gOsZcHl7H3ewXVIEnWFZX"
+      ],
+      "album": "La Terre",
+      "album_id": "1YWPJAYtkXfL0WbmKmp1ov",
+      "album_release_date": "2026-03-24",
+      "duration_ms": 180493,
+      "isrc": "FR8MO2400180",
+      "spotify_url": "https://open.spotify.com/track/4UMZbcLubBbdJsnRVuHQzZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27338f292787853bf9895427d33",
+        "https://i.scdn.co/image/ab67616d00001e0238f292787853bf9895427d33",
+        "https://i.scdn.co/image/ab67616d0000485138f292787853bf9895427d33"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6GMbt2Q4g7Qh46Ko7e3rbA",
+      "type": "track",
+      "title": "Holm",
+      "artists": [
+        "EMEL"
+      ],
+      "artist_ids": [
+        "06MtOym27ALcfdtVOsRcaA"
+      ],
+      "album": "The Tunis Diaries",
+      "album_id": "05YtVpZLE9LTQJDdJiqJrH",
+      "album_release_date": "2020-10-23",
+      "duration_ms": 286424,
+      "isrc": "USHM82062570",
+      "spotify_url": "https://open.spotify.com/track/6GMbt2Q4g7Qh46Ko7e3rbA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734209cb45f75c6e05001cefa5",
+        "https://i.scdn.co/image/ab67616d00001e024209cb45f75c6e05001cefa5",
+        "https://i.scdn.co/image/ab67616d000048514209cb45f75c6e05001cefa5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3gpCdHcRBbcJKz6JlrSzFw",
+      "type": "track",
+      "title": "Lettre à soi",
+      "artists": [
+        "Coline Rio"
+      ],
+      "artist_ids": [
+        "0avwZ2v9jOgVLB1IfimwdA"
+      ],
+      "album": "MAISON",
+      "album_id": "5j63ceC6p3VDR86pjCLdbL",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 223040,
+      "isrc": "FR9W12527675",
+      "spotify_url": "https://open.spotify.com/track/3gpCdHcRBbcJKz6JlrSzFw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273599d07ccc9e73e117b631c0e",
+        "https://i.scdn.co/image/ab67616d00001e02599d07ccc9e73e117b631c0e",
+        "https://i.scdn.co/image/ab67616d00004851599d07ccc9e73e117b631c0e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1YVLUkKAzIOaqX9D2c8Vvo",
+      "type": "track",
+      "title": "Walaw",
+      "artists": [
+        "Sara Moullablad"
+      ],
+      "artist_ids": [
+        "09BtMGqleUcGUrhl5zxToM"
+      ],
+      "album": "Twehechtek",
+      "album_id": "5PY9SdDDINAVM5yLYsi8MX",
+      "album_release_date": "2026-03-25",
+      "duration_ms": 206114,
+      "isrc": "AEA3W2600082",
+      "spotify_url": "https://open.spotify.com/track/1YVLUkKAzIOaqX9D2c8Vvo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734cd8fa615d604035d67e45d4",
+        "https://i.scdn.co/image/ab67616d00001e024cd8fa615d604035d67e45d4",
+        "https://i.scdn.co/image/ab67616d000048514cd8fa615d604035d67e45d4"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5smAUZtCCJCcHv2qyknRgt",
+      "type": "track",
+      "title": "pa que",
+      "artists": [
+        "bpuntito"
+      ],
+      "artist_ids": [
+        "7hpawMsfyoRG0gF7VAwv9u"
+      ],
+      "album": "pa que",
+      "album_id": "54zMR9xpK3l6DHhjitr4Qd",
+      "album_release_date": "2026-03-26",
+      "duration_ms": 196946,
+      "isrc": "US39N2611870",
+      "spotify_url": "https://open.spotify.com/track/5smAUZtCCJCcHv2qyknRgt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732be66beb557db2da1061073a",
+        "https://i.scdn.co/image/ab67616d00001e022be66beb557db2da1061073a",
+        "https://i.scdn.co/image/ab67616d000048512be66beb557db2da1061073a"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "0ao4313UBsfSTMqrPNmtOj",
+      "type": "track",
+      "title": "Vivir Con Valor",
+      "artists": [
+        "Adan Jodorowsky",
+        "Natalia LaFourcade"
+      ],
+      "artist_ids": [
+        "5qUyJ52ARWXdUNECvFHBag",
+        "28QkykDcYhoBzkBkfb2dWL"
+      ],
+      "album": "Vivir Con Valor",
+      "album_id": "1jjAFDiNmeseyzsEJiXn39",
+      "album_release_date": "2017-11-10",
+      "duration_ms": 209506,
+      "isrc": "MX3741700773",
+      "spotify_url": "https://open.spotify.com/track/0ao4313UBsfSTMqrPNmtOj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738698fba70611c64e46a5de38",
+        "https://i.scdn.co/image/ab67616d00001e028698fba70611c64e46a5de38",
+        "https://i.scdn.co/image/ab67616d000048518698fba70611c64e46a5de38"
+      ],
+      "local": false
+    }
+  ]
+}

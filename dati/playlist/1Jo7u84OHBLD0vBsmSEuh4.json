@@ -1,0 +1,259 @@
+{
+  "spotify_id": "1Jo7u84OHBLD0vBsmSEuh4",
+  "name": "Deriva 044",
+  "description": "Una selezione di death metal melodico scandinavo anni 90,a cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/1Jo7u84OHBLD0vBsmSEuh4",
+  "snapshot_id": "AAAAFjsYBXvN8Fak+6a5JCreLIibkgAg",
+  "detected_at": "2026-12-18T01:53:51+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "death metal",
+    "melodic death metal",
+    "metal",
+    "swedish",
+    "gothenburg metal",
+    "progressive metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0mhu3FQxhqKXTqO1m2xcPs",
+      "type": "track",
+      "title": "Mirrorworld - 1997",
+      "artists": [
+        "Eucharist"
+      ],
+      "artist_ids": [
+        "0EXs3fkjKhZtElrfhuWShN"
+      ],
+      "album": "Mirrorworlds (1997)",
+      "album_id": "4A35a50sH5wfnuECorUn5X",
+      "album_release_date": "1997-12-01",
+      "duration_ms": 285910,
+      "isrc": "SEYOK1651293",
+      "spotify_url": "https://open.spotify.com/track/0mhu3FQxhqKXTqO1m2xcPs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c2592f5519816e6a63c4207",
+        "https://i.scdn.co/image/ab67616d00001e026c2592f5519816e6a63c4207",
+        "https://i.scdn.co/image/ab67616d000048516c2592f5519816e6a63c4207"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6QNFgvrVjnvLLotSIvduNH",
+      "type": "track",
+      "title": "Chapter VIII: The Lost Name of God",
+      "artists": [
+        "Ceremonial Oath"
+      ],
+      "artist_ids": [
+        "2YuLQaDe5q4bHEfv3r4Dv5"
+      ],
+      "album": "The Book of Truth (Re-issue 2013)",
+      "album_id": "4seQEfQdRLprRJa8E3L6RQ",
+      "album_release_date": "2012-01-23",
+      "duration_ms": 233626,
+      "isrc": "US4E41296909",
+      "spotify_url": "https://open.spotify.com/track/6QNFgvrVjnvLLotSIvduNH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27310a76e675b371b9ad99bb7ea",
+        "https://i.scdn.co/image/ab67616d00001e0210a76e675b371b9ad99bb7ea",
+        "https://i.scdn.co/image/ab67616d0000485110a76e675b371b9ad99bb7ea"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3wKwctuhyayb70k2m2FGso",
+      "type": "track",
+      "title": "Trail Of Tears - remastered 2016",
+      "artists": [
+        "Gates of Ishtar"
+      ],
+      "artist_ids": [
+        "257fj7lr05pM5LMDL6TUp7"
+      ],
+      "album": "The Dawn of Flames (Re-issue 2017) [Remastered]",
+      "album_id": "6MY6x2t67cM49FQl21hAMK",
+      "album_release_date": "1997-04-14",
+      "duration_ms": 280775,
+      "isrc": "US4E41639802",
+      "spotify_url": "https://open.spotify.com/track/3wKwctuhyayb70k2m2FGso",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd346fe6a425f03e13c76320",
+        "https://i.scdn.co/image/ab67616d00001e02bd346fe6a425f03e13c76320",
+        "https://i.scdn.co/image/ab67616d00004851bd346fe6a425f03e13c76320"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3CS6i4lXcmxY1RXouFpYGR",
+      "type": "track",
+      "title": "The Scapegoat",
+      "artists": [
+        "Tiamat"
+      ],
+      "artist_ids": [
+        "5SwHKKNKYToC1YzWVNWAIN"
+      ],
+      "album": "Clouds",
+      "album_id": "1lHUJjiYwt59VYSWYrcTgo",
+      "album_release_date": "1992-09-01",
+      "duration_ms": 296800,
+      "isrc": "US4E40473607",
+      "spotify_url": "https://open.spotify.com/track/3CS6i4lXcmxY1RXouFpYGR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355c1522475a4c39d0d58b917",
+        "https://i.scdn.co/image/ab67616d00001e0255c1522475a4c39d0d58b917",
+        "https://i.scdn.co/image/ab67616d0000485155c1522475a4c39d0d58b917"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "10MucFhWjGqAjz5Ynljmpf",
+      "type": "track",
+      "title": "Need",
+      "artists": [
+        "At The Gates"
+      ],
+      "artist_ids": [
+        "6YXarbjg36ODFPez0PnOlD"
+      ],
+      "album": "Slaughter Of The Soul",
+      "album_id": "1m0px7K5tJndjxU6RIuL8U",
+      "album_release_date": "1995",
+      "duration_ms": 156320,
+      "isrc": "GBBPB0200029",
+      "spotify_url": "https://open.spotify.com/track/10MucFhWjGqAjz5Ynljmpf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c88cbdf5c897cfd7407196d9",
+        "https://i.scdn.co/image/ab67616d00001e02c88cbdf5c897cfd7407196d9",
+        "https://i.scdn.co/image/ab67616d00004851c88cbdf5c897cfd7407196d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3JuyVXWQR4ZhSs4Q7GHSZ0",
+      "type": "track",
+      "title": "Episode 666",
+      "artists": [
+        "In Flames"
+      ],
+      "artist_ids": [
+        "57ylwQTnFnIhJh4nu4rxCs"
+      ],
+      "album": "Whoracle",
+      "album_id": "5VhW35Qvv3ig35mm1TZPe1",
+      "album_release_date": "1997-10-27",
+      "duration_ms": 225840,
+      "isrc": "DED830265209",
+      "spotify_url": "https://open.spotify.com/track/3JuyVXWQR4ZhSs4Q7GHSZ0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d90350cfe583b3aff6f09a6",
+        "https://i.scdn.co/image/ab67616d00001e022d90350cfe583b3aff6f09a6",
+        "https://i.scdn.co/image/ab67616d000048512d90350cfe583b3aff6f09a6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3zoINOuCtJ2Ii5qsMqPLy7",
+      "type": "track",
+      "title": "Twilight",
+      "artists": [
+        "Edge Of Sanity"
+      ],
+      "artist_ids": [
+        "1Mcy1ngqEXUXXEQEpUDGix"
+      ],
+      "album": "Purgatory Afterglow",
+      "album_id": "5MaS9Ba4wNWFknvfyWKUNn",
+      "album_release_date": "1994-09-26",
+      "duration_ms": 470767,
+      "isrc": "SEXHQ9401301",
+      "spotify_url": "https://open.spotify.com/track/3zoINOuCtJ2Ii5qsMqPLy7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273abc15a9a169fa6446d8f1386",
+        "https://i.scdn.co/image/ab67616d00001e02abc15a9a169fa6446d8f1386",
+        "https://i.scdn.co/image/ab67616d00004851abc15a9a169fa6446d8f1386"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "0FZbWpr0eOL2pPXM5f6RQr",
+      "type": "track",
+      "title": "The Castaway",
+      "artists": [
+        "Amorphis"
+      ],
+      "artist_ids": [
+        "2UOVgpgiNTC6KK0vSC77aD"
+      ],
+      "album": "Tales From The Thousand Lakes",
+      "album_id": "47dOzA0J0mXfwrqQuNBaWy",
+      "album_release_date": "1994-09-11",
+      "duration_ms": 332826,
+      "isrc": "US2640771914",
+      "spotify_url": "https://open.spotify.com/track/0FZbWpr0eOL2pPXM5f6RQr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328ae3e97d8f87da56891b9af",
+        "https://i.scdn.co/image/ab67616d00001e0228ae3e97d8f87da56891b9af",
+        "https://i.scdn.co/image/ab67616d0000485128ae3e97d8f87da56891b9af"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "7hWiFbEdLjzU9SJqtjJTB6",
+      "type": "track",
+      "title": "Inseminated Adoption",
+      "artists": [
+        "Hypocrisy"
+      ],
+      "artist_ids": [
+        "73UIalJYgktSi7qQFV53Qv"
+      ],
+      "album": "The Final Chapter",
+      "album_id": "1RdLVc8T093QyRuGVdMtRw",
+      "album_release_date": "1997-10-06",
+      "duration_ms": 274800,
+      "isrc": "DED839738901",
+      "spotify_url": "https://open.spotify.com/track/7hWiFbEdLjzU9SJqtjJTB6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cc9cb572b35cc651830ab533",
+        "https://i.scdn.co/image/ab67616d00001e02cc9cb572b35cc651830ab533",
+        "https://i.scdn.co/image/ab67616d00004851cc9cb572b35cc651830ab533"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "7fiDBeCKsb2kEmQfFObHTX",
+      "type": "track",
+      "title": "Therein",
+      "artists": [
+        "Dark Tranquillity"
+      ],
+      "artist_ids": [
+        "5EHvXKnNz78jkAVgTQLQ5O"
+      ],
+      "album": "Projector",
+      "album_id": "6MV3CMS2Yrzs92kMZkQff2",
+      "album_release_date": "1999-07-13",
+      "duration_ms": 355306,
+      "isrc": "US4E40598502",
+      "spotify_url": "https://open.spotify.com/track/7fiDBeCKsb2kEmQfFObHTX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273948e16e12249d4f8eaf06a31",
+        "https://i.scdn.co/image/ab67616d00001e02948e16e12249d4f8eaf06a31",
+        "https://i.scdn.co/image/ab67616d00004851948e16e12249d4f8eaf06a31"
+      ],
+      "local": false
+    }
+  ]
+}

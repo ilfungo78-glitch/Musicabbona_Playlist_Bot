@@ -1,0 +1,625 @@
+{
+  "spotify_id": "20HEwatHD06hdcx61b7XbX",
+  "name": "Musicabbona 17 - Latinoamerica",
+  "description": "Dal Messico al Perù, dall&#x27;elettronica al tropicalismo, un mondo di suoni da scoprire",
+  "spotify_url": "https://open.spotify.com/playlist/20HEwatHD06hdcx61b7XbX",
+  "snapshot_id": "AAAALsUpu9mBH7XTqEqZsfdvmhNd8mPp",
+  "detected_at": "2026-12-18T01:57:38+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "latin",
+    "cumbia",
+    "brazilian",
+    "downtempo",
+    "electrocumbia"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7cEfPAbju7glmdAgT4e1AU",
+      "type": "track",
+      "title": "Cajuína - Remixed Original Album",
+      "artists": [
+        "Caetano Veloso"
+      ],
+      "artist_ids": [
+        "7HGNYPmbDrMkylWqeFCOIQ"
+      ],
+      "album": "Cinema Transcendental",
+      "album_id": "64JvR5shy7j04mTiX0wfNp",
+      "album_release_date": "1979-01-01",
+      "duration_ms": 139933,
+      "isrc": "BRUM70601178",
+      "spotify_url": "https://open.spotify.com/track/7cEfPAbju7glmdAgT4e1AU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735c353a216f250a45f794870d",
+        "https://i.scdn.co/image/ab67616d00001e025c353a216f250a45f794870d",
+        "https://i.scdn.co/image/ab67616d000048515c353a216f250a45f794870d"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0vw8xhhrXHeNR4XkgjSfrK",
+      "type": "track",
+      "title": "I Can't Live Far from My Music",
+      "artists": [
+        "Lucas Santtana"
+      ],
+      "artist_ids": [
+        "67muZL7DIwZwLnH9BFfI5Z"
+      ],
+      "album": "Sem Nostalgia",
+      "album_id": "2xOCtbKv0dVxX7MMuc0cm4",
+      "album_release_date": "2011-08-29",
+      "duration_ms": 219573,
+      "isrc": "GBNQA1100008",
+      "spotify_url": "https://open.spotify.com/track/0vw8xhhrXHeNR4XkgjSfrK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f81b92dccf37d015eed62021",
+        "https://i.scdn.co/image/ab67616d00001e02f81b92dccf37d015eed62021",
+        "https://i.scdn.co/image/ab67616d00004851f81b92dccf37d015eed62021"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3EZoVaLEh0nv54VLlXKeO1",
+      "type": "track",
+      "title": "Varanda Suspensa",
+      "artists": [
+        "Céu"
+      ],
+      "artist_ids": [
+        "2eFVsaX3yHLPeWpiqvmeFn"
+      ],
+      "album": "Tropix",
+      "album_id": "086BT5zMv2Qs4Jgzm7nlii",
+      "album_release_date": "2016-03-25",
+      "duration_ms": 288200,
+      "isrc": "BRRGE1600214",
+      "spotify_url": "https://open.spotify.com/track/3EZoVaLEh0nv54VLlXKeO1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a02c4b338228b8967b7c33fa",
+        "https://i.scdn.co/image/ab67616d00001e02a02c4b338228b8967b7c33fa",
+        "https://i.scdn.co/image/ab67616d00004851a02c4b338228b8967b7c33fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "31qsFWXOIDE5qgeL5Byu0u",
+      "type": "track",
+      "title": "Fio da Memória",
+      "artists": [
+        "Luisa Maita"
+      ],
+      "artist_ids": [
+        "4BgTv4STSndm0cWNWsehl1"
+      ],
+      "album": "Fio da Memória",
+      "album_id": "7IS2IuUCI0eaiOUIDOxtHD",
+      "album_release_date": "2016-09-23",
+      "duration_ms": 191502,
+      "isrc": "BRLKT1500006",
+      "spotify_url": "https://open.spotify.com/track/31qsFWXOIDE5qgeL5Byu0u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732de2ad30dbf75de30656cf69",
+        "https://i.scdn.co/image/ab67616d00001e022de2ad30dbf75de30656cf69",
+        "https://i.scdn.co/image/ab67616d000048512de2ad30dbf75de30656cf69"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3rR7ISSRgGI9IlBmG111Tb",
+      "type": "track",
+      "title": "Mistério Stereo",
+      "artists": [
+        "Curumin"
+      ],
+      "artist_ids": [
+        "1W1k6LUPDR0l4zwvKR4YLI"
+      ],
+      "album": "JapanPopShow",
+      "album_id": "4cxoMJbHRIAAqlizAsX7W8",
+      "album_release_date": "2008-10-07",
+      "duration_ms": 247946,
+      "isrc": "BRAGL0700057",
+      "spotify_url": "https://open.spotify.com/track/3rR7ISSRgGI9IlBmG111Tb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d865122572a650f2d4f6ec47",
+        "https://i.scdn.co/image/ab67616d00001e02d865122572a650f2d4f6ec47",
+        "https://i.scdn.co/image/ab67616d00004851d865122572a650f2d4f6ec47"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "358jmth2qwqOdOwoWNPni8",
+      "type": "track",
+      "title": "cabidela",
+      "artists": [
+        "Mombojó"
+      ],
+      "artist_ids": [
+        "2pbePWVNtbsPWxUgYg7a79"
+      ],
+      "album": "Nadadenovo",
+      "album_id": "3X7at3I6S6diuuBOE6Zwk0",
+      "album_release_date": "2004-05-23",
+      "duration_ms": 234213,
+      "isrc": "BRGPH0300016",
+      "spotify_url": "https://open.spotify.com/track/358jmth2qwqOdOwoWNPni8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4978a0426c280b51f5179e1",
+        "https://i.scdn.co/image/ab67616d00001e02e4978a0426c280b51f5179e1",
+        "https://i.scdn.co/image/ab67616d00004851e4978a0426c280b51f5179e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2cJpaQgGgVPTPIBsvY2oZi",
+      "type": "track",
+      "title": "Boa Hora",
+      "artists": [
+        "Fino Coletivo"
+      ],
+      "artist_ids": [
+        "4w4OsEmXP5ogC0U7CLnOrH"
+      ],
+      "album": "Fino Coletivo",
+      "album_id": "5M3uMg0WmjVIsGzXMtlGN3",
+      "album_release_date": "2007-01-01",
+      "duration_ms": 227920,
+      "isrc": "BXE851900015",
+      "spotify_url": "https://open.spotify.com/track/2cJpaQgGgVPTPIBsvY2oZi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ab0cd75cc58edeb5dd18d330",
+        "https://i.scdn.co/image/ab67616d00001e02ab0cd75cc58edeb5dd18d330",
+        "https://i.scdn.co/image/ab67616d00004851ab0cd75cc58edeb5dd18d330"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "4sMYc0dq5RbY43mlsU63XP",
+      "type": "track",
+      "title": "Simiolo",
+      "artists": [
+        "Dengue Dengue Dengue"
+      ],
+      "artist_ids": [
+        "4dNjJV9AjGqHzkZualfhnG"
+      ],
+      "album": "La Alianza Profana",
+      "album_id": "4vP31Pn9ZQU2gLkvYKDCSc",
+      "album_release_date": "2012-10-12",
+      "duration_ms": 199206,
+      "isrc": "ushm91251477",
+      "spotify_url": "https://open.spotify.com/track/4sMYc0dq5RbY43mlsU63XP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c5a7aa0201b3fd2352a2eff0",
+        "https://i.scdn.co/image/ab67616d00001e02c5a7aa0201b3fd2352a2eff0",
+        "https://i.scdn.co/image/ab67616d00004851c5a7aa0201b3fd2352a2eff0"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0zHXzhxwTnXGO4sVrmf4CW",
+      "type": "track",
+      "title": "BANGAH (Pico y Palo)",
+      "artists": [
+        "ÌFÉ"
+      ],
+      "artist_ids": [
+        "7hwZLbYVax5K8GvRSmRSOF"
+      ],
+      "album": "IIII+IIII",
+      "album_id": "4uVVbtVoJCUUiFxehLvA6j",
+      "album_release_date": "2017-03-31",
+      "duration_ms": 259923,
+      "isrc": "GB4LB1700239",
+      "spotify_url": "https://open.spotify.com/track/0zHXzhxwTnXGO4sVrmf4CW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b628468bdd46a54ceb3c24de",
+        "https://i.scdn.co/image/ab67616d00001e02b628468bdd46a54ceb3c24de",
+        "https://i.scdn.co/image/ab67616d00004851b628468bdd46a54ceb3c24de"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "7l0kAwlnFbbtUKSeeecr5g",
+      "type": "track",
+      "title": "Brillo Más Que El Oro (La Bala Apuntándome)",
+      "artists": [
+        "Combo Chimbita"
+      ],
+      "artist_ids": [
+        "5sgpZfCPK6zd3MEB1Nrhey"
+      ],
+      "album": "Ahomale",
+      "album_id": "5T8HiC9DBepOkVyHur3AHe",
+      "album_release_date": "2019-05-03",
+      "duration_ms": 236786,
+      "isrc": "USEP41854004",
+      "spotify_url": "https://open.spotify.com/track/7l0kAwlnFbbtUKSeeecr5g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273793eb7c6a93e42da3276d39c",
+        "https://i.scdn.co/image/ab67616d00001e02793eb7c6a93e42da3276d39c",
+        "https://i.scdn.co/image/ab67616d00004851793eb7c6a93e42da3276d39c"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2ou2eJBUQOUNBGITVVMeGo",
+      "type": "track",
+      "title": "Define",
+      "artists": [
+        "Olmeca"
+      ],
+      "artist_ids": [
+        "53JqdfPCK9zugXtiMRWf3g"
+      ],
+      "album": "Define",
+      "album_id": "0kzgUUTMgPTLjtA3hk1AUB",
+      "album_release_date": "2019-03-08",
+      "duration_ms": 289532,
+      "isrc": "US7VG1958520",
+      "spotify_url": "https://open.spotify.com/track/2ou2eJBUQOUNBGITVVMeGo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27369c1811a16d689ac588f41b7",
+        "https://i.scdn.co/image/ab67616d00001e0269c1811a16d689ac588f41b7",
+        "https://i.scdn.co/image/ab67616d0000485169c1811a16d689ac588f41b7"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7IsTrpBUOb2qrH7RuPWjd2",
+      "type": "track",
+      "title": "Carolina",
+      "artists": [
+        "Beats y Bateria"
+      ],
+      "artist_ids": [
+        "79w0Blvn5xIgZ1KOEcrHLM"
+      ],
+      "album": "Carolina",
+      "album_id": "6075vyiZgF2v8Vi4CKZeCJ",
+      "album_release_date": "2020-06-24",
+      "duration_ms": 304011,
+      "isrc": "TCAEY2082848",
+      "spotify_url": "https://open.spotify.com/track/7IsTrpBUOb2qrH7RuPWjd2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0c48819ed4095e1a4de64e1",
+        "https://i.scdn.co/image/ab67616d00001e02d0c48819ed4095e1a4de64e1",
+        "https://i.scdn.co/image/ab67616d00004851d0c48819ed4095e1a4de64e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "4gK1g4edhTvgFoMauswyE1",
+      "type": "track",
+      "title": "Black Catbird",
+      "artists": [
+        "the Garifuna Collective"
+      ],
+      "artist_ids": [
+        "24OmLPZEq6dYiGJbPCAFVm"
+      ],
+      "album": "Black Catbird",
+      "album_id": "0APTIG6nZVYmbKrRsItZxs",
+      "album_release_date": "2020-04-23",
+      "duration_ms": 165593,
+      "isrc": "TCAET2052477",
+      "spotify_url": "https://open.spotify.com/track/4gK1g4edhTvgFoMauswyE1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ef1f3fe579d88893a7e887a",
+        "https://i.scdn.co/image/ab67616d00001e026ef1f3fe579d88893a7e887a",
+        "https://i.scdn.co/image/ab67616d000048516ef1f3fe579d88893a7e887a"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "53Jf3ChStU9gJy69jUYRVw",
+      "type": "track",
+      "title": "Buen Viaje",
+      "artists": [
+        "Fémina"
+      ],
+      "artist_ids": [
+        "6Saxi5uCjuMzIGcqqvTumR"
+      ],
+      "album": "Traspasa",
+      "album_id": "4SgkWnlMfXsXPJcYArOYTl",
+      "album_release_date": "2014-10-20",
+      "duration_ms": 213986,
+      "isrc": "TCACA1471665",
+      "spotify_url": "https://open.spotify.com/track/53Jf3ChStU9gJy69jUYRVw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273325146207fd3a216b9474a18",
+        "https://i.scdn.co/image/ab67616d00001e02325146207fd3a216b9474a18",
+        "https://i.scdn.co/image/ab67616d00004851325146207fd3a216b9474a18"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "1pYNSCvnguhc0VMPxWqEwV",
+      "type": "track",
+      "title": "Pajarito",
+      "artists": [
+        "Sotomayor"
+      ],
+      "artist_ids": [
+        "13UO3EqZHeNkeDQKjUS8oH"
+      ],
+      "album": "Salvaje",
+      "album_id": "4lv6sqE4r1OScgwFWFI65E",
+      "album_release_date": "2015-03-10",
+      "duration_ms": 206706,
+      "isrc": "UKADC1500013",
+      "spotify_url": "https://open.spotify.com/track/1pYNSCvnguhc0VMPxWqEwV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733281e8ef55e7752048d34ab9",
+        "https://i.scdn.co/image/ab67616d00001e023281e8ef55e7752048d34ab9",
+        "https://i.scdn.co/image/ab67616d000048513281e8ef55e7752048d34ab9"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "2RruTqdyG7KLnGRhY6UNNX",
+      "type": "track",
+      "title": "Pánico Cero",
+      "artists": [
+        "King Edi K"
+      ],
+      "artist_ids": [
+        "4yg0AcCM1U7Qf0JA4Y5OsO"
+      ],
+      "album": "Pánico Cero",
+      "album_id": "5nukTG0xEty2QjLLUWwngz",
+      "album_release_date": "2019-05-02",
+      "duration_ms": 262532,
+      "isrc": "QZGLS1958781",
+      "spotify_url": "https://open.spotify.com/track/2RruTqdyG7KLnGRhY6UNNX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27331b5290607999b2b2f57cb0b",
+        "https://i.scdn.co/image/ab67616d00001e0231b5290607999b2b2f57cb0b",
+        "https://i.scdn.co/image/ab67616d0000485131b5290607999b2b2f57cb0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6qINThmTDYBm8twguFRueG",
+      "type": "track",
+      "title": "Cumbia del Olvido",
+      "artists": [
+        "Nicola Cruz"
+      ],
+      "artist_ids": [
+        "0OltT51j3hIkgaDJqqPzDn"
+      ],
+      "album": "Prender el Alma",
+      "album_id": "7Mz3hUKPxQMZco25qZ6sQF",
+      "album_release_date": "2015-10-30",
+      "duration_ms": 216015,
+      "isrc": "GBGLW1500152",
+      "spotify_url": "https://open.spotify.com/track/6qINThmTDYBm8twguFRueG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bf6068dd58c8c5ad90235e51",
+        "https://i.scdn.co/image/ab67616d00001e02bf6068dd58c8c5ad90235e51",
+        "https://i.scdn.co/image/ab67616d00004851bf6068dd58c8c5ad90235e51"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "70um118ETgSKTghQNF9iEC",
+      "type": "track",
+      "title": "Deja",
+      "artists": [
+        "Bomba Estéreo"
+      ],
+      "artist_ids": [
+        "5n9bMYfz9qss2VOW89EVs2"
+      ],
+      "album": "Agua",
+      "album_id": "37RnWMoZSgAtUKLmeslblE",
+      "album_release_date": "2021-02-02",
+      "duration_ms": 230893,
+      "isrc": "USSD12000612",
+      "spotify_url": "https://open.spotify.com/track/70um118ETgSKTghQNF9iEC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cb7a673682c3f12b25c7fec6",
+        "https://i.scdn.co/image/ab67616d00001e02cb7a673682c3f12b25c7fec6",
+        "https://i.scdn.co/image/ab67616d00004851cb7a673682c3f12b25c7fec6"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "2K8z5hrIFrCTcYRab2EEbm",
+      "type": "track",
+      "title": "Ghost Dance",
+      "artists": [
+        "Captain Planet"
+      ],
+      "artist_ids": [
+        "1WfWKF1hFimJLzz6ix6aRi"
+      ],
+      "album": "NO VISA",
+      "album_id": "7Jem6NliPn5sp6LVkMDlHq",
+      "album_release_date": "2020-06-26",
+      "duration_ms": 218626,
+      "isrc": "USGC62000917",
+      "spotify_url": "https://open.spotify.com/track/2K8z5hrIFrCTcYRab2EEbm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bb8ec683416ba74e0e8ef0f6",
+        "https://i.scdn.co/image/ab67616d00001e02bb8ec683416ba74e0e8ef0f6",
+        "https://i.scdn.co/image/ab67616d00004851bb8ec683416ba74e0e8ef0f6"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6Js2gWnnIDA9lrn7l1mIxg",
+      "type": "track",
+      "title": "Mas Paz",
+      "artists": [
+        "Cumbiasound",
+        "Lis Flores Varela",
+        "Boogie Castillo"
+      ],
+      "artist_ids": [
+        "1iW2PQWBqrMqT3yNfcHrVv",
+        "1J5GfFHQdauwIzc38Wib1C",
+        "3y7a1cuQlXDJmonftCDqbj"
+      ],
+      "album": "Cosas Del Universo",
+      "album_id": "036AR7pZFfjmQ6wX2c2dCk",
+      "album_release_date": "2020-12-18",
+      "duration_ms": 237244,
+      "isrc": "FR26V2079051",
+      "spotify_url": "https://open.spotify.com/track/6Js2gWnnIDA9lrn7l1mIxg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a25c822f55407d288532182",
+        "https://i.scdn.co/image/ab67616d00001e024a25c822f55407d288532182",
+        "https://i.scdn.co/image/ab67616d000048514a25c822f55407d288532182"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "4nkStFVaOEAz6BEtoNb3YN",
+      "type": "track",
+      "title": "Te Quería",
+      "artists": [
+        "Lido Pimienta"
+      ],
+      "artist_ids": [
+        "1IdkKQ9CM1i0wygfxYV4Z3"
+      ],
+      "album": "Te Queria",
+      "album_id": "14hqEl8VjNWqXfBWW7hmJX",
+      "album_release_date": "2020-03-31",
+      "duration_ms": 242445,
+      "isrc": "USEP41948004",
+      "spotify_url": "https://open.spotify.com/track/4nkStFVaOEAz6BEtoNb3YN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c6708dda27ee7d95f32b908e",
+        "https://i.scdn.co/image/ab67616d00001e02c6708dda27ee7d95f32b908e",
+        "https://i.scdn.co/image/ab67616d00004851c6708dda27ee7d95f32b908e"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "1BbbSFYOFTKEInRMvuOyzk",
+      "type": "track",
+      "title": "Away Away",
+      "artists": [
+        "Ibeyi"
+      ],
+      "artist_ids": [
+        "5Q8NEHGX70m1kkojbtm8wa"
+      ],
+      "album": "Ash",
+      "album_id": "06z5kktv4TUsmlQk2vj0Wn",
+      "album_release_date": "2017-09-29",
+      "duration_ms": 179133,
+      "isrc": "GBBKS1700208",
+      "spotify_url": "https://open.spotify.com/track/1BbbSFYOFTKEInRMvuOyzk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f315e7dbd5d11c061b89ea34",
+        "https://i.scdn.co/image/ab67616d00001e02f315e7dbd5d11c061b89ea34",
+        "https://i.scdn.co/image/ab67616d00004851f315e7dbd5d11c061b89ea34"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "1mUPcRmSmi2XsKAOWFKAF1",
+      "type": "track",
+      "title": "Chucusteady",
+      "artists": [
+        "Frente Cumbiero",
+        "Mad Professor"
+      ],
+      "artist_ids": [
+        "7r6KiZDjtZqBWp5jaDgxA6",
+        "3hbnUwHvxyFxeJ9veCzOE7"
+      ],
+      "album": "Frente Cumbiero Meets Mad Professor",
+      "album_id": "1dnal49FIWH19CsWYjYMOV",
+      "album_release_date": "2010-02-15",
+      "duration_ms": 263933,
+      "isrc": "US7VG1676553",
+      "spotify_url": "https://open.spotify.com/track/1mUPcRmSmi2XsKAOWFKAF1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320403856da2b90997ae1161e",
+        "https://i.scdn.co/image/ab67616d00001e0220403856da2b90997ae1161e",
+        "https://i.scdn.co/image/ab67616d0000485120403856da2b90997ae1161e"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "4Z4JaAqhZrQCLebwhU6LmY",
+      "type": "track",
+      "title": "Olvidela Compa",
+      "artists": [
+        "Nortec Collective"
+      ],
+      "artist_ids": [
+        "7rAlT8ekkzP9ScdBbBkRou"
+      ],
+      "album": "Tijuana Sessions Vol. 3",
+      "album_id": "1mzRcscMBM7SRphpWA6g8T",
+      "album_release_date": "2005",
+      "duration_ms": 265133,
+      "isrc": "US66W0500019",
+      "spotify_url": "https://open.spotify.com/track/4Z4JaAqhZrQCLebwhU6LmY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273eaf0be4b3037502f5ae7b479",
+        "https://i.scdn.co/image/ab67616d00001e02eaf0be4b3037502f5ae7b479",
+        "https://i.scdn.co/image/ab67616d00004851eaf0be4b3037502f5ae7b479"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "1EL4koBxcq2zzxVzi6RIYX",
+      "type": "track",
+      "title": "Pico Selector",
+      "artists": [
+        "Panoptica Orchestra"
+      ],
+      "artist_ids": [
+        "1GWIM6dszee3LCMSlkWvfG"
+      ],
+      "album": "Panoptica Orchestra",
+      "album_id": "6fNdQjiaFFNxgFYsxI7Q3m",
+      "album_release_date": "2010-06-15",
+      "duration_ms": 225666,
+      "isrc": "US3CP0900004",
+      "spotify_url": "https://open.spotify.com/track/1EL4koBxcq2zzxVzi6RIYX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d430ca6ae69ee040ff5aabde",
+        "https://i.scdn.co/image/ab67616d00001e02d430ca6ae69ee040ff5aabde",
+        "https://i.scdn.co/image/ab67616d00004851d430ca6ae69ee040ff5aabde"
+      ],
+      "local": false
+    }
+  ]
+}

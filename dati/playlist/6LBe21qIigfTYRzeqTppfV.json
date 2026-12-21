@@ -1,0 +1,141 @@
+{
+  "spotify_id": "6LBe21qIigfTYRzeqTppfV",
+  "name": "Deriva 048 - Streghe",
+  "description": "La playlist perfetta per Halloween, a cura de IlpoteredellaD",
+  "spotify_url": "https://open.spotify.com/playlist/6LBe21qIigfTYRzeqTppfV",
+  "snapshot_id": "AAAAB/pLOgDYjbB46SyNv5lBvEhNSJuD",
+  "detected_at": "2026-12-18T01:39:39+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "alternative metal",
+    "alternative rock",
+    "canzone napoletana",
+    "electronic",
+    "electronic rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6L3L8S4nkmJl9nDE7bXnFL",
+      "type": "track",
+      "title": "WITCH",
+      "artists": [
+        "Delilah Bon",
+        "ALT BLK ERA"
+      ],
+      "artist_ids": [
+        "5JUFYlgwsbqpLcU9TMlsve",
+        "4FNR2qdCVKGAep4alfgt25"
+      ],
+      "album": "WITCH",
+      "album_id": "0zECxYD8vdnOWX6FJ7cPXJ",
+      "album_release_date": "2023-10-12",
+      "duration_ms": 234111,
+      "isrc": "UKBQ82300003",
+      "spotify_url": "https://open.spotify.com/track/6L3L8S4nkmJl9nDE7bXnFL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27367d038c968bbd1789d9f5965",
+        "https://i.scdn.co/image/ab67616d00001e0267d038c968bbd1789d9f5965",
+        "https://i.scdn.co/image/ab67616d0000485167d038c968bbd1789d9f5965"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7hqk9MiRQYdACrdK8mphNj",
+      "type": "track",
+      "title": "Witches",
+      "artists": [
+        "Blackbird Raum"
+      ],
+      "artist_ids": [
+        "2OX8UjaYkhqkZN9n7kbQLx"
+      ],
+      "album": "Swidden",
+      "album_id": "2FQOhgfjT2SY5ftlJPo2J0",
+      "album_release_date": "2010-10-05",
+      "duration_ms": 234186,
+      "isrc": "ushm91047776",
+      "spotify_url": "https://open.spotify.com/track/7hqk9MiRQYdACrdK8mphNj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b9920e85889e233d372666cf",
+        "https://i.scdn.co/image/ab67616d00001e02b9920e85889e233d372666cf",
+        "https://i.scdn.co/image/ab67616d00004851b9920e85889e233d372666cf"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2VORs2QAtmmCRTTp1VrdvU",
+      "type": "track",
+      "title": "FIGLIA D' 'A TEMPESTA",
+      "artists": [
+        "LA NIÑA"
+      ],
+      "artist_ids": [
+        "7F0wzg6BIXNOSrh8ixhobj"
+      ],
+      "album": "FURÈSTA",
+      "album_id": "17LP7L6YElIuVYK1gg7S37",
+      "album_release_date": "2025-03-21",
+      "duration_ms": 145988,
+      "isrc": "ITDV92400116",
+      "spotify_url": "https://open.spotify.com/track/2VORs2QAtmmCRTTp1VrdvU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b7ed3475b3c9c2e1d41331f",
+        "https://i.scdn.co/image/ab67616d00001e023b7ed3475b3c9c2e1d41331f",
+        "https://i.scdn.co/image/ab67616d000048513b7ed3475b3c9c2e1d41331f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3D7R518J09iDd5J2De8GZx",
+      "type": "track",
+      "title": "Witches' Wrath",
+      "artists": [
+        "The Bridge City Sinners"
+      ],
+      "artist_ids": [
+        "67koLjNJIwd3at8sM8EAkt"
+      ],
+      "album": "Here's to the Devil",
+      "album_id": "3eKfajjrBrrZgxI33rJ63P",
+      "album_release_date": "2019-05-17",
+      "duration_ms": 230280,
+      "isrc": "QZES71909956",
+      "spotify_url": "https://open.spotify.com/track/3D7R518J09iDd5J2De8GZx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370fa1665cfb56b9871296376",
+        "https://i.scdn.co/image/ab67616d00001e0270fa1665cfb56b9871296376",
+        "https://i.scdn.co/image/ab67616d0000485170fa1665cfb56b9871296376"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0dL5sIhEIeazHrbZi5BURa",
+      "type": "track",
+      "title": "Magick",
+      "artists": [
+        "The Buttress"
+      ],
+      "artist_ids": [
+        "61pcWUzNqpHNWc21SuHP1J"
+      ],
+      "album": "Endofunctor",
+      "album_id": "5Otiauk75tfrrosY8eGByz",
+      "album_release_date": "2023-11-07",
+      "duration_ms": 116187,
+      "isrc": "TCAHP2321380",
+      "spotify_url": "https://open.spotify.com/track/0dL5sIhEIeazHrbZi5BURa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273358085454bdce98491672906",
+        "https://i.scdn.co/image/ab67616d00001e02358085454bdce98491672906",
+        "https://i.scdn.co/image/ab67616d00004851358085454bdce98491672906"
+      ],
+      "local": false
+    }
+  ]
+}

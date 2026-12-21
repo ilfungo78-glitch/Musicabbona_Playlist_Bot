@@ -1,0 +1,139 @@
+{
+  "spotify_id": "5t1PkxWV90y7jSAVGt7UDA",
+  "name": "Deriva 039",
+  "description": "Selezione di pezzi screamo a cura di Mario Palladino",
+  "spotify_url": "https://open.spotify.com/playlist/5t1PkxWV90y7jSAVGt7UDA",
+  "snapshot_id": "AAAAB+7/Y/898mE/ni2TEDrgSWUPw6FR",
+  "detected_at": "2026-12-18T01:40:41+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "alternative",
+    "alternative dance",
+    "alternative pop",
+    "alternative/indie rock",
+    "atmospheric sludge metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1UW4v2pKse6y9QHqn4g67y",
+      "type": "track",
+      "title": "10 Minutes",
+      "artists": [
+        "Mind/Knot"
+      ],
+      "artist_ids": [
+        "2aMTVgjg3jLj8CX9YfFiGy"
+      ],
+      "album": "Mortale - EP",
+      "album_id": "6Niap91dpOUcIOPL0u9ra9",
+      "album_release_date": "2026-01-16",
+      "duration_ms": 154019,
+      "isrc": "QT6672519612",
+      "spotify_url": "https://open.spotify.com/track/1UW4v2pKse6y9QHqn4g67y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737cea47ca969050d1b96ac083",
+        "https://i.scdn.co/image/ab67616d00001e027cea47ca969050d1b96ac083",
+        "https://i.scdn.co/image/ab67616d000048517cea47ca969050d1b96ac083"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7FDK0ziRr7eqZx998LS7XV",
+      "type": "track",
+      "title": "Sabbia",
+      "artists": [
+        "Stormo"
+      ],
+      "artist_ids": [
+        "6HWwPPwublvn8KbCzcV82m"
+      ],
+      "album": "Tagli/Talee",
+      "album_id": "2SAckXjXMAigSAf5GbpqJT",
+      "album_release_date": "2025-03-21",
+      "duration_ms": 170080,
+      "isrc": "USERN1011314",
+      "spotify_url": "https://open.spotify.com/track/7FDK0ziRr7eqZx998LS7XV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b9317194f66c0cf60da350d",
+        "https://i.scdn.co/image/ab67616d00001e025b9317194f66c0cf60da350d",
+        "https://i.scdn.co/image/ab67616d000048515b9317194f66c0cf60da350d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6afGdp0g4h9bmnfZZnBCcJ",
+      "type": "track",
+      "title": "Antitalian",
+      "artists": [
+        "The Secret"
+      ],
+      "artist_ids": [
+        "0mshUC9O3eAwPJzglhm5mZ"
+      ],
+      "album": "Solve Et Coagula",
+      "album_id": "04DOt38CHg4KEbA7oHpBpw",
+      "album_release_date": "2010-09-28",
+      "duration_ms": 108453,
+      "isrc": "USZPA0900234",
+      "spotify_url": "https://open.spotify.com/track/6afGdp0g4h9bmnfZZnBCcJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732de0e69175fb3230dd4f75db",
+        "https://i.scdn.co/image/ab67616d00001e022de0e69175fb3230dd4f75db",
+        "https://i.scdn.co/image/ab67616d000048512de0e69175fb3230dd4f75db"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1eEVlSqnzgNqWra0HoIfsh",
+      "type": "track",
+      "title": "Chamber",
+      "artists": [
+        "Infall"
+      ],
+      "artist_ids": [
+        "2Q3TNfmzUftlGi2wCZc8e4"
+      ],
+      "album": "Silent (2020 Reload)",
+      "album_id": "4rN6vR3MfSr9vTItLA2NZz",
+      "album_release_date": "2020-12-31",
+      "duration_ms": 137489,
+      "isrc": "QZPLS2030916",
+      "spotify_url": "https://open.spotify.com/track/1eEVlSqnzgNqWra0HoIfsh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27307c03d299e146b7f1338a06a",
+        "https://i.scdn.co/image/ab67616d00001e0207c03d299e146b7f1338a06a",
+        "https://i.scdn.co/image/ab67616d0000485107c03d299e146b7f1338a06a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6n0Qy0a2ee8Nt2ySveThQf",
+      "type": "track",
+      "title": "Immortals",
+      "artists": [
+        "Oathbreaker"
+      ],
+      "artist_ids": [
+        "5kDp9RPBnmQzBLwVnVyVvz"
+      ],
+      "album": "Rheia",
+      "album_id": "6UUIocFoD9p2aOO5jvD9zt",
+      "album_release_date": "2016-09-30",
+      "duration_ms": 532247,
+      "isrc": "QZ22D1600274",
+      "spotify_url": "https://open.spotify.com/track/6n0Qy0a2ee8Nt2ySveThQf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735b3708bfcca9bbac81605deb",
+        "https://i.scdn.co/image/ab67616d00001e025b3708bfcca9bbac81605deb",
+        "https://i.scdn.co/image/ab67616d000048515b3708bfcca9bbac81605deb"
+      ],
+      "local": false
+    }
+  ]
+}

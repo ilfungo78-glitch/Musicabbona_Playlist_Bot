@@ -1,0 +1,139 @@
+{
+  "spotify_id": "505jkyG7sTNt2jwb2XPBKi",
+  "name": "Deriva 027",
+  "description": "A cura di Luca &quot;il Caciotta&quot; Calabrò",
+  "spotify_url": "https://open.spotify.com/playlist/505jkyG7sTNt2jwb2XPBKi",
+  "snapshot_id": "AAAACRtxcKtGxX74JpHA4EvpXTWUoHSM",
+  "detected_at": "2026-12-18T01:45:57+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "heavy metal",
+    "metal",
+    "british",
+    "nwobhm",
+    "progressive metal",
+    "us power metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2Ydpa6xB4kD8WRXHYN6T1G",
+      "type": "track",
+      "title": "Killers - 2015 Remaster",
+      "artists": [
+        "Iron Maiden"
+      ],
+      "artist_ids": [
+        "6mdiAmATAx73kdxrNrnlao"
+      ],
+      "album": "Killers (2015 Remaster)",
+      "album_id": "5REF2imQI3lMAmeWcDXE3D",
+      "album_release_date": "1981",
+      "duration_ms": 301666,
+      "isrc": "GBCHB1800016",
+      "spotify_url": "https://open.spotify.com/track/2Ydpa6xB4kD8WRXHYN6T1G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732dec15ec59146ae03cbe7fdb",
+        "https://i.scdn.co/image/ab67616d00001e022dec15ec59146ae03cbe7fdb",
+        "https://i.scdn.co/image/ab67616d000048512dec15ec59146ae03cbe7fdb"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3U0Fg1Z5VdDKbBLhKBZhqE",
+      "type": "track",
+      "title": "Lurking in the Dark",
+      "artists": [
+        "King Diamond"
+      ],
+      "artist_ids": [
+        "5i0ph60TnwTlIGrOZAmcZa"
+      ],
+      "album": "Fatal Portrait",
+      "album_id": "0l9HvMchT9T7ZPoWBhu1Zj",
+      "album_release_date": "1986-02-17",
+      "duration_ms": 214666,
+      "isrc": "NLA329780475",
+      "spotify_url": "https://open.spotify.com/track/3U0Fg1Z5VdDKbBLhKBZhqE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731a4873c48869b2ff35a2398f",
+        "https://i.scdn.co/image/ab67616d00001e021a4873c48869b2ff35a2398f",
+        "https://i.scdn.co/image/ab67616d000048511a4873c48869b2ff35a2398f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2yopMqEC6dKePLpRTUbzJN",
+      "type": "track",
+      "title": "The Ripper",
+      "artists": [
+        "Judas Priest"
+      ],
+      "artist_ids": [
+        "2tRsMl4eGxwoNabM08Dm4I"
+      ],
+      "album": "Sad Wings of Destiny",
+      "album_id": "3aPrzwj6tmURLCVBqzi4Nv",
+      "album_release_date": "1976-11-26",
+      "duration_ms": 170893,
+      "isrc": "USKO10501190",
+      "spotify_url": "https://open.spotify.com/track/2yopMqEC6dKePLpRTUbzJN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c1643924c7ffa53f4578127",
+        "https://i.scdn.co/image/ab67616d00001e020c1643924c7ffa53f4578127",
+        "https://i.scdn.co/image/ab67616d000048510c1643924c7ffa53f4578127"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "044ibBYidJScAX8QNkbmpI",
+      "type": "track",
+      "title": "The Dark",
+      "artists": [
+        "Metal Church"
+      ],
+      "artist_ids": [
+        "0exvkfkATkqWOJgugTjJhP"
+      ],
+      "album": "The Dark",
+      "album_id": "32nLLpycunqmJfnF3EEfNJ",
+      "album_release_date": "1986-09-30",
+      "duration_ms": 252200,
+      "isrc": "USEE10140232",
+      "spotify_url": "https://open.spotify.com/track/044ibBYidJScAX8QNkbmpI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27362b9fd8bb555eda11f564a76",
+        "https://i.scdn.co/image/ab67616d00001e0262b9fd8bb555eda11f564a76",
+        "https://i.scdn.co/image/ab67616d0000485162b9fd8bb555eda11f564a76"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1OHNBBNgDsHdmSg7T9iIqq",
+      "type": "track",
+      "title": "Eyes Of A Stranger - Remastered 2003",
+      "artists": [
+        "Queensrÿche"
+      ],
+      "artist_ids": [
+        "2OgUPVlWYgGBGMefZgGvCO"
+      ],
+      "album": "Operation: Mindcrime (Deluxe Edition)",
+      "album_id": "4eEQ3aNA8mptFIfbFdX79p",
+      "album_release_date": "1988",
+      "duration_ms": 413733,
+      "isrc": "USEM30200425",
+      "spotify_url": "https://open.spotify.com/track/1OHNBBNgDsHdmSg7T9iIqq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dcd00578b5f2c8f12ad62b84",
+        "https://i.scdn.co/image/ab67616d00001e02dcd00578b5f2c8f12ad62b84",
+        "https://i.scdn.co/image/ab67616d00004851dcd00578b5f2c8f12ad62b84"
+      ],
+      "local": false
+    }
+  ]
+}

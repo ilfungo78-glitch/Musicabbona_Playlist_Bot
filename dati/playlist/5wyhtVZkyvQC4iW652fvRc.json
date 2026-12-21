@@ -1,0 +1,289 @@
+{
+  "spotify_id": "5wyhtVZkyvQC4iW652fvRc",
+  "name": "Musicabbona 40 - il meglio di marzo",
+  "description": "La nostra selezione dagli album usciti a marzo",
+  "spotify_url": "https://open.spotify.com/playlist/5wyhtVZkyvQC4iW652fvRc",
+  "snapshot_id": "AAAAJOZZSiYrvpEoRG1JU+i3bGjZc1CD",
+  "detected_at": "2026-12-18T00:16:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "rock",
+    "alternative rock",
+    "indie rock",
+    "2011-09-03",
+    "atmospheric sludge metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2NI8EpPOnrRQhNs81tAAoe",
+      "type": "track",
+      "title": "Doesn't Just Happen",
+      "artists": [
+        "James Blake",
+        "Dave"
+      ],
+      "artist_ids": [
+        "53KwLdlmrlCelAZMaLVZqU",
+        "6Ip8FS7vWT1uKkJSweANQK"
+      ],
+      "album": "Trying Times",
+      "album_id": "16tV8wTfqPyA6Cu5dwJJPc",
+      "album_release_date": "2026-03-13",
+      "duration_ms": 197311,
+      "isrc": "USA2P2565570",
+      "spotify_url": "https://open.spotify.com/track/2NI8EpPOnrRQhNs81tAAoe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273884dd01508605dca727d8993",
+        "https://i.scdn.co/image/ab67616d00001e02884dd01508605dca727d8993",
+        "https://i.scdn.co/image/ab67616d00004851884dd01508605dca727d8993"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "12MmojFWpAw8NB0nFyLM2a",
+      "type": "track",
+      "title": "Pluto is not a planet it's a restaurant",
+      "artists": [
+        "Gelli Haha"
+      ],
+      "artist_ids": [
+        "4O0acxqHYUQGGMqOICiSeI"
+      ],
+      "album": "Switcheroo",
+      "album_id": "6Wx8B7uw0trE9PQRXfIA78",
+      "album_release_date": "2026-03-25",
+      "duration_ms": 271227,
+      "isrc": "USD8D2528010",
+      "spotify_url": "https://open.spotify.com/track/12MmojFWpAw8NB0nFyLM2a",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c69c38e059e1a3b2d89f7b23",
+        "https://i.scdn.co/image/ab67616d00001e02c69c38e059e1a3b2d89f7b23",
+        "https://i.scdn.co/image/ab67616d00004851c69c38e059e1a3b2d89f7b23"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3qgdg6mAzmI6Lx2hseDSel",
+      "type": "track",
+      "title": "CAPTAIN KERNEL",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "artist_ids": [
+        "29XOeO6KIWxGthejQqn793"
+      ],
+      "album": "BIG MAMA",
+      "album_id": "4SmsosLwKd9CML2ekO2wnS",
+      "album_release_date": "2026-03-06",
+      "duration_ms": 184083,
+      "isrc": "GBCFB2500339",
+      "spotify_url": "https://open.spotify.com/track/3qgdg6mAzmI6Lx2hseDSel",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ae1e81d828533ae21a99250b",
+        "https://i.scdn.co/image/ab67616d00001e02ae1e81d828533ae21a99250b",
+        "https://i.scdn.co/image/ab67616d00004851ae1e81d828533ae21a99250b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "50fbckiDAg18swewHVQtWg",
+      "type": "track",
+      "title": "Don't Lose Your Head (ft. MOTHERBOARD)",
+      "artists": [
+        "Irreversible Entanglements",
+        "MOTHERBOARD"
+      ],
+      "artist_ids": [
+        "5XqyqoLZXA69lCNyBT3f89",
+        "6ce3mMlM0ZJv9WWdR9uaGh"
+      ],
+      "album": "Future Present Past",
+      "album_id": "78InQgdMEK9DxrXthavnmP",
+      "album_release_date": "2026-03-27",
+      "duration_ms": 162752,
+      "isrc": "USUM72600275",
+      "spotify_url": "https://open.spotify.com/track/50fbckiDAg18swewHVQtWg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c4a4b3f466b653f5a8306e14",
+        "https://i.scdn.co/image/ab67616d00001e02c4a4b3f466b653f5a8306e14",
+        "https://i.scdn.co/image/ab67616d00004851c4a4b3f466b653f5a8306e14"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1oAnOwxYXTyErTNVgSAkeO",
+      "type": "track",
+      "title": "Ol’ Time African Gods",
+      "artists": [
+        "Shabaka"
+      ],
+      "artist_ids": [
+        "6ywMpa6AmGJpV5Sbyy58Js"
+      ],
+      "album": "Of The Earth",
+      "album_id": "1WLCmU6lTy0OqC1ALX4wfJ",
+      "album_release_date": "2026-03-06",
+      "duration_ms": 332307,
+      "isrc": "GBBPW2502334",
+      "spotify_url": "https://open.spotify.com/track/1oAnOwxYXTyErTNVgSAkeO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733749e2bc1df65e94b952b711",
+        "https://i.scdn.co/image/ab67616d00001e023749e2bc1df65e94b952b711",
+        "https://i.scdn.co/image/ab67616d000048513749e2bc1df65e94b952b711"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3rA4QK3ZvrfS9hsCsEsiWQ",
+      "type": "track",
+      "title": "Frailed",
+      "artists": [
+        "Flea"
+      ],
+      "artist_ids": [
+        "0Xl5J6iOgiQHFqgri7TF8j"
+      ],
+      "album": "Honora",
+      "album_id": "4RsSlnwkUAvEtg0Tk86HnM",
+      "album_release_date": "2026-03-27",
+      "duration_ms": 650093,
+      "isrc": "USNO12500455",
+      "spotify_url": "https://open.spotify.com/track/3rA4QK3ZvrfS9hsCsEsiWQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273017eb062be58097ec134eeb6",
+        "https://i.scdn.co/image/ab67616d00001e02017eb062be58097ec134eeb6",
+        "https://i.scdn.co/image/ab67616d00004851017eb062be58097ec134eeb6"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3CSqir2cSslY3rWkPBGCQe",
+      "type": "track",
+      "title": "The Turning",
+      "artists": [
+        "The Notwist"
+      ],
+      "artist_ids": [
+        "1o4xLcugkCtDDOw7POAMha"
+      ],
+      "album": "News from Planet Zombie",
+      "album_id": "500dbsD4ygekfJEpCCiO07",
+      "album_release_date": "2026-03-13",
+      "duration_ms": 303951,
+      "isrc": "DEX262620705",
+      "spotify_url": "https://open.spotify.com/track/3CSqir2cSslY3rWkPBGCQe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fc6d429da0ec4e3408753bed",
+        "https://i.scdn.co/image/ab67616d00001e02fc6d429da0ec4e3408753bed",
+        "https://i.scdn.co/image/ab67616d00004851fc6d429da0ec4e3408753bed"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "505e1WJcfyORbth99IeXY8",
+      "type": "track",
+      "title": "POST EMPIRE",
+      "artists": [
+        "Kim Gordon"
+      ],
+      "artist_ids": [
+        "3n8qeKQViV1waeCzZmS4Tx"
+      ],
+      "album": "PLAY ME",
+      "album_id": "04tCM2W8CvOXQBy4bBHlXk",
+      "album_release_date": "2026-03-13",
+      "duration_ms": 146817,
+      "isrc": "USMTD2500280",
+      "spotify_url": "https://open.spotify.com/track/505e1WJcfyORbth99IeXY8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f438a9db06b3c200e730feb6",
+        "https://i.scdn.co/image/ab67616d00001e02f438a9db06b3c200e730feb6",
+        "https://i.scdn.co/image/ab67616d00004851f438a9db06b3c200e730feb6"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0J1BHlOa4G9PVwjrgDOsLs",
+      "type": "track",
+      "title": "Mirror Deep",
+      "artists": [
+        "Neurosis"
+      ],
+      "artist_ids": [
+        "1KHydwFySZY3YcWyo2q2dF"
+      ],
+      "album": "An Undying Love for a Burning World",
+      "album_id": "0RgxfKNGhyiKlbkO4DO5rR",
+      "album_release_date": "2026-03-20",
+      "duration_ms": 339501,
+      "isrc": "US4JA2613802",
+      "spotify_url": "https://open.spotify.com/track/0J1BHlOa4G9PVwjrgDOsLs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bd767c768b96b538e09be7af",
+        "https://i.scdn.co/image/ab67616d00001e02bd767c768b96b538e09be7af",
+        "https://i.scdn.co/image/ab67616d00004851bd767c768b96b538e09be7af"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "19uOf45JYsppo49a8jiMt6",
+      "type": "track",
+      "title": "Fantasia 2000 (con Franco126)",
+      "artists": [
+        "Fulminacci",
+        "Franco126"
+      ],
+      "artist_ids": [
+        "1QeqGmpgU5Yg74GNcjIIq3",
+        "2KkO9uXHF9BVNJASjLekAc"
+      ],
+      "album": "CALCINACCI",
+      "album_id": "0idasMxjLcTfRitXmkvJ93",
+      "album_release_date": "2026-03-13",
+      "duration_ms": 191199,
+      "isrc": "IT8U12600013",
+      "spotify_url": "https://open.spotify.com/track/19uOf45JYsppo49a8jiMt6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff26d9e6888e0a1ab315aa6a",
+        "https://i.scdn.co/image/ab67616d00001e02ff26d9e6888e0a1ab315aa6a",
+        "https://i.scdn.co/image/ab67616d00004851ff26d9e6888e0a1ab315aa6a"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "3XaQQKhU2pumYcya8Xypro",
+      "type": "track",
+      "title": "Carnavoyeur",
+      "artists": [
+        "Queens of the Stone Age"
+      ],
+      "artist_ids": [
+        "4pejUc4iciQfgdX6OKulQn"
+      ],
+      "album": "In Times New Roman...",
+      "album_id": "2ZTDmH94OLjeNaOvT7Ngwk",
+      "album_release_date": "2023-06-16",
+      "duration_ms": 236458,
+      "isrc": "USMTD2200633",
+      "spotify_url": "https://open.spotify.com/track/3XaQQKhU2pumYcya8Xypro",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312e1b9b459004ade29f145e1",
+        "https://i.scdn.co/image/ab67616d00001e0212e1b9b459004ade29f145e1",
+        "https://i.scdn.co/image/ab67616d0000485112e1b9b459004ade29f145e1"
+      ],
+      "local": false
+    }
+  ]
+}

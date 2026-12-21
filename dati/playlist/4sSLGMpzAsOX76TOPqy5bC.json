@@ -1,0 +1,549 @@
+{
+  "spotify_id": "4sSLGMpzAsOX76TOPqy5bC",
+  "name": "Deriva Extra 04 - Jacob Bannon",
+  "description": "La playlist extra di questa settimana è basata sulle scelte di Jacob Bannon (Converge) per il 2025",
+  "spotify_url": "https://open.spotify.com/playlist/4sSLGMpzAsOX76TOPqy5bC",
+  "snapshot_id": "AAAAGqin9tPRBoUZ8ByA8r4+irLDDN/a",
+  "detected_at": "2026-12-17T23:48:25+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "hardcore",
+    "hardcore punk",
+    "metalcore",
+    "death metal",
+    "doom metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6LQqB1Abt3YVd68YFWPW2D",
+      "type": "track",
+      "title": "Tales of Never Letting Go",
+      "artists": [
+        "Miltown"
+      ],
+      "artist_ids": [
+        "6eSk20p70MK0dbPxuHER6x"
+      ],
+      "album": "Tales Of Never Letting Go",
+      "album_id": "1Helz2eGYtj3NZZy2AU6uA",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 162919,
+      "isrc": "USRH12503981",
+      "spotify_url": "https://open.spotify.com/track/6LQqB1Abt3YVd68YFWPW2D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731196dcf870c49c0ebb95f2bb",
+        "https://i.scdn.co/image/ab67616d00001e021196dcf870c49c0ebb95f2bb",
+        "https://i.scdn.co/image/ab67616d000048511196dcf870c49c0ebb95f2bb"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "1yq7HabkQNXH59fHUORtt2",
+      "type": "track",
+      "title": "Clueless",
+      "artists": [
+        "Leeway"
+      ],
+      "artist_ids": [
+        "2ZxNJ2rj9nrCg5Igwe0EQR"
+      ],
+      "album": "Adult Crash",
+      "album_id": "4jaSO4zKUvSoKfSVEWgTr2",
+      "album_release_date": "2025-03-25",
+      "duration_ms": 233266,
+      "isrc": "CH6542479798",
+      "spotify_url": "https://open.spotify.com/track/1yq7HabkQNXH59fHUORtt2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd79a163f5a50c1b551f4f9d",
+        "https://i.scdn.co/image/ab67616d00001e02dd79a163f5a50c1b551f4f9d",
+        "https://i.scdn.co/image/ab67616d00004851dd79a163f5a50c1b551f4f9d"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6punxlpYRPP7vuGZCanJ4i",
+      "type": "track",
+      "title": "Machine Starts To Sing",
+      "artists": [
+        "Porridge Radio"
+      ],
+      "artist_ids": [
+        "4vAQ4M7vgItwBtmBTgRu48"
+      ],
+      "album": "The Machine Starts To Sing",
+      "album_id": "4bkObIgJvZmP7XwsdMEYy6",
+      "album_release_date": "2025-02-21",
+      "duration_ms": 380057,
+      "isrc": "US38W2550501",
+      "spotify_url": "https://open.spotify.com/track/6punxlpYRPP7vuGZCanJ4i",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733191359d87d955c30b9a4a28",
+        "https://i.scdn.co/image/ab67616d00001e023191359d87d955c30b9a4a28",
+        "https://i.scdn.co/image/ab67616d000048513191359d87d955c30b9a4a28"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1jgS8exI8rZLH4Rxq5o5AB",
+      "type": "track",
+      "title": "Feelings While the World Ends",
+      "artists": [
+        "Erang"
+      ],
+      "artist_ids": [
+        "084f5VMGkCRs4mV96QhJUM"
+      ],
+      "album": "Tome Zero",
+      "album_id": "3AOoLTZfLetRutpM8eObFS",
+      "album_release_date": "2025-10-02",
+      "duration_ms": 245246,
+      "isrc": "QZZ7P2541721",
+      "spotify_url": "https://open.spotify.com/track/1jgS8exI8rZLH4Rxq5o5AB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dcfc1f90684202e1b9d16e52",
+        "https://i.scdn.co/image/ab67616d00001e02dcfc1f90684202e1b9d16e52",
+        "https://i.scdn.co/image/ab67616d00004851dcfc1f90684202e1b9d16e52"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3Yy6e7gPPpzwyLucjximEF",
+      "type": "track",
+      "title": "Symmetry",
+      "artists": [
+        "Coroner"
+      ],
+      "artist_ids": [
+        "7lfdXL6PuTM5iWJNvI7PPV"
+      ],
+      "album": "Dissonance Theory",
+      "album_id": "4ZJDnfve8rHn1kH8J2jNpS",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 238320,
+      "isrc": "GBDHC2551405",
+      "spotify_url": "https://open.spotify.com/track/3Yy6e7gPPpzwyLucjximEF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273db90869d5797b6e55cc9ea2e",
+        "https://i.scdn.co/image/ab67616d00001e02db90869d5797b6e55cc9ea2e",
+        "https://i.scdn.co/image/ab67616d00004851db90869d5797b6e55cc9ea2e"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "36jLvN8UT1pa9fRKZU6blX",
+      "type": "track",
+      "title": "The Linton Wyrm",
+      "artists": [
+        "Smote"
+      ],
+      "artist_ids": [
+        "343ATWFlCVF1Z3PyDwFEXp"
+      ],
+      "album": "Songs from the Free House",
+      "album_id": "7iaL5llXTEh3Mqxwn9CGJl",
+      "album_release_date": "2025-10-17",
+      "duration_ms": 585960,
+      "isrc": "UK2SX2511172",
+      "spotify_url": "https://open.spotify.com/track/36jLvN8UT1pa9fRKZU6blX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce4400047bda51f0d9c446d4",
+        "https://i.scdn.co/image/ab67616d00001e02ce4400047bda51f0d9c446d4",
+        "https://i.scdn.co/image/ab67616d00004851ce4400047bda51f0d9c446d4"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "52KbNseEAa7lztVoq4xqsN",
+      "type": "track",
+      "title": "Song One",
+      "artists": [
+        "Atomic Rule"
+      ],
+      "artist_ids": [
+        "1DHpcgUZ1vAQ2ctZ8lK0lL"
+      ],
+      "album": "With Skull Crushing Force",
+      "album_id": "6ybCbYsqHt3PT974rC6Mt4",
+      "album_release_date": "2025-09-26",
+      "duration_ms": 252290,
+      "isrc": "QZZ7Q2569358",
+      "spotify_url": "https://open.spotify.com/track/52KbNseEAa7lztVoq4xqsN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a2283066b4e9a7c5db13efe5",
+        "https://i.scdn.co/image/ab67616d00001e02a2283066b4e9a7c5db13efe5",
+        "https://i.scdn.co/image/ab67616d00004851a2283066b4e9a7c5db13efe5"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5iYdeHq3SYY5vIGN8ovHcz",
+      "type": "track",
+      "title": "Save a Prayer - Cover",
+      "artists": [
+        "Hooded Menace"
+      ],
+      "artist_ids": [
+        "10mjw8SFRZjS0d8tecdEW8"
+      ],
+      "album": "Lachrymose Monuments Of Obscuration",
+      "album_id": "4tO1Ms6azDZNgy7pAOJt7R",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 372066,
+      "isrc": "FR33T2586906",
+      "spotify_url": "https://open.spotify.com/track/5iYdeHq3SYY5vIGN8ovHcz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273797b707115f67144362144d6",
+        "https://i.scdn.co/image/ab67616d00001e02797b707115f67144362144d6",
+        "https://i.scdn.co/image/ab67616d00004851797b707115f67144362144d6"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "3TMvB1ATWYvquBETF1lNai",
+      "type": "track",
+      "title": "Crimson, Pt. 1 - Remaster 2025",
+      "artists": [
+        "Edge Of Sanity"
+      ],
+      "artist_ids": [
+        "1Mcy1ngqEXUXXEQEpUDGix"
+      ],
+      "album": "Crimson (Remaster 2025)",
+      "album_id": "6WXwHxB9mxYWO5dH93DwRr",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 294013,
+      "isrc": "GBDHC2552201",
+      "spotify_url": "https://open.spotify.com/track/3TMvB1ATWYvquBETF1lNai",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ed45912ece5f104d30033dc7",
+        "https://i.scdn.co/image/ab67616d00001e02ed45912ece5f104d30033dc7",
+        "https://i.scdn.co/image/ab67616d00004851ed45912ece5f104d30033dc7"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "7kT2Nr2bLfB19l6zt3b4dU",
+      "type": "track",
+      "title": "Commander of Pain",
+      "artists": [
+        "Heriot"
+      ],
+      "artist_ids": [
+        "49O77SKrEk1b9sNjhI0kM4"
+      ],
+      "album": "Devoured by the Mouth of Hell (Deluxe Edition)",
+      "album_id": "5q3vizqkxvrrbKPU9HvbPb",
+      "album_release_date": "2026-02-13",
+      "duration_ms": 285247,
+      "isrc": "GBDHC2444312",
+      "spotify_url": "https://open.spotify.com/track/7kT2Nr2bLfB19l6zt3b4dU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27320728f9f4ea80167f53a739b",
+        "https://i.scdn.co/image/ab67616d00001e0220728f9f4ea80167f53a739b",
+        "https://i.scdn.co/image/ab67616d0000485120728f9f4ea80167f53a739b"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "5ly6tLO1FpcUot7O9VbPLN",
+      "type": "track",
+      "title": "The Dying Breath Of A Sacred Stag",
+      "artists": [
+        "Blackbraid"
+      ],
+      "artist_ids": [
+        "47nBZhrImXWXTWVSWt09MY"
+      ],
+      "album": "Blackbraid III",
+      "album_id": "347MFgVMqlszWyQZmrciT2",
+      "album_release_date": "2023",
+      "duration_ms": 464500,
+      "isrc": "QMAAK2511459",
+      "spotify_url": "https://open.spotify.com/track/5ly6tLO1FpcUot7O9VbPLN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273176eb9056c911a33f274c69c",
+        "https://i.scdn.co/image/ab67616d00001e02176eb9056c911a33f274c69c",
+        "https://i.scdn.co/image/ab67616d00004851176eb9056c911a33f274c69c"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "6aQDeF1lTviUA4FrpteMaN",
+      "type": "track",
+      "title": "Kill Fee",
+      "artists": [
+        "Deadguy"
+      ],
+      "artist_ids": [
+        "06p0y7edz7fFY3A85oiUgF"
+      ],
+      "album": "Near-Death Travel Services",
+      "album_id": "3vOfRfdLfzGKdDu2U628aX",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 168053,
+      "isrc": "US2642552701",
+      "spotify_url": "https://open.spotify.com/track/6aQDeF1lTviUA4FrpteMaN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739e73c882bdaa5438efab42be",
+        "https://i.scdn.co/image/ab67616d00001e029e73c882bdaa5438efab42be",
+        "https://i.scdn.co/image/ab67616d000048519e73c882bdaa5438efab42be"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "0EOX4S6BJLixT61KRika3H",
+      "type": "track",
+      "title": "You're Gonna Have To Kill Me",
+      "artists": [
+        "Blood For Blood"
+      ],
+      "artist_ids": [
+        "1x61OF80wiXb3qawWTGUDA"
+      ],
+      "album": "You're Gonna Have To Kill Me",
+      "album_id": "1LLMdiKtf5rmffV9bhhSm7",
+      "album_release_date": "2025-12-08",
+      "duration_ms": 172610,
+      "isrc": "NLA322500289",
+      "spotify_url": "https://open.spotify.com/track/0EOX4S6BJLixT61KRika3H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a6054d817d92c7d3cf00d757",
+        "https://i.scdn.co/image/ab67616d00001e02a6054d817d92c7d3cf00d757",
+        "https://i.scdn.co/image/ab67616d00004851a6054d817d92c7d3cf00d757"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "2h5HRcXHw5Rlb3PsXnUXKR",
+      "type": "track",
+      "title": "Giallo Future",
+      "artists": [
+        "Romantic Dividends"
+      ],
+      "artist_ids": [
+        "33IwxR1RKGoxaM4HgTR8Pk"
+      ],
+      "album": "GIALLO",
+      "album_id": "54j0ioR29ud75Za7iXHs7m",
+      "album_release_date": "2025-05-02",
+      "duration_ms": 85408,
+      "isrc": "USHM22508153",
+      "spotify_url": "https://open.spotify.com/track/2h5HRcXHw5Rlb3PsXnUXKR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324ef8e51f8dd9aebef719f06",
+        "https://i.scdn.co/image/ab67616d00001e0224ef8e51f8dd9aebef719f06",
+        "https://i.scdn.co/image/ab67616d0000485124ef8e51f8dd9aebef719f06"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "5sv0faxQK0bV2Bw3HysA2u",
+      "type": "track",
+      "title": "Big Blind",
+      "artists": [
+        "Waxed"
+      ],
+      "artist_ids": [
+        "4jW7rGR5aeJpsEhmv3PAtY"
+      ],
+      "album": "The Continental Way",
+      "album_id": "3MktJNV7zs5XYaflmMSbfR",
+      "album_release_date": "2026-04-03",
+      "duration_ms": 165720,
+      "isrc": "QM6N22590819",
+      "spotify_url": "https://open.spotify.com/track/5sv0faxQK0bV2Bw3HysA2u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fcc88c1f552c8aeff53c1fea",
+        "https://i.scdn.co/image/ab67616d00001e02fcc88c1f552c8aeff53c1fea",
+        "https://i.scdn.co/image/ab67616d00004851fcc88c1f552c8aeff53c1fea"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1x1EHzDkqzSuTFrZ3oQqsd",
+      "type": "track",
+      "title": "Black Star",
+      "artists": [
+        "Candlemass"
+      ],
+      "artist_ids": [
+        "7zDtfSB0AOZWhpuAHZIOw5"
+      ],
+      "album": "Black Star",
+      "album_id": "2J5yxmxhg0HKTyk607s2JE",
+      "album_release_date": "2025-05-09",
+      "duration_ms": 363386,
+      "isrc": "ATN262436101",
+      "spotify_url": "https://open.spotify.com/track/1x1EHzDkqzSuTFrZ3oQqsd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8d1b058fc36beb69f9c26a0",
+        "https://i.scdn.co/image/ab67616d00001e02a8d1b058fc36beb69f9c26a0",
+        "https://i.scdn.co/image/ab67616d00004851a8d1b058fc36beb69f9c26a0"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "65bRv0Mcp4kXrS3Mmt3kcX",
+      "type": "track",
+      "title": "In Fire Reborn",
+      "artists": [
+        "The Haunted"
+      ],
+      "artist_ids": [
+        "2WLmgv66Uq4vt2i36vwkAq"
+      ],
+      "album": "Songs Of Last Resort",
+      "album_id": "4gGvvykDoDctKKSznfUJ0g",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 198333,
+      "isrc": "GBDHC2553202",
+      "spotify_url": "https://open.spotify.com/track/65bRv0Mcp4kXrS3Mmt3kcX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27323ee5dbbf55da0e57206665d",
+        "https://i.scdn.co/image/ab67616d00001e0223ee5dbbf55da0e57206665d",
+        "https://i.scdn.co/image/ab67616d0000485123ee5dbbf55da0e57206665d"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "78juqIOse0OoycdzeOf1GY",
+      "type": "track",
+      "title": "She Wolf of London",
+      "artists": [
+        "Scorpion Milk"
+      ],
+      "artist_ids": [
+        "7uwmIZLYHdzbj7nR616G4Z"
+      ],
+      "album": "Slime Of The Times",
+      "album_id": "78KDYxgyfeoz9vJfnZpCU8",
+      "album_release_date": "2025-09-19",
+      "duration_ms": 190890,
+      "isrc": "GBCQV2500083",
+      "spotify_url": "https://open.spotify.com/track/78juqIOse0OoycdzeOf1GY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c3e1828fedbfb8c1dbe106f1",
+        "https://i.scdn.co/image/ab67616d00001e02c3e1828fedbfb8c1dbe106f1",
+        "https://i.scdn.co/image/ab67616d00004851c3e1828fedbfb8c1dbe106f1"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "58nuGyh4pn2Hg8b6Y45Ahw",
+      "type": "track",
+      "title": "Condemned Identity",
+      "artists": [
+        "Gruesome"
+      ],
+      "artist_ids": [
+        "3IkWr3wRsPZ4lqcGVKKlqG"
+      ],
+      "album": "Silent Echoes",
+      "album_id": "6yAZyCX2aU637Lm0jxRVZG",
+      "album_release_date": "2025-06-06",
+      "duration_ms": 253725,
+      "isrc": "US2642558201",
+      "spotify_url": "https://open.spotify.com/track/58nuGyh4pn2Hg8b6Y45Ahw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27373eea89fd40745ff4440cca4",
+        "https://i.scdn.co/image/ab67616d00001e0273eea89fd40745ff4440cca4",
+        "https://i.scdn.co/image/ab67616d0000485173eea89fd40745ff4440cca4"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "2xCFDx986tgdPrYetx4dlV",
+      "type": "track",
+      "title": "WOLF.",
+      "artists": [
+        "Kathryn Joseph",
+        "Lomond Campbell"
+      ],
+      "artist_ids": [
+        "7L23iH1bo0OqWQ5Fe2AjLC",
+        "0dWs32CWUbYmMFC9TBKzAb"
+      ],
+      "album": "WE WERE MADE PREY.",
+      "album_id": "7zrgHnkD5UDNoqoTN25upM",
+      "album_release_date": "2025-05-30",
+      "duration_ms": 225640,
+      "isrc": "GBGDZ2500001",
+      "spotify_url": "https://open.spotify.com/track/2xCFDx986tgdPrYetx4dlV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e88160b4d084e953df9ff62a",
+        "https://i.scdn.co/image/ab67616d00001e02e88160b4d084e953df9ff62a",
+        "https://i.scdn.co/image/ab67616d00004851e88160b4d084e953df9ff62a"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "4jNr85FSVPDczQIZiPGh8v",
+      "type": "track",
+      "title": "Light Sleeper",
+      "artists": [
+        "Home Front"
+      ],
+      "artist_ids": [
+        "0CyB1ZUexbBDoyHb15UJrU"
+      ],
+      "album": "Watch It Die",
+      "album_id": "7JlGDFXABG2HZCtX2x2T7t",
+      "album_release_date": "2025-11-14",
+      "duration_ms": 199930,
+      "isrc": "GBHLW2501531",
+      "spotify_url": "https://open.spotify.com/track/4jNr85FSVPDczQIZiPGh8v",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4ab85ba93f25a8b52cf3150",
+        "https://i.scdn.co/image/ab67616d00001e02f4ab85ba93f25a8b52cf3150",
+        "https://i.scdn.co/image/ab67616d00004851f4ab85ba93f25a8b52cf3150"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "7oLY5ASmEUMUbbFzpgcViN",
+      "type": "track",
+      "title": "Know Yourself",
+      "artists": [
+        "Kae Tempest"
+      ],
+      "artist_ids": [
+        "1YcprGtF13BYCZQK9jYPEw"
+      ],
+      "album": "Self Titled",
+      "album_id": "4yRTZSqafx7hhRELaOHU4o",
+      "album_release_date": "2025-07-04",
+      "duration_ms": 160113,
+      "isrc": "GBUM72501649",
+      "spotify_url": "https://open.spotify.com/track/7oLY5ASmEUMUbbFzpgcViN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ab0d553659fcfd23d186bfe9",
+        "https://i.scdn.co/image/ab67616d00001e02ab0d553659fcfd23d186bfe9",
+        "https://i.scdn.co/image/ab67616d00004851ab0d553659fcfd23d186bfe9"
+      ],
+      "local": false
+    }
+  ]
+}

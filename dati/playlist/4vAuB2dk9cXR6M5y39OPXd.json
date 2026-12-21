@@ -1,0 +1,135 @@
+{
+  "spotify_id": "4vAuB2dk9cXR6M5y39OPXd",
+  "name": "Deriva 021",
+  "description": "A cura de IlpoteredellaD",
+  "spotify_url": "https://open.spotify.com/playlist/4vAuB2dk9cXR6M5y39OPXd",
+  "snapshot_id": "AAAADAVQMpMylGA0rTpKObmceIN5393E",
+  "detected_at": "2026-12-18T01:48:21+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1U7wydsV0fNlWBPoV09Ox9",
+      "type": "track",
+      "title": "Flesh & weapon",
+      "artists": [
+        "Rescüe Cat"
+      ],
+      "artist_ids": [
+        "0Lf5tQI8gcuY67VzicRg6z"
+      ],
+      "album": "Flesh & Weapon",
+      "album_id": "3t2V5dbC3Rf2ygIeHZF1sC",
+      "album_release_date": "2025-02-14",
+      "duration_ms": 110760,
+      "isrc": "ITY862400238",
+      "spotify_url": "https://open.spotify.com/track/1U7wydsV0fNlWBPoV09Ox9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27316403cf3cb415ee6cdd64287",
+        "https://i.scdn.co/image/ab67616d00001e0216403cf3cb415ee6cdd64287",
+        "https://i.scdn.co/image/ab67616d0000485116403cf3cb415ee6cdd64287"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2Kbw9PN25sxZpP0vyKgKW9",
+      "type": "track",
+      "title": "Reasons",
+      "artists": [
+        "XCOMM"
+      ],
+      "artist_ids": [
+        "5cpYeQPUGJh6KsQhnd6P8T"
+      ],
+      "album": "Reasons",
+      "album_id": "6Un7ChzNDFIi5833ohv7I7",
+      "album_release_date": "2025-09-17",
+      "duration_ms": 161801,
+      "isrc": "US38Y2573828",
+      "spotify_url": "https://open.spotify.com/track/2Kbw9PN25sxZpP0vyKgKW9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273efc2ea1f7694b6083e563173",
+        "https://i.scdn.co/image/ab67616d00001e02efc2ea1f7694b6083e563173",
+        "https://i.scdn.co/image/ab67616d00004851efc2ea1f7694b6083e563173"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4rcFQoaClm8UhL2eHGbiKz",
+      "type": "track",
+      "title": "Don't Belong To Us",
+      "artists": [
+        "gimmick."
+      ],
+      "artist_ids": [
+        "1PAbi9emdKdWiW8NVmEqIz"
+      ],
+      "album": "Don't Belong To Us",
+      "album_id": "0rdqYo9i0DSeXtyPktxBVp",
+      "album_release_date": "2024-01-05",
+      "duration_ms": 54754,
+      "isrc": "QZFYX2448470",
+      "spotify_url": "https://open.spotify.com/track/4rcFQoaClm8UhL2eHGbiKz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e7f4c2f252978432998af67b",
+        "https://i.scdn.co/image/ab67616d00001e02e7f4c2f252978432998af67b",
+        "https://i.scdn.co/image/ab67616d00004851e7f4c2f252978432998af67b"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5mAXFgLM1nYIw9zCB1QC7T",
+      "type": "track",
+      "title": "Weirdmageddon",
+      "artists": [
+        "Bong Kong"
+      ],
+      "artist_ids": [
+        "0tWBjV9D1Iw7GsEt7C6mk2"
+      ],
+      "album": "Weirdmageddon",
+      "album_id": "1IeQXEIbOJxMOTfTyT7Qxa",
+      "album_release_date": "2025-10-31",
+      "duration_ms": 246571,
+      "isrc": "GXHUT2582062",
+      "spotify_url": "https://open.spotify.com/track/5mAXFgLM1nYIw9zCB1QC7T",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737f665ee1e921fa763b9420c8",
+        "https://i.scdn.co/image/ab67616d00001e027f665ee1e921fa763b9420c8",
+        "https://i.scdn.co/image/ab67616d000048517f665ee1e921fa763b9420c8"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5EjEa3EIGvooRWdCIymDMa",
+      "type": "track",
+      "title": "Dissociation",
+      "artists": [
+        "Disorientation"
+      ],
+      "artist_ids": [
+        "3zt4cDO011cV8gIVpIWHQl"
+      ],
+      "album": "Survival Mode",
+      "album_id": "7Mzxd4AWcp39NxNPkiWo3E",
+      "album_release_date": "2023-12-01",
+      "duration_ms": 463133,
+      "isrc": "QZWFK2309662",
+      "spotify_url": "https://open.spotify.com/track/5EjEa3EIGvooRWdCIymDMa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f35f2c61784883796b18605",
+        "https://i.scdn.co/image/ab67616d00001e020f35f2c61784883796b18605",
+        "https://i.scdn.co/image/ab67616d000048510f35f2c61784883796b18605"
+      ],
+      "local": false
+    }
+  ]
+}

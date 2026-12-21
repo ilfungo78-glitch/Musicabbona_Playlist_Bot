@@ -1,0 +1,141 @@
+{
+  "spotify_id": "6P5T9lllZN6yzgr6TQKfj1",
+  "name": "Deriva 010",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/6P5T9lllZN6yzgr6TQKfj1",
+  "snapshot_id": "AAAAEVAOHep13jZcq6ufmmLArhaGFOcK",
+  "detected_at": "2026-12-18T01:53:12+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "american",
+    "black metal",
+    "metal",
+    "80s",
+    "90s",
+    "art pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4LLR6c5WkPCdhuikPsFcX7",
+      "type": "track",
+      "title": "Der Füsilier I - 2025",
+      "artists": [
+        "Kanonenfieber"
+      ],
+      "artist_ids": [
+        "5VI8SBEX7uSvoHsdI5xNVJ"
+      ],
+      "album": "Der Füsilier I (2025)",
+      "album_id": "68LIusGZgz4shJQXlrq4ig",
+      "album_release_date": "2025-11-21",
+      "duration_ms": 383754,
+      "isrc": "GBDHC2555506",
+      "spotify_url": "https://open.spotify.com/track/4LLR6c5WkPCdhuikPsFcX7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738a1aec50bab927944ad27d04",
+        "https://i.scdn.co/image/ab67616d00001e028a1aec50bab927944ad27d04",
+        "https://i.scdn.co/image/ab67616d000048518a1aec50bab927944ad27d04"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "20AzX5resHTjynt1X3UkfF",
+      "type": "track",
+      "title": "Meteor",
+      "artists": [
+        "State Faults"
+      ],
+      "artist_ids": [
+        "6D3k7skHIg72j2v9J4zT9b"
+      ],
+      "album": "Resonate/Desperate",
+      "album_id": "7Mcd3uXqhi5D9kJYUrM4iS",
+      "album_release_date": "2013-11-11",
+      "duration_ms": 130626,
+      "isrc": "USZZ81310144",
+      "spotify_url": "https://open.spotify.com/track/20AzX5resHTjynt1X3UkfF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273894570fe71b95e101f7b38a7",
+        "https://i.scdn.co/image/ab67616d00001e02894570fe71b95e101f7b38a7",
+        "https://i.scdn.co/image/ab67616d00004851894570fe71b95e101f7b38a7"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6lYUgmE829m06SMC6tG3qD",
+      "type": "track",
+      "title": "House featuring John Cale",
+      "artists": [
+        "Charli xcx",
+        "John Cale"
+      ],
+      "artist_ids": [
+        "25uiPmTg16RbhZWAqwLBy5",
+        "5MWBg16f5UYiaSlyVhzlIW"
+      ],
+      "album": "House featuring John Cale",
+      "album_id": "6bUbneSMvxPLFuOEeyHgJo",
+      "album_release_date": "2025-11-10",
+      "duration_ms": 197593,
+      "isrc": "USAT22508691",
+      "spotify_url": "https://open.spotify.com/track/6lYUgmE829m06SMC6tG3qD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa92e37bc9b249df645c179d",
+        "https://i.scdn.co/image/ab67616d00001e02fa92e37bc9b249df645c179d",
+        "https://i.scdn.co/image/ab67616d00004851fa92e37bc9b249df645c179d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3j4enNBxxHOhDrBzdsDVFp",
+      "type": "track",
+      "title": "Lykos",
+      "artists": [
+        "A Dead Poem"
+      ],
+      "artist_ids": [
+        "2LWtIOR0mCIJQlFIuAr3R0"
+      ],
+      "album": "Lykos",
+      "album_id": "6dyYMG03mVlRJPBgGp4FG1",
+      "album_release_date": "2025-05-02",
+      "duration_ms": 327550,
+      "isrc": "QZMZ92590493",
+      "spotify_url": "https://open.spotify.com/track/3j4enNBxxHOhDrBzdsDVFp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f146ad5e1dae4986b118387",
+        "https://i.scdn.co/image/ab67616d00001e029f146ad5e1dae4986b118387",
+        "https://i.scdn.co/image/ab67616d000048519f146ad5e1dae4986b118387"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7ncorg0DpV9mQ1zCZp8Ydk",
+      "type": "track",
+      "title": "Meant to Be",
+      "artists": [
+        "Testament"
+      ],
+      "artist_ids": [
+        "28hJdGN1Awf7u3ifk2lVkg"
+      ],
+      "album": "Para Bellum",
+      "album_id": "0ea7kKW9urApKz2E5MIgPW",
+      "album_release_date": "2025-10-10",
+      "duration_ms": 453253,
+      "isrc": "DED832500323",
+      "spotify_url": "https://open.spotify.com/track/7ncorg0DpV9mQ1zCZp8Ydk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273500ccf4449b4c1817217678e",
+        "https://i.scdn.co/image/ab67616d00001e02500ccf4449b4c1817217678e",
+        "https://i.scdn.co/image/ab67616d00004851500ccf4449b4c1817217678e"
+      ],
+      "local": false
+    }
+  ]
+}

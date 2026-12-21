@@ -1,0 +1,187 @@
+{
+  "spotify_id": "7a3FAOaQ71CgH6NOtTEBmF",
+  "name": "Musicabbona - 7 x 7 - 2025/10/10",
+  "description": "A cura di Fabrizio Scibilia",
+  "spotify_url": "https://open.spotify.com/playlist/7a3FAOaQ71CgH6NOtTEBmF",
+  "snapshot_id": "AAAAC8/ne0QTw65pg4qqXvqBBdn1yKEI",
+  "detected_at": "2026-12-18T01:21:55+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "art punk",
+    "jazz",
+    "art rock",
+    "new wave",
+    "post-punk",
+    "rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7Me0vOSlJfaPY7Pc4GeItd",
+      "type": "track",
+      "title": "Marquee Moon",
+      "artists": [
+        "Television"
+      ],
+      "artist_ids": [
+        "0S7Zur2g8YhqlzqtlYStli"
+      ],
+      "album": "Marquee Moon",
+      "album_id": "630o1rKTDsLeIPreOY1jqP",
+      "album_release_date": "1977-02-08",
+      "duration_ms": 638426,
+      "isrc": "USEE10181884",
+      "spotify_url": "https://open.spotify.com/track/7Me0vOSlJfaPY7Pc4GeItd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318b36d985b0ae01163ca9cf6",
+        "https://i.scdn.co/image/ab67616d00001e0218b36d985b0ae01163ca9cf6",
+        "https://i.scdn.co/image/ab67616d0000485118b36d985b0ae01163ca9cf6"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4eBCTzBsSjYgrLH5clQf2x",
+      "type": "track",
+      "title": "Born Under Punches (The Heat Goes On) - 2005 Remaster",
+      "artists": [
+        "Talking Heads"
+      ],
+      "artist_ids": [
+        "2x9SpqnPi8rlE9pjHBwmSC"
+      ],
+      "album": "Remain in Light (Deluxe Version)",
+      "album_id": "3AQgdwMNCiN7awXch5fAaG",
+      "album_release_date": "1980-10-08",
+      "duration_ms": 349280,
+      "isrc": "USWB10502866",
+      "spotify_url": "https://open.spotify.com/track/4eBCTzBsSjYgrLH5clQf2x",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557",
+        "https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557",
+        "https://i.scdn.co/image/ab67616d00004851e56fa8c916dc6ce419dcf557"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5ujdRw0YDeiRhjfVLnyT3H",
+      "type": "track",
+      "title": "Baby Turns Blue - 2004 Remaster",
+      "artists": [
+        "Virgin Prunes"
+      ],
+      "artist_ids": [
+        "4xymX6VDkZXYtx15QNfV9o"
+      ],
+      "album": "...If I Die, I Die (2004 Remaster)",
+      "album_id": "64hX39bO5tyq58mrenevzm",
+      "album_release_date": "1982-11-04",
+      "duration_ms": 222653,
+      "isrc": "GBAJH0401510",
+      "spotify_url": "https://open.spotify.com/track/5ujdRw0YDeiRhjfVLnyT3H",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d4f080460f8f1798c9445fdb",
+        "https://i.scdn.co/image/ab67616d00001e02d4f080460f8f1798c9445fdb",
+        "https://i.scdn.co/image/ab67616d00004851d4f080460f8f1798c9445fdb"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7LAWgqlzE9bvjWQ6vql5Q2",
+      "type": "track",
+      "title": "Gentleman",
+      "artists": [
+        "Fela Kuti"
+      ],
+      "artist_ids": [
+        "5CG9X521RDFWCuAhlo6QoR"
+      ],
+      "album": "Gentleman",
+      "album_id": "4apkW58D5z7xaxlbcxFtx0",
+      "album_release_date": "1973-08-02",
+      "duration_ms": 881240,
+      "isrc": "USME30902216",
+      "spotify_url": "https://open.spotify.com/track/7LAWgqlzE9bvjWQ6vql5Q2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736ca233556ad786cd90331380",
+        "https://i.scdn.co/image/ab67616d00001e026ca233556ad786cd90331380",
+        "https://i.scdn.co/image/ab67616d000048516ca233556ad786cd90331380"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "0vBtGdmfgquSa3iRIbsa25",
+      "type": "track",
+      "title": "More Than I Can Bear",
+      "artists": [
+        "Matt Bianco"
+      ],
+      "artist_ids": [
+        "1WQky50vkzSvSCUl0ejWqb"
+      ],
+      "album": "The Best Of Matt Bianco",
+      "album_id": "3Oz9T6DyUBv5UVcEkXlbK4",
+      "album_release_date": "1990-01-01",
+      "duration_ms": 258200,
+      "isrc": "GBAHS0104700",
+      "spotify_url": "https://open.spotify.com/track/0vBtGdmfgquSa3iRIbsa25",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d4880e918ab5610be56d4581",
+        "https://i.scdn.co/image/ab67616d00001e02d4880e918ab5610be56d4581",
+        "https://i.scdn.co/image/ab67616d00004851d4880e918ab5610be56d4581"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "390RYJSKZVN9IHa9E9zB34",
+      "type": "track",
+      "title": "Tainted Love",
+      "artists": [
+        "Imelda May"
+      ],
+      "artist_ids": [
+        "6AnjHMqEAps8VJdHU8RykH"
+      ],
+      "album": "More Mayhem",
+      "album_id": "7vL49AGpkONykl6dCDShAu",
+      "album_release_date": "2012-01-01",
+      "duration_ms": 165586,
+      "isrc": "GBUM71024199",
+      "spotify_url": "https://open.spotify.com/track/390RYJSKZVN9IHa9E9zB34",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273adaa5a92296dbeb83b757821",
+        "https://i.scdn.co/image/ab67616d00001e02adaa5a92296dbeb83b757821",
+        "https://i.scdn.co/image/ab67616d00004851adaa5a92296dbeb83b757821"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2MNFrrpVpahOYp7LyROOmO",
+      "type": "track",
+      "title": "Shake Your Body (Down to the Ground)",
+      "artists": [
+        "Hindley Street Country Club"
+      ],
+      "artist_ids": [
+        "6LKd1uUGFYdqGiAN6fRovv"
+      ],
+      "album": "Hscc 4",
+      "album_id": "0QRWB9HebuoDjvoJJdRmtk",
+      "album_release_date": "2021-02-03",
+      "duration_ms": 257674,
+      "isrc": "AUMUY2100017",
+      "spotify_url": "https://open.spotify.com/track/2MNFrrpVpahOYp7LyROOmO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f6a076c4f8f1256618a6d032",
+        "https://i.scdn.co/image/ab67616d00001e02f6a076c4f8f1256618a6d032",
+        "https://i.scdn.co/image/ab67616d00004851f6a076c4f8f1256618a6d032"
+      ],
+      "local": false
+    }
+  ]
+}

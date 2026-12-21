@@ -1,0 +1,1069 @@
+{
+  "spotify_id": "1Ht5ftylARSqj6K7rD0fLh",
+  "name": "Musicabbona 41 - Antifa",
+  "description": "Canzoni per resistere",
+  "spotify_url": "https://open.spotify.com/playlist/1Ht5ftylARSqj6K7rD0fLh",
+  "snapshot_id": "AAAAMVXEfolAyu8EF4XBqjNmQ8WBGAK3",
+  "detected_at": "2026-12-18T00:14:45+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "italian",
+    "punk",
+    "folk rock",
+    "post-punk",
+    "art punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "649Zk1kqe5TpkMYSCr0sI6",
+      "type": "track",
+      "title": "Tear The Fascists Down",
+      "artists": [
+        "Woody Guthrie"
+      ],
+      "artist_ids": [
+        "4rAgFKtlTr66ic18YZZyF1"
+      ],
+      "album": "My Dusty Road",
+      "album_id": "1E5FIJQthMmgyZIZKmIqor",
+      "album_release_date": "2009-01-01",
+      "duration_ms": 129986,
+      "isrc": "USRO20916508",
+      "spotify_url": "https://open.spotify.com/track/649Zk1kqe5TpkMYSCr0sI6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731cca81c9f27dd386a6a76e83",
+        "https://i.scdn.co/image/ab67616d00001e021cca81c9f27dd386a6a76e83",
+        "https://i.scdn.co/image/ab67616d000048511cca81c9f27dd386a6a76e83"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "6Lg90HmEFPRoJrN8XJnZ7n",
+      "type": "track",
+      "title": "This Track Kills Fascism",
+      "artists": [
+        "Modeselektor"
+      ],
+      "artist_ids": [
+        "2jYMYP2SVifgmzNRQJx3SJ"
+      ],
+      "album": "Classics Vol. 1 (We tried hard and failed again... enjoy!)",
+      "album_id": "1TXW5Xwqhak17bCW9LxQl4",
+      "album_release_date": "2026-03-06",
+      "duration_ms": 236522,
+      "isrc": "DEOE82600006",
+      "spotify_url": "https://open.spotify.com/track/6Lg90HmEFPRoJrN8XJnZ7n",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731c16f1c6551b2577eef7763e",
+        "https://i.scdn.co/image/ab67616d00001e021c16f1c6551b2577eef7763e",
+        "https://i.scdn.co/image/ab67616d000048511c16f1c6551b2577eef7763e"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "39IDCj1BPtxvtyzqMoOblA",
+      "type": "track",
+      "title": "Vanchiglia",
+      "artists": [
+        "Errico Canta Male"
+      ],
+      "artist_ids": [
+        "1Q0eQNwPrFJbfumEw6K8an"
+      ],
+      "album": "Quartieri, Vol. 1",
+      "album_id": "3bAztUoFtbQBbxxBKYywjk",
+      "album_release_date": "2016",
+      "duration_ms": 212626,
+      "isrc": "CH6542063082",
+      "spotify_url": "https://open.spotify.com/track/39IDCj1BPtxvtyzqMoOblA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27301435defc3eec1409ecfabe1",
+        "https://i.scdn.co/image/ab67616d00001e0201435defc3eec1409ecfabe1",
+        "https://i.scdn.co/image/ab67616d0000485101435defc3eec1409ecfabe1"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1utaFbly6KJQ2lJJvtDY9l",
+      "type": "track",
+      "title": "Fascisti in doppiopetto",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Conflitto",
+      "album_id": "1NleQdmAx1kLVXfDVGQf3w",
+      "album_release_date": "1996",
+      "duration_ms": 207200,
+      "isrc": "ITBR61200062",
+      "spotify_url": "https://open.spotify.com/track/1utaFbly6KJQ2lJJvtDY9l",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00001e02d1eed9745da26af7c2d80a83",
+        "https://i.scdn.co/image/ab67616d00004851d1eed9745da26af7c2d80a83"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5ts5J2MsWbsOn5FOavIhDD",
+      "type": "track",
+      "title": "Haille Sellasse, Up Your Ass",
+      "artists": [
+        "Propagandhi"
+      ],
+      "artist_ids": [
+        "7qpy5KY3DVrezixTl6mziA"
+      ],
+      "album": "How to Clean Everything (Reissue)",
+      "album_id": "1YomhJOu7zq0c45WmAjSWY",
+      "album_release_date": "2013",
+      "duration_ms": 251546,
+      "isrc": "USFW41391108",
+      "spotify_url": "https://open.spotify.com/track/5ts5J2MsWbsOn5FOavIhDD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ad20b1cd948e803af82130e1",
+        "https://i.scdn.co/image/ab67616d00001e02ad20b1cd948e803af82130e1",
+        "https://i.scdn.co/image/ab67616d00004851ad20b1cd948e803af82130e1"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3tzBs7mn9z3K0rErIkcFnb",
+      "type": "track",
+      "title": "Prima linea",
+      "artists": [
+        "Lucci",
+        "FORD78",
+        "Hube"
+      ],
+      "artist_ids": [
+        "4faw6pXCi38LUMTw7xSxGJ",
+        "6qIQi0MDIdfK0P30UCZ94I",
+        "40xBicgAi9Mb2RJTjKpfJK"
+      ],
+      "album": "Unabomber",
+      "album_id": "2fUzK8QBluILoWOmdZ3TEY",
+      "album_release_date": "2019-12-27",
+      "duration_ms": 205992,
+      "isrc": "ITJ791900029",
+      "spotify_url": "https://open.spotify.com/track/3tzBs7mn9z3K0rErIkcFnb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a2f8bc672eb3144dcdc01b9e",
+        "https://i.scdn.co/image/ab67616d00001e02a2f8bc672eb3144dcdc01b9e",
+        "https://i.scdn.co/image/ab67616d00004851a2f8bc672eb3144dcdc01b9e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6yPykXFHV3YXSlVnQALuO0",
+      "type": "track",
+      "title": "Antofogasta de la Sierra",
+      "artists": [
+        "Lagartijeando"
+      ],
+      "artist_ids": [
+        "30tn7aO5EFnlClql7gPpGw"
+      ],
+      "album": "El Gran Poder",
+      "album_id": "1b0VixLLPY8i4kG1InGXnv",
+      "album_release_date": "2017-03-31",
+      "duration_ms": 224931,
+      "isrc": "USCCW1610619",
+      "spotify_url": "https://open.spotify.com/track/6yPykXFHV3YXSlVnQALuO0",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730727fcb024c8a58d21b30344",
+        "https://i.scdn.co/image/ab67616d00001e020727fcb024c8a58d21b30344",
+        "https://i.scdn.co/image/ab67616d000048510727fcb024c8a58d21b30344"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3FZt8xX01DabrauZQ7Wsqu",
+      "type": "track",
+      "title": "Fascist Pig",
+      "artists": [
+        "Suicidal Tendencies"
+      ],
+      "artist_ids": [
+        "3WPKDlucMsXH6FC1XaclZC"
+      ],
+      "album": "Suicidal Tendencies",
+      "album_id": "4hLSbWJ8HL8MUfIwrTP2EO",
+      "album_release_date": "1983",
+      "duration_ms": 77933,
+      "isrc": "USA6P0800025",
+      "spotify_url": "https://open.spotify.com/track/3FZt8xX01DabrauZQ7Wsqu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff66248fdc73fb872acf7087",
+        "https://i.scdn.co/image/ab67616d00001e02ff66248fdc73fb872acf7087",
+        "https://i.scdn.co/image/ab67616d00004851ff66248fdc73fb872acf7087"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6xnH1z8qngZU2JflE00VRD",
+      "type": "track",
+      "title": "Il ripasso di storia",
+      "artists": [
+        "DJ Fastcut",
+        "Principe",
+        "Aban",
+        "Kento"
+      ],
+      "artist_ids": [
+        "5wlZkgwhLD0Zbsj1sH99Dw",
+        "6OPPTEODZ47jWy9H1rgugE",
+        "5MasrVSTkp9gZ1PRatZniJ",
+        "4nxa8D5axtFBVbXXVWktuO"
+      ],
+      "album": "Dead Poets 3 - Maledetti",
+      "album_id": "3yCuWgWAGTPSAA4m52wP74",
+      "album_release_date": "2021-12-15",
+      "duration_ms": 236385,
+      "isrc": "IT2G32100032",
+      "spotify_url": "https://open.spotify.com/track/6xnH1z8qngZU2JflE00VRD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e73d16a200081c44c70765a8",
+        "https://i.scdn.co/image/ab67616d00001e02e73d16a200081c44c70765a8",
+        "https://i.scdn.co/image/ab67616d00004851e73d16a200081c44c70765a8"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6KSj9SgqaVyVLQJjlCAzMr",
+      "type": "track",
+      "title": "Ponte Salario",
+      "artists": [
+        "Flavio Giurato"
+      ],
+      "artist_ids": [
+        "443KXEmYfRbNAvvxNDEEt6"
+      ],
+      "album": "Le promesse del mondo",
+      "album_id": "1TvQKMJWg0fZBKhqE0JP6P",
+      "album_release_date": "2017-10-05",
+      "duration_ms": 479282,
+      "isrc": "GB-SMU-40-07487",
+      "spotify_url": "https://open.spotify.com/track/6KSj9SgqaVyVLQJjlCAzMr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736bf69e165573ae010302eccf",
+        "https://i.scdn.co/image/ab67616d00001e026bf69e165573ae010302eccf",
+        "https://i.scdn.co/image/ab67616d000048516bf69e165573ae010302eccf"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "1jKmpt31avkoyGyA8ZTii6",
+      "type": "track",
+      "title": "Il Partigiano John - Live",
+      "artists": [
+        "Africa Unite"
+      ],
+      "artist_ids": [
+        "7DXgHMWLJlH6uFTaDKk0Zv"
+      ],
+      "album": "In Diretta Dal Sole (Live)",
+      "album_id": "1fcmnbjljY0tIYsRUPjSU2",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 493000,
+      "isrc": "IT7009608830",
+      "spotify_url": "https://open.spotify.com/track/1jKmpt31avkoyGyA8ZTii6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c7574d4fce3d439f66fb206f",
+        "https://i.scdn.co/image/ab67616d00001e02c7574d4fce3d439f66fb206f",
+        "https://i.scdn.co/image/ab67616d00004851c7574d4fce3d439f66fb206f"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "5qyasuphl4Z8zhScmGv2W6",
+      "type": "track",
+      "title": "Siamo I Ribelli Della Montagna - Versione Resistente",
+      "artists": [
+        "Ustmamò"
+      ],
+      "artist_ids": [
+        "6EvGQTgV2JB7dBpfEy7FCW"
+      ],
+      "album": "Ust",
+      "album_id": "1pfjNSgyEqbAmZQ38rf4Gj",
+      "album_release_date": "1996-01-01",
+      "duration_ms": 280240,
+      "isrc": "ITPOO9600064",
+      "spotify_url": "https://open.spotify.com/track/5qyasuphl4Z8zhScmGv2W6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fdb82cc62a443d5a6e4cbd88",
+        "https://i.scdn.co/image/ab67616d00001e02fdb82cc62a443d5a6e4cbd88",
+        "https://i.scdn.co/image/ab67616d00004851fdb82cc62a443d5a6e4cbd88"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "56zj1cZz1d355NRLnivjfr",
+      "type": "track",
+      "title": "Spara Jurij",
+      "artists": [
+        "CCCP – Fedeli Alla Linea"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0"
+      ],
+      "album": "Ortodossia II/Compagni, Cittadini, Fratelli, Partigiani (2008 Remastered Edition)",
+      "album_id": "6goeIX9phdfpYUcHgwgbc0",
+      "album_release_date": "2006-09-12",
+      "duration_ms": 118133,
+      "isrc": "ITK400800004",
+      "spotify_url": "https://open.spotify.com/track/56zj1cZz1d355NRLnivjfr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00001e02e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00004851e012bf5c2b61cc2869198d92"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "0AWrAdctLfFyCZd0PZZyAC",
+      "type": "track",
+      "title": "Siamo Tutti",
+      "artists": [
+        "Disarstar"
+      ],
+      "artist_ids": [
+        "7BSNHln0lSqyDHdQ3sv0Q5"
+      ],
+      "album": "Siamo Tutti",
+      "album_id": "3J3EdIHYTHkHUCeMqvUvm2",
+      "album_release_date": "2023-04-28",
+      "duration_ms": 203307,
+      "isrc": "DEQ322300140",
+      "spotify_url": "https://open.spotify.com/track/0AWrAdctLfFyCZd0PZZyAC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27315ba28beb8defeef48bb0eb7",
+        "https://i.scdn.co/image/ab67616d00001e0215ba28beb8defeef48bb0eb7",
+        "https://i.scdn.co/image/ab67616d0000485115ba28beb8defeef48bb0eb7"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "30ucQhFjKWZcg9Au2EQtey",
+      "type": "track",
+      "title": "Siamo Tutti Anti-Fascisti",
+      "artists": [
+        "One Keffiyeh"
+      ],
+      "artist_ids": [
+        "37so2hAey4OMdogVPn9Job"
+      ],
+      "album": "Siamo Tutti Anti-Fascisti",
+      "album_id": "6ZuAe8FJh3qbrLznJ5fj74",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 225365,
+      "isrc": "QZZ7N2571524",
+      "spotify_url": "https://open.spotify.com/track/30ucQhFjKWZcg9Au2EQtey",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d5690eeaa6d346cf80ea0415",
+        "https://i.scdn.co/image/ab67616d00001e02d5690eeaa6d346cf80ea0415",
+        "https://i.scdn.co/image/ab67616d00004851d5690eeaa6d346cf80ea0415"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "6vfZcVM8mUWwzwqdWf3m78",
+      "type": "track",
+      "title": "E io ero Sandokan",
+      "artists": [
+        "Radici Nel Cemento"
+      ],
+      "artist_ids": [
+        "6mCBjMuEW6yHSp1QrmGvwo"
+      ],
+      "album": "Fiesta (Live)",
+      "album_id": "1BMMSDWJMY1HTpIdp0UT20",
+      "album_release_date": "2011-05-23",
+      "duration_ms": 267273,
+      "isrc": "ITL771101295",
+      "spotify_url": "https://open.spotify.com/track/6vfZcVM8mUWwzwqdWf3m78",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273091ff26607fbb71a3439079b",
+        "https://i.scdn.co/image/ab67616d00001e02091ff26607fbb71a3439079b",
+        "https://i.scdn.co/image/ab67616d00004851091ff26607fbb71a3439079b"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "6XhBfuNyeXcl8QdFtmYauf",
+      "type": "track",
+      "title": "Parma antifascista",
+      "artists": [
+        "FFD"
+      ],
+      "artist_ids": [
+        "3bui13EoH5cBhkqabngvtl"
+      ],
+      "album": "Antifa Riot",
+      "album_id": "4m96TsI6RLcRr5qECs7WCx",
+      "album_release_date": "2012-11-22",
+      "duration_ms": 173853,
+      "isrc": "ITP221200075",
+      "spotify_url": "https://open.spotify.com/track/6XhBfuNyeXcl8QdFtmYauf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27340b702632e6d7bddb2cc8362",
+        "https://i.scdn.co/image/ab67616d00001e0240b702632e6d7bddb2cc8362",
+        "https://i.scdn.co/image/ab67616d0000485140b702632e6d7bddb2cc8362"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "4uU6act5NMMofc5vdfuhZS",
+      "type": "track",
+      "title": "Hail To The Chief",
+      "artists": [
+        "Prophets Of Rage"
+      ],
+      "artist_ids": [
+        "1fSzW5cXBmquli5laFnoGY"
+      ],
+      "album": "Prophets Of Rage",
+      "album_id": "2tdK7VRcq6ATSgnxdYV17X",
+      "album_release_date": "2017-09-15",
+      "duration_ms": 248040,
+      "isrc": "USC4R1706037",
+      "spotify_url": "https://open.spotify.com/track/4uU6act5NMMofc5vdfuhZS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ec93879594e49efedd6f0cfd",
+        "https://i.scdn.co/image/ab67616d00001e02ec93879594e49efedd6f0cfd",
+        "https://i.scdn.co/image/ab67616d00004851ec93879594e49efedd6f0cfd"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "7lSDCrF11sdTVfjbAQVZE8",
+      "type": "track",
+      "title": "I Fought the Law",
+      "artists": [
+        "The Clash"
+      ],
+      "artist_ids": [
+        "3RGLhK1IP9jnYFH4BRFJBS"
+      ],
+      "album": "Hits Back",
+      "album_id": "3Zkggi5I9uH5x94DuN6u1S",
+      "album_release_date": "2013-08-26",
+      "duration_ms": 163240,
+      "isrc": "GBARL1201017",
+      "spotify_url": "https://open.spotify.com/track/7lSDCrF11sdTVfjbAQVZE8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273254bb7a0ce0b74196f9a53a1",
+        "https://i.scdn.co/image/ab67616d00001e02254bb7a0ce0b74196f9a53a1",
+        "https://i.scdn.co/image/ab67616d00004851254bb7a0ce0b74196f9a53a1"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "1zOgXnODZUp87IGbF3b8YB",
+      "type": "track",
+      "title": "HIND'S HALL",
+      "artists": [
+        "Macklemore"
+      ],
+      "artist_ids": [
+        "3JhNCzhSMTxs9WLGJJxWOY"
+      ],
+      "album": "HIND'S HALL",
+      "album_id": "5sufLQAlJG3TnaZ1EgfqzB",
+      "album_release_date": "2024-05-10",
+      "duration_ms": 168941,
+      "isrc": "ZZOPM2445925",
+      "spotify_url": "https://open.spotify.com/track/1zOgXnODZUp87IGbF3b8YB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c4ac6d99ccfd215f49a1b847",
+        "https://i.scdn.co/image/ab67616d00001e02c4ac6d99ccfd215f49a1b847",
+        "https://i.scdn.co/image/ab67616d00004851c4ac6d99ccfd215f49a1b847"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "7MRjzIGkVeepREWGZhRIWq",
+      "type": "track",
+      "title": "Sr. Cobranza",
+      "artists": [
+        "Las manos de Filippi"
+      ],
+      "artist_ids": [
+        "53Ik4pv6iE2gZ7Xc4BKlFJ"
+      ],
+      "album": "20 Años",
+      "album_id": "3fV15bOif25w8ihBVBnQnD",
+      "album_release_date": "2012-10-13",
+      "duration_ms": 283040,
+      "isrc": "ARF021202770",
+      "spotify_url": "https://open.spotify.com/track/7MRjzIGkVeepREWGZhRIWq",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27305bd9644f672606fc0b4e7f7",
+        "https://i.scdn.co/image/ab67616d00001e0205bd9644f672606fc0b4e7f7",
+        "https://i.scdn.co/image/ab67616d0000485105bd9644f672606fc0b4e7f7"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "6xG1ixSzbxmcwB1RdfUPGV",
+      "type": "track",
+      "title": "Manifesto",
+      "artists": [
+        "Actitud María Marta"
+      ],
+      "artist_ids": [
+        "0GQzO6YWsPqvMLMa92Epea"
+      ],
+      "album": "Acorralar a la Bestia",
+      "album_id": "1TU6tcrZKKWovyAF5XehDe",
+      "album_release_date": "1996-03-23",
+      "duration_ms": 384026,
+      "isrc": "ES71G1844351",
+      "spotify_url": "https://open.spotify.com/track/6xG1ixSzbxmcwB1RdfUPGV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730284e45931c12c54a0543af5",
+        "https://i.scdn.co/image/ab67616d00001e020284e45931c12c54a0543af5",
+        "https://i.scdn.co/image/ab67616d000048510284e45931c12c54a0543af5"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "60mw6KpUpADqNLTg0W6blZ",
+      "type": "track",
+      "title": "Dounana",
+      "artists": [
+        "SIBA",
+        "MONKYMAN"
+      ],
+      "artist_ids": [
+        "1dQIft1k4llyOq8tiLo3eV",
+        "1OZYsEHLgv8uRLvMAywgod"
+      ],
+      "album": "Dounana",
+      "album_id": "5576tyWLgOrXWcZOe9gvc1",
+      "album_release_date": "2024-11-01",
+      "duration_ms": 192391,
+      "isrc": "DEZC62455342",
+      "spotify_url": "https://open.spotify.com/track/60mw6KpUpADqNLTg0W6blZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731ecd09bfa4aab26b7d2d9089",
+        "https://i.scdn.co/image/ab67616d00001e021ecd09bfa4aab26b7d2d9089",
+        "https://i.scdn.co/image/ab67616d000048511ecd09bfa4aab26b7d2d9089"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "7HG8UZcKQMp4YpkBFnXVRY",
+      "type": "track",
+      "title": "La brune",
+      "artists": [
+        "Louise Attaque"
+      ],
+      "artist_ids": [
+        "4CAsSAU842glNKJX71ndA9"
+      ],
+      "album": "Louise Attaque",
+      "album_id": "2HkPAUQZm9D1wkJQeh9ENz",
+      "album_release_date": "1997-04-22",
+      "duration_ms": 115000,
+      "isrc": "FR5E79700060",
+      "spotify_url": "https://open.spotify.com/track/7HG8UZcKQMp4YpkBFnXVRY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730197f123ed91c8f333920ff1",
+        "https://i.scdn.co/image/ab67616d00001e020197f123ed91c8f333920ff1",
+        "https://i.scdn.co/image/ab67616d000048510197f123ed91c8f333920ff1"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "0KWmFaqHtuvaybVO3O1rju",
+      "type": "track",
+      "title": "Rotta indipendente",
+      "artists": [
+        "Assalti Frontali"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb"
+      ],
+      "album": "Hsl",
+      "album_id": "1nfBlooT0iwqq6IlUz599H",
+      "album_release_date": "2004-06-10",
+      "duration_ms": 265706,
+      "isrc": "ITBR61200029",
+      "spotify_url": "https://open.spotify.com/track/0KWmFaqHtuvaybVO3O1rju",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00001e02f4bb170a1adf2254c357655f",
+        "https://i.scdn.co/image/ab67616d00004851f4bb170a1adf2254c357655f"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "4Ygcu8woYHk1pPRocg67SM",
+      "type": "track",
+      "title": "Cattivi maestri",
+      "artists": [
+        "Assalti Frontali",
+        "Bonnot"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb",
+        "1o9wwykqREid81XQEElOJ1"
+      ],
+      "album": "Profondo rosso",
+      "album_id": "6X9iHtMANkGnIEblu0vxaT",
+      "album_release_date": "2011-03-08",
+      "duration_ms": 200213,
+      "isrc": "ITBR61100007",
+      "spotify_url": "https://open.spotify.com/track/4Ygcu8woYHk1pPRocg67SM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730197db5ec805a0d680b92952",
+        "https://i.scdn.co/image/ab67616d00001e020197db5ec805a0d680b92952",
+        "https://i.scdn.co/image/ab67616d000048510197db5ec805a0d680b92952"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "1nLSY4Fre0woeJ3MiL2URC",
+      "type": "track",
+      "title": "Militanz",
+      "artists": [
+        "CCCP – Fedeli Alla Linea"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0"
+      ],
+      "album": "Ortodossia II/Compagni, Cittadini, Fratelli, Partigiani (2008 Remastered Edition)",
+      "album_id": "6goeIX9phdfpYUcHgwgbc0",
+      "album_release_date": "2006-09-12",
+      "duration_ms": 119693,
+      "isrc": "ITK400800007",
+      "spotify_url": "https://open.spotify.com/track/1nLSY4Fre0woeJ3MiL2URC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00001e02e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00004851e012bf5c2b61cc2869198d92"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "2v7JHiB8HHH30VwTEftgLJ",
+      "type": "track",
+      "title": "El pueblo unido jamas sera vencido",
+      "artists": [
+        "99 Posse"
+      ],
+      "artist_ids": [
+        "0C47YN6zg3vCNA2gIScdgW"
+      ],
+      "album": "La vida que vendrà",
+      "album_id": "4w6w4y9W4vEZEl66Ru3HrM",
+      "album_release_date": "2000-06-12",
+      "duration_ms": 244466,
+      "isrc": "ITB000000039",
+      "spotify_url": "https://open.spotify.com/track/2v7JHiB8HHH30VwTEftgLJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d00001e023a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d000048513a3260f6988dbf33c4b92981"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "4PhbV3t7Ud3uUPluzOEWvL",
+      "type": "track",
+      "title": "Rigurgito antifascista - Live 2001",
+      "artists": [
+        "99 Posse"
+      ],
+      "artist_ids": [
+        "0C47YN6zg3vCNA2gIScdgW"
+      ],
+      "album": "Na.99.10",
+      "album_id": "4y8lCJWbXlERU3e5j4vqNI",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 263786,
+      "isrc": "ITB000100144",
+      "spotify_url": "https://open.spotify.com/track/4PhbV3t7Ud3uUPluzOEWvL",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e7ca0696cfae056ebae3f1d9",
+        "https://i.scdn.co/image/ab67616d00001e02e7ca0696cfae056ebae3f1d9",
+        "https://i.scdn.co/image/ab67616d00004851e7ca0696cfae056ebae3f1d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "6mMY2zFSKGuEU5px56oJ3P",
+      "type": "track",
+      "title": "Fratelli di soledad",
+      "artists": [
+        "Fratelli Di Soledad"
+      ],
+      "artist_ids": [
+        "6UC3erSwNBuzQnBlTsMqm7"
+      ],
+      "album": "Fratelli! 1988-1998 dieci anni di fratelli di soledad",
+      "album_id": "7mcAACWK6umxQlbvTeznvi",
+      "album_release_date": "1998",
+      "duration_ms": 184026,
+      "isrc": "FR6V89802381",
+      "spotify_url": "https://open.spotify.com/track/6mMY2zFSKGuEU5px56oJ3P",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d3c4033e1025070df6752b4d",
+        "https://i.scdn.co/image/ab67616d00001e02d3c4033e1025070df6752b4d",
+        "https://i.scdn.co/image/ab67616d00004851d3c4033e1025070df6752b4d"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "1crFq4zweaq2L6QbHn7OJf",
+      "type": "track",
+      "title": "Manifesto",
+      "artists": [
+        "Bandabardò"
+      ],
+      "artist_ids": [
+        "4IkkOpPLhBmRXfJH1b6m1H"
+      ],
+      "album": "Se mi rilasso collasso",
+      "album_id": "5GxJ1PsYT9ajqSySSjCngR",
+      "album_release_date": "2001-04-23",
+      "duration_ms": 256706,
+      "isrc": "ITQ932300759",
+      "spotify_url": "https://open.spotify.com/track/1crFq4zweaq2L6QbHn7OJf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d8fe95d95e323a779b797831",
+        "https://i.scdn.co/image/ab67616d00001e02d8fe95d95e323a779b797831",
+        "https://i.scdn.co/image/ab67616d00004851d8fe95d95e323a779b797831"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "7miLGW9D6fzBBTmrF1oS2K",
+      "type": "track",
+      "title": "Punk Islam",
+      "artists": [
+        "CCCP – Fedeli Alla Linea"
+      ],
+      "artist_ids": [
+        "18cezosJ2J9c3XZ7uVmMf0"
+      ],
+      "album": "Ortodossia II/Compagni, Cittadini, Fratelli, Partigiani (2008 Remastered Edition)",
+      "album_id": "6goeIX9phdfpYUcHgwgbc0",
+      "album_release_date": "2006-09-12",
+      "duration_ms": 409466,
+      "isrc": "ITK400800003",
+      "spotify_url": "https://open.spotify.com/track/7miLGW9D6fzBBTmrF1oS2K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00001e02e012bf5c2b61cc2869198d92",
+        "https://i.scdn.co/image/ab67616d00004851e012bf5c2b61cc2869198d92"
+      ],
+      "local": false
+    },
+    {
+      "position": 33,
+      "spotify_id": "7m3aoptqtDaOg5kDNi0utC",
+      "type": "track",
+      "title": "Il Galeone",
+      "artists": [
+        "Ronin"
+      ],
+      "artist_ids": [
+        "1A3Zyv8Oj0Zdbmnbg5ujM6"
+      ],
+      "album": "Lemming",
+      "album_id": "2CejTDk6tniR10jL0Up0EN",
+      "album_release_date": "2007-01-30",
+      "duration_ms": 268253,
+      "isrc": "ITI830600137",
+      "spotify_url": "https://open.spotify.com/track/7m3aoptqtDaOg5kDNi0utC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273efda1dc8c603536c02e77862",
+        "https://i.scdn.co/image/ab67616d00001e02efda1dc8c603536c02e77862",
+        "https://i.scdn.co/image/ab67616d00004851efda1dc8c603536c02e77862"
+      ],
+      "local": false
+    },
+    {
+      "position": 34,
+      "spotify_id": "72Jmv1VK9JjFcsxBv9JtZD",
+      "type": "track",
+      "title": "L'anguilla",
+      "artists": [
+        "99 Posse"
+      ],
+      "artist_ids": [
+        "0C47YN6zg3vCNA2gIScdgW"
+      ],
+      "album": "La vida que vendrà",
+      "album_id": "4w6w4y9W4vEZEl66Ru3HrM",
+      "album_release_date": "2000-06-12",
+      "duration_ms": 261533,
+      "isrc": "ITB000000034",
+      "spotify_url": "https://open.spotify.com/track/72Jmv1VK9JjFcsxBv9JtZD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d00001e023a3260f6988dbf33c4b92981",
+        "https://i.scdn.co/image/ab67616d000048513a3260f6988dbf33c4b92981"
+      ],
+      "local": false
+    },
+    {
+      "position": 35,
+      "spotify_id": "74lnoLamctXicjXscLEKro",
+      "type": "track",
+      "title": "Compagno Orso",
+      "artists": [
+        "Assalti Frontali",
+        "Er Tempesta",
+        "Nummirium"
+      ],
+      "artist_ids": [
+        "56PAFc5EkAWofBQfKUNpvb",
+        "64BXqsAIT6S2lSHgDPBcM4",
+        "25JA49eQ0Rm3zRasucGxrT"
+      ],
+      "album": "1990-2020",
+      "album_id": "6zG4UxoYPT7o9lJWqZwcWP",
+      "album_release_date": "2020-12-04",
+      "duration_ms": 280000,
+      "isrc": "ITAA52000143",
+      "spotify_url": "https://open.spotify.com/track/74lnoLamctXicjXscLEKro",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731946000d9b7f92b704cb2308",
+        "https://i.scdn.co/image/ab67616d00001e021946000d9b7f92b704cb2308",
+        "https://i.scdn.co/image/ab67616d000048511946000d9b7f92b704cb2308"
+      ],
+      "local": false
+    },
+    {
+      "position": 36,
+      "spotify_id": "0A6nzrnr0lUreHRTx3fRru",
+      "type": "track",
+      "title": "Hasta Siempre",
+      "artists": [
+        "Carlos Puebla Y Los Tradicionales"
+      ],
+      "artist_ids": [
+        "5Z0S2VbVVxvVX4DrEmT3CU"
+      ],
+      "album": "Hasta Siempre",
+      "album_id": "2KiAgEqLGTie91SUiLxDiQ",
+      "album_release_date": "1994-07-01",
+      "duration_ms": 227200,
+      "isrc": "GBHCD1602459",
+      "spotify_url": "https://open.spotify.com/track/0A6nzrnr0lUreHRTx3fRru",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ab081231163b329573c85a81",
+        "https://i.scdn.co/image/ab67616d00001e02ab081231163b329573c85a81",
+        "https://i.scdn.co/image/ab67616d00004851ab081231163b329573c85a81"
+      ],
+      "local": false
+    },
+    {
+      "position": 37,
+      "spotify_id": "7jq3FU61EfyGycy0VLhPBO",
+      "type": "track",
+      "title": "La Cucaracha",
+      "artists": [
+        "Motivés"
+      ],
+      "artist_ids": [
+        "746xFau8DOtNcVLtnd4enN"
+      ],
+      "album": "Motivés! - Chants de lutte",
+      "album_id": "4WNsQtcIiGWu3oRrEsdcLp",
+      "album_release_date": "1997-04-01",
+      "duration_ms": 205733,
+      "isrc": "FR9R59700070",
+      "spotify_url": "https://open.spotify.com/track/7jq3FU61EfyGycy0VLhPBO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a5c740355e996d498284b2c",
+        "https://i.scdn.co/image/ab67616d00001e024a5c740355e996d498284b2c",
+        "https://i.scdn.co/image/ab67616d000048514a5c740355e996d498284b2c"
+      ],
+      "local": false
+    },
+    {
+      "position": 38,
+      "spotify_id": "0mMKIthoi2V0Tl006YA2T7",
+      "type": "track",
+      "title": "Revolution Has Come",
+      "artists": [
+        "Rebel Diaz"
+      ],
+      "artist_ids": [
+        "0JfMSuCVlJovLNPQCmSdXV"
+      ],
+      "album": "Radical Dilemma",
+      "album_id": "0ODnNTGkv3WDdPD6pxBeny",
+      "album_release_date": "2013-12-04",
+      "duration_ms": 225365,
+      "isrc": "TCADQ1810548",
+      "spotify_url": "https://open.spotify.com/track/0mMKIthoi2V0Tl006YA2T7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733d768a1875259af7c63b3929",
+        "https://i.scdn.co/image/ab67616d00001e023d768a1875259af7c63b3929",
+        "https://i.scdn.co/image/ab67616d000048513d768a1875259af7c63b3929"
+      ],
+      "local": false
+    },
+    {
+      "position": 39,
+      "spotify_id": "13O6xpoXIbAjCRySX7SZCA",
+      "type": "track",
+      "title": "We Shall Overcome",
+      "artists": [
+        "Dropkick Murphys"
+      ],
+      "artist_ids": [
+        "7w9jdhcgHNdiPeNPUoFSlx"
+      ],
+      "album": "Turn Up That Dial (Expanded Version)",
+      "album_id": "78w6uEHeU1OrOTCh1XwnYd",
+      "album_release_date": "2021-04-30",
+      "duration_ms": 216519,
+      "isrc": "USK251300232",
+      "spotify_url": "https://open.spotify.com/track/13O6xpoXIbAjCRySX7SZCA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27394921a4f9f205e0db8738d0e",
+        "https://i.scdn.co/image/ab67616d00001e0294921a4f9f205e0db8738d0e",
+        "https://i.scdn.co/image/ab67616d0000485194921a4f9f205e0db8738d0e"
+      ],
+      "local": false
+    },
+    {
+      "position": 40,
+      "spotify_id": "6836BaF9xCHbniDhFrnt3Y",
+      "type": "track",
+      "title": "Stalingrado",
+      "artists": [
+        "Stormy Six"
+      ],
+      "artist_ids": [
+        "1XmBMRYKWBAGVO82wnT7J5"
+      ],
+      "album": "Un Concerto",
+      "album_id": "7MyP0wf0kuVWv9DUkslNQW",
+      "album_release_date": "2007-06-19",
+      "duration_ms": 396538,
+      "isrc": "ITO0P9500329",
+      "spotify_url": "https://open.spotify.com/track/6836BaF9xCHbniDhFrnt3Y",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27382602301f2fa70b8d5b2ebf4",
+        "https://i.scdn.co/image/ab67616d00001e0282602301f2fa70b8d5b2ebf4",
+        "https://i.scdn.co/image/ab67616d0000485182602301f2fa70b8d5b2ebf4"
+      ],
+      "local": false
+    },
+    {
+      "position": 41,
+      "spotify_id": "0UuBdxp0qzWAR5qwFq3hiu",
+      "type": "track",
+      "title": "Fischia Il Vento",
+      "artists": [
+        "Modena City Ramblers"
+      ],
+      "artist_ids": [
+        "7H0A1BVbpyDdSmYWRulh4I"
+      ],
+      "album": "Tracce Clandestine",
+      "album_id": "4uwf9sNyvjCfqlxeBaoA0A",
+      "album_release_date": "2015-03-24",
+      "duration_ms": 217506,
+      "isrc": "ITR1S1500014",
+      "spotify_url": "https://open.spotify.com/track/0UuBdxp0qzWAR5qwFq3hiu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27399b9d68fa896cec4316bce6c",
+        "https://i.scdn.co/image/ab67616d00001e0299b9d68fa896cec4316bce6c",
+        "https://i.scdn.co/image/ab67616d0000485199b9d68fa896cec4316bce6c"
+      ],
+      "local": false
+    },
+    {
+      "position": 42,
+      "spotify_id": "4MHagfgT9fEieRIshuqsSE",
+      "type": "track",
+      "title": "La Locomotiva - Remastered 2007",
+      "artists": [
+        "Francesco Guccini"
+      ],
+      "artist_ids": [
+        "5Pa0BjjSDSiWuak0O1PbHL"
+      ],
+      "album": "Se Io Avessi Previsto Tutto Questo... La Strada, Gli Amici, Le Canzoni",
+      "album_id": "387DnBchXzlytsdm5TqKk0",
+      "album_release_date": "2015-11-27",
+      "duration_ms": 490946,
+      "isrc": "ITD000700043",
+      "spotify_url": "https://open.spotify.com/track/4MHagfgT9fEieRIshuqsSE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273504246e476ef941c6406b51f",
+        "https://i.scdn.co/image/ab67616d00001e02504246e476ef941c6406b51f",
+        "https://i.scdn.co/image/ab67616d00004851504246e476ef941c6406b51f"
+      ],
+      "local": false
+    },
+    {
+      "position": 43,
+      "spotify_id": "03zbAxVXEwpArbbVWmdC4v",
+      "type": "track",
+      "title": "Bella Ciao",
+      "artists": [
+        "Motivés"
+      ],
+      "artist_ids": [
+        "746xFau8DOtNcVLtnd4enN"
+      ],
+      "album": "Motivés! - Chants de lutte",
+      "album_id": "4WNsQtcIiGWu3oRrEsdcLp",
+      "album_release_date": "1997-04-01",
+      "duration_ms": 133400,
+      "isrc": "FR9R59700050",
+      "spotify_url": "https://open.spotify.com/track/03zbAxVXEwpArbbVWmdC4v",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a5c740355e996d498284b2c",
+        "https://i.scdn.co/image/ab67616d00001e024a5c740355e996d498284b2c",
+        "https://i.scdn.co/image/ab67616d000048514a5c740355e996d498284b2c"
+      ],
+      "local": false
+    }
+  ]
+}

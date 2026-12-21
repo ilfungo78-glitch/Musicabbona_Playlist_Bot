@@ -1,0 +1,195 @@
+{
+  "spotify_id": "3cRKsGZQDpx59AAjtKt3YG",
+  "name": "Musicabbona - 7 x 7 - 2025/03/07",
+  "description": "A cura di Tonino Mancuso aka Nessun Confine",
+  "spotify_url": "https://open.spotify.com/playlist/3cRKsGZQDpx59AAjtKt3YG",
+  "snapshot_id": "AAAACehDDMFFXEZRNW8dvIPL+yQjkGnr",
+  "detected_at": "2026-12-18T01:34:12+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "folk",
+    "hip hop",
+    "alt pop",
+    "avant-garde pop",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "64ydQJ3uHp97eIix55UaD4",
+      "type": "track",
+      "title": "I Wonder",
+      "artists": [
+        "King Geedorah",
+        "Hassan Chop"
+      ],
+      "artist_ids": [
+        "77AKJs9SJqxHXbPgtJPKRa",
+        "4lLDyuXu1UtFalJZMOkMF3"
+      ],
+      "album": "Anti Matter",
+      "album_id": "0bDmJoJvVgdmgeimwIJOUf",
+      "album_release_date": "2003",
+      "duration_ms": 218773,
+      "isrc": "GBCFB0300220",
+      "spotify_url": "https://open.spotify.com/track/64ydQJ3uHp97eIix55UaD4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dd57c3c558044cb808fcf65c",
+        "https://i.scdn.co/image/ab67616d00001e02dd57c3c558044cb808fcf65c",
+        "https://i.scdn.co/image/ab67616d00004851dd57c3c558044cb808fcf65c"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4BEASlpIsdscCzJwUo7DbU",
+      "type": "track",
+      "title": "Luna ácida",
+      "artists": [
+        "Populous",
+        "Fuera"
+      ],
+      "artist_ids": [
+        "5Uy8Skuxzxf38jMDTndKIU",
+        "2QkyIpne7IvLXt4jeBIxVC"
+      ],
+      "album": "Luna ácida",
+      "album_id": "2fkpffdsAgTDMZXGGgmZhY",
+      "album_release_date": "2025-01-24",
+      "duration_ms": 248000,
+      "isrc": "ITA642400084",
+      "spotify_url": "https://open.spotify.com/track/4BEASlpIsdscCzJwUo7DbU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273149b0d08b9c75acd10b13b0b",
+        "https://i.scdn.co/image/ab67616d00001e02149b0d08b9c75acd10b13b0b",
+        "https://i.scdn.co/image/ab67616d00004851149b0d08b9c75acd10b13b0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "67vcSDjNvKlHMDnj08H3fF",
+      "type": "track",
+      "title": "MI NASCONDO",
+      "artists": [
+        "Whitemary"
+      ],
+      "artist_ids": [
+        "5bfb49rPCcTFUqn6SVX8nt"
+      ],
+      "album": "NEW BIANCHINI",
+      "album_id": "62iITB8fHUTRrPgOqISy8i",
+      "album_release_date": "2024-11-29",
+      "duration_ms": 250943,
+      "isrc": "IT3GN2400038",
+      "spotify_url": "https://open.spotify.com/track/67vcSDjNvKlHMDnj08H3fF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27338d5902d107ec875d84c4e54",
+        "https://i.scdn.co/image/ab67616d00001e0238d5902d107ec875d84c4e54",
+        "https://i.scdn.co/image/ab67616d0000485138d5902d107ec875d84c4e54"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3aT2GrQjxTc440iNwUold7",
+      "type": "track",
+      "title": "Storia di Antonio",
+      "artists": [
+        "Carlo Corallo",
+        "Murubutu"
+      ],
+      "artist_ids": [
+        "5qkSgK2UUXXa0DDBks4vqt",
+        "1UAY1hWd5x69hPVXMXIeri"
+      ],
+      "album": "Quando le canzoni finiscono",
+      "album_id": "0pbaxeBm7EGjfBiiuD0LyE",
+      "album_release_date": "2022-03-25",
+      "duration_ms": 205806,
+      "isrc": "ITSXH2200005",
+      "spotify_url": "https://open.spotify.com/track/3aT2GrQjxTc440iNwUold7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27355a7d5b6760b94149bde621c",
+        "https://i.scdn.co/image/ab67616d00001e0255a7d5b6760b94149bde621c",
+        "https://i.scdn.co/image/ab67616d0000485155a7d5b6760b94149bde621c"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "28CGZNetByx17HCrlwL8eJ",
+      "type": "track",
+      "title": "Everything Else",
+      "artists": [
+        "Tunng"
+      ],
+      "artist_ids": [
+        "6k8oBFzievbIn6XJK0pDpa"
+      ],
+      "album": "Love You All Over Again",
+      "album_id": "6g6TBc6NDOiKYbxefeJdql",
+      "album_release_date": "2025-01-24",
+      "duration_ms": 315250,
+      "isrc": "GBJPX2554201",
+      "spotify_url": "https://open.spotify.com/track/28CGZNetByx17HCrlwL8eJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c00f292f93e72dc621b698c0",
+        "https://i.scdn.co/image/ab67616d00001e02c00f292f93e72dc621b698c0",
+        "https://i.scdn.co/image/ab67616d00004851c00f292f93e72dc621b698c0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7H6aIgBvg43AbqSXJHlu4e",
+      "type": "track",
+      "title": "Erê",
+      "artists": [
+        "Domenico Lancellotti",
+        "Ricardo Dias Gomes"
+      ],
+      "artist_ids": [
+        "5Xx27g4aSstcsU3WF4waDC",
+        "5bv0H8vF9o7hlj5b2tQVQQ"
+      ],
+      "album": "sramba.",
+      "album_id": "7KoS5oBUK2cvWCNLvAvweT",
+      "album_release_date": "2023-04-28",
+      "duration_ms": 240814,
+      "isrc": "GBNQA2300001",
+      "spotify_url": "https://open.spotify.com/track/7H6aIgBvg43AbqSXJHlu4e",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735424529848f51e7faac17662",
+        "https://i.scdn.co/image/ab67616d00001e025424529848f51e7faac17662",
+        "https://i.scdn.co/image/ab67616d000048515424529848f51e7faac17662"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5PETf0hcIzM3XGvvUrTMJr",
+      "type": "track",
+      "title": "Yesterday",
+      "artists": [
+        "CocoRosie"
+      ],
+      "artist_ids": [
+        "05fo024EFotg9songSENOZ"
+      ],
+      "album": "Yesterday",
+      "album_id": "03JgaNmy5f0Exna1gFogGZ",
+      "album_release_date": "2025-02-12",
+      "duration_ms": 219564,
+      "isrc": "USJZA2448003",
+      "spotify_url": "https://open.spotify.com/track/5PETf0hcIzM3XGvvUrTMJr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738184963811f75a0083831a05",
+        "https://i.scdn.co/image/ab67616d00001e028184963811f75a0083831a05",
+        "https://i.scdn.co/image/ab67616d000048518184963811f75a0083831a05"
+      ],
+      "local": false
+    }
+  ]
+}

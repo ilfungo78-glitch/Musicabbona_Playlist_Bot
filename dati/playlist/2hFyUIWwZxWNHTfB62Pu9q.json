@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2hFyUIWwZxWNHTfB62Pu9q",
+  "name": "Musicabbona - 7 x 7 - 2026 - 28",
+  "description": "A cura di Davide Raimondo ",
+  "spotify_url": "https://open.spotify.com/playlist/2hFyUIWwZxWNHTfB62Pu9q",
+  "snapshot_id": "AAAACl+yf8n/5Z6jOuo12xcJW8xoablk",
+  "detected_at": "2026-12-18T00:22:02+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "alternative rock",
+    "córdoba",
+    "emo",
+    "hard rock",
+    "indie"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "2x59pa3xDf8hHZ4N3f5fGQ",
+      "type": "track",
+      "title": "Si te vas...",
+      "artists": [
+        "Extremoduro"
+      ],
+      "artist_ids": [
+        "3bgsNtcf5d5h9jbQbohfBK"
+      ],
+      "album": "Material defectuoso",
+      "album_id": "3JFryzZ2dByJ7Z2Ik2fVua",
+      "album_release_date": "2011-05-24",
+      "duration_ms": 516666,
+      "isrc": "ES5151100386",
+      "spotify_url": "https://open.spotify.com/track/2x59pa3xDf8hHZ4N3f5fGQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734db5099df3d763840e1634a9",
+        "https://i.scdn.co/image/ab67616d00001e024db5099df3d763840e1634a9",
+        "https://i.scdn.co/image/ab67616d000048514db5099df3d763840e1634a9"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3ZCWGaG7feCBpt8ww5hAmm",
+      "type": "track",
+      "title": "A Dónde Ir",
+      "artists": [
+        "Viva Suecia"
+      ],
+      "artist_ids": [
+        "57s0ep3eNSg81D7ZxiuHbC"
+      ],
+      "album": "Otros Principios Fundamentales",
+      "album_id": "13IYacjFfVXTzpe6aT9iHq",
+      "album_release_date": "2017-03-03",
+      "duration_ms": 295172,
+      "isrc": "ES6061728607",
+      "spotify_url": "https://open.spotify.com/track/3ZCWGaG7feCBpt8ww5hAmm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273803da7145601d1c72ece10e3",
+        "https://i.scdn.co/image/ab67616d00001e02803da7145601d1c72ece10e3",
+        "https://i.scdn.co/image/ab67616d00004851803da7145601d1c72ece10e3"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4Ft15s9T7pcG7O85VbdxVl",
+      "type": "track",
+      "title": "Al lado del camino",
+      "artists": [
+        "Fito Paez"
+      ],
+      "artist_ids": [
+        "1bZNv4q3OxYq7mmnLha7Tu"
+      ],
+      "album": "Abre",
+      "album_id": "4uOEHOabkf5hmv0ra14XJb",
+      "album_release_date": "1999-07-27",
+      "duration_ms": 326213,
+      "isrc": "ARF119900055",
+      "spotify_url": "https://open.spotify.com/track/4Ft15s9T7pcG7O85VbdxVl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c72860722d6f0ce388395f57",
+        "https://i.scdn.co/image/ab67616d00001e02c72860722d6f0ce388395f57",
+        "https://i.scdn.co/image/ab67616d00004851c72860722d6f0ce388395f57"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0txzIz1WcoAn6m07xypcD5",
+      "type": "track",
+      "title": "La Salvación",
+      "artists": [
+        "Arde Bogotá"
+      ],
+      "artist_ids": [
+        "2Wwiu1wnq1W8AMYbWuRFDH"
+      ],
+      "album": "COWBOYS DE LA A3",
+      "album_id": "0VgV2hz9fHoJBLKbqtj9cn",
+      "album_release_date": "2023-05-12",
+      "duration_ms": 263942,
+      "isrc": "ES5022300053",
+      "spotify_url": "https://open.spotify.com/track/0txzIz1WcoAn6m07xypcD5",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734f4b8ea4ce298edce2ca358a",
+        "https://i.scdn.co/image/ab67616d00001e024f4b8ea4ce298edce2ca358a",
+        "https://i.scdn.co/image/ab67616d000048514f4b8ea4ce298edce2ca358a"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1jsx2icKnlqSvkSmKDSyN4",
+      "type": "track",
+      "title": "Perfect Blue",
+      "artists": [
+        "Viva Belgrado"
+      ],
+      "artist_ids": [
+        "37gLE2S4JxurgPNf1sx6HK"
+      ],
+      "album": "Cancionero de los Cielos",
+      "album_id": "4EsPS5QTkX60WCyRv95reX",
+      "album_release_date": "2024-01-19",
+      "duration_ms": 240163,
+      "isrc": "ES71G2330483",
+      "spotify_url": "https://open.spotify.com/track/1jsx2icKnlqSvkSmKDSyN4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ebde15729e3195a69317bd4",
+        "https://i.scdn.co/image/ab67616d00001e023ebde15729e3195a69317bd4",
+        "https://i.scdn.co/image/ab67616d000048513ebde15729e3195a69317bd4"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1XLGctffiSGfjpB0WP116G",
+      "type": "track",
+      "title": "Contra Mi Generación",
+      "artists": [
+        "Biznaga"
+      ],
+      "artist_ids": [
+        "0MoEyI2ULO3fCBwXhClTTn"
+      ],
+      "album": "Bremen No Existe",
+      "album_id": "1fc5Ssy2rWphRUwIoXk3l6",
+      "album_release_date": "2022-04-22",
+      "duration_ms": 167191,
+      "isrc": "ES23A2116906",
+      "spotify_url": "https://open.spotify.com/track/1XLGctffiSGfjpB0WP116G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27387b71f85ef9d174c37db7bcc",
+        "https://i.scdn.co/image/ab67616d00001e0287b71f85ef9d174c37db7bcc",
+        "https://i.scdn.co/image/ab67616d0000485187b71f85ef9d174c37db7bcc"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "02jXZfT8IjNmdrKbnHBq1J",
+      "type": "track",
+      "title": "Islamabad",
+      "artists": [
+        "Los Planetas"
+      ],
+      "artist_ids": [
+        "0N1TIXCk9Q9JbEPXQDclEL"
+      ],
+      "album": "Zona Temporalmente Autónoma",
+      "album_id": "1khQHoHWfemMaJpmxCMaqJ",
+      "album_release_date": "2017-03-24",
+      "duration_ms": 423409,
+      "isrc": "ES79A1710901",
+      "spotify_url": "https://open.spotify.com/track/02jXZfT8IjNmdrKbnHBq1J",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c176620e1e45fb4e8fd68ec1",
+        "https://i.scdn.co/image/ab67616d00001e02c176620e1e45fb4e8fd68ec1",
+        "https://i.scdn.co/image/ab67616d00004851c176620e1e45fb4e8fd68ec1"
+      ],
+      "local": false
+    }
+  ]
+}

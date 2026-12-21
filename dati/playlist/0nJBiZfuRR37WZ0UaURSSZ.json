@@ -1,0 +1,139 @@
+{
+  "spotify_id": "0nJBiZfuRR37WZ0UaURSSZ",
+  "name": "Deriva 006",
+  "description": "A cura di Giuseppe La Bella",
+  "spotify_url": "https://open.spotify.com/playlist/0nJBiZfuRR37WZ0UaURSSZ",
+  "snapshot_id": "AAAACDx7VJdrehJMvObr8U6MvF2k4hxo",
+  "detected_at": "2026-12-18T01:51:15+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "melodic death metal",
+    "metal",
+    "death metal",
+    "swedish",
+    "black metal",
+    "blackened death metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "57Gu14wW9hFBUmJ0LpmzmA",
+      "type": "track",
+      "title": "Keep On Rotting in the Free World",
+      "artists": [
+        "Carcass"
+      ],
+      "artist_ids": [
+        "5lhaM01nwvsMZpmPY2HVER"
+      ],
+      "album": "Swansong",
+      "album_id": "2l7IXtVTCBPlUqrNB1SFxe",
+      "album_release_date": "1996",
+      "duration_ms": 220800,
+      "isrc": "GBBPB0700843",
+      "spotify_url": "https://open.spotify.com/track/57Gu14wW9hFBUmJ0LpmzmA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b45da87a79b455b1600dc77e",
+        "https://i.scdn.co/image/ab67616d00001e02b45da87a79b455b1600dc77e",
+        "https://i.scdn.co/image/ab67616d00004851b45da87a79b455b1600dc77e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2p6QIvOCYdVNnseV19YBFh",
+      "type": "track",
+      "title": "Black Metal il mio folk",
+      "artists": [
+        "Bachi Da Pietra"
+      ],
+      "artist_ids": [
+        "17E3eee30nez6YfwVxhHzH"
+      ],
+      "album": "Necroide",
+      "album_id": "6jP388qJs9o6EuCgFv1Hnb",
+      "album_release_date": "2015-09-25",
+      "duration_ms": 272400,
+      "isrc": "ITP841500128",
+      "spotify_url": "https://open.spotify.com/track/2p6QIvOCYdVNnseV19YBFh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ff2b21252637f8358a288b9f",
+        "https://i.scdn.co/image/ab67616d00001e02ff2b21252637f8358a288b9f",
+        "https://i.scdn.co/image/ab67616d00004851ff2b21252637f8358a288b9f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "2xM5sYHiXYo2baYbC3tiC2",
+      "type": "track",
+      "title": "Maha-Kali",
+      "artists": [
+        "Dissection"
+      ],
+      "artist_ids": [
+        "6qpmcQfxhmNxNMCJUrpHwe"
+      ],
+      "album": "Reinkaos",
+      "album_id": "3zOVwnrxoZ40ENlCkLptgU",
+      "album_release_date": "2006-04-30",
+      "duration_ms": 364460,
+      "isrc": "GX5MX2280335",
+      "spotify_url": "https://open.spotify.com/track/2xM5sYHiXYo2baYbC3tiC2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273cad433e69c8a8d3ced0c195a",
+        "https://i.scdn.co/image/ab67616d00001e02cad433e69c8a8d3ced0c195a",
+        "https://i.scdn.co/image/ab67616d00004851cad433e69c8a8d3ced0c195a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "0gfgJmNF3X5W9Be0bABYVH",
+      "type": "track",
+      "title": "Roswell 47",
+      "artists": [
+        "Hypocrisy"
+      ],
+      "artist_ids": [
+        "73UIalJYgktSi7qQFV53Qv"
+      ],
+      "album": "Abducted",
+      "album_id": "4QC5Ays8N3RyU3dwASnyUX",
+      "album_release_date": "1996-02-13",
+      "duration_ms": 236693,
+      "isrc": "DED839666602",
+      "spotify_url": "https://open.spotify.com/track/0gfgJmNF3X5W9Be0bABYVH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f3014cfd86d53823a1a379b5",
+        "https://i.scdn.co/image/ab67616d00001e02f3014cfd86d53823a1a379b5",
+        "https://i.scdn.co/image/ab67616d00004851f3014cfd86d53823a1a379b5"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "3V7QwK8xFdT2nrksmuTGge",
+      "type": "track",
+      "title": "La proprietà",
+      "artists": [
+        "Fuzz Orchestra"
+      ],
+      "artist_ids": [
+        "4KxTzYKCLCXOMAe9ax0M10"
+      ],
+      "album": "Morire per la Patria",
+      "album_id": "6KsowHw6RMQkOO9ctLcyjo",
+      "album_release_date": "2012-12-21",
+      "duration_ms": 155773,
+      "isrc": "USCHR1302104",
+      "spotify_url": "https://open.spotify.com/track/3V7QwK8xFdT2nrksmuTGge",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27310d4d8bcb0fab35ac5521829",
+        "https://i.scdn.co/image/ab67616d00001e0210d4d8bcb0fab35ac5521829",
+        "https://i.scdn.co/image/ab67616d0000485110d4d8bcb0fab35ac5521829"
+      ],
+      "local": false
+    }
+  ]
+}

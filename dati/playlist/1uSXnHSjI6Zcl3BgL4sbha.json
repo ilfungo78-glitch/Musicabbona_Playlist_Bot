@@ -1,0 +1,189 @@
+{
+  "spotify_id": "1uSXnHSjI6Zcl3BgL4sbha",
+  "name": "Musicabbona - 7 x 7 - 2025/07/18",
+  "description": "A cura di Vera Genovese",
+  "spotify_url": "https://open.spotify.com/playlist/1uSXnHSjI6Zcl3BgL4sbha",
+  "snapshot_id": "AAAADB6EmQDVl/fg+uXJTadRtCV3lOLl",
+  "detected_at": "2026-12-18T01:17:12+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "indie rock",
+    "indie folk",
+    "rock",
+    "2010s",
+    "2020s"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4iUqq3ge3oGsYiPPor64Wh",
+      "type": "track",
+      "title": "Advice",
+      "artists": [
+        "Alex G"
+      ],
+      "artist_ids": [
+        "6lcwlkAjBPSKnFBZjjZFJs"
+      ],
+      "album": "Trick",
+      "album_id": "2Vg8YkTkuG4Y9MD4hB4KNN",
+      "album_release_date": "2012-11-05",
+      "duration_ms": 157973,
+      "isrc": "GBJET1400050",
+      "spotify_url": "https://open.spotify.com/track/4iUqq3ge3oGsYiPPor64Wh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d6e8fcbb65970a5329b6ef2",
+        "https://i.scdn.co/image/ab67616d00001e027d6e8fcbb65970a5329b6ef2",
+        "https://i.scdn.co/image/ab67616d000048517d6e8fcbb65970a5329b6ef2"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "37XsaGX7crh4YJKv6k946u",
+      "type": "track",
+      "title": "Moaning Lisa Smile",
+      "artists": [
+        "Wolf Alice"
+      ],
+      "artist_ids": [
+        "3btzEQD6sugImIHPMRgkwV"
+      ],
+      "album": "My Love Is Cool (Deluxe Edition)",
+      "album_id": "0k5PHXVakV1aq3UmacxELa",
+      "album_release_date": "2016-02-05",
+      "duration_ms": 160747,
+      "isrc": "GBK3W1000272",
+      "spotify_url": "https://open.spotify.com/track/37XsaGX7crh4YJKv6k946u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273923355f25442f18905ff8ef8",
+        "https://i.scdn.co/image/ab67616d00001e02923355f25442f18905ff8ef8",
+        "https://i.scdn.co/image/ab67616d00004851923355f25442f18905ff8ef8"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7itjpeEaGeUKjOy1OfmgM8",
+      "type": "track",
+      "title": "Save the World",
+      "artists": [
+        "We Are Not Friends",
+        "Nextime"
+      ],
+      "artist_ids": [
+        "2nR28y0ZVWt8oBxXi79szg",
+        "6Kwqn9ZUZvG9lz4InvATNj"
+      ],
+      "album": "We Are Not Friends",
+      "album_id": "3nVWUkPvHSPRrRq38JdUb0",
+      "album_release_date": "2024-05-24",
+      "duration_ms": 128955,
+      "isrc": "QZMEP2400145",
+      "spotify_url": "https://open.spotify.com/track/7itjpeEaGeUKjOy1OfmgM8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731328562cc7a6e64136fba68d",
+        "https://i.scdn.co/image/ab67616d00001e021328562cc7a6e64136fba68d",
+        "https://i.scdn.co/image/ab67616d000048511328562cc7a6e64136fba68d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7yHKJKvbi5xfHj0QTWUdDT",
+      "type": "track",
+      "title": "Mildred Pierce",
+      "artists": [
+        "Sonic Youth"
+      ],
+      "artist_ids": [
+        "5UqTO8smerMvxHYA5xsXb6"
+      ],
+      "album": "Goo",
+      "album_id": "5iYYQwB0oH9FVyVlaOXZdr",
+      "album_release_date": "1990-01-01",
+      "duration_ms": 132440,
+      "isrc": "USGF19029708",
+      "spotify_url": "https://open.spotify.com/track/7yHKJKvbi5xfHj0QTWUdDT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b690940b6544fb39bf3653d2",
+        "https://i.scdn.co/image/ab67616d00001e02b690940b6544fb39bf3653d2",
+        "https://i.scdn.co/image/ab67616d00004851b690940b6544fb39bf3653d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6mSnSuOhgHHohqeBw76jRV",
+      "type": "track",
+      "title": "i was all over her",
+      "artists": [
+        "salvia palth"
+      ],
+      "artist_ids": [
+        "0pg0Zm8FsGAYy5kdHuBnSo"
+      ],
+      "album": "melanchole",
+      "album_id": "10WzRaNWnFUQNrW2FpqQSQ",
+      "album_release_date": "2013-05-06",
+      "duration_ms": 161422,
+      "isrc": "GBSMU1456120",
+      "spotify_url": "https://open.spotify.com/track/6mSnSuOhgHHohqeBw76jRV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734a82bda3507d50ac3e039bb0",
+        "https://i.scdn.co/image/ab67616d00001e024a82bda3507d50ac3e039bb0",
+        "https://i.scdn.co/image/ab67616d000048514a82bda3507d50ac3e039bb0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5v2wBVnZ8Wdj1qwIqhcVw2",
+      "type": "track",
+      "title": "The Love I Lost",
+      "artists": [
+        "Fried By Fluoride"
+      ],
+      "artist_ids": [
+        "0qwt0uuav6sDn54MRKrL1u"
+      ],
+      "album": "In Excellent Order",
+      "album_id": "30lqUcHnBNxCseddTVrXIU",
+      "album_release_date": "2023-07-14",
+      "duration_ms": 112171,
+      "isrc": "QZHNA2380970",
+      "spotify_url": "https://open.spotify.com/track/5v2wBVnZ8Wdj1qwIqhcVw2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736e4c062728c2809959c41958",
+        "https://i.scdn.co/image/ab67616d00001e026e4c062728c2809959c41958",
+        "https://i.scdn.co/image/ab67616d000048516e4c062728c2809959c41958"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4gRySBzWoWD2JqEFZnfPuX",
+      "type": "track",
+      "title": "Speed Trials",
+      "artists": [
+        "Elliott Smith"
+      ],
+      "artist_ids": [
+        "2ApaG60P4r0yhBoDCGD8YG"
+      ],
+      "album": "Either/Or",
+      "album_id": "5hryhrT7wEdLnZCbJX9F6L",
+      "album_release_date": "1997-02-25",
+      "duration_ms": 182560,
+      "isrc": "USKRS0326901",
+      "spotify_url": "https://open.spotify.com/track/4gRySBzWoWD2JqEFZnfPuX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ea7ac80765aa4549d18a27b9",
+        "https://i.scdn.co/image/ab67616d00001e02ea7ac80765aa4549d18a27b9",
+        "https://i.scdn.co/image/ab67616d00004851ea7ac80765aa4549d18a27b9"
+      ],
+      "local": false
+    }
+  ]
+}

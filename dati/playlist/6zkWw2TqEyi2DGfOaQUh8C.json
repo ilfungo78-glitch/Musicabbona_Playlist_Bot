@@ -1,0 +1,139 @@
+{
+  "spotify_id": "6zkWw2TqEyi2DGfOaQUh8C",
+  "name": "Deriva 001",
+  "description": "A cura di Salvo Maio aka Miscela Sonica",
+  "spotify_url": "https://open.spotify.com/playlist/6zkWw2TqEyi2DGfOaQUh8C",
+  "snapshot_id": "AAAACWqN0ERGjYTl6htuRlrw/hLxkn7B",
+  "detected_at": "2026-12-18T01:51:48+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "death metal",
+    "metal",
+    "progressive death metal",
+    "progressive metal",
+    "technical death metal",
+    "extreme progressive metal"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "7t5riom6kdqXkb1VzTlAaH",
+      "type": "track",
+      "title": "Maze of Torment",
+      "artists": [
+        "Morbid Angel"
+      ],
+      "artist_ids": [
+        "35jmO5o3AhUV70kiR7u4Nw"
+      ],
+      "album": "Altars of Madness",
+      "album_id": "2vWHACnDiSnFM52octEvY0",
+      "album_release_date": "1989",
+      "duration_ms": 264666,
+      "isrc": "GBBPB0401551",
+      "spotify_url": "https://open.spotify.com/track/7t5riom6kdqXkb1VzTlAaH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733e5b915ca435eb4e2b0d743e",
+        "https://i.scdn.co/image/ab67616d00001e023e5b915ca435eb4e2b0d743e",
+        "https://i.scdn.co/image/ab67616d000048513e5b915ca435eb4e2b0d743e"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7puypZCFeyJANyN1kfMPP8",
+      "type": "track",
+      "title": "They Are the Children of the Underworld",
+      "artists": [
+        "Deicide"
+      ],
+      "artist_ids": [
+        "2K3GorTixXKAiwe2t9lO89"
+      ],
+      "album": "Once Upon The Cross",
+      "album_id": "0ZfJEIY1iOasgnt67JleR7",
+      "album_release_date": "1995-01-01",
+      "duration_ms": 191853,
+      "isrc": "NLA329503450",
+      "spotify_url": "https://open.spotify.com/track/7puypZCFeyJANyN1kfMPP8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ebe82ae3be7b2b299f8c5742",
+        "https://i.scdn.co/image/ab67616d00001e02ebe82ae3be7b2b299f8c5742",
+        "https://i.scdn.co/image/ab67616d00004851ebe82ae3be7b2b299f8c5742"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "01cGujYWGF7JchJLSgf6Ta",
+      "type": "track",
+      "title": "Chopped in Half",
+      "artists": [
+        "Obituary"
+      ],
+      "artist_ids": [
+        "0SbGI4sb8dAKFZnK7RFyhz"
+      ],
+      "album": "Cause of Death (Reissue)",
+      "album_id": "79fVRZLnIqS3FytTLfTBT4",
+      "album_release_date": "1990",
+      "duration_ms": 225360,
+      "isrc": "NLA329780562",
+      "spotify_url": "https://open.spotify.com/track/01cGujYWGF7JchJLSgf6Ta",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27344b0ee1e2d11b118295d966d",
+        "https://i.scdn.co/image/ab67616d00001e0244b0ee1e2d11b118295d966d",
+        "https://i.scdn.co/image/ab67616d0000485144b0ee1e2d11b118295d966d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4s5c6uurW5vnVBzZPQ8yOV",
+      "type": "track",
+      "title": "Lack of Comprehension",
+      "artists": [
+        "Death"
+      ],
+      "artist_ids": [
+        "4f5V3PQ66nIrBCqugJtaGn"
+      ],
+      "album": "Human - Reissue",
+      "album_id": "6uQzDrarJdqNHBTdOq7tod",
+      "album_release_date": "2011-06-21",
+      "duration_ms": 223826,
+      "isrc": "US2641116505",
+      "spotify_url": "https://open.spotify.com/track/4s5c6uurW5vnVBzZPQ8yOV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273040533ff5f8f0f0aee110322",
+        "https://i.scdn.co/image/ab67616d00001e02040533ff5f8f0f0aee110322",
+        "https://i.scdn.co/image/ab67616d00004851040533ff5f8f0f0aee110322"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4kro4StOpazNkidJFTkKHR",
+      "type": "track",
+      "title": "Unquestionable Presence",
+      "artists": [
+        "Atheist"
+      ],
+      "artist_ids": [
+        "5QPy3HBn3AwzLEAQ8QeIo4"
+      ],
+      "album": "Unquestionable Presence",
+      "album_id": "2JMEuDyva5OlVX1LU894vt",
+      "album_release_date": "1991-08-30",
+      "duration_ms": 247360,
+      "isrc": "FR33T1227802",
+      "spotify_url": "https://open.spotify.com/track/4kro4StOpazNkidJFTkKHR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273022540766ea42d7cff7d2f6e",
+        "https://i.scdn.co/image/ab67616d00001e02022540766ea42d7cff7d2f6e",
+        "https://i.scdn.co/image/ab67616d00004851022540766ea42d7cff7d2f6e"
+      ],
+      "local": false
+    }
+  ]
+}

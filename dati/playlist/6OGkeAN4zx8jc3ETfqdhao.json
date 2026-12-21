@@ -1,0 +1,259 @@
+{
+  "spotify_id": "6OGkeAN4zx8jc3ETfqdhao",
+  "name": "Deriva 053 - Verso il nu metal",
+  "description": "Accordature ribasate, riff ipnotici, groove, campionamenti, ritmiche tribali. La strada che portò al nu metal non fu solo rap, grunge e contaminazioni. ",
+  "spotify_url": "https://open.spotify.com/playlist/6OGkeAN4zx8jc3ETfqdhao",
+  "snapshot_id": "AAAAKLra9bSrju1sPJaiYKzdP8kDLtf6",
+  "detected_at": "2026-12-17T23:24:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "industrial metal",
+    "alternative metal",
+    "alternative rock",
+    "heavy metal",
+    "groove metal",
+    "industrial"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0Vcpo9El50PNNbZXfKbNti",
+      "type": "track",
+      "title": "Just One Fix",
+      "artists": [
+        "Ministry"
+      ],
+      "artist_ids": [
+        "1DXylZlWbVvlckNqwvjTEt"
+      ],
+      "album": "KE*A*H** (Psalm 69)",
+      "album_id": "2wz3P1w89gQd3iXdmF1IA5",
+      "album_release_date": "1991",
+      "duration_ms": 310293,
+      "isrc": "USWB19904152",
+      "spotify_url": "https://open.spotify.com/track/0Vcpo9El50PNNbZXfKbNti",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27324fb4eb8f1e328955baef75a",
+        "https://i.scdn.co/image/ab67616d00001e0224fb4eb8f1e328955baef75a",
+        "https://i.scdn.co/image/ab67616d0000485124fb4eb8f1e328955baef75a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4tvBoSWeIW0bjhKNre5mod",
+      "type": "track",
+      "title": "Thunder Kiss '65",
+      "artists": [
+        "White Zombie"
+      ],
+      "artist_ids": [
+        "0CF71zaDOJWCynIkW9bSK8"
+      ],
+      "album": "La Sexorcisto: Devil Music Volume 1",
+      "album_id": "6Cvv0qNSdZNf9o0j8EohoD",
+      "album_release_date": "1992-01-01",
+      "duration_ms": 234080,
+      "isrc": "USIR10000377",
+      "spotify_url": "https://open.spotify.com/track/4tvBoSWeIW0bjhKNre5mod",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273321b697c2c9474c0951ac58f",
+        "https://i.scdn.co/image/ab67616d00001e02321b697c2c9474c0951ac58f",
+        "https://i.scdn.co/image/ab67616d00004851321b697c2c9474c0951ac58f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7fcfNW0XxTWlwVlftzfDOR",
+      "type": "track",
+      "title": "Walk",
+      "artists": [
+        "Pantera"
+      ],
+      "artist_ids": [
+        "14pVkFUHDL207LzLHtSA18"
+      ],
+      "album": "Vulgar Display of Power",
+      "album_id": "7kW0cpKgSVsEqcc8xgbSb0",
+      "album_release_date": "1992",
+      "duration_ms": 315120,
+      "isrc": "USEE10170088",
+      "spotify_url": "https://open.spotify.com/track/7fcfNW0XxTWlwVlftzfDOR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273347c0a40c1e3f0c890a6d9d6",
+        "https://i.scdn.co/image/ab67616d00001e02347c0a40c1e3f0c890a6d9d6",
+        "https://i.scdn.co/image/ab67616d00004851347c0a40c1e3f0c890a6d9d6"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4A065x9kJt955eGVqf813g",
+      "type": "track",
+      "title": "Them Bones (2022 Remaster)",
+      "artists": [
+        "Alice In Chains"
+      ],
+      "artist_ids": [
+        "64tNsm6TnZe2zpcMVMOoHL"
+      ],
+      "album": "Dirt (2022 Remaster)",
+      "album_id": "58NXIEYqmq5dQHg9nV9duM",
+      "album_release_date": "1992-09-29",
+      "duration_ms": 149466,
+      "isrc": "USSM19200799",
+      "spotify_url": "https://open.spotify.com/track/4A065x9kJt955eGVqf813g",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732d1447994ec24301429681cb",
+        "https://i.scdn.co/image/ab67616d00001e022d1447994ec24301429681cb",
+        "https://i.scdn.co/image/ab67616d000048512d1447994ec24301429681cb"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5oABn2E9jiDrmhDdiNWbKS",
+      "type": "track",
+      "title": "Honey Bucket",
+      "artists": [
+        "Melvins"
+      ],
+      "artist_ids": [
+        "6aVjo0xHSiuW5hkasoYSR3"
+      ],
+      "album": "Houdini",
+      "album_id": "0agYsmUl1uS32ZFHKQ8L8W",
+      "album_release_date": "1993-08-31",
+      "duration_ms": 181146,
+      "isrc": "USAT20103379",
+      "spotify_url": "https://open.spotify.com/track/5oABn2E9jiDrmhDdiNWbKS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273638404f3498c5c96c220cbf8",
+        "https://i.scdn.co/image/ab67616d00001e02638404f3498c5c96c220cbf8",
+        "https://i.scdn.co/image/ab67616d00004851638404f3498c5c96c220cbf8"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5xIJ9GfZOmxIHWtoKkSptI",
+      "type": "track",
+      "title": "Martyr - Suffer Bastard Mix",
+      "artists": [
+        "Fear Factory"
+      ],
+      "artist_ids": [
+        "74Hj7BmnUXyx2udrIEIKwX"
+      ],
+      "album": "Fear Is the Mind Killer",
+      "album_id": "24rMXa5dlk9bxgLX49Q7wM",
+      "album_release_date": "1993-04-26",
+      "duration_ms": 434026,
+      "isrc": "NLA329300010",
+      "spotify_url": "https://open.spotify.com/track/5xIJ9GfZOmxIHWtoKkSptI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737d4139c3ed83f9556966e6f2",
+        "https://i.scdn.co/image/ab67616d00001e027d4139c3ed83f9556966e6f2",
+        "https://i.scdn.co/image/ab67616d000048517d4139c3ed83f9556966e6f2"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6DyywdbmTzlmXBzG9ym7Rt",
+      "type": "track",
+      "title": "Sober",
+      "artists": [
+        "TOOL"
+      ],
+      "artist_ids": [
+        "2yEwvVSSSUkcLeSTNyHKh8"
+      ],
+      "album": "Undertow",
+      "album_id": "3Esn6LoXuWtLZNYq8FCzr0",
+      "album_release_date": "1993-04-06",
+      "duration_ms": 306853,
+      "isrc": "USVR10000011",
+      "spotify_url": "https://open.spotify.com/track/6DyywdbmTzlmXBzG9ym7Rt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd1602df46ac56e2f5260ec0",
+        "https://i.scdn.co/image/ab67616d00001e02fd1602df46ac56e2f5260ec0",
+        "https://i.scdn.co/image/ab67616d00004851fd1602df46ac56e2f5260ec0"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "5yBHLw5gTRaAWb04Y2pkwi",
+      "type": "track",
+      "title": "Whose Fist Is This Anyway?",
+      "artists": [
+        "Prong"
+      ],
+      "artist_ids": [
+        "6SER9tY2pDIDVWVf5Ql97B"
+      ],
+      "album": "Cleansing",
+      "album_id": "1RmsgRJnBFyRMAVl1NW9pO",
+      "album_release_date": "1994",
+      "duration_ms": 281400,
+      "isrc": "USSM19303154",
+      "spotify_url": "https://open.spotify.com/track/5yBHLw5gTRaAWb04Y2pkwi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27397682fc3fb027754c58986dc",
+        "https://i.scdn.co/image/ab67616d00001e0297682fc3fb027754c58986dc",
+        "https://i.scdn.co/image/ab67616d0000485197682fc3fb027754c58986dc"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "0zpP9vOzgux0tXtF3Q9Fl2",
+      "type": "track",
+      "title": "Get Your Gunn",
+      "artists": [
+        "Marilyn Manson"
+      ],
+      "artist_ids": [
+        "2VYQTNDsvvKN9wmU5W7xpj"
+      ],
+      "album": "Portrait Of An American Family",
+      "album_id": "1SmsWlQZojAXz5H0i26bRl",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 198600,
+      "isrc": "USIR19400480",
+      "spotify_url": "https://open.spotify.com/track/0zpP9vOzgux0tXtF3Q9Fl2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736f83d341ac84cf0b995b554e",
+        "https://i.scdn.co/image/ab67616d00001e026f83d341ac84cf0b995b554e",
+        "https://i.scdn.co/image/ab67616d000048516f83d341ac84cf0b995b554e"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "1pr9TZGOXeJUggIal1Wq3R",
+      "type": "track",
+      "title": "Blind",
+      "artists": [
+        "Korn"
+      ],
+      "artist_ids": [
+        "3RNrq3jvMZxD9ZyoOZbQOD"
+      ],
+      "album": "Korn",
+      "album_id": "7D3XFJlfZIkmGWqZXm2X8z",
+      "album_release_date": "1994-10-11",
+      "duration_ms": 258266,
+      "isrc": "USSM10022054",
+      "spotify_url": "https://open.spotify.com/track/1pr9TZGOXeJUggIal1Wq3R",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737153b1cf6ee990c2a9fa46cc",
+        "https://i.scdn.co/image/ab67616d00001e027153b1cf6ee990c2a9fa46cc",
+        "https://i.scdn.co/image/ab67616d000048517153b1cf6ee990c2a9fa46cc"
+      ],
+      "local": false
+    }
+  ]
+}

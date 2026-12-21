@@ -1,0 +1,193 @@
+{
+  "spotify_id": "22sF3COfXmklToJp4hOT1X",
+  "name": "Musicabbona - 7 x 7 - 2026 - 54 - La club culture",
+  "description": "A cura di Roberto Sbergio",
+  "spotify_url": "https://open.spotify.com/playlist/22sF3COfXmklToJp4hOT1X",
+  "snapshot_id": "AAAACohsdL2NVdslNDHEiNPag82HCh83",
+  "detected_at": "2026-12-17T23:46:35+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "queer",
+    "electronic",
+    "ballroom house",
+    "hip hop",
+    "rap",
+    "alternative pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6FdrYNu0r4XEK2jHTMq6Yx",
+      "type": "track",
+      "title": "Record Deal",
+      "artists": [
+        "Cobrah"
+      ],
+      "artist_ids": [
+        "1AHswQqsDNmu1xaE8KpBne"
+      ],
+      "album": "Record Deal",
+      "album_id": "6mEUw9i8bI2eXDevJJHiVv",
+      "album_release_date": "2024-10-25",
+      "duration_ms": 187127,
+      "isrc": "USAT22409321",
+      "spotify_url": "https://open.spotify.com/track/6FdrYNu0r4XEK2jHTMq6Yx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733478dc341643f2f06ae0354b",
+        "https://i.scdn.co/image/ab67616d00001e023478dc341643f2f06ae0354b",
+        "https://i.scdn.co/image/ab67616d000048513478dc341643f2f06ae0354b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0NJXU6HKvIiFFJdOw9YC6Q",
+      "type": "track",
+      "title": "Wavvy",
+      "artists": [
+        "Mykki Blanco"
+      ],
+      "artist_ids": [
+        "2tSv9mEQSuNVMGr9qjYfkr"
+      ],
+      "album": "Cosmic Angel: The Illuminati Prince/ss",
+      "album_id": "62RZNfSRf2TT8PfpzfZ6rl",
+      "album_release_date": "2012-11-09",
+      "duration_ms": 235810,
+      "isrc": "USA2B1702941",
+      "spotify_url": "https://open.spotify.com/track/0NJXU6HKvIiFFJdOw9YC6Q",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e191e74b2999098430e0f725",
+        "https://i.scdn.co/image/ab67616d00001e02e191e74b2999098430e0f725",
+        "https://i.scdn.co/image/ab67616d00004851e191e74b2999098430e0f725"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5NHMpUXObw7wi2cTjDIAPW",
+      "type": "track",
+      "title": "Tear the House Up",
+      "artists": [
+        "Zebra Katz",
+        "Hervé"
+      ],
+      "artist_ids": [
+        "5Tz4zMiRWqiQVAymWZz99a",
+        "0lmpSjaPzC8ChqeFQ6Z3VS"
+      ],
+      "album": "Tear The House Up",
+      "album_id": "7xRaM4csKANBCc9QHxQ6da",
+      "album_release_date": "2014-05-30",
+      "duration_ms": 280645,
+      "isrc": "USZ4V1400039",
+      "spotify_url": "https://open.spotify.com/track/5NHMpUXObw7wi2cTjDIAPW",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730f73400169044c5d80cfe521",
+        "https://i.scdn.co/image/ab67616d00001e020f73400169044c5d80cfe521",
+        "https://i.scdn.co/image/ab67616d000048510f73400169044c5d80cfe521"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7FfPZEeRpDjisWER6xohdV",
+      "type": "track",
+      "title": "Sick Bitch",
+      "artists": [
+        "LSDXOXO"
+      ],
+      "artist_ids": [
+        "2M2blWl1LBN2UoxlJdaug2"
+      ],
+      "album": "Sick Bitch",
+      "album_id": "05DFlfUTOkmIKQJVtAD6ZC",
+      "album_release_date": "2021-04-07",
+      "duration_ms": 259849,
+      "isrc": "GBBKS2000194",
+      "spotify_url": "https://open.spotify.com/track/7FfPZEeRpDjisWER6xohdV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27327960fdfd23fdfe189526857",
+        "https://i.scdn.co/image/ab67616d00001e0227960fdfd23fdfe189526857",
+        "https://i.scdn.co/image/ab67616d0000485127960fdfd23fdfe189526857"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "57mtjltgp69DnuA3pssIu4",
+      "type": "track",
+      "title": "Bandit",
+      "artists": [
+        "Vjuan Allure"
+      ],
+      "artist_ids": [
+        "6XsYyM6VcCkFglSRqzUMXJ"
+      ],
+      "album": "Bandit",
+      "album_id": "7IM8b5darHQsAGG55acBfW",
+      "album_release_date": "2013-10-20",
+      "duration_ms": 341015,
+      "isrc": "QMSNZ1313781",
+      "spotify_url": "https://open.spotify.com/track/57mtjltgp69DnuA3pssIu4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27346025782197e05cd85539fd8",
+        "https://i.scdn.co/image/ab67616d00001e0246025782197e05cd85539fd8",
+        "https://i.scdn.co/image/ab67616d0000485146025782197e05cd85539fd8"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5h40rH72rWC28mPT8tFn31",
+      "type": "track",
+      "title": "Don Dada",
+      "artists": [
+        "Cakes da Killa",
+        "Proper Villains"
+      ],
+      "artist_ids": [
+        "6MoQZOH2KnQrJhVtO9VoXC",
+        "2mVUdPq7evlUNzq2rYys8S"
+      ],
+      "album": "Don Dada",
+      "album_id": "4D6zevKOqRIhWIx6Iehw1h",
+      "album_release_date": "2020-10-09",
+      "duration_ms": 185434,
+      "isrc": "GBCPZ2018554",
+      "spotify_url": "https://open.spotify.com/track/5h40rH72rWC28mPT8tFn31",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734423761b0d2bc35c6b948543",
+        "https://i.scdn.co/image/ab67616d00001e024423761b0d2bc35c6b948543",
+        "https://i.scdn.co/image/ab67616d000048514423761b0d2bc35c6b948543"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "44D9cZ4lqleTZnA0yGQVoY",
+      "type": "track",
+      "title": "The Bitch",
+      "artists": [
+        "MikeQ",
+        "DJ Sliink"
+      ],
+      "artist_ids": [
+        "0H2tgKu7aoe1YVflaRWH6o",
+        "0t9dGS12PMZmiJiZa9vpyk"
+      ],
+      "album": "Mind to Mind",
+      "album_id": "5V5PgLGVpZUCBtpfct8llH",
+      "album_release_date": "2014-04-22",
+      "duration_ms": 268762,
+      "isrc": "USW9S1100057",
+      "spotify_url": "https://open.spotify.com/track/44D9cZ4lqleTZnA0yGQVoY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730c63fcba004bf8826086650a",
+        "https://i.scdn.co/image/ab67616d00001e020c63fcba004bf8826086650a",
+        "https://i.scdn.co/image/ab67616d000048510c63fcba004bf8826086650a"
+      ],
+      "local": false
+    }
+  ]
+}

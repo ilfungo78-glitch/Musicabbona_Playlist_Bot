@@ -1,0 +1,205 @@
+{
+  "spotify_id": "1HIjFw3rmnOeC4iv17IHNX",
+  "name": "Musicabbona - 7 x 7 - 2025/06/20",
+  "description": "A cura di Ambrogio Isgrò ",
+  "spotify_url": "https://open.spotify.com/playlist/1HIjFw3rmnOeC4iv17IHNX",
+  "snapshot_id": "AAAAG9Xgjfebq/MfiqwUIcQUXHcRHrGs",
+  "detected_at": "2026-12-18T01:32:42+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "alternative rock",
+    "art pop",
+    "deep house",
+    "dream pop",
+    "experimental rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "5zLaDE61YU1q5hrKijZUcs",
+      "type": "track",
+      "title": "Extraordinary Wings - Laurie Vincent Remix",
+      "artists": [
+        "Heartworms"
+      ],
+      "artist_ids": [
+        "1slmc4uUMOsz7J3pQqeWPP"
+      ],
+      "album": "Extraordinary Wings (Laurie Vincent Remix)",
+      "album_id": "6GpFtraOI6KzYrkscCpCso",
+      "album_release_date": "2025-04-30",
+      "duration_ms": 228120,
+      "isrc": "UK5EV2500004",
+      "spotify_url": "https://open.spotify.com/track/5zLaDE61YU1q5hrKijZUcs",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730cb2028cf0776ebb9b8c6a53",
+        "https://i.scdn.co/image/ab67616d00001e020cb2028cf0776ebb9b8c6a53",
+        "https://i.scdn.co/image/ab67616d000048510cb2028cf0776ebb9b8c6a53"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2NZA0IuQgnEVCbsRTji0nR",
+      "type": "track",
+      "title": "Moon Rider - Kazbo Remix",
+      "artists": [
+        "Ada",
+        "Kazbo"
+      ],
+      "artist_ids": [
+        "1SUz2JjWDXSVyAtWokVinQ",
+        "4sYX7HeEITPG87blQTIkiH"
+      ],
+      "album": "Moon Rider (Kazbo Remix)",
+      "album_id": "3LppkkyhuxeM5F9YXUERSA",
+      "album_release_date": "2025-05-09",
+      "duration_ms": 405714,
+      "isrc": "FR59R2523201",
+      "spotify_url": "https://open.spotify.com/track/2NZA0IuQgnEVCbsRTji0nR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273abbabc71350ac3e16c62fdea",
+        "https://i.scdn.co/image/ab67616d00001e02abbabc71350ac3e16c62fdea",
+        "https://i.scdn.co/image/ab67616d00004851abbabc71350ac3e16c62fdea"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1iiBdUUEHzyeydpnbjQvvV",
+      "type": "track",
+      "title": "Nimerudi - Malcolm Catto / The Heliocentrics Remix",
+      "artists": [
+        "Goat",
+        "MC Yallah",
+        "Malcolm Catto",
+        "The Heliocentrics"
+      ],
+      "artist_ids": [
+        "6jP9Z7o6WlbYvKUOeO5SbP",
+        "5JEqaMjU6dwGqFJu2wn5Gg",
+        "3dClk1vDnyMOSLxtDWqMxo",
+        "6Gujb3D3UJuIBtTCCK2Hnv"
+      ],
+      "album": "Nimerudi (Malcolm Catto / The Heliocentrics Remix)",
+      "album_id": "5C8SIZpbTY7nmFjJ9UTVSY",
+      "album_release_date": "2025-05-06",
+      "duration_ms": 332693,
+      "isrc": "UK2SX2412015",
+      "spotify_url": "https://open.spotify.com/track/1iiBdUUEHzyeydpnbjQvvV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739214e5d5caf92a77b43071b8",
+        "https://i.scdn.co/image/ab67616d00001e029214e5d5caf92a77b43071b8",
+        "https://i.scdn.co/image/ab67616d000048519214e5d5caf92a77b43071b8"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5MA9MCMjjsCQMFnbN98boH",
+      "type": "track",
+      "title": "The Gambler - Yttling Jazz Remix",
+      "artists": [
+        "Abstract Crimewave",
+        "Lykke Li",
+        "Yttling Jazz"
+      ],
+      "artist_ids": [
+        "3pTrxFmeadGx3bjSVur3m1",
+        "6oBm8HB0yfrIc9IHbxs6in",
+        "0sHY32geV56IzTbEEomMFG"
+      ],
+      "album": "The Gambler (Yttling Jazz Remix)",
+      "album_id": "1GVLSQ2UTaI0oh9N2x3pmh",
+      "album_release_date": "2025-04-24",
+      "duration_ms": 267751,
+      "isrc": "US38Y2527332",
+      "spotify_url": "https://open.spotify.com/track/5MA9MCMjjsCQMFnbN98boH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f95301a2ee39b688d9d62f80",
+        "https://i.scdn.co/image/ab67616d00001e02f95301a2ee39b688d9d62f80",
+        "https://i.scdn.co/image/ab67616d00004851f95301a2ee39b688d9d62f80"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "7fnX731pOtpE0WmMjc9HP8",
+      "type": "track",
+      "title": "Everyone Out - Mount Kimbie Remix",
+      "artists": [
+        "DIIV",
+        "Mount Kimbie"
+      ],
+      "artist_ids": [
+        "4OrizGCKhOrW6iDDJHN9xd",
+        "3NUtpWpGDoffm3RCGhSHtl"
+      ],
+      "album": "Everyone Out (Mount Kimbie Remix)",
+      "album_id": "5qIvxXhmsrahZuP4s2afwG",
+      "album_release_date": "2025-03-10",
+      "duration_ms": 405549,
+      "isrc": "USC4R2450118",
+      "spotify_url": "https://open.spotify.com/track/7fnX731pOtpE0WmMjc9HP8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733adc58b525b5ab1f3359851f",
+        "https://i.scdn.co/image/ab67616d00001e023adc58b525b5ab1f3359851f",
+        "https://i.scdn.co/image/ab67616d000048513adc58b525b5ab1f3359851f"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "2p2U8zVAnue6Yrx3mvtBE3",
+      "type": "track",
+      "title": "Everything is romantic featuring caroline polachek",
+      "artists": [
+        "Charli xcx",
+        "Caroline Polachek"
+      ],
+      "artist_ids": [
+        "25uiPmTg16RbhZWAqwLBy5",
+        "4Ge8xMJNwt6EEXOzVXju9a"
+      ],
+      "album": "Brat and it’s completely different but also still brat",
+      "album_id": "0W5woeQnfOZmVLSbggRRlR",
+      "album_release_date": "2024-10-14",
+      "duration_ms": 203945,
+      "isrc": "USAT22408053",
+      "spotify_url": "https://open.spotify.com/track/2p2U8zVAnue6Yrx3mvtBE3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273927ee510cae02a0334d3207c",
+        "https://i.scdn.co/image/ab67616d00001e02927ee510cae02a0334d3207c",
+        "https://i.scdn.co/image/ab67616d00004851927ee510cae02a0334d3207c"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4X9IGUsW4mmD3vREJ0uIOm",
+      "type": "track",
+      "title": "Endsong - Mogwai Remix",
+      "artists": [
+        "The Cure",
+        "Mogwai"
+      ],
+      "artist_ids": [
+        "7bu3H8JO7d0UbMoVzbo70s",
+        "34UhPkLbtFKRq3nmfFgejG"
+      ],
+      "album": "Mixes Of A Lost World",
+      "album_id": "2OlRb9ISy8xZku7ImTV9n8",
+      "album_release_date": "2025-06-13",
+      "duration_ms": 646810,
+      "isrc": "GBUM72501400",
+      "spotify_url": "https://open.spotify.com/track/4X9IGUsW4mmD3vREJ0uIOm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd9e605cd514f92d5e3610e6",
+        "https://i.scdn.co/image/ab67616d00001e02fd9e605cd514f92d5e3610e6",
+        "https://i.scdn.co/image/ab67616d00004851fd9e605cd514f92d5e3610e6"
+      ],
+      "local": false
+    }
+  ]
+}

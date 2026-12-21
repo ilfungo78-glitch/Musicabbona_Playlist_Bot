@@ -1,0 +1,187 @@
+{
+  "spotify_id": "2lJ5B5ZhQfIQ0jX9PPOoJQ",
+  "name": "Musicabbona - 7 x 7 - 2026 - 42",
+  "description": "A cura di Dj Hanghelos",
+  "spotify_url": "https://open.spotify.com/playlist/2lJ5B5ZhQfIQ0jX9PPOoJQ",
+  "snapshot_id": "AAAAEHyrsQH8YvFIpjXHA9jKTnWKGJNb",
+  "detected_at": "2026-12-18T00:03:06+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "folk",
+    "indie rock",
+    "pop",
+    "rock",
+    "art pop",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6Veim0li1VszLIPbcp3iKE",
+      "type": "track",
+      "title": "Teardrop",
+      "artists": [
+        "José González"
+      ],
+      "artist_ids": [
+        "6xrCU6zdcSTsG2hLrojpmI"
+      ],
+      "album": "In Our Nature",
+      "album_id": "4kDXbi7stVOBW4WPdlFUzd",
+      "album_release_date": "2007-09-26",
+      "duration_ms": 200853,
+      "isrc": "SEVVX0700305",
+      "spotify_url": "https://open.spotify.com/track/6Veim0li1VszLIPbcp3iKE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e49e0219f2dfa35db3f30f0b",
+        "https://i.scdn.co/image/ab67616d00001e02e49e0219f2dfa35db3f30f0b",
+        "https://i.scdn.co/image/ab67616d00004851e49e0219f2dfa35db3f30f0b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "4jNQkWhuzqrbqQuqanFFJ6",
+      "type": "track",
+      "title": "Where Is My Mind",
+      "artists": [
+        "Maxence Cyrin"
+      ],
+      "artist_ids": [
+        "3NcPjvA2rp9FPj1JBAXwOS"
+      ],
+      "album": "Novö Piano",
+      "album_id": "21wMUhXhWLew2zsWQhlYEM",
+      "album_release_date": "2010-04-12",
+      "duration_ms": 165160,
+      "isrc": "FR13Z0900040",
+      "spotify_url": "https://open.spotify.com/track/4jNQkWhuzqrbqQuqanFFJ6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273142b21bd73f912e8dfd72ade",
+        "https://i.scdn.co/image/ab67616d00001e02142b21bd73f912e8dfd72ade",
+        "https://i.scdn.co/image/ab67616d00004851142b21bd73f912e8dfd72ade"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3sesq9P6ndjuqaq5om7sxT",
+      "type": "track",
+      "title": "I Put A Spell On You",
+      "artists": [
+        "Annie Lennox"
+      ],
+      "artist_ids": [
+        "5MspMQqdVbdwP6ax3GXqum"
+      ],
+      "album": "Nostalgia",
+      "album_id": "1REqQsUK0WRYQVzsmdsj04",
+      "album_release_date": "2014-10-21",
+      "duration_ms": 212047,
+      "isrc": "GBUM71403864",
+      "spotify_url": "https://open.spotify.com/track/3sesq9P6ndjuqaq5om7sxT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c43a4b7bf581adaace5c88e6",
+        "https://i.scdn.co/image/ab67616d00001e02c43a4b7bf581adaace5c88e6",
+        "https://i.scdn.co/image/ab67616d00004851c43a4b7bf581adaace5c88e6"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "33kKcOJoyNduHwXhEnga8X",
+      "type": "track",
+      "title": "Sea of Love",
+      "artists": [
+        "Cat Power"
+      ],
+      "artist_ids": [
+        "6G7OerKc3eBO9sVkRNopFC"
+      ],
+      "album": "The Covers Record",
+      "album_id": "4dZBOO1PjjmtPA974xHMND",
+      "album_release_date": "2000-03-21",
+      "duration_ms": 139466,
+      "isrc": "USMTD0042612",
+      "spotify_url": "https://open.spotify.com/track/33kKcOJoyNduHwXhEnga8X",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b46c268f75fbd2878754d990",
+        "https://i.scdn.co/image/ab67616d00001e02b46c268f75fbd2878754d990",
+        "https://i.scdn.co/image/ab67616d00004851b46c268f75fbd2878754d990"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1dYgWIKrLTkJb91SSabX9j",
+      "type": "track",
+      "title": "Mad World - 20th Anniversary",
+      "artists": [
+        "Gary Jules"
+      ],
+      "artist_ids": [
+        "5oRnbmgqvvq7fVlgk4vcEa"
+      ],
+      "album": "Mad World (20th Anniversary)",
+      "album_id": "3ftqDR4fLk9fvg2Rzd5nL1",
+      "album_release_date": "2023-12-15",
+      "duration_ms": 187848,
+      "isrc": "QZAKB2361351",
+      "spotify_url": "https://open.spotify.com/track/1dYgWIKrLTkJb91SSabX9j",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730704f358e9aa4cb2b1ed25e5",
+        "https://i.scdn.co/image/ab67616d00001e020704f358e9aa4cb2b1ed25e5",
+        "https://i.scdn.co/image/ab67616d000048510704f358e9aa4cb2b1ed25e5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5oRpnxkjpw4xrReYgqfYbJ",
+      "type": "track",
+      "title": "Il Cielo E' Sempre Piu' Blu",
+      "artists": [
+        "Ritmo Tribale"
+      ],
+      "artist_ids": [
+        "7FWTKsIrRo9hVTB4wAjH1h"
+      ],
+      "album": "Mantra",
+      "album_id": "3uTuZjpndNuXy0q2dfZOMc",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 288800,
+      "isrc": "IT7009403070",
+      "spotify_url": "https://open.spotify.com/track/5oRpnxkjpw4xrReYgqfYbJ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739a7fcd2a57f19919b817bd68",
+        "https://i.scdn.co/image/ab67616d00001e029a7fcd2a57f19919b817bd68",
+        "https://i.scdn.co/image/ab67616d000048519a7fcd2a57f19919b817bd68"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6iDSN7sPQF6uDtUA0JkGtw",
+      "type": "track",
+      "title": "Noi Non Ci Saremo",
+      "artists": [
+        "C.S.I."
+      ],
+      "artist_ids": [
+        "64AqIy8bl79mftwUhh6TOh"
+      ],
+      "album": "Noi Non Ci Saremo Vol.1",
+      "album_id": "76wW7rPqReMolehE7G9Hs2",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 296733,
+      "isrc": "IT7000000530",
+      "spotify_url": "https://open.spotify.com/track/6iDSN7sPQF6uDtUA0JkGtw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27326399095d452e8fcf8eae0e5",
+        "https://i.scdn.co/image/ab67616d00001e0226399095d452e8fcf8eae0e5",
+        "https://i.scdn.co/image/ab67616d0000485126399095d452e8fcf8eae0e5"
+      ],
+      "local": false
+    }
+  ]
+}

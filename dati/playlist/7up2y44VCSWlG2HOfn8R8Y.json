@@ -1,0 +1,579 @@
+{
+  "spotify_id": "7up2y44VCSWlG2HOfn8R8Y",
+  "name": "Musicabbona 33 - Estate 2025 - II parte  (14/7 - 3/8)",
+  "description": "",
+  "spotify_url": "https://open.spotify.com/playlist/7up2y44VCSWlG2HOfn8R8Y",
+  "snapshot_id": "AAAAK9+RZfhKxU7+brQgObzR73Av1Zl8",
+  "detected_at": "2026-12-18T00:52:50+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "pop",
+    "singer-songwriter",
+    "electronic",
+    "rock",
+    "folk",
+    "british"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "02odzOt0JhfBxR0vZcNN9k",
+      "type": "track",
+      "title": "Il Vento Caldo Dell'Estate",
+      "artists": [
+        "Alice"
+      ],
+      "artist_ids": [
+        "3zNFrznlC0kv866J7Karl3"
+      ],
+      "album": "Capo Nord",
+      "album_id": "3oiiTYYkCSUwfjgKjgPyTO",
+      "album_release_date": "1980-01-01",
+      "duration_ms": 217160,
+      "isrc": "ITD008000001",
+      "spotify_url": "https://open.spotify.com/track/02odzOt0JhfBxR0vZcNN9k",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a2ad610c700ba3eb5565c5df",
+        "https://i.scdn.co/image/ab67616d00001e02a2ad610c700ba3eb5565c5df",
+        "https://i.scdn.co/image/ab67616d00004851a2ad610c700ba3eb5565c5df"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "35v78oXDzcYDtPWrPsSdYj",
+      "type": "track",
+      "title": "Bella d'estate",
+      "artists": [
+        "Mango"
+      ],
+      "artist_ids": [
+        "5iBphIrmXEjfrqiuz5y6pY"
+      ],
+      "album": "Adesso",
+      "album_id": "7nt6QSJOagBPZHEh5yqNqA",
+      "album_release_date": "1987",
+      "duration_ms": 315985,
+      "isrc": "ITD018700009",
+      "spotify_url": "https://open.spotify.com/track/35v78oXDzcYDtPWrPsSdYj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27354494ce8ebe3882133894f95",
+        "https://i.scdn.co/image/ab67616d00001e0254494ce8ebe3882133894f95",
+        "https://i.scdn.co/image/ab67616d0000485154494ce8ebe3882133894f95"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3L3pb0swpXnrmFDbviDT3S",
+      "type": "track",
+      "title": "Un'Estate Fa",
+      "artists": [
+        "Delta V"
+      ],
+      "artist_ids": [
+        "2gICCMmzujCdJiXidrzWCi"
+      ],
+      "album": "Monaco '74",
+      "album_id": "2u1caVuOquGAkT2a9yAzU0",
+      "album_release_date": "2001-01-01",
+      "duration_ms": 234826,
+      "isrc": "ITB000100091",
+      "spotify_url": "https://open.spotify.com/track/3L3pb0swpXnrmFDbviDT3S",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27328683d792da86a03a3b052e9",
+        "https://i.scdn.co/image/ab67616d00001e0228683d792da86a03a3b052e9",
+        "https://i.scdn.co/image/ab67616d0000485128683d792da86a03a3b052e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "4UqKJx2oFJvgLIBrBV82Ou",
+      "type": "track",
+      "title": "Sfiorivano le viole",
+      "artists": [
+        "Rino Gaetano"
+      ],
+      "artist_ids": [
+        "5RRPSRJpISAWEPOeSfYuhV"
+      ],
+      "album": "Mio Fratello E' Figlio Unico",
+      "album_id": "3s7QkjKcFtAlOpvYAQoG2i",
+      "album_release_date": "1976-09-01",
+      "duration_ms": 300074,
+      "isrc": "ITB008400549",
+      "spotify_url": "https://open.spotify.com/track/4UqKJx2oFJvgLIBrBV82Ou",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733acd57bbc4274b28cf4256fa",
+        "https://i.scdn.co/image/ab67616d00001e023acd57bbc4274b28cf4256fa",
+        "https://i.scdn.co/image/ab67616d000048513acd57bbc4274b28cf4256fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "32mclcexpMTG8LJncMZ1ho",
+      "type": "track",
+      "title": "L'estate sul mare (feat. Ferruccio Spinetti, Fausto Mesolella)",
+      "artists": [
+        "Nada Trio",
+        "Ferruccio Spinetti",
+        "Fausto Mesolella"
+      ],
+      "artist_ids": [
+        "2lz7gP3VJryZpbDeBzbCsF",
+        "2fhNoOh4SrsOEXPWXxpD1f",
+        "2vCNGzKi0RMPV2xqjlNL9t"
+      ],
+      "album": "La posa",
+      "album_id": "4dL4Zt9Ekzx5XCW4AkekVf",
+      "album_release_date": "2017-04-07",
+      "duration_ms": 195546,
+      "isrc": "ITWCX1700017",
+      "spotify_url": "https://open.spotify.com/track/32mclcexpMTG8LJncMZ1ho",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273194f26e4111b1640ee01100d",
+        "https://i.scdn.co/image/ab67616d00001e02194f26e4111b1640ee01100d",
+        "https://i.scdn.co/image/ab67616d00004851194f26e4111b1640ee01100d"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "18IHat7huwIdEQ9hhaKfDr",
+      "type": "track",
+      "title": "Azzurro",
+      "artists": [
+        "Adriano Celentano"
+      ],
+      "artist_ids": [
+        "1yq9UuPp5DIb5w6eswGbKV"
+      ],
+      "album": "Unicamentecelentano",
+      "album_id": "0sdRerpCQhM1442y0MfVZE",
+      "album_release_date": "2006",
+      "duration_ms": 221120,
+      "isrc": "ITR050300278",
+      "spotify_url": "https://open.spotify.com/track/18IHat7huwIdEQ9hhaKfDr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bc19a0fe1894e03a77ba851d",
+        "https://i.scdn.co/image/ab67616d00001e02bc19a0fe1894e03a77ba851d",
+        "https://i.scdn.co/image/ab67616d00004851bc19a0fe1894e03a77ba851d"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "3V0nnQhqvbE3JmiDdnzQFQ",
+      "type": "track",
+      "title": "July (feat. Leon Bridges)",
+      "artists": [
+        "Noah Cyrus",
+        "Leon Bridges"
+      ],
+      "artist_ids": [
+        "55fhWPvDiMpLnE4ZzNXZyW",
+        "3qnGvpP8Yth1AqSBMqON5x"
+      ],
+      "album": "July (feat. Leon Bridges)",
+      "album_id": "3tRmxSQyoyXXwcVDcUFQic",
+      "album_release_date": "2019-11-08",
+      "duration_ms": 152280,
+      "isrc": "USQX91903078",
+      "spotify_url": "https://open.spotify.com/track/3V0nnQhqvbE3JmiDdnzQFQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273acebb58ea70a6e5ff1c4d261",
+        "https://i.scdn.co/image/ab67616d00001e02acebb58ea70a6e5ff1c4d261",
+        "https://i.scdn.co/image/ab67616d00004851acebb58ea70a6e5ff1c4d261"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3t5WYobcxX4nR5wgtoPdX1",
+      "type": "track",
+      "title": "July Flame",
+      "artists": [
+        "Laura Veirs"
+      ],
+      "artist_ids": [
+        "0jkK3K1ATFFHofEWjd2i00"
+      ],
+      "album": "July Flame",
+      "album_id": "0PC9n5243wM7DYBZJGDEyb",
+      "album_release_date": "2010-01-11",
+      "duration_ms": 224440,
+      "isrc": "GBBRP0922002",
+      "spotify_url": "https://open.spotify.com/track/3t5WYobcxX4nR5wgtoPdX1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c222196f7fd3f2b4b821fd32",
+        "https://i.scdn.co/image/ab67616d00001e02c222196f7fd3f2b4b821fd32",
+        "https://i.scdn.co/image/ab67616d00004851c222196f7fd3f2b4b821fd32"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "33CeM8NI7tfrNgciVOFMoo",
+      "type": "track",
+      "title": "Summertime Sadness",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Born To Die (Deluxe Version)",
+      "album_id": "4F5dVhgk569Du5cLfal3t5",
+      "album_release_date": "2012-01-01",
+      "duration_ms": 264773,
+      "isrc": "GBUM71111565",
+      "spotify_url": "https://open.spotify.com/track/33CeM8NI7tfrNgciVOFMoo",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d9f65b386758b99b283f1d93",
+        "https://i.scdn.co/image/ab67616d00001e02d9f65b386758b99b283f1d93",
+        "https://i.scdn.co/image/ab67616d00004851d9f65b386758b99b283f1d93"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "6r8k1vznHrzlEKYxL4dZEe",
+      "type": "track",
+      "title": "La Isla Bonita",
+      "artists": [
+        "Madonna"
+      ],
+      "artist_ids": [
+        "6tbjWDEIzxoDsBA1FuhfPW"
+      ],
+      "album": "True Blue",
+      "album_id": "6fmnT17jc2Sc69q3nza1eD",
+      "album_release_date": "1986-06-30",
+      "duration_ms": 242733,
+      "isrc": "USWB19903355",
+      "spotify_url": "https://open.spotify.com/track/6r8k1vznHrzlEKYxL4dZEe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273de3094d98b62340d3268c7bc",
+        "https://i.scdn.co/image/ab67616d00001e02de3094d98b62340d3268c7bc",
+        "https://i.scdn.co/image/ab67616d00004851de3094d98b62340d3268c7bc"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "2EGaDf0cPX789H3LNeB03D",
+      "type": "track",
+      "title": "Cruel Summer",
+      "artists": [
+        "Bananarama"
+      ],
+      "artist_ids": [
+        "3sc7iUG1Wwpwx7bHeZolgx"
+      ],
+      "album": "Bananarama (Collector's Edition)",
+      "album_id": "4zHriUoFVrq0YZ2kIEOkIW",
+      "album_release_date": "1984-01-01",
+      "duration_ms": 215326,
+      "isrc": "GBAAP9500222",
+      "spotify_url": "https://open.spotify.com/track/2EGaDf0cPX789H3LNeB03D",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739f030ba4bf4974bc0870a9d9",
+        "https://i.scdn.co/image/ab67616d00001e029f030ba4bf4974bc0870a9d9",
+        "https://i.scdn.co/image/ab67616d000048519f030ba4bf4974bc0870a9d9"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "7znjbX9XdoQayIrVNdd50Z",
+      "type": "track",
+      "title": "The Girl From Ipanema",
+      "artists": [
+        "Stan Getz"
+      ],
+      "artist_ids": [
+        "0FMucZsEnCxs5pqBjHjIc8"
+      ],
+      "album": "Getz/Gilberto (Expanded Edition)",
+      "album_id": "2W6Hvrtg2Zpc9dW4aBDbdP",
+      "album_release_date": "1964-03-01",
+      "duration_ms": 320253,
+      "isrc": "USPR36305146",
+      "spotify_url": "https://open.spotify.com/track/7znjbX9XdoQayIrVNdd50Z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273417cc363d7286a88489dee3c",
+        "https://i.scdn.co/image/ab67616d00001e02417cc363d7286a88489dee3c",
+        "https://i.scdn.co/image/ab67616d00004851417cc363d7286a88489dee3c"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "5pv2bpJXi0vspHETP1QjIy",
+      "type": "track",
+      "title": "Mare mare",
+      "artists": [
+        "Luca Carboni"
+      ],
+      "artist_ids": [
+        "1wmD3O9TEeshZVuFVgpm0g"
+      ],
+      "album": "Carboni",
+      "album_id": "3Vp8Jx6Pw7p9UeK9ybeH17",
+      "album_release_date": "1991-11-30",
+      "duration_ms": 277920,
+      "isrc": "ITB009100898",
+      "spotify_url": "https://open.spotify.com/track/5pv2bpJXi0vspHETP1QjIy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737b82ffc475bc2651229b924f",
+        "https://i.scdn.co/image/ab67616d00001e027b82ffc475bc2651229b924f",
+        "https://i.scdn.co/image/ab67616d000048517b82ffc475bc2651229b924f"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "6kAyAeTujv9xCciuSyrJwz",
+      "type": "track",
+      "title": "Guardia '82",
+      "artists": [
+        "Brunori Sas"
+      ],
+      "artist_ids": [
+        "2p2SZoUTvT4dbL2xXXJXwy"
+      ],
+      "album": "Vol. 1",
+      "album_id": "4GXXJYFv5OGW9hg8yQr3BC",
+      "album_release_date": "2009-06-19",
+      "duration_ms": 268798,
+      "isrc": "ITY481102006",
+      "spotify_url": "https://open.spotify.com/track/6kAyAeTujv9xCciuSyrJwz",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b40a0bc52c9348484fd8044",
+        "https://i.scdn.co/image/ab67616d00001e026b40a0bc52c9348484fd8044",
+        "https://i.scdn.co/image/ab67616d000048516b40a0bc52c9348484fd8044"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2XdVvUmnhoLVoNRzqwZ0ot",
+      "type": "track",
+      "title": "July Morning - 2017 Remaster",
+      "artists": [
+        "Uriah Heep"
+      ],
+      "artist_ids": [
+        "45O9BwPMyywM755SYUK0sP"
+      ],
+      "album": "Look At Yourself (Expanded Version)",
+      "album_id": "5MvQycWPJK7aIf7FzKHaQC",
+      "album_release_date": "1971-09-20",
+      "duration_ms": 635026,
+      "isrc": "GB5KW1601565",
+      "spotify_url": "https://open.spotify.com/track/2XdVvUmnhoLVoNRzqwZ0ot",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731dc8a27788c88cb1b1993f33",
+        "https://i.scdn.co/image/ab67616d00001e021dc8a27788c88cb1b1993f33",
+        "https://i.scdn.co/image/ab67616d000048511dc8a27788c88cb1b1993f33"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "3uxMB1w1vttRNZ4fSrhAh8",
+      "type": "track",
+      "title": "July",
+      "artists": [
+        "Youth Lagoon"
+      ],
+      "artist_ids": [
+        "1Z2KInfSmPOzAIYyiaXeti"
+      ],
+      "album": "The Year of Hibernation",
+      "album_id": "7jG32gfkuo10qarPgmWC7q",
+      "album_release_date": "2011",
+      "duration_ms": 286266,
+      "isrc": "USFP71125505",
+      "spotify_url": "https://open.spotify.com/track/3uxMB1w1vttRNZ4fSrhAh8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ef1207895b314d646f6a3b7",
+        "https://i.scdn.co/image/ab67616d00001e023ef1207895b314d646f6a3b7",
+        "https://i.scdn.co/image/ab67616d000048513ef1207895b314d646f6a3b7"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "64hW4vUT8EFS6TsouGXgwe",
+      "type": "track",
+      "title": "Una Favola D'Estate",
+      "artists": [
+        "Franco Califano"
+      ],
+      "artist_ids": [
+        "1Bkzb6WJ348VTlTrnJuqIz"
+      ],
+      "album": "Tutto Il Resto E' Noia",
+      "album_id": "1tIlFQtwEMi0icuiu4uf8x",
+      "album_release_date": "1977-04-15",
+      "duration_ms": 204173,
+      "isrc": "ITB007770542",
+      "spotify_url": "https://open.spotify.com/track/64hW4vUT8EFS6TsouGXgwe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c981e81642e682b7e5d14de7",
+        "https://i.scdn.co/image/ab67616d00001e02c981e81642e682b7e5d14de7",
+        "https://i.scdn.co/image/ab67616d00004851c981e81642e682b7e5d14de7"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "3DAFQyYYpTDEuChTS8eTU7",
+      "type": "track",
+      "title": "Sapore di sale",
+      "artists": [
+        "Gino Paoli"
+      ],
+      "artist_ids": [
+        "2taCySpDIEEa2mvo2k7xkH"
+      ],
+      "album": "Basta Chiudere Gli Occhi",
+      "album_id": "1Z8UL8WI8OmzcrwHVgHv3j",
+      "album_release_date": "1964-10-01",
+      "duration_ms": 214306,
+      "isrc": "ITB006379623",
+      "spotify_url": "https://open.spotify.com/track/3DAFQyYYpTDEuChTS8eTU7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27308c5860fad1d317338537d35",
+        "https://i.scdn.co/image/ab67616d00001e0208c5860fad1d317338537d35",
+        "https://i.scdn.co/image/ab67616d0000485108c5860fad1d317338537d35"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "5Me9CVP8sqZvuhtFMOKQoU",
+      "type": "track",
+      "title": "Summerinlove",
+      "artists": [
+        "Parcels"
+      ],
+      "artist_ids": [
+        "3oKRxpszQKUjjaHz388fVA"
+      ],
+      "album": "Summerinlove",
+      "album_id": "4kNKyptBSEV8C2aUCjrRo4",
+      "album_release_date": "2025-08-01",
+      "duration_ms": 271047,
+      "isrc": "DE1NZ2500014",
+      "spotify_url": "https://open.spotify.com/track/5Me9CVP8sqZvuhtFMOKQoU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c031d10e133c735d81b63fde",
+        "https://i.scdn.co/image/ab67616d00001e02c031d10e133c735d81b63fde",
+        "https://i.scdn.co/image/ab67616d00004851c031d10e133c735d81b63fde"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "5nGsFva1EgcomoaKJB6aYe",
+      "type": "track",
+      "title": "Verano Porteño",
+      "artists": [
+        "Astor Piazzolla"
+      ],
+      "artist_ids": [
+        "7dsugSamBB7enWE2IrlbFg"
+      ],
+      "album": "Piazzolla 4 Seasons of Buenos Aires",
+      "album_id": "7jeP9xCPXXSbKlPdpWcUAV",
+      "album_release_date": "2005",
+      "duration_ms": 301253,
+      "isrc": "ARF310500030",
+      "spotify_url": "https://open.spotify.com/track/5nGsFva1EgcomoaKJB6aYe",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273145e8ae9b703f0f570cb34c5",
+        "https://i.scdn.co/image/ab67616d00001e02145e8ae9b703f0f570cb34c5",
+        "https://i.scdn.co/image/ab67616d00004851145e8ae9b703f0f570cb34c5"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "4slSMptXdIoALxZEkSXwts",
+      "type": "track",
+      "title": "Summertime Blue",
+      "artists": [
+        "Norah Jones",
+        "John Legend"
+      ],
+      "artist_ids": [
+        "2Kx7MNY7cI1ENniW7vT30N",
+        "5y2Xq6xcjJb2jVM54GHK3t"
+      ],
+      "album": "Summertime Blue",
+      "album_id": "5idegdSAakRkQhgs0fy5dW",
+      "album_release_date": "2025-06-27",
+      "duration_ms": 210296,
+      "isrc": "USUM72506054",
+      "spotify_url": "https://open.spotify.com/track/4slSMptXdIoALxZEkSXwts",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735909567a6e92f77bb9f09f85",
+        "https://i.scdn.co/image/ab67616d00001e025909567a6e92f77bb9f09f85",
+        "https://i.scdn.co/image/ab67616d000048515909567a6e92f77bb9f09f85"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "0elCmyfISzkP5tAYTVuYjS",
+      "type": "track",
+      "title": "August",
+      "artists": [
+        "flipturn"
+      ],
+      "artist_ids": [
+        "7FKTg75ADVMZgY3P9ZMRtH"
+      ],
+      "album": "Citrona",
+      "album_id": "7iTm9yZznLHb1GBOVm5IB1",
+      "album_release_date": "2018-04-20",
+      "duration_ms": 261734,
+      "isrc": "TCADO1891040",
+      "spotify_url": "https://open.spotify.com/track/0elCmyfISzkP5tAYTVuYjS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27335cedd0fe1bd17882886d400",
+        "https://i.scdn.co/image/ab67616d00001e0235cedd0fe1bd17882886d400",
+        "https://i.scdn.co/image/ab67616d0000485135cedd0fe1bd17882886d400"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "78S6eDInqq09P7PvNjZg3f",
+      "type": "track",
+      "title": "Guarda che luna",
+      "artists": [
+        "Fred Buscaglione"
+      ],
+      "artist_ids": [
+        "2OZgYaqlFRoRyycKkIvkSa"
+      ],
+      "album": "IL FAVOLOSO FRED BUSCAGLIONE",
+      "album_id": "4IZiLtDxVn5hIVTn5QOndc",
+      "album_release_date": "1987",
+      "duration_ms": 143906,
+      "isrc": "ITD015903495",
+      "spotify_url": "https://open.spotify.com/track/78S6eDInqq09P7PvNjZg3f",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d7d2cf290e60b8b4a21bd814",
+        "https://i.scdn.co/image/ab67616d00001e02d7d2cf290e60b8b4a21bd814",
+        "https://i.scdn.co/image/ab67616d00004851d7d2cf290e60b8b4a21bd814"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "spotify_id": "2jQbwxheNTBUVRS1fx4w6F",
+  "name": "Deriva 037 - vOdKa",
+  "description": "A cura de IlpoteredellaD ",
+  "spotify_url": "https://open.spotify.com/playlist/2jQbwxheNTBUVRS1fx4w6F",
+  "snapshot_id": "AAAACq669cYUXD8Xef8jWreKzF/ZWeGg",
+  "detected_at": "2026-12-18T01:41:37+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "metal",
+    "alternative metal",
+    "american",
+    "avant-garde metal",
+    "death metal",
+    "filmi"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1HjMSJL3MAdN6jkhPR8fPR",
+      "type": "track",
+      "title": "Vodka Inferno",
+      "artists": [
+        "Diablo Swing Orchestra"
+      ],
+      "artist_ids": [
+        "2cbWJP4X5b9sKEDW80uc5r"
+      ],
+      "album": "Sing-Along Songs for the Damned and Delirious",
+      "album_id": "36j0yWKLk5a6rLgJEhUghU",
+      "album_release_date": "2009-09-21",
+      "duration_ms": 248160,
+      "isrc": "GBTDA0901307",
+      "spotify_url": "https://open.spotify.com/track/1HjMSJL3MAdN6jkhPR8fPR",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27315ce5025c85209057531580a",
+        "https://i.scdn.co/image/ab67616d00001e0215ce5025c85209057531580a",
+        "https://i.scdn.co/image/ab67616d0000485115ce5025c85209057531580a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2k6dU3c2IBotzynOyevHJx",
+      "type": "track",
+      "title": "Vodka",
+      "artists": [
+        "Korpiklaani"
+      ],
+      "artist_ids": [
+        "521Yl3LUvD7G9dMRO4fpCy"
+      ],
+      "album": "Karkelo",
+      "album_id": "6QiLFD2c12JZlP7OE9gg8L",
+      "album_release_date": "2009-06-26",
+      "duration_ms": 179653,
+      "isrc": "DED830900335",
+      "spotify_url": "https://open.spotify.com/track/2k6dU3c2IBotzynOyevHJx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a1e5380ce40b525560d74c67",
+        "https://i.scdn.co/image/ab67616d00001e02a1e5380ce40b525560d74c67",
+        "https://i.scdn.co/image/ab67616d00004851a1e5380ce40b525560d74c67"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1bwsm58CrY1xbTKqpau4NA",
+      "type": "track",
+      "title": "Cheap Vodka",
+      "artists": [
+        "Acid Bath"
+      ],
+      "artist_ids": [
+        "3n5jeTRWZEbTPJWyHSYUqn"
+      ],
+      "album": "When the Kite String Pops",
+      "album_id": "7GFYpb7GvKZZcPTze1uAp8",
+      "album_release_date": "1994",
+      "duration_ms": 134826,
+      "isrc": "USDXG0609503",
+      "spotify_url": "https://open.spotify.com/track/1bwsm58CrY1xbTKqpau4NA",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b7e60bf3437eff4ac464195d",
+        "https://i.scdn.co/image/ab67616d00001e02b7e60bf3437eff4ac464195d",
+        "https://i.scdn.co/image/ab67616d00004851b7e60bf3437eff4ac464195d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "58ARD3JxyYvmwOX7PqQweP",
+      "type": "track",
+      "title": "Rani Teri Vodka",
+      "artists": [
+        "Sachet-Parampara"
+      ],
+      "artist_ids": [
+        "1SyKki7JI1AZNKwgNMkn25"
+      ],
+      "album": "Rani Teri Vodka",
+      "album_id": "1Jq27GRMa7iuSGY1XQG8j5",
+      "album_release_date": "2019-04-23",
+      "duration_ms": 162461,
+      "isrc": "FR2X41949400",
+      "spotify_url": "https://open.spotify.com/track/58ARD3JxyYvmwOX7PqQweP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b411b23d9f58cd57e40eb4da",
+        "https://i.scdn.co/image/ab67616d00001e02b411b23d9f58cd57e40eb4da",
+        "https://i.scdn.co/image/ab67616d00004851b411b23d9f58cd57e40eb4da"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "66SzXiswZAo8ZpVRODlabp",
+      "type": "track",
+      "title": "Vodka & Heroin",
+      "artists": [
+        "Tony & Gravel"
+      ],
+      "artist_ids": [
+        "3W0VWYa8ruYoR7tIGN77mN"
+      ],
+      "album": "NOT DEAD YET",
+      "album_id": "0UG0RoJVXqzqpsMBfAbTL8",
+      "album_release_date": "2022-10-28",
+      "duration_ms": 208436,
+      "isrc": "QZRP42214100",
+      "spotify_url": "https://open.spotify.com/track/66SzXiswZAo8ZpVRODlabp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27312d670d1076fd2d74aa1f0f3",
+        "https://i.scdn.co/image/ab67616d00001e0212d670d1076fd2d74aa1f0f3",
+        "https://i.scdn.co/image/ab67616d0000485112d670d1076fd2d74aa1f0f3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "1SJlU4KP6acjvllE0SxR61",
+      "type": "track",
+      "title": "Wodka - Radio Edit",
+      "artists": [
+        "Da Tweekaz"
+      ],
+      "artist_ids": [
+        "6UOk7DmvqlzWmo6gjhZvn6"
+      ],
+      "album": "Wodka",
+      "album_id": "0mpSU3S6lTCzzJPKVmOTwW",
+      "album_release_date": "2015-08-04",
+      "duration_ms": 228800,
+      "isrc": "BEB681500317",
+      "spotify_url": "https://open.spotify.com/track/1SJlU4KP6acjvllE0SxR61",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d635c48739d0490699fcaefb",
+        "https://i.scdn.co/image/ab67616d00001e02d635c48739d0490699fcaefb",
+        "https://i.scdn.co/image/ab67616d00004851d635c48739d0490699fcaefb"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "spotify_id": "0uTHammm3tGjNnXwZyoR27",
+  "name": "Musicabbona - 7 x 7 - 2026 - 25",
+  "description": "A cura di Sergio Etna",
+  "spotify_url": "https://open.spotify.com/playlist/0uTHammm3tGjNnXwZyoR27",
+  "snapshot_id": "AAAACnVa2FBj3Zrag5dwl6EObKXer3zC",
+  "detected_at": "2026-12-18T00:27:52+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "rock",
+    "art rock",
+    "british",
+    "progressive rock",
+    "psychedelic rock",
+    "experimental rock"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3c8LKbUsjW9lMYQzVScXQT",
+      "type": "track",
+      "title": "Obscured by Clouds",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "artist_ids": [
+        "0k17h0D3J5VfsdmQ1iZtE9"
+      ],
+      "album": "Obscured by Clouds",
+      "album_id": "00BBpx0gG4KfQtxSJBPKUZ",
+      "album_release_date": "1972-06-03",
+      "duration_ms": 184693,
+      "isrc": "GBN9Y1100066",
+      "spotify_url": "https://open.spotify.com/track/3c8LKbUsjW9lMYQzVScXQT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735d22ecdebe81f3f8dd3b2e05",
+        "https://i.scdn.co/image/ab67616d00001e025d22ecdebe81f3f8dd3b2e05",
+        "https://i.scdn.co/image/ab67616d000048515d22ecdebe81f3f8dd3b2e05"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "191WTUPx65Bis9bxuR3qlc",
+      "type": "track",
+      "title": "People",
+      "artists": [
+        "King Crimson"
+      ],
+      "artist_ids": [
+        "7M1FPw29m5FbicYzS2xdpi"
+      ],
+      "album": "THRAK",
+      "album_id": "5A1knO3o9ippL0nFuKl0Kh",
+      "album_release_date": "1995-04-03",
+      "duration_ms": 353562,
+      "isrc": "GBCTX1600044",
+      "spotify_url": "https://open.spotify.com/track/191WTUPx65Bis9bxuR3qlc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e61d2abd4c80c6795759c8b0",
+        "https://i.scdn.co/image/ab67616d00001e02e61d2abd4c80c6795759c8b0",
+        "https://i.scdn.co/image/ab67616d00004851e61d2abd4c80c6795759c8b0"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "6fHtbEqyUlM4pAdDtQCCBf",
+      "type": "track",
+      "title": "I'm Deranged - 2021 Remaster",
+      "artists": [
+        "David Bowie"
+      ],
+      "artist_ids": [
+        "0oSGxfWSnnOXhD2fKuz2Gy"
+      ],
+      "album": "1. Outside (The Nathan Adler Diaries: A Hyper Cycle) [2021 Remaster]",
+      "album_id": "760SXeQgPMob9S529R0SAq",
+      "album_release_date": "1995-09-26",
+      "duration_ms": 269984,
+      "isrc": "USJT12000050",
+      "spotify_url": "https://open.spotify.com/track/6fHtbEqyUlM4pAdDtQCCBf",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ceec0e413707b129b868f65c",
+        "https://i.scdn.co/image/ab67616d00001e02ceec0e413707b129b868f65c",
+        "https://i.scdn.co/image/ab67616d00004851ceec0e413707b129b868f65c"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "2GtFvePJY8T1anGuizjcIk",
+      "type": "track",
+      "title": "Forbidden Colours",
+      "artists": [
+        "David Sylvian",
+        "Ryuichi Sakamoto"
+      ],
+      "artist_ids": [
+        "2oyWkw7sq99yqj12hVUHtw",
+        "1tcgfoMTT1szjUeaikxRjA"
+      ],
+      "album": "A Victim Of Stars 1982-2012",
+      "album_id": "4vlqnZWFRMKBe9sYrXO5wf",
+      "album_release_date": "2012-02-27",
+      "duration_ms": 352520,
+      "isrc": "GBAAA8700069",
+      "spotify_url": "https://open.spotify.com/track/2GtFvePJY8T1anGuizjcIk",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370dad997ab7249687db409fb",
+        "https://i.scdn.co/image/ab67616d00001e0270dad997ab7249687db409fb",
+        "https://i.scdn.co/image/ab67616d0000485170dad997ab7249687db409fb"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4jJSjBJzOolFyp8cWK5p5T",
+      "type": "track",
+      "title": "Future Primitive",
+      "artists": [
+        "Grails"
+      ],
+      "artist_ids": [
+        "3VdjlG06JkVAnZ19TR7ZHZ"
+      ],
+      "album": "Deep Politics",
+      "album_id": "5LaSlyb08L54N2g5qUlHND",
+      "album_release_date": "2011-08-03",
+      "duration_ms": 328613,
+      "isrc": "USY6C1116901",
+      "spotify_url": "https://open.spotify.com/track/4jJSjBJzOolFyp8cWK5p5T",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737ce895622169eee15c43aeed",
+        "https://i.scdn.co/image/ab67616d00001e027ce895622169eee15c43aeed",
+        "https://i.scdn.co/image/ab67616d000048517ce895622169eee15c43aeed"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5teWizgcCXHiUV3uK6vDfd",
+      "type": "track",
+      "title": "The Ocean at the End",
+      "artists": [
+        "The Tea Party"
+      ],
+      "artist_ids": [
+        "6O5Xi2xT3bICu1ZLXqLYRE"
+      ],
+      "album": "The Ocean At The End",
+      "album_id": "2Pcu3xH1FD2HzNuvdVivUJ",
+      "album_release_date": "2014-09-19",
+      "duration_ms": 517377,
+      "isrc": "CAA311402022",
+      "spotify_url": "https://open.spotify.com/track/5teWizgcCXHiUV3uK6vDfd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273293c6ee1a6c5dc7091345407",
+        "https://i.scdn.co/image/ab67616d00001e02293c6ee1a6c5dc7091345407",
+        "https://i.scdn.co/image/ab67616d00004851293c6ee1a6c5dc7091345407"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "66LtH18spUS20HD5kZn7TM",
+      "type": "track",
+      "title": "Time Flies",
+      "artists": [
+        "Porcupine Tree"
+      ],
+      "artist_ids": [
+        "5NXHXK6hOCotCF8lvGM1I0"
+      ],
+      "album": "The Incident",
+      "album_id": "1DlEP44E1fNMgFh8TwI7cm",
+      "album_release_date": "2009-09-14",
+      "duration_ms": 700533,
+      "isrc": "GBCQV2000559",
+      "spotify_url": "https://open.spotify.com/track/66LtH18spUS20HD5kZn7TM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273926b7eaa98f3fcf4b525c73a",
+        "https://i.scdn.co/image/ab67616d00001e02926b7eaa98f3fcf4b525c73a",
+        "https://i.scdn.co/image/ab67616d00004851926b7eaa98f3fcf4b525c73a"
+      ],
+      "local": false
+    }
+  ]
+}

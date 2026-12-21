@@ -1,0 +1,139 @@
+{
+  "spotify_id": "1TrClCym7l2CrwMoRwNbbn",
+  "name": "Deriva 014",
+  "description": "A cura di Salvo Maio aka Miscela Sonica ",
+  "spotify_url": "https://open.spotify.com/playlist/1TrClCym7l2CrwMoRwNbbn",
+  "snapshot_id": "AAAACtwRVBVEAiqhyzcPzOWTB+vNhVOM",
+  "detected_at": "2026-12-18T01:49:58+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "black metal",
+    "jazz",
+    "experimental rock",
+    "post-metal",
+    "atmospheric black metal",
+    "avant-garde"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "1y5Zcc93D05YyHolMNliZX",
+      "type": "track",
+      "title": "Fuoco Saturnio",
+      "artists": [
+        "Zu"
+      ],
+      "artist_ids": [
+        "5S2qz9t9m2OSBtSLZz4tMx"
+      ],
+      "album": "Ferrum Sidereum",
+      "album_id": "5OrWswvdBc8nePkyxhieUz",
+      "album_release_date": "2026-01-09",
+      "duration_ms": 360293,
+      "isrc": "UKDG81600298",
+      "spotify_url": "https://open.spotify.com/track/1y5Zcc93D05YyHolMNliZX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f98e58b17f528db3a8e5de37",
+        "https://i.scdn.co/image/ab67616d00001e02f98e58b17f528db3a8e5de37",
+        "https://i.scdn.co/image/ab67616d00004851f98e58b17f528db3a8e5de37"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "3hmMKvX5ZbM7Co8rcFllvm",
+      "type": "track",
+      "title": "Form Constant; the Grid",
+      "artists": [
+        "Ex Eye"
+      ],
+      "artist_ids": [
+        "0CrPMe8paGt3kt8HLUPHsf"
+      ],
+      "album": "Ex Eye",
+      "album_id": "5A1un7Vo3rofNGNctzayxd",
+      "album_release_date": "2017-06-23",
+      "duration_ms": 488066,
+      "isrc": "US2641738504",
+      "spotify_url": "https://open.spotify.com/track/3hmMKvX5ZbM7Co8rcFllvm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731a741b82a9405051e76d5ed0",
+        "https://i.scdn.co/image/ab67616d00001e021a741b82a9405051e76d5ed0",
+        "https://i.scdn.co/image/ab67616d000048511a741b82a9405051e76d5ed0"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "4CiyYK63TAx2FFTTdKHuX9",
+      "type": "track",
+      "title": "Fisheye",
+      "artists": [
+        "Shining"
+      ],
+      "artist_ids": [
+        "370lLcSfFuzXFatC0DFLel"
+      ],
+      "album": "Blackjazz",
+      "album_id": "1sXcNLAnHDZJ6hEwr0Psg8",
+      "album_release_date": "2010-01-25",
+      "duration_ms": 307626,
+      "isrc": "NOCVC1045020",
+      "spotify_url": "https://open.spotify.com/track/4CiyYK63TAx2FFTTdKHuX9",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ac8ec2e2e501b29ace4a59ca",
+        "https://i.scdn.co/image/ab67616d00001e02ac8ec2e2e501b29ace4a59ca",
+        "https://i.scdn.co/image/ab67616d00004851ac8ec2e2e501b29ace4a59ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5exT3yjWNsYN5HaWxCkuN4",
+      "type": "track",
+      "title": "Pink Panther",
+      "artists": [
+        "Panzerballett"
+      ],
+      "artist_ids": [
+        "6NO4yN3PJL0PeMBPgdBWGq"
+      ],
+      "album": "Starke Stücke",
+      "album_id": "1vEnDyBDCBJzpbvcvdCrVK",
+      "album_release_date": "2008-02-22",
+      "duration_ms": 318000,
+      "isrc": "DEA890800050",
+      "spotify_url": "https://open.spotify.com/track/5exT3yjWNsYN5HaWxCkuN4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273efaae06dfeb550bba1f56137",
+        "https://i.scdn.co/image/ab67616d00001e02efaae06dfeb550bba1f56137",
+        "https://i.scdn.co/image/ab67616d00004851efaae06dfeb550bba1f56137"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "5mF6PxwpAUmgI7joDiuxDB",
+      "type": "track",
+      "title": "Phoenix",
+      "artists": [
+        "White Ward"
+      ],
+      "artist_ids": [
+        "61D6KlxqzZEAWfD2CGc6Qp"
+      ],
+      "album": "False Light",
+      "album_id": "0IphrKSbGYqoAJFENobr8q",
+      "album_release_date": "2022-04-29",
+      "duration_ms": 648894,
+      "isrc": "FXQ732100087",
+      "spotify_url": "https://open.spotify.com/track/5mF6PxwpAUmgI7joDiuxDB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737e35599fabf545bf408983cb",
+        "https://i.scdn.co/image/ab67616d00001e027e35599fabf545bf408983cb",
+        "https://i.scdn.co/image/ab67616d000048517e35599fabf545bf408983cb"
+      ],
+      "local": false
+    }
+  ]
+}

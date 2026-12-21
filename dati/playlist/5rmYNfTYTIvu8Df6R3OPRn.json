@@ -1,0 +1,361 @@
+{
+  "spotify_id": "5rmYNfTYTIvu8Df6R3OPRn",
+  "name": "Musicabbona - La Playlist!",
+  "description": "Playlist a tema. Una passeggiata tra le più belle voci del jazz. A cura di Barfly Alessandro.",
+  "spotify_url": "https://open.spotify.com/playlist/5rmYNfTYTIvu8Df6R3OPRn",
+  "snapshot_id": "AAACBjKhB4gEpDPjUYJuwTQJbEX4ZEED",
+  "detected_at": "2026-12-21T14:29:39+00:00",
+  "type": "modificata",
+  "genres": [
+    "jazz",
+    "vocal jazz",
+    "pop",
+    "big band",
+    "blues",
+    "traditional pop"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "09S0leNh2prmPrpG1gIjvb",
+      "type": "track",
+      "title": "Black Coffee",
+      "artists": [
+        "Peggy Lee"
+      ],
+      "artist_ids": [
+        "602DnpaSXJB4b9DZrvxbDc"
+      ],
+      "album": "Ultimate Peggy Lee",
+      "album_id": "1bXDfEwCLg5gl3M1orv1WX",
+      "album_release_date": "2020-04-17",
+      "duration_ms": 186693,
+      "isrc": "USMC15384433",
+      "spotify_url": "https://open.spotify.com/track/09S0leNh2prmPrpG1gIjvb",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732093ef0429b9cc5111986ff1",
+        "https://i.scdn.co/image/ab67616d00001e022093ef0429b9cc5111986ff1",
+        "https://i.scdn.co/image/ab67616d000048512093ef0429b9cc5111986ff1"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "2gNjmvuQiEd2z9SqyYi8HH",
+      "type": "track",
+      "title": "Summertime",
+      "artists": [
+        "Ella Fitzgerald",
+        "Louis Armstrong"
+      ],
+      "artist_ids": [
+        "5V0MlUE1Bft0mbLlND7FJz",
+        "19eLuQmk9aCobbVDHc6eek"
+      ],
+      "album": "Porgy And Bess",
+      "album_id": "1vvnTmmNWnGmqvVFjVIINf",
+      "album_release_date": "1958-01-01",
+      "duration_ms": 298133,
+      "isrc": "USMC10111963",
+      "spotify_url": "https://open.spotify.com/track/2gNjmvuQiEd2z9SqyYi8HH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27311aafea0ad62648d4669626f",
+        "https://i.scdn.co/image/ab67616d00001e0211aafea0ad62648d4669626f",
+        "https://i.scdn.co/image/ab67616d0000485111aafea0ad62648d4669626f"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "1QGczzqaY54ka6sCJCu0iV",
+      "type": "track",
+      "title": "My Love And I",
+      "artists": [
+        "Charlie Haden Quartet West",
+        "Cassandra Wilson"
+      ],
+      "artist_ids": [
+        "6L3KaF3e78eNlK29DkBPMT",
+        "6TZ5t4kclsmGWHqb3mGyha"
+      ],
+      "album": "Sophisticated Ladies",
+      "album_id": "7iWMh1jANsKp5ghlMMfht5",
+      "album_release_date": "2010-01-01",
+      "duration_ms": 254480,
+      "isrc": "GBUM71027087",
+      "spotify_url": "https://open.spotify.com/track/1QGczzqaY54ka6sCJCu0iV",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734cb50adbc3845e6b44e38b30",
+        "https://i.scdn.co/image/ab67616d00001e024cb50adbc3845e6b44e38b30",
+        "https://i.scdn.co/image/ab67616d000048514cb50adbc3845e6b44e38b30"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3YxOrLLaozvW3mMxzFz0tg",
+      "type": "track",
+      "title": "How Sweet It Is To Be In Love",
+      "artists": [
+        "Johnny Hartman"
+      ],
+      "artist_ids": [
+        "7qVvIFc9DktkAc0HKzRhNo"
+      ],
+      "album": "I Just Dropped By To Say Hello",
+      "album_id": "0lGkDnvzRpaCFsjQ8kX20F",
+      "album_release_date": "1963",
+      "duration_ms": 139800,
+      "isrc": "USMC16452820",
+      "spotify_url": "https://open.spotify.com/track/3YxOrLLaozvW3mMxzFz0tg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273738b275248737502f8f4b1d2",
+        "https://i.scdn.co/image/ab67616d00001e02738b275248737502f8f4b1d2",
+        "https://i.scdn.co/image/ab67616d00004851738b275248737502f8f4b1d2"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "4kNRPhmAWbZVKU5uyxYRqn",
+      "type": "track",
+      "title": "Ogni notte così",
+      "artists": [
+        "Fred Buscaglione"
+      ],
+      "artist_ids": [
+        "2OZgYaqlFRoRyycKkIvkSa"
+      ],
+      "album": "L'Italiano In Blues",
+      "album_id": "2iBsrhldOSeae44sFQcWYl",
+      "album_release_date": "2000-10-06",
+      "duration_ms": 197640,
+      "isrc": "ITD015802871",
+      "spotify_url": "https://open.spotify.com/track/4kNRPhmAWbZVKU5uyxYRqn",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b95aa8cb66aedc92489b2bd3",
+        "https://i.scdn.co/image/ab67616d00001e02b95aa8cb66aedc92489b2bd3",
+        "https://i.scdn.co/image/ab67616d00004851b95aa8cb66aedc92489b2bd3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "01hJnhpAmjzg85Etnz2ECH",
+      "type": "track",
+      "title": "Body and Soul",
+      "artists": [
+        "Tony Bennett",
+        "Amy Winehouse"
+      ],
+      "artist_ids": [
+        "2lolQgalUvZDfp5vvVtTYV",
+        "6Q192DXotxtaysaqNPy5yR"
+      ],
+      "album": "Duets II",
+      "album_id": "5ktAYFq8wJ1hcWHaxl6AQf",
+      "album_release_date": "2011-09-20",
+      "duration_ms": 200586,
+      "isrc": "USSM11104355",
+      "spotify_url": "https://open.spotify.com/track/01hJnhpAmjzg85Etnz2ECH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273796c0744b04db30174704d24",
+        "https://i.scdn.co/image/ab67616d00001e02796c0744b04db30174704d24",
+        "https://i.scdn.co/image/ab67616d00004851796c0744b04db30174704d24"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "5Z7bkW3dsu8jLdv3dEGxly",
+      "type": "track",
+      "title": "Nice 'n' Easy - Remastered 1999",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "artist_ids": [
+        "1Mxqyy3pSjf8kZZL4QVxS0"
+      ],
+      "album": "Nice 'n' Easy (Remastered / Expanded Edition)",
+      "album_id": "2Xp6c8OMMolIoix6KLyun2",
+      "album_release_date": "1960-07",
+      "duration_ms": 165760,
+      "isrc": "USCA29900868",
+      "spotify_url": "https://open.spotify.com/track/5Z7bkW3dsu8jLdv3dEGxly",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735084cb3fdc277a00c5ae18b6",
+        "https://i.scdn.co/image/ab67616d00001e025084cb3fdc277a00c5ae18b6",
+        "https://i.scdn.co/image/ab67616d000048515084cb3fdc277a00c5ae18b6"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "60r0SYbs8UyEhjARjkGfFw",
+      "type": "track",
+      "title": "Ed io tra di voi - Et moi dans mon coin / Italian Version 2",
+      "artists": [
+        "Charles Aznavour"
+      ],
+      "artist_ids": [
+        "2hgP9Ap2tc10R5jrQaEpMT"
+      ],
+      "album": "... e fu subito Aznavour",
+      "album_id": "1fhoQkjiST80V8Kq2JpeU0",
+      "album_release_date": "1970-01-01",
+      "duration_ms": 216093,
+      "isrc": "FRUM71800355",
+      "spotify_url": "https://open.spotify.com/track/60r0SYbs8UyEhjARjkGfFw",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d195c266dbf2f6bb8fcfe238",
+        "https://i.scdn.co/image/ab67616d00001e02d195c266dbf2f6bb8fcfe238",
+        "https://i.scdn.co/image/ab67616d00004851d195c266dbf2f6bb8fcfe238"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6Rvz1jM5eUqzNs2Pi8RMTG",
+      "type": "track",
+      "title": "I'm a Fool to Want You",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "artist_ids": [
+        "1YzCsTRb22dQkh9lghPIrp"
+      ],
+      "album": "Lady In Satin",
+      "album_id": "4LrLP7DM1KBj8r2Sc098JA",
+      "album_release_date": "1958-06",
+      "duration_ms": 205051,
+      "isrc": "USSM15800227",
+      "spotify_url": "https://open.spotify.com/track/6Rvz1jM5eUqzNs2Pi8RMTG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736b917d120363bb90f578cf02",
+        "https://i.scdn.co/image/ab67616d00001e026b917d120363bb90f578cf02",
+        "https://i.scdn.co/image/ab67616d000048516b917d120363bb90f578cf02"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "4gFlHAye7To29Fs4UszQUH",
+      "type": "track",
+      "title": "I Get Along Without You Very Well (Except Sometimes) - Vocal Version",
+      "artists": [
+        "Chet Baker"
+      ],
+      "artist_ids": [
+        "3rxeQlsv0Sc2nyYaZ5W71T"
+      ],
+      "album": "Chet Baker Sings",
+      "album_id": "5JJ779nrbHx0KB2lBrMMa4",
+      "album_release_date": "1956",
+      "duration_ms": 179640,
+      "isrc": "USBN28900074",
+      "spotify_url": "https://open.spotify.com/track/4gFlHAye7To29Fs4UszQUH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f12f8e33e377ba119ecbd26b",
+        "https://i.scdn.co/image/ab67616d00001e02f12f8e33e377ba119ecbd26b",
+        "https://i.scdn.co/image/ab67616d00004851f12f8e33e377ba119ecbd26b"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "64zy7xQIn7eVFfMCLFeftv",
+      "type": "track",
+      "title": "Pirate Jenny - Live At Carnegie Hall, New York, 1964",
+      "artists": [
+        "Nina Simone"
+      ],
+      "artist_ids": [
+        "7G1GBhoKtEPnP86X2PvEYO"
+      ],
+      "album": "Nina Simone's Finest Hour",
+      "album_id": "3JAvTRvpUCuebxT0AznBV1",
+      "album_release_date": "2000-06-27",
+      "duration_ms": 401600,
+      "isrc": "USPR36400089",
+      "spotify_url": "https://open.spotify.com/track/64zy7xQIn7eVFfMCLFeftv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273de4d580b95bfb476518fbeb1",
+        "https://i.scdn.co/image/ab67616d00001e02de4d580b95bfb476518fbeb1",
+        "https://i.scdn.co/image/ab67616d00004851de4d580b95bfb476518fbeb1"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "1VJ82z9vp7hvBzthdGWtNa",
+      "type": "track",
+      "title": "Bang Bang",
+      "artists": [
+        "Nancy Sinatra"
+      ],
+      "artist_ids": [
+        "3IZrrNonYELubLPJmqOci2"
+      ],
+      "album": "Start Walkin' 1965-1976",
+      "album_id": "1J3CtRxcG9Tkuw2xQ59NEk",
+      "album_release_date": "2021-02-05",
+      "duration_ms": 161386,
+      "isrc": "USASE0500026",
+      "spotify_url": "https://open.spotify.com/track/1VJ82z9vp7hvBzthdGWtNa",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273adb57932715c7824dc4df04e",
+        "https://i.scdn.co/image/ab67616d00001e02adb57932715c7824dc4df04e",
+        "https://i.scdn.co/image/ab67616d00004851adb57932715c7824dc4df04e"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "020cXC2eXoRsmHhQLh8Sfy",
+      "type": "track",
+      "title": "Don't Know Why (Live At The Empire State Building)",
+      "artists": [
+        "Norah Jones"
+      ],
+      "artist_ids": [
+        "2Kx7MNY7cI1ENniW7vT30N"
+      ],
+      "album": "Don't Know Why (Live At The Empire State Building)",
+      "album_id": "6eHVESVcV2hpIV4CmKuiyV",
+      "album_release_date": "2022-04-22",
+      "duration_ms": 252969,
+      "isrc": "USUV72201490",
+      "spotify_url": "https://open.spotify.com/track/020cXC2eXoRsmHhQLh8Sfy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab6742d3000053b78e13139df303b3bc02b50a2a",
+        "https://i.scdn.co/image/ab6742d3000053b78e13139df303b3bc02b50a2a",
+        "https://i.scdn.co/image/ab6742d3000052b78e13139df303b3bc02b50a2a"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "1aatmBgzCUwTFhJdYfpuRi",
+      "type": "track",
+      "title": "Sotto Le Stelle Del Jazz",
+      "artists": [
+        "Paolo Conte"
+      ],
+      "artist_ids": [
+        "7bAIYB0KGbYXlGbIjyFAcI"
+      ],
+      "album": "The Platinum Collection",
+      "album_id": "1sRrtH1UVQNfGjAgqXKE5F",
+      "album_release_date": "2014-01-01",
+      "duration_ms": 213986,
+      "isrc": "ITR019600021",
+      "spotify_url": "https://open.spotify.com/track/1aatmBgzCUwTFhJdYfpuRi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273768c6100d15472f524c61916",
+        "https://i.scdn.co/image/ab67616d00001e02768c6100d15472f524c61916",
+        "https://i.scdn.co/image/ab67616d00004851768c6100d15472f524c61916"
+      ],
+      "local": false
+    }
+  ]
+}

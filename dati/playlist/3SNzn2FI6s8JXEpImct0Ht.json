@@ -1,0 +1,187 @@
+{
+  "spotify_id": "3SNzn2FI6s8JXEpImct0Ht",
+  "name": "Musicabbona - 7 x 7 - 2026 - 16*",
+  "description": "A cura di Barfly Alessandro",
+  "spotify_url": "https://open.spotify.com/playlist/3SNzn2FI6s8JXEpImct0Ht",
+  "snapshot_id": "AAAABZrWq/4PuHGHUClrS/33nQ4zAydn",
+  "detected_at": "2026-12-18T00:28:36+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "noise rock",
+    "arabic language",
+    "breakcore",
+    "chillwave",
+    "digital hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0dVe5DhGeNN2TUEtzQp63W",
+      "type": "track",
+      "title": "Vespers",
+      "artists": [
+        "Model/Actriz"
+      ],
+      "artist_ids": [
+        "7gdb1IQFHFQqCc5KoLTYNC"
+      ],
+      "album": "Pirouette",
+      "album_id": "2I25MrGGWAIRtjjcZcf6xP",
+      "album_release_date": "2025-05-02",
+      "duration_ms": 205870,
+      "isrc": "QZVM32200402",
+      "spotify_url": "https://open.spotify.com/track/0dVe5DhGeNN2TUEtzQp63W",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27390590abee58b6f309215281b",
+        "https://i.scdn.co/image/ab67616d00001e0290590abee58b6f309215281b",
+        "https://i.scdn.co/image/ab67616d0000485190590abee58b6f309215281b"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0UFDdzIkCklAloPCN9DevO",
+      "type": "track",
+      "title": "Faded",
+      "artists": [
+        "Mansur Brown"
+      ],
+      "artist_ids": [
+        "1ky3oGuE5XOsOzqiFEGwqR"
+      ],
+      "album": "Rihla",
+      "album_id": "2Ude2lKTZzvi2DdeUlcg77",
+      "album_release_date": "2025-08-01",
+      "duration_ms": 240000,
+      "isrc": "GBBPW2501720",
+      "spotify_url": "https://open.spotify.com/track/0UFDdzIkCklAloPCN9DevO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e4a15e136b8ae0d2a10f5e05",
+        "https://i.scdn.co/image/ab67616d00001e02e4a15e136b8ae0d2a10f5e05",
+        "https://i.scdn.co/image/ab67616d00004851e4a15e136b8ae0d2a10f5e05"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "32CBP0mM26jrSEIvY0DKIt",
+      "type": "track",
+      "title": "The Sound of a Blooming Flower",
+      "artists": [
+        "Baths"
+      ],
+      "artist_ids": [
+        "5zS8r5hRRk1jzD41yYS1NO"
+      ],
+      "album": "Gut",
+      "album_id": "4gL8LEGXuVQG71wHDtaMzW",
+      "album_release_date": "2025-02-21",
+      "duration_ms": 429866,
+      "isrc": "QZZ8A2430074",
+      "spotify_url": "https://open.spotify.com/track/32CBP0mM26jrSEIvY0DKIt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fff17a7ae7a0adffb287637f",
+        "https://i.scdn.co/image/ab67616d00001e02fff17a7ae7a0adffb287637f",
+        "https://i.scdn.co/image/ab67616d00004851fff17a7ae7a0adffb287637f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "5wUAUM80iaZIgIZcg0KngB",
+      "type": "track",
+      "title": "Rabbit Season",
+      "artists": [
+        "Machine Girl"
+      ],
+      "artist_ids": [
+        "17Vw9uuOYB7XYjPt0LNFN0"
+      ],
+      "album": "PsychoWarrior: MG Ultra X",
+      "album_id": "1CjHj5Gs3eWmxCZ7HsHjOv",
+      "album_release_date": "2025-10-24",
+      "duration_ms": 241500,
+      "isrc": "AUFF02500087",
+      "spotify_url": "https://open.spotify.com/track/5wUAUM80iaZIgIZcg0KngB",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd7bfb36cdb39920501d4740",
+        "https://i.scdn.co/image/ab67616d00001e02fd7bfb36cdb39920501d4740",
+        "https://i.scdn.co/image/ab67616d00004851fd7bfb36cdb39920501d4740"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "24GXvo2Zcu8UM9HCNRKSKg",
+      "type": "track",
+      "title": "agüita con sal",
+      "artists": [
+        "Lucrecia Dalt"
+      ],
+      "artist_ids": [
+        "4LC4vkseYrSEDd6MjZvOO9"
+      ],
+      "album": "A Danger to Ourselves",
+      "album_id": "57qCSMVr1gZhW68IZXoPmC",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 143776,
+      "isrc": "US6PQ2500021",
+      "spotify_url": "https://open.spotify.com/track/24GXvo2Zcu8UM9HCNRKSKg",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273190ed23d276b5f5f536dcbd0",
+        "https://i.scdn.co/image/ab67616d00001e02190ed23d276b5f5f536dcbd0",
+        "https://i.scdn.co/image/ab67616d00004851190ed23d276b5f5f536dcbd0"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "7iSO5DvYRqsXgGgRiykrrm",
+      "type": "track",
+      "title": "Shadia شادية",
+      "artists": [
+        "Yasmine Hamdan"
+      ],
+      "artist_ids": [
+        "5VElAWe58JiEzEl4vtjw7J"
+      ],
+      "album": "I remember I forget بنسى وبتذكر",
+      "album_id": "4VQ7IUWQUahZ30myCkP5KF",
+      "album_release_date": "2025-09-19",
+      "duration_ms": 215506,
+      "isrc": "FR13Z2400015",
+      "spotify_url": "https://open.spotify.com/track/7iSO5DvYRqsXgGgRiykrrm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734203085c9d26b660c1b71c1e",
+        "https://i.scdn.co/image/ab67616d00001e024203085c9d26b660c1b71c1e",
+        "https://i.scdn.co/image/ab67616d000048514203085c9d26b660c1b71c1e"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "76hJuzeeHq615YFWu0NyaD",
+      "type": "track",
+      "title": "YOU DIED",
+      "artists": [
+        "HEALTH"
+      ],
+      "artist_ids": [
+        "6FfjnGXMhxSsJTuGLWBDth"
+      ],
+      "album": "YOU DIED",
+      "album_id": "0D9HpjMrmUY5w9LSHVvdM8",
+      "album_release_date": "2025-11-06",
+      "duration_ms": 204679,
+      "isrc": "USC4R2556944",
+      "spotify_url": "https://open.spotify.com/track/76hJuzeeHq615YFWu0NyaD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b25db23a9f9af6fe4857f53a",
+        "https://i.scdn.co/image/ab67616d00001e02b25db23a9f9af6fe4857f53a",
+        "https://i.scdn.co/image/ab67616d00004851b25db23a9f9af6fe4857f53a"
+      ],
+      "local": false
+    }
+  ]
+}

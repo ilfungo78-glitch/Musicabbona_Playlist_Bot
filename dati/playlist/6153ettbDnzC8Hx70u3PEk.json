@@ -1,0 +1,187 @@
+{
+  "spotify_id": "6153ettbDnzC8Hx70u3PEk",
+  "name": "Musicabbona - 7 x 7 - 2025/06/13",
+  "description": "A cura di Enzo Bilardo. Manca &quot;Araucaria&quot; dei Radura che non sono più su Spotify",
+  "spotify_url": "https://open.spotify.com/playlist/6153ettbDnzC8Hx70u3PEk",
+  "snapshot_id": "AAAAECdSJKY768XSpEshhhFeXDqqkX6y",
+  "detected_at": "2026-12-18T01:30:32+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "screamo",
+    "hardcore",
+    "emo",
+    "hardcore punk",
+    "melodic hardcore",
+    "post-hardcore"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0ZrrPERZuLUhuALY3Z9V71",
+      "type": "track",
+      "title": "Summercide",
+      "artists": [
+        "Comadre"
+      ],
+      "artist_ids": [
+        "2vxz4c9vXfZLosCl7GlgY7"
+      ],
+      "album": "Self Titled",
+      "album_id": "5x1rCm7QGTmuP4plqH6FGY",
+      "album_release_date": "2013-01-08",
+      "duration_ms": 148960,
+      "isrc": "USHTV1200357",
+      "spotify_url": "https://open.spotify.com/track/0ZrrPERZuLUhuALY3Z9V71",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273626e17a771df8b38a9b0ea3d",
+        "https://i.scdn.co/image/ab67616d00001e02626e17a771df8b38a9b0ea3d",
+        "https://i.scdn.co/image/ab67616d00004851626e17a771df8b38a9b0ea3d"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0RJ1tZJ4Zv6Idsb33AOPKD",
+      "type": "track",
+      "title": "Bring It Back To The Streets",
+      "artists": [
+        "Stray From The Path"
+      ],
+      "artist_ids": [
+        "5tGG1slV9pkcydU5eQSIvm"
+      ],
+      "album": "Rising Sun",
+      "album_id": "0Vlh5XF37mJqGT3tAcN3z9",
+      "album_release_date": "2011-08-30",
+      "duration_ms": 184746,
+      "isrc": "USYFZ1106904",
+      "spotify_url": "https://open.spotify.com/track/0RJ1tZJ4Zv6Idsb33AOPKD",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273615370114d6f51c0429aa635",
+        "https://i.scdn.co/image/ab67616d00001e02615370114d6f51c0429aa635",
+        "https://i.scdn.co/image/ab67616d00004851615370114d6f51c0429aa635"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "3lwf0cuTggnKhxfnEY4CeP",
+      "type": "track",
+      "title": "Icona",
+      "artists": [
+        "Øjne"
+      ],
+      "artist_ids": [
+        "0zZRbZrBprUwWRKnbaIEXq"
+      ],
+      "album": "Sogno #3",
+      "album_id": "2ZGKnFkK7En0LSTCNGsaCn",
+      "album_release_date": "2023-06-16",
+      "duration_ms": 221007,
+      "isrc": "QZK6L2375191",
+      "spotify_url": "https://open.spotify.com/track/3lwf0cuTggnKhxfnEY4CeP",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273146bce2f74faf19cf70df03d",
+        "https://i.scdn.co/image/ab67616d00001e02146bce2f74faf19cf70df03d",
+        "https://i.scdn.co/image/ab67616d00004851146bce2f74faf19cf70df03d"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "7f418y10XGhoX7ViQPe6Pc",
+      "type": "track",
+      "title": "Mothers' Sons",
+      "artists": [
+        "Defeater"
+      ],
+      "artist_ids": [
+        "1L3hqVCHSL1Ajy3m0z1bAT"
+      ],
+      "album": "Defeater",
+      "album_id": "1zu0hVMxzCynLQg4wOIjAr",
+      "album_release_date": "2019-05-10",
+      "duration_ms": 173924,
+      "isrc": "USEP41859004",
+      "spotify_url": "https://open.spotify.com/track/7f418y10XGhoX7ViQPe6Pc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f998dceacec979807309301c",
+        "https://i.scdn.co/image/ab67616d00001e02f998dceacec979807309301c",
+        "https://i.scdn.co/image/ab67616d00004851f998dceacec979807309301c"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6Uejc2QDpKnHxq0HjllE4P",
+      "type": "track",
+      "title": "I've Lost Track of Everything",
+      "artists": [
+        "More Than Life"
+      ],
+      "artist_ids": [
+        "3VgH8bHZdsRIPo7Kj0miPa"
+      ],
+      "album": "Love Let Me Go",
+      "album_id": "47hgEllxXDZRNIXYbfd2j9",
+      "album_release_date": "2010-04-04",
+      "duration_ms": 217773,
+      "isrc": "GX5MX2340567",
+      "spotify_url": "https://open.spotify.com/track/6Uejc2QDpKnHxq0HjllE4P",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27316adc5b7de98763c63ae17f5",
+        "https://i.scdn.co/image/ab67616d00001e0216adc5b7de98763c63ae17f5",
+        "https://i.scdn.co/image/ab67616d0000485116adc5b7de98763c63ae17f5"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6f06x5IxSnkoKdKSWVV0B1",
+      "type": "track",
+      "title": "Araucaria",
+      "artists": [
+        "Radura"
+      ],
+      "artist_ids": [
+        "5Ivv8uIWE0GR8s2itqguj5"
+      ],
+      "album": "Effetto Della Veduta D'Insieme",
+      "album_id": "6PgvMtlVpTAhlP4g4nb9G7",
+      "album_release_date": "2021-04-07",
+      "duration_ms": 216824,
+      "isrc": "QZFZ42168127",
+      "spotify_url": "https://open.spotify.com/track/6f06x5IxSnkoKdKSWVV0B1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b077c0644bc750ccd6fd1c41",
+        "https://i.scdn.co/image/ab67616d00001e02b077c0644bc750ccd6fd1c41",
+        "https://i.scdn.co/image/ab67616d00004851b077c0644bc750ccd6fd1c41"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2bZvghGMXS0oHj3tEDoi05",
+      "type": "track",
+      "title": "Blood Moon",
+      "artists": [
+        "State Faults"
+      ],
+      "artist_ids": [
+        "6D3k7skHIg72j2v9J4zT9b"
+      ],
+      "album": "Children Of The Moon",
+      "album_id": "14VOtmcR31aIEwFYJIjZ57",
+      "album_release_date": "2024-07-26",
+      "duration_ms": 148352,
+      "isrc": "QZZKH2400002",
+      "spotify_url": "https://open.spotify.com/track/2bZvghGMXS0oHj3tEDoi05",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738ddd3dba5e42b46ed548247f",
+        "https://i.scdn.co/image/ab67616d00001e028ddd3dba5e42b46ed548247f",
+        "https://i.scdn.co/image/ab67616d000048518ddd3dba5e42b46ed548247f"
+      ],
+      "local": false
+    }
+  ]
+}

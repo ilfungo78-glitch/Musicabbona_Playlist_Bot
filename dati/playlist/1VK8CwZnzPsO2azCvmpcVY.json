@@ -1,0 +1,789 @@
+{
+  "spotify_id": "1VK8CwZnzPsO2azCvmpcVY",
+  "name": "Musicabbona 11 - elettroshock - gli anni '00",
+  "description": "La musica elettronica degli anni &#x27;00",
+  "spotify_url": "https://open.spotify.com/playlist/1VK8CwZnzPsO2azCvmpcVY",
+  "snapshot_id": "AAAAK1Q1UFUBUERzy1Y8pZc0ji5mHLko",
+  "detected_at": "2026-12-18T02:08:38+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "electronic",
+    "idm",
+    "downtempo",
+    "electronica",
+    "ambient",
+    "experimental"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "4Ta5pLqLFZUzFYQAjjgK46",
+      "type": "track",
+      "title": "1985",
+      "artists": [
+        "Tarwater"
+      ],
+      "artist_ids": [
+        "3TjDnMzp8ezc6SgJ7DS9AZ"
+      ],
+      "album": "Dwellers On The Threshold",
+      "album_id": "2OWjDq7m9rUErIP53UIF9b",
+      "album_release_date": "2002-08-30",
+      "duration_ms": 258346,
+      "isrc": "DEQ330206504",
+      "spotify_url": "https://open.spotify.com/track/4Ta5pLqLFZUzFYQAjjgK46",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734269e0ea719caffb781b74f4",
+        "https://i.scdn.co/image/ab67616d00001e024269e0ea719caffb781b74f4",
+        "https://i.scdn.co/image/ab67616d000048514269e0ea719caffb781b74f4"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0erDP8tEHy2Muk7XV1VXYu",
+      "type": "track",
+      "title": "Witness",
+      "artists": [
+        "The One AM Radio"
+      ],
+      "artist_ids": [
+        "38M4yfT8QisQgpCBdecFeR"
+      ],
+      "album": "A Name Writ In Water",
+      "album_id": "2CEK83t8iVfGY5hlyPHoCV",
+      "album_release_date": "2004-04-27",
+      "duration_ms": 187493,
+      "isrc": "usx9p0989746",
+      "spotify_url": "https://open.spotify.com/track/0erDP8tEHy2Muk7XV1VXYu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b0dbe19110a868a2c2bf431",
+        "https://i.scdn.co/image/ab67616d00001e023b0dbe19110a868a2c2bf431",
+        "https://i.scdn.co/image/ab67616d000048513b0dbe19110a868a2c2bf431"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "5pLwd7Omi7PLLGOvOqSJnm",
+      "type": "track",
+      "title": "Bad Night Is Falling",
+      "artists": [
+        "Styrofoam"
+      ],
+      "artist_ids": [
+        "1xowRVWzOSg2hcOOP4Y2jN"
+      ],
+      "album": "A Short Album About Murder",
+      "album_id": "6PkkeDjDLFhbiPmc1r6uPJ",
+      "album_release_date": "2001",
+      "duration_ms": 206773,
+      "isrc": "DEX260101504",
+      "spotify_url": "https://open.spotify.com/track/5pLwd7Omi7PLLGOvOqSJnm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273029af5801c995e020897a822",
+        "https://i.scdn.co/image/ab67616d00001e02029af5801c995e020897a822",
+        "https://i.scdn.co/image/ab67616d00004851029af5801c995e020897a822"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3bwkNaKcrrLNKwWfwkpk9b",
+      "type": "track",
+      "title": "Dr. Mr.",
+      "artists": [
+        "Barbara Morgenstern"
+      ],
+      "artist_ids": [
+        "40SREtf8p8mcTtMGCKRTv3"
+      ],
+      "album": "Fjorden",
+      "album_id": "0goPYjs5yoFE1FObspxPMd",
+      "album_release_date": "2000-10-01",
+      "duration_ms": 204520,
+      "isrc": "DEH210001604",
+      "spotify_url": "https://open.spotify.com/track/3bwkNaKcrrLNKwWfwkpk9b",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27339740311ab2c675fde259e3e",
+        "https://i.scdn.co/image/ab67616d00001e0239740311ab2c675fde259e3e",
+        "https://i.scdn.co/image/ab67616d0000485139740311ab2c675fde259e3e"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "2iFUCmMJ8vx1nhh0lR4jnN",
+      "type": "track",
+      "title": "Voodooluba Tv Show",
+      "artists": [
+        "Niobe"
+      ],
+      "artist_ids": [
+        "4XdGLFDy3kn4rIb0vCLSvr"
+      ],
+      "album": "Voodooluba",
+      "album_id": "0MTZrnrXgZqH1xtC1Qxfnx",
+      "album_release_date": "2004-08-25",
+      "duration_ms": 264533,
+      "isrc": "DEOV41500735",
+      "spotify_url": "https://open.spotify.com/track/2iFUCmMJ8vx1nhh0lR4jnN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318ece48686d6f9b14f3dcfbc",
+        "https://i.scdn.co/image/ab67616d00001e0218ece48686d6f9b14f3dcfbc",
+        "https://i.scdn.co/image/ab67616d0000485118ece48686d6f9b14f3dcfbc"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "5krPxPgDLI5KCt64rHay3K",
+      "type": "track",
+      "title": "Clipper",
+      "artists": [
+        "Isan"
+      ],
+      "artist_ids": [
+        "7a7MvRxJIoVblndypH8XgC"
+      ],
+      "album": "Salamander",
+      "album_id": "3sRB7I26O1gnlREMVWXqr3",
+      "album_release_date": "1999-11-01",
+      "duration_ms": 216280,
+      "isrc": "DEX269900303",
+      "spotify_url": "https://open.spotify.com/track/5krPxPgDLI5KCt64rHay3K",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27318ba976d82de4277ffdb439b",
+        "https://i.scdn.co/image/ab67616d00001e0218ba976d82de4277ffdb439b",
+        "https://i.scdn.co/image/ab67616d0000485118ba976d82de4277ffdb439b"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "7yEBZGInk2tfUR9sGPHFzu",
+      "type": "track",
+      "title": "Eros",
+      "artists": [
+        "Tortoise"
+      ],
+      "artist_ids": [
+        "3WggbHDpj4rPKbL97zG5MQ"
+      ],
+      "album": "Standards",
+      "album_id": "06yyCBmJlTtk572VzOZBIQ",
+      "album_release_date": "2001-02-20",
+      "duration_ms": 266800,
+      "isrc": "USTJ20308902",
+      "spotify_url": "https://open.spotify.com/track/7yEBZGInk2tfUR9sGPHFzu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731b4636e222ba1044523da5bc",
+        "https://i.scdn.co/image/ab67616d00001e021b4636e222ba1044523da5bc",
+        "https://i.scdn.co/image/ab67616d000048511b4636e222ba1044523da5bc"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "44Ym8tqCVCWdDHz91kQ2wi",
+      "type": "track",
+      "title": "Buzz",
+      "artists": [
+        "B. Fleischmann"
+      ],
+      "artist_ids": [
+        "2iKhiHxzHrGCmFlTxCPUOl"
+      ],
+      "album": "A Choir Of Empty Beds",
+      "album_id": "2JbPdny1YjD5Y6Z8Ybp4Yi",
+      "album_release_date": "2000-06-29",
+      "duration_ms": 406293,
+      "isrc": "USA4D0002305",
+      "spotify_url": "https://open.spotify.com/track/44Ym8tqCVCWdDHz91kQ2wi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736500190209ee6b97387ab613",
+        "https://i.scdn.co/image/ab67616d00001e026500190209ee6b97387ab613",
+        "https://i.scdn.co/image/ab67616d000048516500190209ee6b97387ab613"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "6DfsDamEGQpaKBHJJKTNIK",
+      "type": "track",
+      "title": "Loot",
+      "artists": [
+        "Blockhead"
+      ],
+      "artist_ids": [
+        "7bHm3B3jJju0q9FUdOgp3b"
+      ],
+      "album": "Blockhead's Broke Beats",
+      "album_id": "637HdfLFQGunAT7c8kD53C",
+      "album_release_date": "2001-04-07",
+      "duration_ms": 98457,
+      "isrc": "TCAEP2093177",
+      "spotify_url": "https://open.spotify.com/track/6DfsDamEGQpaKBHJJKTNIK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dda946d59017c53a435a7247",
+        "https://i.scdn.co/image/ab67616d00001e02dda946d59017c53a435a7247",
+        "https://i.scdn.co/image/ab67616d00004851dda946d59017c53a435a7247"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "5kLVxEDTb1f5DNMVmwBxgG",
+      "type": "track",
+      "title": "Why I'm So Unhappy - Remastered",
+      "artists": [
+        "Dntel"
+      ],
+      "artist_ids": [
+        "1jf3CssdtSksxNa3uIpPzS"
+      ],
+      "album": "Life Is Full Of Possibilities (Deluxe)",
+      "album_id": "1UFMT6XephLvL7R2Rfb9dc",
+      "album_release_date": "2011-10-25",
+      "duration_ms": 420240,
+      "isrc": "USSUB1195507",
+      "spotify_url": "https://open.spotify.com/track/5kLVxEDTb1f5DNMVmwBxgG",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2735498c1450aca3e3b9a4ce08a",
+        "https://i.scdn.co/image/ab67616d00001e025498c1450aca3e3b9a4ce08a",
+        "https://i.scdn.co/image/ab67616d000048515498c1450aca3e3b9a4ce08a"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "652czMQsx47QCMzuIWXLqh",
+      "type": "track",
+      "title": "Now There's That Fear Again",
+      "artists": [
+        "múm"
+      ],
+      "artist_ids": [
+        "4mw86zm4QZIL8SksdyE6OU"
+      ],
+      "album": "Finally We Are No One",
+      "album_id": "2XCcnYJJQXYoWm5oc20x9k",
+      "album_release_date": "2002-05-20",
+      "duration_ms": 236626,
+      "isrc": "GBDCA0100157",
+      "spotify_url": "https://open.spotify.com/track/652czMQsx47QCMzuIWXLqh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fd4a18493204ded82b0c7b00",
+        "https://i.scdn.co/image/ab67616d00001e02fd4a18493204ded82b0c7b00",
+        "https://i.scdn.co/image/ab67616d00004851fd4a18493204ded82b0c7b00"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "3lFFvF5PtAKKvtnfWTxutX",
+      "type": "track",
+      "title": "Eple",
+      "artists": [
+        "Röyksopp"
+      ],
+      "artist_ids": [
+        "5nPOO9iTcrs9k6yFffPxjH"
+      ],
+      "album": "Eple",
+      "album_id": "1bawL7kSvC9Hll7kgRHg23",
+      "album_release_date": "2001",
+      "duration_ms": 218320,
+      "isrc": "GBCFC0100018",
+      "spotify_url": "https://open.spotify.com/track/3lFFvF5PtAKKvtnfWTxutX",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2738fc5b1cff5eef035a4818858",
+        "https://i.scdn.co/image/ab67616d00001e028fc5b1cff5eef035a4818858",
+        "https://i.scdn.co/image/ab67616d000048518fc5b1cff5eef035a4818858"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "7EuJMbuh3qf5hVg27q6B03",
+      "type": "track",
+      "title": "Cfern",
+      "artists": [
+        "Autechre"
+      ],
+      "artist_ids": [
+        "6WH1V41LwGDGmlPUhSZLHO"
+      ],
+      "album": "Confield",
+      "album_id": "6FPt8HEGHoBGbX0dQnXDPh",
+      "album_release_date": "2001-04-30",
+      "duration_ms": 401314,
+      "isrc": "GBBPW0100037",
+      "spotify_url": "https://open.spotify.com/track/7EuJMbuh3qf5hVg27q6B03",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273002a74dae65684511b77e4ef",
+        "https://i.scdn.co/image/ab67616d00001e02002a74dae65684511b77e4ef",
+        "https://i.scdn.co/image/ab67616d00004851002a74dae65684511b77e4ef"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "0qBCjvI5pLHEvaf3WFWJ2z",
+      "type": "track",
+      "title": "Pawn Shop Close",
+      "artists": [
+        "Populous"
+      ],
+      "artist_ids": [
+        "5Uy8Skuxzxf38jMDTndKIU"
+      ],
+      "album": "Queue For Love",
+      "album_id": "0FGnIyJ6d5Tjj4HWrxctuo",
+      "album_release_date": "2005-05-02",
+      "duration_ms": 188386,
+      "isrc": "DEX260505103",
+      "spotify_url": "https://open.spotify.com/track/0qBCjvI5pLHEvaf3WFWJ2z",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734459d889f10d4d9134174088",
+        "https://i.scdn.co/image/ab67616d00001e024459d889f10d4d9134174088",
+        "https://i.scdn.co/image/ab67616d000048514459d889f10d4d9134174088"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "2143BQoChfeDwQdUN9SAib",
+      "type": "track",
+      "title": "As Serious As Your Life",
+      "artists": [
+        "Four Tet"
+      ],
+      "artist_ids": [
+        "7Eu1txygG6nJttLHbZdQOh"
+      ],
+      "album": "Rounds (Special Anniversary Edition)",
+      "album_id": "6ebN0Gkim6B1SDSp2ZbwI1",
+      "album_release_date": "2003",
+      "duration_ms": 288693,
+      "isrc": "GBCEL0300065",
+      "spotify_url": "https://open.spotify.com/track/2143BQoChfeDwQdUN9SAib",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273dca90a8f11f73b22d83c82e7",
+        "https://i.scdn.co/image/ab67616d00001e02dca90a8f11f73b22d83c82e7",
+        "https://i.scdn.co/image/ab67616d00004851dca90a8f11f73b22d83c82e7"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "46wQxWdf1HpnZm9A558O2u",
+      "type": "track",
+      "title": "Rocket Hanabi",
+      "artists": [
+        "Tujiko Noriko"
+      ],
+      "artist_ids": [
+        "7n9eKttEekbKaDErD29u7l"
+      ],
+      "album": "From Tokyo To Naiagara",
+      "album_id": "0a23DRh56psYHW5os6I7HD",
+      "album_release_date": "2004-06-08",
+      "duration_ms": 430546,
+      "isrc": "DEAG20402803",
+      "spotify_url": "https://open.spotify.com/track/46wQxWdf1HpnZm9A558O2u",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27370abcf2f2fb430eac99eebba",
+        "https://i.scdn.co/image/ab67616d00001e0270abcf2f2fb430eac99eebba",
+        "https://i.scdn.co/image/ab67616d0000485170abcf2f2fb430eac99eebba"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "118jpM7D5hnAEYJ6EzEY3G",
+      "type": "track",
+      "title": "Flutter",
+      "artists": [
+        "Bonobo"
+      ],
+      "artist_ids": [
+        "0cmWgDlu9CwTgxPhf403hb"
+      ],
+      "album": "Flutter",
+      "album_id": "2RJzEXouslaRTm2EecGPcm",
+      "album_release_date": "2003-10-13",
+      "duration_ms": 284946,
+      "isrc": "GBCFB0300061",
+      "spotify_url": "https://open.spotify.com/track/118jpM7D5hnAEYJ6EzEY3G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e1b37418c6d42c0f5ca27a69",
+        "https://i.scdn.co/image/ab67616d00001e02e1b37418c6d42c0f5ca27a69",
+        "https://i.scdn.co/image/ab67616d00004851e1b37418c6d42c0f5ca27a69"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "7MwIpgqJERhwLzHhn7ByyS",
+      "type": "track",
+      "title": "Early Moss",
+      "artists": [
+        "Clark"
+      ],
+      "artist_ids": [
+        "6kic5bCjlohhDn9KzXbOta"
+      ],
+      "album": "Empty The Bones Of You",
+      "album_id": "2iP4r3LrTlYgIouiEQs2s9",
+      "album_release_date": "2003-09-08",
+      "duration_ms": 176840,
+      "isrc": "GBBPW0300101",
+      "spotify_url": "https://open.spotify.com/track/7MwIpgqJERhwLzHhn7ByyS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273241c7d9653ad4575e7ed6d4b",
+        "https://i.scdn.co/image/ab67616d00001e02241c7d9653ad4575e7ed6d4b",
+        "https://i.scdn.co/image/ab67616d00004851241c7d9653ad4575e7ed6d4b"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "0kigbEx1sw4PJsPvRvyXMO",
+      "type": "track",
+      "title": "Propane Nightmares",
+      "artists": [
+        "Pendulum"
+      ],
+      "artist_ids": [
+        "7MqnCTCAX6SsIYYdJCQj9B"
+      ],
+      "album": "Propane Nightmares",
+      "album_id": "1mxR8Xa8GRQCMk4CGnH4Q6",
+      "album_release_date": "2008-04-18",
+      "duration_ms": 313866,
+      "isrc": "GBAHT0700918",
+      "spotify_url": "https://open.spotify.com/track/0kigbEx1sw4PJsPvRvyXMO",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27386939f66c195213519927f0d",
+        "https://i.scdn.co/image/ab67616d00001e0286939f66c195213519927f0d",
+        "https://i.scdn.co/image/ab67616d0000485186939f66c195213519927f0d"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "6KUJhb05GZl7RdXzPC5QBM",
+      "type": "track",
+      "title": "I'm a Woman",
+      "artists": [
+        "Cassius"
+      ],
+      "artist_ids": [
+        "4sf3QZW8a3xZ14IGsOAzoy"
+      ],
+      "album": "Au Rêve (Deluxe Edition)",
+      "album_id": "5At8zb3djitRXkrKQ8Wo97",
+      "album_release_date": "2002",
+      "duration_ms": 262973,
+      "isrc": "FR01Q0200057",
+      "spotify_url": "https://open.spotify.com/track/6KUJhb05GZl7RdXzPC5QBM",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b60e218ff8bb7122b2873eae",
+        "https://i.scdn.co/image/ab67616d00001e02b60e218ff8bb7122b2873eae",
+        "https://i.scdn.co/image/ab67616d00004851b60e218ff8bb7122b2873eae"
+      ],
+      "local": false
+    },
+    {
+      "position": 21,
+      "spotify_id": "5zHrqQw4smPl0m7lIXnKll",
+      "type": "track",
+      "title": "In + Out",
+      "artists": [
+        "Roni Size",
+        "Reprazent"
+      ],
+      "artist_ids": [
+        "5UjqeSp9dX6Nrge7WdDukr",
+        "17Ytfl1DntgvVdragJEqx8"
+      ],
+      "album": "In The Mode",
+      "album_id": "45J41vNNGChPo7ocCJctKY",
+      "album_release_date": "2000-01-01",
+      "duration_ms": 367520,
+      "isrc": "GBF080000308",
+      "spotify_url": "https://open.spotify.com/track/5zHrqQw4smPl0m7lIXnKll",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736aca134c5f2ceeb6c0c12f28",
+        "https://i.scdn.co/image/ab67616d00001e026aca134c5f2ceeb6c0c12f28",
+        "https://i.scdn.co/image/ab67616d000048516aca134c5f2ceeb6c0c12f28"
+      ],
+      "local": false
+    },
+    {
+      "position": 22,
+      "spotify_id": "5mOKS1CQTHYsmO9Oje46xQ",
+      "type": "track",
+      "title": "Fixed Income",
+      "artists": [
+        "DJ Shadow"
+      ],
+      "artist_ids": [
+        "5CE2IfdYZEQGIDsfiRm8SI"
+      ],
+      "album": "The Private Press (Expanded Edition)",
+      "album_id": "3vjXOJiEMjfGCoWohPaNnb",
+      "album_release_date": "2002-06-04",
+      "duration_ms": 289013,
+      "isrc": "GBAQH0200010",
+      "spotify_url": "https://open.spotify.com/track/5mOKS1CQTHYsmO9Oje46xQ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ef0629bae5234d9bd34a919a",
+        "https://i.scdn.co/image/ab67616d00001e02ef0629bae5234d9bd34a919a",
+        "https://i.scdn.co/image/ab67616d00004851ef0629bae5234d9bd34a919a"
+      ],
+      "local": false
+    },
+    {
+      "position": 23,
+      "spotify_id": "7bzeyDiX8XUFfbEemVgOmx",
+      "type": "track",
+      "title": "Wipe That Sound",
+      "artists": [
+        "Mouse On Mars"
+      ],
+      "artist_ids": [
+        "4ZgIWfyg9BkcqnJJ2xVR3f"
+      ],
+      "album": "Radical Connector",
+      "album_id": "3feHwyQdQLnxsUTfL2pIb6",
+      "album_release_date": "2004-08-23",
+      "duration_ms": 251836,
+      "isrc": "DEY170440002",
+      "spotify_url": "https://open.spotify.com/track/7bzeyDiX8XUFfbEemVgOmx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27321b4caa12bf2fe1f178714f0",
+        "https://i.scdn.co/image/ab67616d00001e0221b4caa12bf2fe1f178714f0",
+        "https://i.scdn.co/image/ab67616d0000485121b4caa12bf2fe1f178714f0"
+      ],
+      "local": false
+    },
+    {
+      "position": 24,
+      "spotify_id": "14EMkYvQQ3E7gI8MFc9bFd",
+      "type": "track",
+      "title": "Venus",
+      "artists": [
+        "Air"
+      ],
+      "artist_ids": [
+        "1P6U1dCeHxPui5pIrGmndZ"
+      ],
+      "album": "Talkie Walkie",
+      "album_id": "0hQOqvZv1nQvPiBjzyn363",
+      "album_release_date": "2004-01-26",
+      "duration_ms": 244560,
+      "isrc": "FRS630300089",
+      "spotify_url": "https://open.spotify.com/track/14EMkYvQQ3E7gI8MFc9bFd",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736400fab74f28e90759ac8815",
+        "https://i.scdn.co/image/ab67616d00001e026400fab74f28e90759ac8815",
+        "https://i.scdn.co/image/ab67616d000048516400fab74f28e90759ac8815"
+      ],
+      "local": false
+    },
+    {
+      "position": 25,
+      "spotify_id": "2MZSXhq4XDJWu6coGoXX1V",
+      "type": "track",
+      "title": "Avril 14th",
+      "artists": [
+        "Aphex Twin"
+      ],
+      "artist_ids": [
+        "6kBDZFXuLrZgHnvmPu9NsG"
+      ],
+      "album": "Drukqs",
+      "album_id": "1maoQPAmw44bbkNOxKlwsx",
+      "album_release_date": "2001-10-22",
+      "duration_ms": 125520,
+      "isrc": "GBBPW0100148",
+      "spotify_url": "https://open.spotify.com/track/2MZSXhq4XDJWu6coGoXX1V",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a5aef98a1762d0f64bb6ed9a",
+        "https://i.scdn.co/image/ab67616d00001e02a5aef98a1762d0f64bb6ed9a",
+        "https://i.scdn.co/image/ab67616d00004851a5aef98a1762d0f64bb6ed9a"
+      ],
+      "local": false
+    },
+    {
+      "position": 26,
+      "spotify_id": "4Zhl4y4KfWoTe3vhDCfktS",
+      "type": "track",
+      "title": "Herr Bar",
+      "artists": [
+        "Clark"
+      ],
+      "artist_ids": [
+        "6kic5bCjlohhDn9KzXbOta"
+      ],
+      "album": "Body Riddle (Remastered)",
+      "album_id": "4bH9Kc6e6sRxGoMrX1NUup",
+      "album_release_date": "2022-07-13",
+      "duration_ms": 233440,
+      "isrc": "GBBPW2200090",
+      "spotify_url": "https://open.spotify.com/track/4Zhl4y4KfWoTe3vhDCfktS",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27341c7d043c784566881366519",
+        "https://i.scdn.co/image/ab67616d00001e0241c7d043c784566881366519",
+        "https://i.scdn.co/image/ab67616d0000485141c7d043c784566881366519"
+      ],
+      "local": false
+    },
+    {
+      "position": 27,
+      "spotify_id": "3KWSAxazXf83TcS03nPrwh",
+      "type": "track",
+      "title": "Sweet Love For Planet Earth",
+      "artists": [
+        "Fuck Buttons"
+      ],
+      "artist_ids": [
+        "6tCENAD2FBfIMyygJMeOJV"
+      ],
+      "album": "Street Horrrsing",
+      "album_id": "2U3XrrPNxhADr4YNS9KcPT",
+      "album_release_date": "2008-03-17",
+      "duration_ms": 580940,
+      "isrc": "GBMUA0700026",
+      "spotify_url": "https://open.spotify.com/track/3KWSAxazXf83TcS03nPrwh",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bfe588a5425a2f1d65d28615",
+        "https://i.scdn.co/image/ab67616d00001e02bfe588a5425a2f1d65d28615",
+        "https://i.scdn.co/image/ab67616d00004851bfe588a5425a2f1d65d28615"
+      ],
+      "local": false
+    },
+    {
+      "position": 28,
+      "spotify_id": "1W5XugQJGhnSATMI5n002M",
+      "type": "track",
+      "title": "Idioteque",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist_ids": [
+        "4Z8W4fKeB5YxbusRsdQVPb"
+      ],
+      "album": "Kid A",
+      "album_id": "6GjwtEZcfenmOf6l18N7T7",
+      "album_release_date": "2000-10-02",
+      "duration_ms": 309093,
+      "isrc": "GBAYE0000817",
+      "spotify_url": "https://open.spotify.com/track/1W5XugQJGhnSATMI5n002M",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
+        "https://i.scdn.co/image/ab67616d00001e026c7112082b63beefffe40151",
+        "https://i.scdn.co/image/ab67616d000048516c7112082b63beefffe40151"
+      ],
+      "local": false
+    },
+    {
+      "position": 29,
+      "spotify_id": "1NeLwFETswx8Fzxl2AFl91",
+      "type": "track",
+      "title": "Something About Us",
+      "artists": [
+        "Daft Punk"
+      ],
+      "artist_ids": [
+        "4tZwfgrHOc3mvqYlEYSvVi"
+      ],
+      "album": "Discovery",
+      "album_id": "2noRn2Aes5aoNVsU6iWThc",
+      "album_release_date": "2001-03-12",
+      "duration_ms": 232666,
+      "isrc": "GBDUW0000064",
+      "spotify_url": "https://open.spotify.com/track/1NeLwFETswx8Fzxl2AFl91",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+        "https://i.scdn.co/image/ab67616d00001e021e81bff9807a9e629fce5ade",
+        "https://i.scdn.co/image/ab67616d000048511e81bff9807a9e629fce5ade"
+      ],
+      "local": false
+    },
+    {
+      "position": 30,
+      "spotify_id": "6k5VMHrwv7mgPpkQSRQtQr",
+      "type": "track",
+      "title": "Lebanese Blonde",
+      "artists": [
+        "Thievery Corporation"
+      ],
+      "artist_ids": [
+        "25KNo5GDS6ZpLkjasaecA3"
+      ],
+      "album": "Mirror Conspiracy",
+      "album_id": "7eH0DZ6Y9bInoU0breGFFe",
+      "album_release_date": "2000-08-09",
+      "duration_ms": 288826,
+      "isrc": "USESL0003304",
+      "spotify_url": "https://open.spotify.com/track/6k5VMHrwv7mgPpkQSRQtQr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27389af70e8b52389ed4c626698",
+        "https://i.scdn.co/image/ab67616d00001e0289af70e8b52389ed4c626698",
+        "https://i.scdn.co/image/ab67616d0000485189af70e8b52389ed4c626698"
+      ],
+      "local": false
+    },
+    {
+      "position": 31,
+      "spotify_id": "3iWujTdDJSoD5szrWFGaRF",
+      "type": "track",
+      "title": "When It Happens, It Moves All by Itself",
+      "artists": [
+        "Telefon Tel Aviv"
+      ],
+      "artist_ids": [
+        "53N4oJpWtmnB0KGLLserGC"
+      ],
+      "album": "Map of What Is Effortless",
+      "album_id": "5oEO0KQX3G5uPNT03OuRvG",
+      "album_release_date": "2004",
+      "duration_ms": 208013,
+      "isrc": "USA330304201",
+      "spotify_url": "https://open.spotify.com/track/3iWujTdDJSoD5szrWFGaRF",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733ed2040062461c6574ead4e9",
+        "https://i.scdn.co/image/ab67616d00001e023ed2040062461c6574ead4e9",
+        "https://i.scdn.co/image/ab67616d000048513ed2040062461c6574ead4e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 32,
+      "spotify_id": "3dzW0SoVNyJTWWJimX8stj",
+      "type": "track",
+      "title": "She's Not There",
+      "artists": [
+        "The Zombies"
+      ],
+      "artist_ids": [
+        "2jgPkn6LuUazBoBk6vvjh5"
+      ],
+      "album": "Begin Here",
+      "album_id": "1vWVHhniWzqyNC0UzDDGs4",
+      "album_release_date": "1965-03-01",
+      "duration_ms": 145293,
+      "isrc": "GBCBS6432190",
+      "spotify_url": "https://open.spotify.com/track/3dzW0SoVNyJTWWJimX8stj",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273b7fbb999ab997e52cecd01f2",
+        "https://i.scdn.co/image/ab67616d00001e02b7fbb999ab997e52cecd01f2",
+        "https://i.scdn.co/image/ab67616d00004851b7fbb999ab997e52cecd01f2"
+      ],
+      "local": false
+    }
+  ]
+}

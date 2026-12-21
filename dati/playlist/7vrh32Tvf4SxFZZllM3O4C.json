@@ -1,0 +1,193 @@
+{
+  "spotify_id": "7vrh32Tvf4SxFZZllM3O4C",
+  "name": "Musicabbona - 7 x 7 - 2026 - 17",
+  "description": "A cura di Marcello Tamà ",
+  "spotify_url": "https://open.spotify.com/playlist/7vrh32Tvf4SxFZZllM3O4C",
+  "snapshot_id": "AAAABYJ+6sbjE3AmAYTcv3V96oMax/hw",
+  "detected_at": "2026-12-18T00:37:33+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "dream pop",
+    "rock",
+    "alternative rock",
+    "ambient",
+    "british",
+    "crossover prog"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0f0KfvolCH9i0NQhJBfWxr",
+      "type": "track",
+      "title": "A Dying Garden",
+      "artists": [
+        "Buchholz"
+      ],
+      "artist_ids": [
+        "311sQsgxOlw3jclNFzAKXw"
+      ],
+      "album": "A Dying Garden",
+      "album_id": "2FkA3mBkdBDpMZsgyOsUlL",
+      "album_release_date": "2025-12-12",
+      "duration_ms": 191500,
+      "isrc": "QT6F62585204",
+      "spotify_url": "https://open.spotify.com/track/0f0KfvolCH9i0NQhJBfWxr",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f11fce048fca717902521150",
+        "https://i.scdn.co/image/ab67616d00001e02f11fce048fca717902521150",
+        "https://i.scdn.co/image/ab67616d00004851f11fce048fca717902521150"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "0w6WTgomLXrwfgKTKahJ3G",
+      "type": "track",
+      "title": "Don't Lose Tonight",
+      "artists": [
+        "Synthetic Mushdrum"
+      ],
+      "artist_ids": [
+        "3m95NGkpwXE1w84g7dd7By"
+      ],
+      "album": "Don't Lose Tonight",
+      "album_id": "4Q9pOJ9cuUaf5wGfNTk7Et",
+      "album_release_date": "2025-12-31",
+      "duration_ms": 187338,
+      "isrc": "CAHQJ2613433",
+      "spotify_url": "https://open.spotify.com/track/0w6WTgomLXrwfgKTKahJ3G",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27322cb49f3edfb518ab1d8b8ca",
+        "https://i.scdn.co/image/ab67616d00001e0222cb49f3edfb518ab1d8b8ca",
+        "https://i.scdn.co/image/ab67616d0000485122cb49f3edfb518ab1d8b8ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "0rDm7wkE5GqbGNmbng51E3",
+      "type": "track",
+      "title": "Trapped for Applause",
+      "artists": [
+        "Unknown Vagabond"
+      ],
+      "artist_ids": [
+        "7kLxeqtT7ynmFOfvMM72Tc"
+      ],
+      "album": "Trapped for Applause",
+      "album_id": "0xcVZu9DVZEhypizYDJYgu",
+      "album_release_date": "2025-03-07",
+      "duration_ms": 222285,
+      "isrc": "TCAJG2597980",
+      "spotify_url": "https://open.spotify.com/track/0rDm7wkE5GqbGNmbng51E3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273969c15cd354b345dd643d5e9",
+        "https://i.scdn.co/image/ab67616d00001e02969c15cd354b345dd643d5e9",
+        "https://i.scdn.co/image/ab67616d00004851969c15cd354b345dd643d5e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "3rCB3XoAiEhZytmcDqdan7",
+      "type": "track",
+      "title": "It's Too Late",
+      "artists": [
+        "Waves_On_Waves",
+        "Crimewave",
+        "Waves On Waves After Dark"
+      ],
+      "artist_ids": [
+        "4l1KlqrM9fywoEDVKKiR9u",
+        "3Shc59fDGVjTyCRldcR7o1",
+        "5Ebrelozp2AbkgVvq2xwfm"
+      ],
+      "album": "Halloween Summer",
+      "album_id": "4aHuPRdm5uWgTRGiuNCTaI",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 249607,
+      "isrc": "US7VG2525181",
+      "spotify_url": "https://open.spotify.com/track/3rCB3XoAiEhZytmcDqdan7",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4616c83f9a66b18c229628b",
+        "https://i.scdn.co/image/ab67616d00001e02f4616c83f9a66b18c229628b",
+        "https://i.scdn.co/image/ab67616d00004851f4616c83f9a66b18c229628b"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "30uvCVEYqgktyLfDcI76Hx",
+      "type": "track",
+      "title": "Doused",
+      "artists": [
+        "DIIV"
+      ],
+      "artist_ids": [
+        "4OrizGCKhOrW6iDDJHN9xd"
+      ],
+      "album": "Oshin",
+      "album_id": "1OgEi1Ss26Aq9S5sK848fh",
+      "album_release_date": "2012-06-26",
+      "duration_ms": 222973,
+      "isrc": "US8YA1200154",
+      "spotify_url": "https://open.spotify.com/track/30uvCVEYqgktyLfDcI76Hx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273f4f20ea3da1968d5bf48d362",
+        "https://i.scdn.co/image/ab67616d00001e02f4f20ea3da1968d5bf48d362",
+        "https://i.scdn.co/image/ab67616d00004851f4f20ea3da1968d5bf48d362"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "0mZIRxmun8Lg6Ec9NpPAmm",
+      "type": "track",
+      "title": "In Exile",
+      "artists": [
+        "The Pineapple Thief"
+      ],
+      "artist_ids": [
+        "4lrBMUSk8PiNnCEZfsmPAk"
+      ],
+      "album": "Your Wilderness",
+      "album_id": "7jjzqewWL5T2lj8hU2Z4bG",
+      "album_release_date": "2016-08-12",
+      "duration_ms": 310209,
+      "isrc": "GBCQV1600292",
+      "spotify_url": "https://open.spotify.com/track/0mZIRxmun8Lg6Ec9NpPAmm",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e3cb068e23cab4a0bfbd9672",
+        "https://i.scdn.co/image/ab67616d00001e02e3cb068e23cab4a0bfbd9672",
+        "https://i.scdn.co/image/ab67616d00004851e3cb068e23cab4a0bfbd9672"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "2BndJYJQ17UcEeUFJP5JmY",
+      "type": "track",
+      "title": "Paradise Circus",
+      "artists": [
+        "Massive Attack",
+        "Hope Sandoval"
+      ],
+      "artist_ids": [
+        "6FXMGgJwohJLUSr5nVlf9X",
+        "7zS53Xa6sVgfoh00kckgyV"
+      ],
+      "album": "Heligoland",
+      "album_id": "1F8y2bg9V9nRoy8zuxo3Jt",
+      "album_release_date": "2010-02-08",
+      "duration_ms": 297774,
+      "isrc": "GBAAA0900963",
+      "spotify_url": "https://open.spotify.com/track/2BndJYJQ17UcEeUFJP5JmY",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273852aaa233e122f1dbfefcf00",
+        "https://i.scdn.co/image/ab67616d00001e02852aaa233e122f1dbfefcf00",
+        "https://i.scdn.co/image/ab67616d00004851852aaa233e122f1dbfefcf00"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "spotify_id": "2Mq65ssT0vyEAkeogHGHiu",
+  "name": "Musicabbona - 7 x 7 - 2026 - 46*",
+  "description": "A cura di Piero Lamancusa ",
+  "spotify_url": "https://open.spotify.com/playlist/2Mq65ssT0vyEAkeogHGHiu",
+  "snapshot_id": "AAAADV/Xa/Jm6aHelajIMX0pY+8B3H4i",
+  "detected_at": "2026-12-18T00:41:19+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "_edit",
+    "alternative country",
+    "americana",
+    "dream pop",
+    "german audiobook reader",
+    "indie folk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "0lowUnUWxPKl5993Vsn3P8",
+      "type": "track",
+      "title": "Sirena",
+      "artists": [
+        "Dirty Three"
+      ],
+      "artist_ids": [
+        "1QUsHFoDqNsC0W9AlNyHWF"
+      ],
+      "album": "Ocean Songs",
+      "album_id": "0GXYWSqP08PvNNlc47sNPi",
+      "album_release_date": "1998-01-01",
+      "duration_ms": 245706,
+      "isrc": "GBBRP0503001",
+      "spotify_url": "https://open.spotify.com/track/0lowUnUWxPKl5993Vsn3P8",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27390ec3eeb143831a7a8f0885a",
+        "https://i.scdn.co/image/ab67616d00001e0290ec3eeb143831a7a8f0885a",
+        "https://i.scdn.co/image/ab67616d0000485190ec3eeb143831a7a8f0885a"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7DzVZvLPwTPdpEayXEY3mi",
+      "type": "track",
+      "title": "Il tempo degli animali",
+      "artists": [
+        "Roberta Barabino"
+      ],
+      "artist_ids": [
+        "6PVYaCaLw2tvRIeMCestxz"
+      ],
+      "album": "Il tempo degli animali",
+      "album_id": "6bf2Q4J6XU6SIJ2AggWFO0",
+      "album_release_date": "2019-11-08",
+      "duration_ms": 248277,
+      "isrc": "QMBZ91947049",
+      "spotify_url": "https://open.spotify.com/track/7DzVZvLPwTPdpEayXEY3mi",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357ed927d85ef6fb01bff7727",
+        "https://i.scdn.co/image/ab67616d00001e0257ed927d85ef6fb01bff7727",
+        "https://i.scdn.co/image/ab67616d0000485157ed927d85ef6fb01bff7727"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "27e7f66kyBQXCgNUpsuvNI",
+      "type": "track",
+      "title": "Bancali",
+      "artists": [
+        "LOSTATOBRADO"
+      ],
+      "artist_ids": [
+        "1cjyqn3HH1nEQek59voPQc"
+      ],
+      "album": "Canzoni contro la ragione",
+      "album_id": "4c0GiEXZ8KhSW4XGE23uqe",
+      "album_release_date": "2024-05-18",
+      "duration_ms": 373721,
+      "isrc": "TCAJP2544885",
+      "spotify_url": "https://open.spotify.com/track/27e7f66kyBQXCgNUpsuvNI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2730dccb4dbd6256a36a566cd9a",
+        "https://i.scdn.co/image/ab67616d00001e020dccb4dbd6256a36a566cd9a",
+        "https://i.scdn.co/image/ab67616d000048510dccb4dbd6256a36a566cd9a"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1xulVUlt4ip3iu2EjrV4ZT",
+      "type": "track",
+      "title": "The Book of Love",
+      "artists": [
+        "The Magnetic Fields"
+      ],
+      "artist_ids": [
+        "6RWjTQqILL7a1tQ0VapyLK"
+      ],
+      "album": "69 Love Songs",
+      "album_id": "0K5FvRzJl6iTKikI9tMdAB",
+      "album_release_date": "1999-09-14",
+      "duration_ms": 162413,
+      "isrc": "USMRG0345079",
+      "spotify_url": "https://open.spotify.com/track/1xulVUlt4ip3iu2EjrV4ZT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273206de07d4ccc1b14fbcb45df",
+        "https://i.scdn.co/image/ab67616d00001e02206de07d4ccc1b14fbcb45df",
+        "https://i.scdn.co/image/ab67616d00004851206de07d4ccc1b14fbcb45df"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "694f7CiXg4Bx5t0AUnLx58",
+      "type": "track",
+      "title": "Mi Scusi",
+      "artists": [
+        "Teho Teardo",
+        "Blixa Bargeld"
+      ],
+      "artist_ids": [
+        "3Amq9Iu3n8FEwaDq0sV5BL",
+        "0ecGioDyIR2QiyujHeiwHw"
+      ],
+      "album": "Still Smiling",
+      "album_id": "7k0WGXPrNROKbejJ2Zhq90",
+      "album_release_date": "2013-04-29",
+      "duration_ms": 237280,
+      "isrc": "IT0501330401",
+      "spotify_url": "https://open.spotify.com/track/694f7CiXg4Bx5t0AUnLx58",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732aa9403471a1cb0e664a80e3",
+        "https://i.scdn.co/image/ab67616d00001e022aa9403471a1cb0e664a80e3",
+        "https://i.scdn.co/image/ab67616d000048512aa9403471a1cb0e664a80e3"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "3NyAqT53tOGoSvJjkGAtAp",
+      "type": "track",
+      "title": "Close Your Eyes",
+      "artists": [
+        "Micah P. Hinson"
+      ],
+      "artist_ids": [
+        "6M5FR3JkFFVDkgwtO6Vtz6"
+      ],
+      "album": "Micah P. Hinson and the Gospel of Progress",
+      "album_id": "2OvXZbnYmDzI3xy8VOYI0w",
+      "album_release_date": "2014-11-03",
+      "duration_ms": 187988,
+      "isrc": "FR59Y1400024",
+      "spotify_url": "https://open.spotify.com/track/3NyAqT53tOGoSvJjkGAtAp",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2734c742b803922e0987ff7c123",
+        "https://i.scdn.co/image/ab67616d00001e024c742b803922e0987ff7c123",
+        "https://i.scdn.co/image/ab67616d000048514c742b803922e0987ff7c123"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "6Reh8naJ6D7YUz7uDtsgbI",
+      "type": "track",
+      "title": "La canzone della neve",
+      "artists": [
+        "I Camillas"
+      ],
+      "artist_ids": [
+        "2qRou3tRPqy2p59UBDkQVC"
+      ],
+      "album": "Le politiche del prato",
+      "album_id": "2a82idsKFfuszE8XbLJjmn",
+      "album_release_date": "2013-08-05",
+      "duration_ms": 201720,
+      "isrc": "IT75Z1300108",
+      "spotify_url": "https://open.spotify.com/track/6Reh8naJ6D7YUz7uDtsgbI",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273ce1541717214744c22fcacd0",
+        "https://i.scdn.co/image/ab67616d00001e02ce1541717214744c22fcacd0",
+        "https://i.scdn.co/image/ab67616d00004851ce1541717214744c22fcacd0"
+      ],
+      "local": false
+    }
+  ]
+}

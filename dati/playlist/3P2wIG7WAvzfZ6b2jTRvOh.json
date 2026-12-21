@@ -1,0 +1,511 @@
+{
+  "spotify_id": "3P2wIG7WAvzfZ6b2jTRvOh",
+  "name": "Musicabbona 39 - Cover 03",
+  "description": "Playlist collettiva di cover",
+  "spotify_url": "https://open.spotify.com/playlist/3P2wIG7WAvzfZ6b2jTRvOh",
+  "snapshot_id": "AAAAIdGRTxf0mtCu9KMbh0f7swGD5zI8",
+  "detected_at": "2026-12-18T00:25:27+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "alternative rock",
+    "indie rock",
+    "rock",
+    "jazz",
+    "singer-songwriter",
+    "ambient"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "6IVRkthdux8MywUbwRO4Bx",
+      "type": "track",
+      "title": "New Age",
+      "artists": [
+        "Tori Amos"
+      ],
+      "artist_ids": [
+        "1KsASRNugxU85T0u6zSg32"
+      ],
+      "album": "Strange Little Girls",
+      "album_id": "6VVyHpknRsMb0tU6VmTL9S",
+      "album_release_date": "2001-09-17",
+      "duration_ms": 276960,
+      "isrc": "USAT20105490",
+      "spotify_url": "https://open.spotify.com/track/6IVRkthdux8MywUbwRO4Bx",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2737ec772c8102fddc69d64a521",
+        "https://i.scdn.co/image/ab67616d00001e027ec772c8102fddc69d64a521",
+        "https://i.scdn.co/image/ab67616d000048517ec772c8102fddc69d64a521"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "5zwVxqYQp24DwbiwMNi1q3",
+      "type": "track",
+      "title": "Love Is Blindness",
+      "artists": [
+        "The Damn Truth"
+      ],
+      "artist_ids": [
+        "3aEHKmYKru5l6OkG9IOIPb"
+      ],
+      "album": "Love Is Blindness",
+      "album_id": "0FhRJTBHFph9RTqwuOfE2T",
+      "album_release_date": "2016-12-30",
+      "duration_ms": 192615,
+      "isrc": "CAAF11600916",
+      "spotify_url": "https://open.spotify.com/track/5zwVxqYQp24DwbiwMNi1q3",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2733b7d473a6f14b7695bea68ca",
+        "https://i.scdn.co/image/ab67616d00001e023b7d473a6f14b7695bea68ca",
+        "https://i.scdn.co/image/ab67616d000048513b7d473a6f14b7695bea68ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "26uVYNtKahTAcZMDWiuBnt",
+      "type": "track",
+      "title": "Song To The Siren - Remastered",
+      "artists": [
+        "This Mortal Coil"
+      ],
+      "artist_ids": [
+        "5OK8j1JnhoBlivN32G7yOO"
+      ],
+      "album": "It'll End In Tears (Remastered)",
+      "album_id": "5gMiiXVgUFVUIHKXC57a0j",
+      "album_release_date": "1984-10-01",
+      "duration_ms": 211093,
+      "isrc": "GBAFL1000001",
+      "spotify_url": "https://open.spotify.com/track/26uVYNtKahTAcZMDWiuBnt",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273201a9af6d3296d20a205adb5",
+        "https://i.scdn.co/image/ab67616d00001e02201a9af6d3296d20a205adb5",
+        "https://i.scdn.co/image/ab67616d00004851201a9af6d3296d20a205adb5"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "1MLvc7jAgCTIqVbI2Hr2uE",
+      "type": "track",
+      "title": "Between The Bars",
+      "artists": [
+        "Madeleine Peyroux"
+      ],
+      "artist_ids": [
+        "7nXyULtoL8k7wP9l6kg8Ef"
+      ],
+      "album": "Careless Love",
+      "album_id": "4Kev9VMY5Ypfo19jRqK6bW",
+      "album_release_date": "2004-09-14",
+      "duration_ms": 224973,
+      "isrc": "USRO20419205",
+      "spotify_url": "https://open.spotify.com/track/1MLvc7jAgCTIqVbI2Hr2uE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0f5bb9695225a5c88db29bd",
+        "https://i.scdn.co/image/ab67616d00001e02d0f5bb9695225a5c88db29bd",
+        "https://i.scdn.co/image/ab67616d00004851d0f5bb9695225a5c88db29bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "1jgOG5JVWgt0KRnMntHgob",
+      "type": "track",
+      "title": "This Charming Man",
+      "artists": [
+        "Braid"
+      ],
+      "artist_ids": [
+        "36gdsrHzKZ0Wyb3uH7ZbEv"
+      ],
+      "album": "Movie Music Vol. 2",
+      "album_id": "3Xp3r9iFO4nYvmMngHNTY5",
+      "album_release_date": "2000-03-29",
+      "duration_ms": 142000,
+      "isrc": "US3R40000043",
+      "spotify_url": "https://open.spotify.com/track/1jgOG5JVWgt0KRnMntHgob",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273bacf650371ccb3e996a5e5c2",
+        "https://i.scdn.co/image/ab67616d00001e02bacf650371ccb3e996a5e5c2",
+        "https://i.scdn.co/image/ab67616d00004851bacf650371ccb3e996a5e5c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "4mBXB13NhpYnPqP7TepGsl",
+      "type": "track",
+      "title": "Lalena - 2000 Remaster",
+      "artists": [
+        "Deep Purple"
+      ],
+      "artist_ids": [
+        "568ZhdwyaiCyOGJRtNYhWf"
+      ],
+      "album": "Deep Purple",
+      "album_id": "4vjBkjJeJByK2swq4DnuPc",
+      "album_release_date": "1969-06-21",
+      "duration_ms": 305773,
+      "isrc": "GBDXG0600093",
+      "spotify_url": "https://open.spotify.com/track/4mBXB13NhpYnPqP7TepGsl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27325e7fd2f54f8c1965a9d17ca",
+        "https://i.scdn.co/image/ab67616d00001e0225e7fd2f54f8c1965a9d17ca",
+        "https://i.scdn.co/image/ab67616d0000485125e7fd2f54f8c1965a9d17ca"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "4K2J9xJBxPrktZy9V6uNq6",
+      "type": "track",
+      "title": "Lella...e poi",
+      "artists": [
+        "Piotta"
+      ],
+      "artist_ids": [
+        "1BOlQSV8XJgH0adrCt1wUx"
+      ],
+      "album": "Lella...e poi",
+      "album_id": "3zZsH0hkYtEJGU5BfHXyuy",
+      "album_release_date": "2021-10-27",
+      "duration_ms": 210999,
+      "isrc": "ITJ792100075",
+      "spotify_url": "https://open.spotify.com/track/4K2J9xJBxPrktZy9V6uNq6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273546f3ffce808a6a1267a03cf",
+        "https://i.scdn.co/image/ab67616d00001e02546f3ffce808a6a1267a03cf",
+        "https://i.scdn.co/image/ab67616d00004851546f3ffce808a6a1267a03cf"
+      ],
+      "local": false
+    },
+    {
+      "position": 8,
+      "spotify_id": "3sxEQ6M7e8HUzDYlBmDmTE",
+      "type": "track",
+      "title": "Maria maddalena",
+      "artists": [
+        "Colapesce"
+      ],
+      "artist_ids": [
+        "2KX2VLr3Eu6sn6EtxzCtvf"
+      ],
+      "album": "Un meraviglioso declino (Deluxe Edition)",
+      "album_id": "4HH18eZsouxeMrrwieUo0l",
+      "album_release_date": "2013-02-26",
+      "duration_ms": 252120,
+      "isrc": "IT0501332214",
+      "spotify_url": "https://open.spotify.com/track/3sxEQ6M7e8HUzDYlBmDmTE",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d00001e021665d1315f6cf693575e6720",
+        "https://i.scdn.co/image/ab67616d000048511665d1315f6cf693575e6720"
+      ],
+      "local": false
+    },
+    {
+      "position": 9,
+      "spotify_id": "1jbtE3dx6ffyDBUFW2TUJC",
+      "type": "track",
+      "title": "Una Giornata Uggiosa",
+      "artists": [
+        "Bandabardò"
+      ],
+      "artist_ids": [
+        "4IkkOpPLhBmRXfJH1b6m1H"
+      ],
+      "album": "Iniziali Bi-Bi",
+      "album_id": "1W6WvA1ILcQ5VKt2FigQ81",
+      "album_release_date": "1998-03-30",
+      "duration_ms": 195573,
+      "isrc": "ITB009800016",
+      "spotify_url": "https://open.spotify.com/track/1jbtE3dx6ffyDBUFW2TUJC",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a490b27cfb86d24284b5fcfe",
+        "https://i.scdn.co/image/ab67616d00001e02a490b27cfb86d24284b5fcfe",
+        "https://i.scdn.co/image/ab67616d00004851a490b27cfb86d24284b5fcfe"
+      ],
+      "local": false
+    },
+    {
+      "position": 10,
+      "spotify_id": "55MLSpjyoB7nLkmCWnXeFu",
+      "type": "track",
+      "title": "A Day in the Life",
+      "artists": [
+        "Milton Nascimento",
+        "Esperanza Spalding"
+      ],
+      "artist_ids": [
+        "3Bnq7jiU506HcPjRgQ43TM",
+        "5bepW5vcdRzheNc0F8lHJ5"
+      ],
+      "album": "Milton + esperanza",
+      "album_id": "7onHVEI6h5EaPeHdKK270M",
+      "album_release_date": "2024-08-09",
+      "duration_ms": 276906,
+      "isrc": "USC4R2442819",
+      "spotify_url": "https://open.spotify.com/track/55MLSpjyoB7nLkmCWnXeFu",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273571519a7bf75167856c05e0a",
+        "https://i.scdn.co/image/ab67616d00001e02571519a7bf75167856c05e0a",
+        "https://i.scdn.co/image/ab67616d00004851571519a7bf75167856c05e0a"
+      ],
+      "local": false
+    },
+    {
+      "position": 11,
+      "spotify_id": "6kKTnMntUgG2qY8O8ioUWT",
+      "type": "track",
+      "title": "Superstition",
+      "artists": [
+        "Bernard \"Pretty\" Purdie",
+        "MC Revolution"
+      ],
+      "artist_ids": [
+        "0v0wFiHWFaKEEAwlDtDiRT",
+        "1lx0oQDO5CJdtrP0mxIzQP"
+      ],
+      "album": "Superstition",
+      "album_id": "3wjVC1Bs7vhUbfAPrDvb2X",
+      "album_release_date": "2025-08-15",
+      "duration_ms": 317904,
+      "isrc": "QZLBT8825000",
+      "spotify_url": "https://open.spotify.com/track/6kKTnMntUgG2qY8O8ioUWT",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2731bed12de797df99a68ea87c4",
+        "https://i.scdn.co/image/ab67616d00001e021bed12de797df99a68ea87c4",
+        "https://i.scdn.co/image/ab67616d000048511bed12de797df99a68ea87c4"
+      ],
+      "local": false
+    },
+    {
+      "position": 12,
+      "spotify_id": "4VcsIlBukvac0TlM3KuGcv",
+      "type": "track",
+      "title": "If Only Tonight We Could Sleep - Live",
+      "artists": [
+        "Deftones"
+      ],
+      "artist_ids": [
+        "6Ghvu1VvMGScGpOUJBAHNH"
+      ],
+      "album": "Covers",
+      "album_id": "7rLUzHOq0d0mRGGEIqKfli",
+      "album_release_date": "2011-04-16",
+      "duration_ms": 305773,
+      "isrc": "USMV20500174",
+      "spotify_url": "https://open.spotify.com/track/4VcsIlBukvac0TlM3KuGcv",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d00001e0258df6181041c38412db1b253",
+        "https://i.scdn.co/image/ab67616d0000485158df6181041c38412db1b253"
+      ],
+      "local": false
+    },
+    {
+      "position": 13,
+      "spotify_id": "6dDxgfvM8pJm7AzmLZB1nN",
+      "type": "track",
+      "title": "Such Great Heights",
+      "artists": [
+        "Iron & Wine"
+      ],
+      "artist_ids": [
+        "4M5nCE77Qaxayuhp3fVn4V"
+      ],
+      "album": "Around the Well",
+      "album_id": "5tOzXq44rU4yCCVY94f6m7",
+      "album_release_date": "2009-05-19",
+      "duration_ms": 251280,
+      "isrc": "USSUB0400034",
+      "spotify_url": "https://open.spotify.com/track/6dDxgfvM8pJm7AzmLZB1nN",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d1bda10582c382a04e3e6140",
+        "https://i.scdn.co/image/ab67616d00001e02d1bda10582c382a04e3e6140",
+        "https://i.scdn.co/image/ab67616d00004851d1bda10582c382a04e3e6140"
+      ],
+      "local": false
+    },
+    {
+      "position": 14,
+      "spotify_id": "5Ext9ObPEi7wIcv5AiQWJy",
+      "type": "track",
+      "title": "Superstar",
+      "artists": [
+        "Sonic Youth"
+      ],
+      "artist_ids": [
+        "5UqTO8smerMvxHYA5xsXb6"
+      ],
+      "album": "If I Were A Carpenter",
+      "album_id": "2jzoM56c7kGgQKqFT7Ymu6",
+      "album_release_date": "1994-01-01",
+      "duration_ms": 246000,
+      "isrc": "USAM19400323",
+      "spotify_url": "https://open.spotify.com/track/5Ext9ObPEi7wIcv5AiQWJy",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27358e762253dde898c519396bd",
+        "https://i.scdn.co/image/ab67616d00001e0258e762253dde898c519396bd",
+        "https://i.scdn.co/image/ab67616d0000485158e762253dde898c519396bd"
+      ],
+      "local": false
+    },
+    {
+      "position": 15,
+      "spotify_id": "5eReKc1D8ZQAg9kzQeHRdH",
+      "type": "track",
+      "title": "One",
+      "artists": [
+        "Johnny Cash"
+      ],
+      "artist_ids": [
+        "6kACVPfCOnqzgfEF5ryl0x"
+      ],
+      "album": "American III: Solitary Man",
+      "album_id": "2zCyI9fuV5JrQzrO3kMwbw",
+      "album_release_date": "2000-01-01",
+      "duration_ms": 231866,
+      "isrc": "USSM10014901",
+      "spotify_url": "https://open.spotify.com/track/5eReKc1D8ZQAg9kzQeHRdH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c26357620e211089bf6b45e9",
+        "https://i.scdn.co/image/ab67616d00001e02c26357620e211089bf6b45e9",
+        "https://i.scdn.co/image/ab67616d00004851c26357620e211089bf6b45e9"
+      ],
+      "local": false
+    },
+    {
+      "position": 16,
+      "spotify_id": "1L8L3B8BY9SzcJUC8TCSi4",
+      "type": "track",
+      "title": "Friday I'm In Love",
+      "artists": [
+        "Yo La Tengo"
+      ],
+      "artist_ids": [
+        "5hAhrnb0Ch4ODwWu4tsbpi"
+      ],
+      "album": "Stuff Like That There",
+      "album_id": "00vIbcUe4eGeNezbmT3525",
+      "album_release_date": "2015-08-28",
+      "duration_ms": 191333,
+      "isrc": "USMTD1506537",
+      "spotify_url": "https://open.spotify.com/track/1L8L3B8BY9SzcJUC8TCSi4",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2732aaf7697e242c64194c39b45",
+        "https://i.scdn.co/image/ab67616d00001e022aaf7697e242c64194c39b45",
+        "https://i.scdn.co/image/ab67616d000048512aaf7697e242c64194c39b45"
+      ],
+      "local": false
+    },
+    {
+      "position": 17,
+      "spotify_id": "3FYnFqxfRBeAHdBRExnaUZ",
+      "type": "track",
+      "title": "Love Will Tear Us Apart",
+      "artists": [
+        "PJ Harvey",
+        "Tim Phillips"
+      ],
+      "artist_ids": [
+        "12VaqyEhgwDRuFfEqbnrpz",
+        "0prMdgdyCmPmrmPQ5Sgf5h"
+      ],
+      "album": "Bad Sisters (Season 2) [Original Series Soundtrack]",
+      "album_id": "0s3OVD9QWfP6cEdG1K5FGj",
+      "album_release_date": "2024-11-15",
+      "duration_ms": 181146,
+      "isrc": "USHR12449288",
+      "spotify_url": "https://open.spotify.com/track/3FYnFqxfRBeAHdBRExnaUZ",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273a8617c2dcc84bf2c1c88e29f",
+        "https://i.scdn.co/image/ab67616d00001e02a8617c2dcc84bf2c1c88e29f",
+        "https://i.scdn.co/image/ab67616d00004851a8617c2dcc84bf2c1c88e29f"
+      ],
+      "local": false
+    },
+    {
+      "position": 18,
+      "spotify_id": "31dJkwjJK9j58JJFvCNf7F",
+      "type": "track",
+      "title": "My Best",
+      "artists": [
+        "I'm Not a Blonde"
+      ],
+      "artist_ids": [
+        "2kYPuOngkMzjFdCl4dz8EO"
+      ],
+      "album": "This Is Light",
+      "album_id": "1g44ALuuqYy6tcd97asOAt",
+      "album_release_date": "2022-04-08",
+      "duration_ms": 218146,
+      "isrc": "ITK252110073",
+      "spotify_url": "https://open.spotify.com/track/31dJkwjJK9j58JJFvCNf7F",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27371ec2ee5a840e4c918b901fa",
+        "https://i.scdn.co/image/ab67616d00001e0271ec2ee5a840e4c918b901fa",
+        "https://i.scdn.co/image/ab67616d0000485171ec2ee5a840e4c918b901fa"
+      ],
+      "local": false
+    },
+    {
+      "position": 19,
+      "spotify_id": "6gOH3CGREtg2wx3w0ho2An",
+      "type": "track",
+      "title": "Dig Me Out",
+      "artists": [
+        "Sleater-Kinney",
+        "St. Vincent"
+      ],
+      "artist_ids": [
+        "4wLIbcoqmqI4WZHDiBxeCB",
+        "7bcbShaqKdcyjnmv4Ix8j6"
+      ],
+      "album": "Dig Me In: A Dig Me Out Covers Album",
+      "album_id": "7g6zCBTZtUAuYF9EwfyUa6",
+      "album_release_date": "2022-10-21",
+      "duration_ms": 139924,
+      "isrc": "QM24S2204926",
+      "spotify_url": "https://open.spotify.com/track/6gOH3CGREtg2wx3w0ho2An",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27321bf04d9a52810e5bc3e9879",
+        "https://i.scdn.co/image/ab67616d00001e0221bf04d9a52810e5bc3e9879",
+        "https://i.scdn.co/image/ab67616d0000485121bf04d9a52810e5bc3e9879"
+      ],
+      "local": false
+    },
+    {
+      "position": 20,
+      "spotify_id": "4m1cUjNq5ptDQ5TN9ce9QH",
+      "type": "track",
+      "title": "Lucy in the Sky with Diamonds (feat. Miley Cyrus & Moby)",
+      "artists": [
+        "The Flaming Lips",
+        "Miley Cyrus",
+        "Moby"
+      ],
+      "artist_ids": [
+        "16eRpMNXSQ15wuJoeqguaB",
+        "5YGY8feqx7naU7z4HrwZM6",
+        "3OsRAKCvk37zwYcnzRf5XF"
+      ],
+      "album": "Lucy in the Sky with Diamonds (feat. Miley Cyrus & Moby)",
+      "album_id": "7JKxfJi18vjQnHswDEAdiQ",
+      "album_release_date": "2014-06-10",
+      "duration_ms": 347518,
+      "isrc": "USWB11401340",
+      "spotify_url": "https://open.spotify.com/track/4m1cUjNq5ptDQ5TN9ce9QH",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27337c7c51316d4299811f80dd2",
+        "https://i.scdn.co/image/ab67616d00001e0237c7c51316d4299811f80dd2",
+        "https://i.scdn.co/image/ab67616d0000485137c7c51316d4299811f80dd2"
+      ],
+      "local": false
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "spotify_id": "7vTkuqXAztxns5zxu9VjOZ",
+  "name": "Musicabbona - 7 x 7 - 2025/10/03",
+  "description": "A cura di Enzo Bilardo",
+  "spotify_url": "https://open.spotify.com/playlist/7vTkuqXAztxns5zxu9VjOZ",
+  "snapshot_id": "AAAAGFBUSNRYhRWToB9e99Gcgtr3YyQs",
+  "detected_at": "2026-12-18T01:21:29+00:00",
+  "type": "inizializzata",
+  "genres": [
+    "hip hop",
+    "electronic",
+    "experimental",
+    "neo soul",
+    "alternative r&b",
+    "art punk"
+  ],
+  "tracks": [
+    {
+      "position": 1,
+      "spotify_id": "3Kaz5zxrLDk7MbJHoaY4pU",
+      "type": "track",
+      "title": "New Music",
+      "artists": [
+        "Totorro"
+      ],
+      "artist_ids": [
+        "470SGea4tIbGLTpKcYJfLx"
+      ],
+      "album": "Sofa So Good",
+      "album_id": "1f3O1xiCsDhdHQlXnyDl7g",
+      "album_release_date": "2025-10-03",
+      "duration_ms": 255800,
+      "isrc": "FR9W12539190",
+      "spotify_url": "https://open.spotify.com/track/3Kaz5zxrLDk7MbJHoaY4pU",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273d0993d5ed4e42a5d70e8b27f",
+        "https://i.scdn.co/image/ab67616d00001e02d0993d5ed4e42a5d70e8b27f",
+        "https://i.scdn.co/image/ab67616d00004851d0993d5ed4e42a5d70e8b27f"
+      ],
+      "local": false
+    },
+    {
+      "position": 2,
+      "spotify_id": "7pkJXIB1N46IQVBKg7j8Tc",
+      "type": "track",
+      "title": "Saturation Diver",
+      "artists": [
+        "La Dispute"
+      ],
+      "artist_ids": [
+        "7lQKE6HaKQcCsgLRMhsh5W"
+      ],
+      "album": "No One Was Driving The Car",
+      "album_id": "5OUlsu7mgYMtKykXbbwvnN",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 217447,
+      "isrc": "USEP42516011",
+      "spotify_url": "https://open.spotify.com/track/7pkJXIB1N46IQVBKg7j8Tc",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27357e7a35fd8ee296bab809faa",
+        "https://i.scdn.co/image/ab67616d00001e0257e7a35fd8ee296bab809faa",
+        "https://i.scdn.co/image/ab67616d0000485157e7a35fd8ee296bab809faa"
+      ],
+      "local": false
+    },
+    {
+      "position": 3,
+      "spotify_id": "7HrXqBIvMg99q49IC0mLHl",
+      "type": "track",
+      "title": "Don't Leave Too Soon",
+      "artists": [
+        "Little Simz"
+      ],
+      "artist_ids": [
+        "6eXZu6O7nAUA5z6vLV8NKI"
+      ],
+      "album": "Don't Leave Too Soon (From the Netflix Film 'Steve')",
+      "album_id": "4VVroj6CaFvnbQ5fvTEmQj",
+      "album_release_date": "2025-09-12",
+      "duration_ms": 218011,
+      "isrc": "QZ8BZ2514062",
+      "spotify_url": "https://open.spotify.com/track/7HrXqBIvMg99q49IC0mLHl",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273fa365ad00af6ffa328acc01f",
+        "https://i.scdn.co/image/ab67616d00001e02fa365ad00af6ffa328acc01f",
+        "https://i.scdn.co/image/ab67616d00004851fa365ad00af6ffa328acc01f"
+      ],
+      "local": false
+    },
+    {
+      "position": 4,
+      "spotify_id": "6tsugFcFFJvz89znj7bNJK",
+      "type": "track",
+      "title": "Megaton",
+      "artists": [
+        "Sleaford Mods"
+      ],
+      "artist_ids": [
+        "0otAqZw8htTsGHfqR491Yh"
+      ],
+      "album": "Megaton",
+      "album_id": "25Ujl2GZlvbQkf23YeUyCN",
+      "album_release_date": "2025-09-16",
+      "duration_ms": 172190,
+      "isrc": "GBCVZ2500193",
+      "spotify_url": "https://open.spotify.com/track/6tsugFcFFJvz89znj7bNJK",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273c9da7c788c590aca4ab39f59",
+        "https://i.scdn.co/image/ab67616d00001e02c9da7c788c590aca4ab39f59",
+        "https://i.scdn.co/image/ab67616d00004851c9da7c788c590aca4ab39f59"
+      ],
+      "local": false
+    },
+    {
+      "position": 5,
+      "spotify_id": "6BwFx6H0TnPYzb2Tma4Kf2",
+      "type": "track",
+      "title": "Moon at Midnight",
+      "artists": [
+        "Apollo Brown"
+      ],
+      "artist_ids": [
+        "151BUVKmiB9rHDjIkgbeVE"
+      ],
+      "album": "Moon at Midnight",
+      "album_id": "2cqT2px4asY455stUNn1zY",
+      "album_release_date": "2025-09-25",
+      "duration_ms": 184006,
+      "isrc": "FR9Z62500660",
+      "spotify_url": "https://open.spotify.com/track/6BwFx6H0TnPYzb2Tma4Kf2",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b273e70a3fb1caef694692b083af",
+        "https://i.scdn.co/image/ab67616d00001e02e70a3fb1caef694692b083af",
+        "https://i.scdn.co/image/ab67616d00004851e70a3fb1caef694692b083af"
+      ],
+      "local": false
+    },
+    {
+      "position": 6,
+      "spotify_id": "6YU7Xlaz5ntxjnFJJNvXh6",
+      "type": "track",
+      "title": "Woman Of Faces",
+      "artists": [
+        "Celeste"
+      ],
+      "artist_ids": [
+        "49HlOY4gkHqsYG9GCuhkcc"
+      ],
+      "album": "Woman Of Faces",
+      "album_id": "4LjTxBjWubEIQbttwwdxUo",
+      "album_release_date": "2025-09-05",
+      "duration_ms": 290869,
+      "isrc": "GBUM72502294",
+      "spotify_url": "https://open.spotify.com/track/6YU7Xlaz5ntxjnFJJNvXh6",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b27350369d11387bb3d96bb687c2",
+        "https://i.scdn.co/image/ab67616d00001e0250369d11387bb3d96bb687c2",
+        "https://i.scdn.co/image/ab67616d0000485150369d11387bb3d96bb687c2"
+      ],
+      "local": false
+    },
+    {
+      "position": 7,
+      "spotify_id": "1vxJ42dTyTGL9yAk0QhhK1",
+      "type": "track",
+      "title": "The Chrome Reflects Our Image",
+      "artists": [
+        "Matmos"
+      ],
+      "artist_ids": [
+        "0xBkYJzwFzcIYev4fOkvk0"
+      ],
+      "album": "Metallic Life Review",
+      "album_id": "3BRvLi10lgG6J6ighV6tsR",
+      "album_release_date": "2025-06-20",
+      "duration_ms": 177000,
+      "isrc": "USTJ22563205",
+      "spotify_url": "https://open.spotify.com/track/1vxJ42dTyTGL9yAk0QhhK1",
+      "album_images_urls": [
+        "https://i.scdn.co/image/ab67616d0000b2739d81272a5849af0c07aba19d",
+        "https://i.scdn.co/image/ab67616d00001e029d81272a5849af0c07aba19d",
+        "https://i.scdn.co/image/ab67616d000048519d81272a5849af0c07aba19d"
+      ],
+      "local": false
+    }
+  ]
+}
