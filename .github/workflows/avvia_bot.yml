@@ -121,7 +121,7 @@ jobs:
         env:
           PYTHONUNBUFFERED: "1"
           MUSICABBONA_DATA_DIR: dati
-          ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
+          ARCHIVIO_JSON_PATH: ../musicabbona-web/src/data/archivio.json
           PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
         run: |
@@ -137,10 +137,10 @@ jobs:
           fi
 
       - name: Pubblica archivio.json aggiornato sul repo web
-        if: success() && github.event.inputs.modalita == 'aggiorna_archivio_web.py'
+        if: success()
         run: |
-          rm -f sito-web/src/data/archivio.json.bak
-          cd sito-web
+          rm -f ../musicabbona-web/src/data/archivio.json.bak
+          cd ../musicabbona-web
           if git diff --quiet -- src/data/archivio.json; then
             echo "Nessuna modifica in src/data/archivio.json, nessun commit necessario."
           else
