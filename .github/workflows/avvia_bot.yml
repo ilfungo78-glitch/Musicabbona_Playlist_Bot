@@ -138,18 +138,33 @@ jobs:
 
       - name: Pubblica archivio.json aggiornato sul repo web
         if: success()
+        env:
+          WEB_TOKEN: ${{ secrets.WEB_REPO_TOKEN }}
         run: |
-          rm -f ../musicabbona-web/src/data/archivio.json.bak
-          cd ../musicabbona-web
-          if git diff --quiet -- src/data/archivio.json; then
-            echo "Nessuna modifica in src/data/archivio.json, nessun commit necessario."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add src/data/archivio.json
-            git commit -m "Aggiorna archivio.json da Musicabbona Playlist Bot"
-            git push
+          set -e
+          rm -f sito-web/src/data/archivio.json.bak
+          if [ ! -f sito-web/src/data/archivio.json ]; then
+            echo "Nessun archivio.json generato, pubblicazione saltata."
+            exit 0
           fi
+
+          rm -rf /tmp/musicabbona-web
+          git clone --depth 1 --branch main "https://x-access-token:${WEB_TOKEN}@github.com/ilfungo78-glitch/Musicabbona_Web.git" /tmp/musicabbona-web
+
+          cp sito-web/src/data/archivio.json /tmp/musicabbona-web/src/data/archivio.json
+
+          cd /tmp/musicabbona-web
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add src/data/archivio.json
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica in src/data/archivio.json, nessun commit necessario."
+            exit 0
+          fi
+
+          git commit -m "Aggiorna archivio.json da Musicabbona Playlist Bot"
+          git push origin main
 
       - name: Salva cache dati sul branch cache-dati
         if: always()
