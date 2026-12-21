@@ -37,13 +37,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Scarica repository del sito web
-        uses: actions/checkout@v4
-        with:
-          repository: ilfungo78-glitch/Musicabbona_Web
-          token: ${{ secrets.WEB_REPO_TOKEN }}
-          path: ../musicabbona-web
-
       - name: Configura Python
         uses: actions/setup-python@v5
         with:
@@ -121,10 +114,11 @@ jobs:
         env:
           PYTHONUNBUFFERED: "1"
           MUSICABBONA_DATA_DIR: dati
-          ARCHIVIO_JSON_PATH: ../musicabbona-web/src/data/archivio.json
+          ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
           PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
         run: |
+          mkdir -p sito-web/src/data
           if [ -n "$NOME_PLAYLIST" ]; then
             echo "Avvio automatico con playlist: $NOME_PLAYLIST"
             if [ "${{ github.event.inputs.modalita }}" = "Moduli/Amazon/amazon_transfer_spotify_aggiornato.py" ]; then
