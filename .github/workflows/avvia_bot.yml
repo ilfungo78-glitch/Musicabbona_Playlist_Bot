@@ -109,7 +109,7 @@ jobs:
           [ -n "$AMAZON_STORAGE_STATE_JSON" ] && printf '%s' "$AMAZON_STORAGE_STATE_JSON" > Moduli/Amazon/amazon_storage_state.json
           echo "Byte scritti in amazon_storage_state.json: $(wc -c < Moduli/Amazon/amazon_storage_state.json 2>/dev/null || echo 0)"
 
-      - name: Esegui script scelto
+      - name: Prepara archivio.json e esegui script scelto
         timeout-minutes: 240
         env:
           PYTHONUNBUFFERED: "1"
@@ -117,8 +117,14 @@ jobs:
           ARCHIVIO_JSON_PATH: sito-web/src/data/archivio.json
           PYTHONPATH: ".:Moduli/YouTube:Moduli/Tidal:Moduli/Qobuz:Moduli/Amazon"
           NOME_PLAYLIST: ${{ github.event.inputs.nome_playlist }}
+          WEB_TOKEN: ${{ secrets.WEB_REPO_TOKEN }}
         run: |
+          set -e
           mkdir -p sito-web/src/data
+          rm -rf /tmp/musicabbona-web
+          git clone --depth 1 --branch main "https://x-access-token:${WEB_TOKEN}@github.com/ilfungo78-glitch/Musicabbona_Web.git" /tmp/musicabbona-web
+          cp /tmp/musicabbona-web/src/data/archivio.json sito-web/src/data/archivio.json
+
           if [ -n "$NOME_PLAYLIST" ]; then
             echo "Avvio automatico con playlist: $NOME_PLAYLIST"
             if [ "${{ github.event.inputs.modalita }}" = "Moduli/Amazon/amazon_transfer_spotify_aggiornato.py" ]; then
@@ -132,18 +138,13 @@ jobs:
 
       - name: Pubblica archivio.json aggiornato sul repo web
         if: success()
-        env:
-          WEB_TOKEN: ${{ secrets.WEB_REPO_TOKEN }}
         run: |
           set -e
           rm -f sito-web/src/data/archivio.json.bak
           if [ ! -f sito-web/src/data/archivio.json ]; then
-            echo "Nessun archivio.json generato, pubblicazione saltata."
+            echo "Nessun archivio.json trovato, pubblicazione saltata."
             exit 0
           fi
-
-          rm -rf /tmp/musicabbona-web
-          git clone --depth 1 --branch main "https://x-access-token:${WEB_TOKEN}@github.com/ilfungo78-glitch/Musicabbona_Web.git" /tmp/musicabbona-web
 
           cp sito-web/src/data/archivio.json /tmp/musicabbona-web/src/data/archivio.json
 
