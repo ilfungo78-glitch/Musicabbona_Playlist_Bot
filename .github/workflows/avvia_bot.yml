@@ -42,7 +42,7 @@ jobs:
         with:
           repository: ilfungo78-glitch/Musicabbona_Web
           token: ${{ secrets.WEB_REPO_TOKEN }}
-          path: sito-web
+          path: ../musicabbona-web
 
       - name: Configura Python
         uses: actions/setup-python@v5
